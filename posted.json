@@ -582,9 +582,10 @@
 "https://www.bbc.com/pashto/articles/c5zjrvdxv1p4o?at_medium=RSS&at_campaign=rss",
 "https://www.bbc.com/pashto/articles/cklyed7v590xo?at_medium=RSS&at_campaign=rss",
 "https://www.ariananews.af/ps/%d9%86%d8%aa%d9%86%db%8c%d8%a7%d9%87%d9%88-%d9%be%db%8c%d8%b4%d9%86%d9%87%d8%a7%d8%af-%d9%88%d8%a7%da%af%d8%b0%d8%a7%d8%b1%db%8c-%d9%85%d9%88%d9%82%d8%aa-%d8%b5%d8%af%d8%b1%d8%a7%d8%b9%d8%b8%d9%85/",
-"https://www.ariananews.af/ps/%d9%86%d9%bc%d8%a7%d9%86%db%8c%d8%a7%d9%87%d9%88-%d8%a2%db%8c%d8%b2%d9%86%da%a9%d9%88%d9%bc-%d8%aa%d9%87-%d8%af-%d9%84%d9%86%da%89%d9%85%d9%87%d8%a7%d9%84%d9%8a-%d9%88%d8%a7%da%a9-%d9%84%db%90%da%96/"
+"https://www.ariananews.af/ps/%d9%86%d9%bc%d8%a7%d9%86%db%8c%d8%a7%d9%87%d9%88-%d8%a2%db%8c%d8%b2%d9%86%da%a9%d9%88%d9%bc-%d8%aa%d9%87-%d8%af-%d9%84%d9%86%da%89%d9%85%d9%87%d8%a7%d9%84%d9%8a-%d9%88%d8%a7%da%a9-%d9%84%db%90%da%96/",
+"https://www.bbc.com/pashto/articles/c6z0k85g3pgro?at_medium=RSS&at_campaign=rss"
 ],
-"last_run": "2026-11-29T09:34:28.887184+00:00",
+"last_run": "2026-11-29T09:40:20.353988+00:00",
 "titles": [
 [
 "اندېښ",
@@ -1933,6 +1934,29 @@
 "پرېښودو",
 "چمتووالی",
 "ښودلی"
+],
+[
+"استولو",
+"اعلان",
+"امنیت",
+"بشپړتیا",
+"حاکمیت",
+"ساتنې",
+"سرتېرو",
+"سعودي",
+"عرب",
+"ملي",
+"وکړ",
+"پاکستان",
+"ځمکنۍ"
+],
+[
+"استوي",
+"سرتېري",
+"سعودي",
+"عرب",
+"پاکستان",
+"پوځی"
 ]
 ],
 "log": [
@@ -2478,8 +2502,34 @@
 "source": "اریانا نیوز پښتو",
 "cat": "نړۍ",
 "link": "https://www.ariananews.af/ps/%d9%86%d8%aa%d9%86%db%8c%d8%a7%d9%87%d9%88-%d9%be%db%8c%d8%b4%d9%86%d9%87%d8%a7%d8%af-%d9%88%d8%a7%da%af%d8%b0%d8%a7%d8%b1%db%8c-%d9%85%d9%88%d9%82%d8%aa-%d8%b5%d8%af%d8%b1%d8%a7%d8%b9%d8%b8%d9%85/"
+},
+{
+"t": "2026-11-29T09:40:20.352522+00:00",
+"title": "پاکستان سعودي عرب ته پوځی سرتېري استوي",
+"summary": "د پاکستان پوځ اعلان کړی چې د سعودي عربستان د امنیت او ځمکنۍ بشپړتیا د ملاتړ په موخه به دغه هېواد ته خپل سرتېري واستوي. دغه پرېکړه په اسلام‌اباد کې د پاکستان، سعودي عربستان او ترکیې د بهرنیو چارو وزیرانو تر تر سره شوې غونډې وروسته شوې ده.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/01a0/live/063ed050-ebd4-11f1-99a1-253766e7ad8b.jpg",
+"imgs": [
+"https://ichef.bbci.co.uk/news/1200/branded_pashto/01a0/live/063ed050-ebd4-11f1-99a1-253766e7ad8b.jpg",
+"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/01a0/live/063ed050-ebd4-11f1-99a1-253766e7ad8b.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/9d20/live/919fa380-e842-11f1-a094-5fdc692f3e33.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/8e80/live/71d14490-e825-11f1-a094-5fdc692f3e33.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/2b9f/live/c35deac0-eb27-11f1-a094-5fdc692f3e33.jpg.webp"
+],
+"source": "بي بي سي پښتو",
+"cat": "نړۍ",
+"link": "https://www.bbc.com/pashto/articles/c6z0k85g3pgro?at_medium=RSS&at_campaign=rss"
 }
 ],
-"first_seen": {},
-"last_post_ts": 1795936670.007239
+"first_seen": {
+"https://www.bbc.com/pashto/articles/c6z0k85g3pgro?at_medium=RSS&at_campaign=rss": 1795945110.3492465
+},
+"last_post_ts": 1795945220.3524814,
+"fb_queue": [
+{
+"title": "پاکستان سعودي عرب ته پوځی سرتېري استوي",
+"summary": "د پاکستان پوځ اعلان کړی چې د سعودي عربستان د امنیت او ځمکنۍ بشپړتیا د ملاتړ په موخه به دغه هېواد ته خپل سرتېري واستوي. دغه پرېکړه په اسلام‌اباد کې د پاکستان، سعودي عربستان او ترکیې د بهرنیو چارو وزیرانو تر تر سره شوې غونډې وروسته شوې ده.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/01a0/live/063ed050-ebd4-11f1-99a1-253766e7ad8b.jpg",
+"source": "بي بي سي پښتو"
+}
+]
 }
