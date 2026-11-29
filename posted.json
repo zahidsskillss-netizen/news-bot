@@ -580,9 +580,10 @@
 "https://www.bbc.com/pashto/articles/c3vg204nvdgjo?at_medium=RSS&at_campaign=rss",
 "https://www.bbc.com/pashto/articles/cvglr1xng5z9o?at_medium=RSS&at_campaign=rss",
 "https://www.bbc.com/pashto/articles/c5zjrvdxv1p4o?at_medium=RSS&at_campaign=rss",
-"https://www.bbc.com/pashto/articles/cklyed7v590xo?at_medium=RSS&at_campaign=rss"
+"https://www.bbc.com/pashto/articles/cklyed7v590xo?at_medium=RSS&at_campaign=rss",
+"https://www.ariananews.af/ps/%d9%86%d8%aa%d9%86%db%8c%d8%a7%d9%87%d9%88-%d9%be%db%8c%d8%b4%d9%86%d9%87%d8%a7%d8%af-%d9%88%d8%a7%da%af%d8%b0%d8%a7%d8%b1%db%8c-%d9%85%d9%88%d9%82%d8%aa-%d8%b5%d8%af%d8%b1%d8%a7%d8%b9%d8%b8%d9%85/"
 ],
-"last_run": "2026-11-29T07:12:45.888045+00:00",
+"last_run": "2026-11-29T07:17:50.009030+00:00",
 "titles": [
 [
 "اندېښ",
@@ -1911,6 +1912,26 @@
 "لیدلی",
 "مې",
 "پاپ"
+],
+[
+"آیزنکوت",
+"به",
+"را",
+"صدراعظمی",
+"مطرح",
+"موقت",
+"نتنیاهو",
+"واگذاری",
+"پیشنهاد",
+"کرد"
+],
+[
+"لنډمهاله",
+"نتنیاهو",
+"واک",
+"پرېښودو",
+"چمتووالی",
+"ښودلی"
 ]
 ],
 "log": [
@@ -2444,8 +2465,30 @@
 "source": "بي بي سي پښتو",
 "cat": "نړۍ",
 "link": "https://www.bbc.com/pashto/articles/c5zjrvdxv1p4o?at_medium=RSS&at_campaign=rss"
+},
+{
+"t": "2026-11-29T07:17:50.007273+00:00",
+"title": "نتنیاهو د واک لنډمهاله پرېښودو ته چمتووالی ښودلی",
+"summary": "د اسراییل صدراعظم بنیامین نتنیاهو ویلي، چمتو دی چې د یوې ټولګډونې ملي حکومت په ترڅ کې په لنډمهاله توګه د ګادي آیزنکوت په مشرۍ له واکه تیر شي. نوموړي دا وړاندیز پر داسې مهال کړی چې له سختو کورنیو او بهرنیو فشارونو سره مخ دی.",
+"img": "https://www.ariananews.af/wp-content/uploads/2026/11/Netanyahu.jpg",
+"imgs": [
+"https://www.ariananews.af/wp-content/uploads/2026/11/Netanyahu.jpg"
+],
+"source": "اریانا نیوز پښتو",
+"cat": "نړۍ",
+"link": "https://www.ariananews.af/ps/%d9%86%d8%aa%d9%86%db%8c%d8%a7%d9%87%d9%88-%d9%be%db%8c%d8%b4%d9%86%d9%87%d8%a7%d8%af-%d9%88%d8%a7%da%af%d8%b0%d8%a7%d8%b1%db%8c-%d9%85%d9%88%d9%82%d8%aa-%d8%b5%d8%af%d8%b1%d8%a7%d8%b9%d8%b8%d9%85/"
 }
 ],
-"first_seen": {},
-"last_post_ts": 1795869457.6287801
+"first_seen": {
+"https://www.ariananews.af/ps/%d9%86%d8%aa%d9%86%db%8c%d8%a7%d9%87%d9%88-%d9%be%db%8c%d8%b4%d9%86%d9%87%d8%a7%d8%af-%d9%88%d8%a7%da%af%d8%b0%d8%a7%d8%b1%db%8c-%d9%85%d9%88%d9%82%d8%aa-%d8%b5%d8%af%d8%b1%d8%a7%d8%b9%d8%b8%d9%85/": 1795936597.3365443
+},
+"last_post_ts": 1795936670.007239,
+"fb_queue": [
+{
+"title": "نتنیاهو د واک لنډمهاله پرېښودو ته چمتووالی ښودلی",
+"summary": "د اسراییل صدراعظم بنیامین نتنیاهو ویلي، چمتو دی چې د یوې ټولګډونې ملي حکومت په ترڅ کې په لنډمهاله توګه د ګادي آیزنکوت په مشرۍ له واکه تیر شي. نوموړي دا وړاندیز پر داسې مهال کړی چې له سختو کورنیو او بهرنیو فشارونو سره مخ دی.",
+"img": "https://www.ariananews.af/wp-content/uploads/2026/11/Netanyahu.jpg",
+"source": "اریانا نیوز پښتو"
+}
+]
 }
