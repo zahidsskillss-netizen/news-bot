@@ -587,7 +587,7 @@
 "https://www.bbc.com/pashto/articles/cr894dj380x0o?at_medium=RSS&at_campaign=rss",
 "https://www.bbc.com/pashto/articles/c64gn7nxjpvyo?at_medium=RSS&at_campaign=rss"
 ],
-"last_run": "2026-11-29T13:50:19.809709+00:00",
+"last_run": "2026-11-29T13:54:15.746970+00:00",
 "titles": [
 [
 "اندېښ",
@@ -2558,16 +2558,6 @@
 "link": "https://www.bbc.com/pashto/articles/c64gn7nxjpvyo?at_medium=RSS&at_campaign=rss"
 }
 ],
-"first_seen": {
-"https://www.bbc.com/pashto/articles/c64gn7nxjpvyo?at_medium=RSS&at_campaign=rss": 1795960204.8805375
-},
-"last_post_ts": 1795960219.80839,
-"fb_queue": [
-{
-"title": "بلوچستان کې د ۷ افغانانو په ګډون ۱۱ کسان وژل شوي",
-"summary": "د بلوچستان په کوهلو ولسوالۍ کې ناپېژاندو وسله‌والو پر کارګرانو ډزې کړې دي. د ځایي چارواکو په خبره، په دغه بريد کې د اووه افغانانو په ګډون ۱۱ تنه وژل شوي دي.",
-"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/074d/live/17155a30-ebfb-11f1-99a1-253766e7ad8b.jpg",
-"source": "بي بي سي پښتو"
-}
-]
+"first_seen": {},
+"last_post_ts": 1795960219.80839
 }
