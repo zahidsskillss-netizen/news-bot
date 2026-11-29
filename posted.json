@@ -586,9 +586,10 @@
 "https://www.bbc.com/pashto/articles/c6z0k85g3pgro?at_medium=RSS&at_campaign=rss",
 "https://www.bbc.com/pashto/articles/cr894dj380x0o?at_medium=RSS&at_campaign=rss",
 "https://www.bbc.com/pashto/articles/c64gn7nxjpvyo?at_medium=RSS&at_campaign=rss",
-"https://www.bbc.com/pashto/articles/ckp80jd29zj5o?at_medium=RSS&at_campaign=rss"
+"https://www.bbc.com/pashto/articles/ckp80jd29zj5o?at_medium=RSS&at_campaign=rss",
+"https://www.bbc.com/pashto/articles/cxyvd6vd2675o?at_medium=RSS&at_campaign=rss"
 ],
-"last_run": "2026-11-29T17:31:51.388179+00:00",
+"last_run": "2026-11-29T17:36:33.144543+00:00",
 "titles": [
 [
 "اندېښ",
@@ -1980,6 +1981,23 @@
 "کسان",
 "ګډون",
 "۱۱"
+],
+[
+"غبرګونونه",
+"ملتونه",
+"ملګري",
+"پلټنه",
+"پېښې",
+"چاودنې",
+"کونړ"
+],
+[
+"تړاو",
+"غبرګون",
+"ملتونو",
+"ملګرو",
+"چاودنې",
+"کونړ"
 ]
 ],
 "log": [
@@ -2557,8 +2575,34 @@
 "source": "بي بي سي پښتو",
 "cat": "امنیت",
 "link": "https://www.bbc.com/pashto/articles/c64gn7nxjpvyo?at_medium=RSS&at_campaign=rss"
+},
+{
+"t": "2026-11-29T17:36:33.142488+00:00",
+"title": "د کونړ چاودنې په تړاو د ملګرو ملتونو غبرګون",
+"summary": "په افغانستان کې د ملګرو ملتونو سياسي استازولۍ (یونا) په کونړ ولایت کې پر یوې ښوونځي نژدې شوې مرګونې چاودنې ته غبرګون ښودلی دی. یاد سازمان د ماشومانو په مرګ‌ژوبله ژوره خواشيني څرګنده کړې او زیاته کړې یې ده چې پېښه په دقت سره څاري.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/f280/live/4755a6b0-ebf0-11f1-a13d-afbe46c7013a.jpg",
+"imgs": [
+"https://ichef.bbci.co.uk/news/1200/branded_pashto/f280/live/4755a6b0-ebf0-11f1-a13d-afbe46c7013a.jpg",
+"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/f280/live/4755a6b0-ebf0-11f1-a13d-afbe46c7013a.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/44a9/live/1cbc6180-eb43-11f1-a094-5fdc692f3e33.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/851d/live/8e61d6f0-ec0e-11f1-99a1-253766e7ad8b.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/074d/live/17155a30-ebfb-11f1-99a1-253766e7ad8b.jpg.webp"
+],
+"source": "بي بي سي پښتو",
+"cat": "امنیت",
+"link": "https://www.bbc.com/pashto/articles/cxyvd6vd2675o?at_medium=RSS&at_campaign=rss"
 }
 ],
-"first_seen": {},
-"last_post_ts": 1795960219.80839
+"first_seen": {
+"https://www.bbc.com/pashto/articles/cxyvd6vd2675o?at_medium=RSS&at_campaign=rss": 1795973743.618671
+},
+"last_post_ts": 1795973793.1424522,
+"fb_queue": [
+{
+"title": "د کونړ چاودنې په تړاو د ملګرو ملتونو غبرګون",
+"summary": "په افغانستان کې د ملګرو ملتونو سياسي استازولۍ (یونا) په کونړ ولایت کې پر یوې ښوونځي نژدې شوې مرګونې چاودنې ته غبرګون ښودلی دی. یاد سازمان د ماشومانو په مرګ‌ژوبله ژوره خواشيني څرګنده کړې او زیاته کړې یې ده چې پېښه په دقت سره څاري.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/f280/live/4755a6b0-ebf0-11f1-a13d-afbe46c7013a.jpg",
+"source": "بي بي سي پښتو"
+}
+]
 }
