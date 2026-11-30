@@ -2,46 +2,47 @@
  "offset": 68976448,
  "owner": 440243088,
  "current": {
-  "id": "20261129-1804",
-  "slot": "evening",
-  "label": "ماښامني",
-  "created": 1795959285.855978,
+  "id": "20261130-0604",
+  "slot": "morning",
+  "label": "سهارني",
+  "created": 1796002490.7863958,
   "segs": [
    {
-    "title": "پاکستان سعودي عرب ته پوځی سرتېري استوي",
-    "summary": "د پاکستان پوځ اعلان کړی چې د سعودي عربستان د امنیت او ځمکنۍ بشپړتیا د ملاتړ په موخه به دغه هېواد ته خپل سرتېري واستوي. دغه پرېکړه په اسلام‌اباد کې د پاکستان، سعودي عربستان او ترکیې د بهرنیو چارو وزیرانو تر تر سره شوې غونډې وروسته شوې ده.",
-    "script": "السلام علیکم! د بصرام ټي وي ماښامني خبرونو ته ښه راغلاست. نن ۲۹ نومبر ۲۰۲۶ ده. لومړی خبر: د پاکستان پوځ اعلان کړی چې د سعودي عربستان د امنیت او ځمکنۍ بشپړتیا د ملاتړ لپاره به دغه هېواد ته خپل سرتېري واستوي. \n\nدا پرېکړه په اسلام‌اباد کې د پاکستان، سعودي عربستان او ترکیې د بهرنیو چارو وزیرانو تر غونډې وروسته شوې ده.",
-    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/01a0/live/063ed050-ebd4-11f1-99a1-253766e7ad8b.jpg",
+    "title": "د کونړ چاودنې په تړاو د ملګرو ملتونو غبرګون",
+    "summary": "په افغانستان کې د ملګرو ملتونو سياسي استازولۍ (یونا) په کونړ ولایت کې پر یوې ښوونځي نژدې شوې مرګونې چاودنې ته غبرګون ښودلی دی. یاد سازمان د ماشومانو په مرګ‌ژوبله ژوره خواشيني څرګنده کړې او زیاته کړې یې ده چې پېښه په دقت سره څاري.",
+    "script": "السلام علیکم! د بصرام ټي وي سهارني خبرونو ته ښه راغلاست. نن ۳۰ نومبر ۲۰۲۶ ده. لومړی خبر: په افغانستان کې د ملګرو ملتونو سياسي استازولۍ په کونړ ولایت کې پر یوې ښوونځي د شوې مرګونې چاودنې په تړاو غبرګون ښودلی دی. یاد سازمان د ماشومانو په مرګ‌ژوبله ژوره خواشيني څرګنده کړې او زیاته کړې یې ده، چې پېښه په دقت سره څاري.",
+    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/f280/live/4755a6b0-ebf0-11f1-a13d-afbe46c7013a.jpg",
     "imgs": [
-     "https://ichef.bbci.co.uk/news/1200/branded_pashto/01a0/live/063ed050-ebd4-11f1-99a1-253766e7ad8b.jpg",
-     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/01a0/live/063ed050-ebd4-11f1-99a1-253766e7ad8b.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/9d20/live/919fa380-e842-11f1-a094-5fdc692f3e33.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/8e80/live/71d14490-e825-11f1-a094-5fdc692f3e33.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/2b9f/live/c35deac0-eb27-11f1-a094-5fdc692f3e33.jpg.webp"
+     "https://ichef.bbci.co.uk/news/1200/branded_pashto/f280/live/4755a6b0-ebf0-11f1-a13d-afbe46c7013a.jpg",
+     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/f280/live/4755a6b0-ebf0-11f1-a13d-afbe46c7013a.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/44a9/live/1cbc6180-eb43-11f1-a094-5fdc692f3e33.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/851d/live/8e61d6f0-ec0e-11f1-99a1-253766e7ad8b.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/074d/live/17155a30-ebfb-11f1-99a1-253766e7ad8b.jpg.webp"
     ],
-    "link": "https://www.bbc.com/pashto/articles/c6z0k85g3pgro?at_medium=RSS&at_campaign=rss",
+    "link": "https://www.bbc.com/pashto/articles/cxyvd6vd2675o?at_medium=RSS&at_campaign=rss",
     "source": "بي بي سي پښتو",
-    "cat": "نړۍ"
+    "cat": "امنیت"
    },
    {
-    "title": "نتنیاهو د واک لنډمهاله پرېښودو ته چمتووالی ښودلی",
-    "summary": "د اسراییل صدراعظم بنیامین نتنیاهو ویلي، چمتو دی چې د یوې ټولګډونې ملي حکومت په ترڅ کې په لنډمهاله توګه د ګادي آیزنکوت په مشرۍ له واکه تیر شي. نوموړي دا وړاندیز پر داسې مهال کړی چې له سختو کورنیو او بهرنیو فشارونو سره مخ دی.",
-    "script": "د اسراییل صدراعظم بنیامین نتنیاهو ویلي؛ چمتو دی چې د یوه ټولګډون ملي حکومت په ترڅ کې، په لنډمهاله توګه د ګادي آیزنکوت په مشرۍ له واکه تیر شي. نوموړي دا وړاندیز پر داسې مهال کړی، چې له سختو کورنیو او بهرنیو فشارونو سره مخ دی. دا وو د نن خبرونه. له موږ سره د ملګرتیا مننه، د الله په امان.",
-    "img": "https://www.ariananews.af/wp-content/uploads/2026/11/Netanyahu.jpg",
+    "title": "بلوچستان کې د ۷ افغانانو په ګډون ۱۱ کسان وژل شوي",
+    "summary": "د بلوچستان په کوهلو ولسوالۍ کې ناپېژاندو وسله‌والو پر کارګرانو ډزې کړې دي. د ځایي چارواکو په خبره، په دغه بريد کې د اووه افغانانو په ګډون ۱۱ تنه وژل شوي دي.",
+    "script": "د بلوچستان په کوهلو ولسوالۍ کې ناپېژاندو وسله‌والو پر کارګرانو ډزې کړې دي. د ځایي چارواکو په خبره، په دغه مرګوني بريد کې د اووه افغان کډوالو په ګډون یوولس تنه وژل شوي دي. تر اوسه د بريد لامل او په تړاو یې څوک نه دي نیول شوي. دا وو د نن خبرونه. له موږ سره د ملګرتیا مننه، د الله په امان.",
+    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/074d/live/17155a30-ebfb-11f1-99a1-253766e7ad8b.jpg",
     "imgs": [
-     "https://www.ariananews.af/wp-content/uploads/2026/11/Netanyahu.jpg"
+     "https://ichef.bbci.co.uk/news/1200/branded_pashto/074d/live/17155a30-ebfb-11f1-99a1-253766e7ad8b.jpg",
+     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/074d/live/17155a30-ebfb-11f1-99a1-253766e7ad8b.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/01a0/live/063ed050-ebd4-11f1-99a1-253766e7ad8b.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/9d20/live/919fa380-e842-11f1-a094-5fdc692f3e33.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/8e80/live/71d14490-e825-11f1-a094-5fdc692f3e33.jpg.webp"
     ],
-    "link": "https://www.ariananews.af/ps/%d9%86%d8%aa%d9%86%db%8c%d8%a7%d9%87%d9%88-%d9%be%db%8c%d8%b4%d9%86%d9%87%d8%a7%d8%af-%d9%88%d8%a7%da%af%d8%b0%d8%a7%d8%b1%db%8c-%d9%85%d9%88%d9%82%d8%aa-%d8%b5%d8%af%d8%b1%d8%a7%d8%b9%d8%b8%d9%85/",
-    "source": "اریانا نیوز پښتو",
-    "cat": "نړۍ"
+    "link": "https://www.bbc.com/pashto/articles/c64gn7nxjpvyo?at_medium=RSS&at_campaign=rss",
+    "source": "بي بي سي پښتو",
+    "cat": "امنیت"
    }
   ],
   "voices": {},
-  "status": "done",
-  "redo": null,
-  "auto": true,
-  "render_started": 1795961844.3443527,
-  "video": "https://youtu.be/xFVtz-irReQ"
+  "status": "waiting",
+  "redo": null
  },
  "done": [
   "2026-11-24-evening",
@@ -57,7 +58,8 @@
   "2026-11-28-evening",
   "2026-11-29-morning",
   "2026-11-29-noon",
-  "2026-11-29-evening"
+  "2026-11-29-evening",
+  "2026-11-30-morning"
  ],
  "yt_device": null,
  "yt_channel": "Bisram Tv",
@@ -74,6 +76,8 @@
   "https://www.bbc.com/pashto/articles/cx1l08vmq4zno?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.com/pashto/articles/c81dvq3y1pxzo?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.com/pashto/articles/c6z0k85g3pgro?at_medium=RSS&at_campaign=rss",
-  "https://www.ariananews.af/ps/%d9%86%d8%aa%d9%86%db%8c%d8%a7%d9%87%d9%88-%d9%be%db%8c%d8%b4%d9%86%d9%87%d8%a7%d8%af-%d9%88%d8%a7%da%af%d8%b0%d8%a7%d8%b1%db%8c-%d9%85%d9%88%d9%82%d8%aa-%d8%b5%d8%af%d8%b1%d8%a7%d8%b9%d8%b8%d9%85/"
+  "https://www.ariananews.af/ps/%d9%86%d8%aa%d9%86%db%8c%d8%a7%d9%87%d9%88-%d9%be%db%8c%d8%b4%d9%86%d9%87%d8%a7%d8%af-%d9%88%d8%a7%da%af%d8%b0%d8%a7%d8%b1%db%8c-%d9%85%d9%88%d9%82%d8%aa-%d8%b5%d8%af%d8%b1%d8%a7%d8%b9%d8%b8%d9%85/",
+  "https://www.bbc.com/pashto/articles/cxyvd6vd2675o?at_medium=RSS&at_campaign=rss",
+  "https://www.bbc.com/pashto/articles/c64gn7nxjpvyo?at_medium=RSS&at_campaign=rss"
  ]
 }
