@@ -64,12 +64,11 @@ def _ahash(im):
 VISION_PROMPT = (
     "You are a strict photo editor for an Afghan Islamic news channel.\n"
     "News story (Pashto):\n{story}\n\n"
-    "Look at the photo. Answer YES only if ALL are true:\n"
-    "1. The photo clearly shows THIS story's specific event, place, person, object or scene "
-    "(not just a generic or loosely related picture, and not a different news story).\n"
-    "2. It contains no women's faces, no alcohol, no crosses/churches/religious symbols of other faiths, "
-    "no gore, no indecency, no logos/text-only graphics.\n"
-    "Otherwise answer NO. Reply with one word: YES or NO."
+    "Look at the photo. Answer YES if it fits this story: it shows the same event, place, people, object "
+    "or subject the story is about (a photo a news editor would normally put on this story). "
+    "Answer NO if it clearly belongs to a different story or subject, or if it shows alcohol, "
+    "churches/crosses, gore or indecency, or is only a logo/text graphic.\n"
+    "Reply with one word: YES or NO."
 )
 
 
@@ -86,11 +85,17 @@ def relevant(im, sg):
     story = f"{sg.get('title', '')}\n{(sg.get('summary') or '')[:600]}"
     parts = [{"text": VISION_PROMPT.format(story=story)},
              {"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(buf.getvalue()).decode()}}]
-    for model in bot.GEMINI_MODELS:
+    models = ["gemini-flash-lite-latest"] + [m for m in bot.GEMINI_MODELS if m != "gemini-flash-lite-latest"]
+    for model in models[:3]:
         try:
             r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
                               headers={"x-goog-api-key": bot.GEMINI_KEY, "Content-Type": "application/json"},
-                              json={"contents": [{"parts": parts}]}, timeout=50)
+                              json={"contents": [{"parts": parts}],
+                                    "generationConfig": {"thinkingConfig": {"thinkingLevel": "low"}}}, timeout=40)
+            if r.status_code == 400:
+                r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                                  headers={"x-goog-api-key": bot.GEMINI_KEY, "Content-Type": "application/json"},
+                                  json={"contents": [{"parts": parts}]}, timeout=40)
             if r.status_code == 200:
                 out = "".join(p.get("text", "") for p in r.json()["candidates"][0]["content"]["parts"]
                               if not p.get("thought"))
@@ -105,8 +110,21 @@ def gather(sg, want=4):
     چې رښتیا د همدې خبر دي. که نور ونه موندل شول، یوازې اصلي انځور."""
     ims, hashes = [], []
 
+    def fetch(url, referer):
+        if "wikimedia.org" in url:                    # Wikimedia روښانه User-Agent غواړي
+            import io
+            from PIL import Image
+            try:
+                r = requests.get(url, headers=UA, timeout=30)
+                r.raise_for_status()
+                return Image.open(io.BytesIO(r.content)).convert("RGB")
+            except Exception as e:
+                print("    commons download:", e)
+                return None
+        return bot.download_image([url], referer=referer)
+
     def add(url, referer=None, check=True):
-        im = bot.download_image([url], referer=referer)
+        im = fetch(url, referer)
         if im is None or im.width < 400:
             return
         h = _ahash(im)
