@@ -99,7 +99,8 @@ def pick_news(hours=14, used=()):
     log = load(POSTED, {}).get("log", [])
     since = datetime.now(timezone.utc) - timedelta(hours=hours)
     used = set(used)
-    fresh = [x for x in log if datetime.fromisoformat(x["t"]) >= since and x.get("link") not in used]
+    fresh = [x for x in log if datetime.fromisoformat(x["t"]) >= since and x.get("link") not in used
+             and not bot.blocked(x.get("title"), x.get("summary"))]
     fresh.sort(key=lambda x: (x.get("cat") == "کرکټ", bool(x.get("img")), x["t"]), reverse=True)
     out, seen = [], []
     for x in fresh:

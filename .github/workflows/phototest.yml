@@ -1,0 +1,26 @@
+name: phototest
+on: workflow_dispatch
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q -r requirements.txt numpy
+      - env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: |
+          python - <<'PY'
+          import json, photos, bot
+          log=[x for x in json.load(open('posted.json'))['log'] if x.get('img')][-4:]
+          for x in log:
+              ims=photos.gather(x)
+          # wrong-photo test: story A with photo of story B
+          a,b=log[-1],log[-2]
+          im=bot.download_image([b['img']])
+          print("WRONG photo accepted?", photos.relevant(im,a) if im else "no img")
+          im=bot.download_image([a['img']])
+          print("RIGHT photo accepted?", photos.relevant(im,a) if im else "no img")
+          PY

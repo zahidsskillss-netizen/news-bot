@@ -13,10 +13,10 @@ BAD = re.compile(r"nude|naked|erotic|sex|bikini|lingerie|alcohol|wine|beer|casin
                  r"embassy|governor_|ministry_of|portrait|woman|women|girl|actress|model", re.I)
 
 KW_PROMPT = (
-    "Give 2 short English image-search queries (2-4 words each) for real photos that illustrate this "
-    "Pashto news story: the place, building, landscape, object or general topic (for example "
-    "'Kabul city street', 'Amu Darya river', 'Afghanistan cricket stadium', 'wheat harvest Afghanistan'). "
-    "Do NOT use names of people. One query per line, nothing else.\n\n"
+    "Give 2 short, SPECIFIC English image-search queries (2-4 words each) for real photos of the exact "
+    "place, building, landmark or object this Pashto news story is about (for example 'Qosh Tepa canal', "
+    "'Kunar province valley', 'Torkham border crossing'). If the story has no specific photographable "
+    "place or object, reply NONE. Do NOT use names of people. One query per line, nothing else.\n\n"
 )
 
 
@@ -27,7 +27,7 @@ def keywords(sg):
         print("keywords AI:", e)
         out = ""
     qs = [re.sub(r"[^A-Za-z0-9 \-]", "", q).strip() for q in (out or "").splitlines()]
-    return [q for q in qs if 2 < len(q) < 60][:2]
+    return [q for q in qs if 2 < len(q) < 60 and q.upper() != "NONE"][:2]
 
 
 def commons(query, n=4):
@@ -61,28 +61,73 @@ def _ahash(im):
     return (a > a.mean()).flatten()
 
 
+VISION_PROMPT = (
+    "You are a strict photo editor for an Afghan Islamic news channel.\n"
+    "News story (Pashto):\n{story}\n\n"
+    "Look at the photo. Answer YES only if ALL are true:\n"
+    "1. The photo clearly shows THIS story's specific event, place, person, object or scene "
+    "(not just a generic or loosely related picture, and not a different news story).\n"
+    "2. It contains no women's faces, no alcohol, no crosses/churches/religious symbols of other faiths, "
+    "no gore, no indecency, no logos/text-only graphics.\n"
+    "Otherwise answer NO. Reply with one word: YES or NO."
+)
+
+
+def relevant(im, sg):
+    """Gemini انځور ګوري: آیا رښتیا د همدې خبر دی؟ (که AI نه وي → نه)."""
+    if not bot.GEMINI_KEY:
+        return False
+    import base64
+    import io
+    sm = im.convert("RGB")
+    sm.thumbnail((640, 640))
+    buf = io.BytesIO()
+    sm.save(buf, "JPEG", quality=80)
+    story = f"{sg.get('title', '')}\n{(sg.get('summary') or '')[:600]}"
+    parts = [{"text": VISION_PROMPT.format(story=story)},
+             {"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(buf.getvalue()).decode()}}]
+    for model in bot.GEMINI_MODELS:
+        try:
+            r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                              headers={"x-goog-api-key": bot.GEMINI_KEY, "Content-Type": "application/json"},
+                              json={"contents": [{"parts": parts}]}, timeout=50)
+            if r.status_code == 200:
+                out = "".join(p.get("text", "") for p in r.json()["candidates"][0]["content"]["parts"]
+                              if not p.get("thought"))
+                return out.strip().upper().startswith("YES")
+        except Exception as e:
+            print("vision:", e)
+    return False
+
+
 def gather(sg, want=4):
-    """د یوه خبر انځورونه (PIL) — لومړی د خبر خپل، بیا Commons. ورته انځورونه نه تکرارېږي."""
-    urls = [u for u in ([sg.get("img")] + list(sg.get("imgs") or [])) if u]
+    """د یوه خبر انځورونه: لومړی د خبر خپل اصلي انځور (تل)، بیا نور — خو یوازې هغه چې AI ومني
+    چې رښتیا د همدې خبر دي. که نور ونه موندل شول، یوازې اصلي انځور."""
     ims, hashes = [], []
 
-    def add(url, referer=None):
+    def add(url, referer=None, check=True):
         im = bot.download_image([url], referer=referer)
         if im is None or im.width < 400:
             return
         h = _ahash(im)
         if any((h != x).mean() < 0.12 for x in hashes):          # همغه انځور په بل اندازه
             return
+        if check and not relevant(im, sg):
+            print(f"    ✗ نامربوط انځور پرېښودل شو")
+            return
         hashes.append(h)
         ims.append(im)
 
-    for u in dict.fromkeys(urls):
+    if sg.get("img"):
+        add(sg["img"], sg.get("link"), check=False)              # اصلي انځور (په کارت کې هم همدا و)
+    for u in dict.fromkeys(sg.get("imgs") or []):
         if len(ims) >= want:
             break
-        add(u, sg.get("link"))
-    if len(ims) < 3:
+        if u != sg.get("img"):
+            add(u, sg.get("link"))
+    if len(ims) < want:
         for q in keywords(sg):
-            for u in commons(q):
+            for u in commons(q, 3):
                 if len(ims) >= want:
                     break
                 add(u)
