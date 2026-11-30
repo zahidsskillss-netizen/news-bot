@@ -2,50 +2,103 @@
  "offset": 68976448,
  "owner": 440243088,
  "current": {
-  "id": "20261130-0604",
-  "slot": "morning",
-  "label": "سهارني",
-  "created": 1796002490.7863958,
+  "id": "20261130-1803",
+  "slot": "evening",
+  "label": "ماښامني",
+  "created": 1796045598.4745245,
   "segs": [
    {
-    "title": "د کونړ چاودنې په تړاو د ملګرو ملتونو غبرګون",
-    "summary": "په افغانستان کې د ملګرو ملتونو سياسي استازولۍ (یونا) په کونړ ولایت کې پر یوې ښوونځي نژدې شوې مرګونې چاودنې ته غبرګون ښودلی دی. یاد سازمان د ماشومانو په مرګ‌ژوبله ژوره خواشيني څرګنده کړې او زیاته کړې یې ده چې پېښه په دقت سره څاري.",
-    "script": "السلام علیکم! د بصرام ټي وي سهارني خبرونو ته ښه راغلاست. نن ۳۰ نومبر ۲۰۲۶ ده. لومړی خبر: په افغانستان کې د ملګرو ملتونو سياسي استازولۍ په کونړ ولایت کې پر یوې ښوونځي د شوې مرګونې چاودنې په تړاو غبرګون ښودلی دی. یاد سازمان د ماشومانو په مرګ‌ژوبله ژوره خواشيني څرګنده کړې او زیاته کړې یې ده، چې پېښه په دقت سره څاري.",
-    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/f280/live/4755a6b0-ebf0-11f1-a13d-afbe46c7013a.jpg",
+    "title": "د اوسپنې پټلۍ له لارې د ۹۰۰ زره ټنو توکو واردات",
+    "summary": "د ټولګټو چارو وزارت په خبرتیا کې راغلي چې په تېره یوه میاشت کې شاوخوا ۸۸۶ زره ټنه تېلي او غیر تېلي توکي هېواد ته راوړل شوي دي. دغه سوداګریز توکي د حیرتان، آقینې، تورغونډۍ او خواف-هرات پټلۍ له لارې افغانستان ته رارسېدلي دي.",
+    "script": "السلام علیکم! د بصرام ټي وي ماښامني خبرونو ته ښه راغلاست. نن ۳۰ نومبر ۲۰۲۶ ده. لومړی خبر: دریوونکو ته سلام! \nد ټولګټو چارو وزارت په خبرتیا کې راغلي چې په تېره یوه میاشت کې شاوخوا ۸۸۶ زره ټنه تېلي او غیر تېلي توکي افغانستان ته راوړل شوي دي. \nدغه سوداګریز توکي د حیرتان، آقینې، تورغونډۍ او خواف-هرات د اوسپنې پټلۍ له لارې هېواد ته رارسېدلي دي.",
+    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/63f0/live/231bcde0-ecb0-11f1-8c26-c73f200610dd.jpg",
     "imgs": [
-     "https://ichef.bbci.co.uk/news/1200/branded_pashto/f280/live/4755a6b0-ebf0-11f1-a13d-afbe46c7013a.jpg",
-     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/f280/live/4755a6b0-ebf0-11f1-a13d-afbe46c7013a.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/44a9/live/1cbc6180-eb43-11f1-a094-5fdc692f3e33.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/851d/live/8e61d6f0-ec0e-11f1-99a1-253766e7ad8b.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/074d/live/17155a30-ebfb-11f1-99a1-253766e7ad8b.jpg.webp"
+     "https://ichef.bbci.co.uk/news/1200/branded_pashto/63f0/live/231bcde0-ecb0-11f1-8c26-c73f200610dd.jpg",
+     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/63f0/live/231bcde0-ecb0-11f1-8c26-c73f200610dd.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/d22d/live/8ad30340-ecb0-11f1-8c26-c73f200610dd.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/d118/live/30363590-ec94-11f1-99a1-253766e7ad8b.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/27df/live/c409c890-ec8f-11f1-bf89-5bbb1169d5f9.jpg.webp"
     ],
-    "link": "https://www.bbc.com/pashto/articles/cxyvd6vd2675o?at_medium=RSS&at_campaign=rss",
+    "link": "https://www.bbc.com/pashto/articles/c52e8mj0d4vpo?at_medium=RSS&at_campaign=rss",
     "source": "بي بي سي پښتو",
-    "cat": "امنیت"
+    "cat": "اقتصاد"
    },
    {
-    "title": "بلوچستان کې د ۷ افغانانو په ګډون ۱۱ کسان وژل شوي",
-    "summary": "د بلوچستان په کوهلو ولسوالۍ کې ناپېژاندو وسله‌والو پر کارګرانو ډزې کړې دي. د ځایي چارواکو په خبره، په دغه بريد کې د اووه افغانانو په ګډون ۱۱ تنه وژل شوي دي.",
-    "script": "د بلوچستان په کوهلو ولسوالۍ کې ناپېژاندو وسله‌والو پر کارګرانو ډزې کړې دي. د ځایي چارواکو په خبره، په دغه مرګوني بريد کې د اووه افغان کډوالو په ګډون یوولس تنه وژل شوي دي. تر اوسه د بريد لامل او په تړاو یې څوک نه دي نیول شوي. دا وو د نن خبرونه. له موږ سره د ملګرتیا مننه، د الله په امان.",
-    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/074d/live/17155a30-ebfb-11f1-99a1-253766e7ad8b.jpg",
+    "title": "د ټولیز امنیت تړون: افغانستان ته د څارونکي غړیتوب نه ورکوو",
+    "summary": "د ټولیز امنیت تړون ټولنې سرمنشي ویلي چې په دې سازمان کې افغانستان ته د څارونکي غړیتوب ورکولو مسله د دوی په اجنډا کې نشته. نوموړي په یوه مرکه کې څرګنده کړې چې د اوس لپاره په دې اړه هېڅ ډول بحث نه دی تر لاس لاندې.",
+    "script": "د ټولیز امنیت تړون سازمان سرمنشي ویلي، چې په دې سازمان کې افغانستان ته د څارونکي غړیتوب ورکولو مسله د دوی په اجنډا کې نشته. \n\nنوموړي په یوه مرکه کې څرګنده کړې، چې د اوس لپاره په دې اړه هېڅ ډول بحث نه دی تر لاس لاندې.",
+    "img": "https://www.ariananews.af/wp-content/uploads/2026/11/CSTO.jpg",
     "imgs": [
-     "https://ichef.bbci.co.uk/news/1200/branded_pashto/074d/live/17155a30-ebfb-11f1-99a1-253766e7ad8b.jpg",
-     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/074d/live/17155a30-ebfb-11f1-99a1-253766e7ad8b.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/01a0/live/063ed050-ebd4-11f1-99a1-253766e7ad8b.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/9d20/live/919fa380-e842-11f1-a094-5fdc692f3e33.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/8e80/live/71d14490-e825-11f1-a094-5fdc692f3e33.jpg.webp"
+     "https://www.ariananews.af/wp-content/uploads/2026/11/CSTO.jpg"
     ],
-    "link": "https://www.bbc.com/pashto/articles/c64gn7nxjpvyo?at_medium=RSS&at_campaign=rss",
+    "link": "https://www.ariananews.af/ps/%d8%af-%d9%85%da%ab%da%93%db%8d-%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d9%be%d8%b1-%da%85%d8%a7%d8%b1%d9%88%d9%86%da%a9%d9%8a-%d8%ba%da%93%db%8c%d8%aa%d9%88%d8%a8-%d8%a8%d8%ad/",
+    "source": "اریانا نیوز پښتو",
+    "cat": "سیاست"
+   },
+   {
+    "title": "عراق اوه فرانسوي داعشیان په عمري بند محکوم کړل",
+    "summary": "عراقي محکمې د دوشنبې په ورځ اوه فرانسوي وګړي د داعش ډلې سره د همکارۍ او غړیتوب په تور په ابدي بند محکوم کړل. په دغو کسانو کې یو هغه تن هم شامل دی چې په ۲۰۱۶ کال کې یې په فرانسې کې د نیس ښار د خونړي برید پړه منلې وه.",
+    "script": "عراقي محکمې د دوشنبې په ورځ اوه فرانسوي وګړي د داعش ډلې سره د همکارۍ په تور په ابدي بند محکوم کړل. په دغو کسانو کې یو هغه تن هم شامل دی، چې په ۲۰۱۶ کال کې یې په فرانسې کې د نیس ښار د خونړي برید پړه منلې وه.",
+    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/079c/live/3bf95bc0-eca6-11f1-99a1-253766e7ad8b.jpg",
+    "imgs": [
+     "https://ichef.bbci.co.uk/news/1200/branded_pashto/079c/live/3bf95bc0-eca6-11f1-99a1-253766e7ad8b.jpg",
+     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/e943/live/4a7ae3d0-eca6-11f1-a094-5fdc692f3e33.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/27df/live/c409c890-ec8f-11f1-bf89-5bbb1169d5f9.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/d118/live/30363590-ec94-11f1-99a1-253766e7ad8b.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/f280/live/4755a6b0-ebf0-11f1-a13d-afbe46c7013a.jpg.webp"
+    ],
+    "link": "https://www.bbc.com/pashto/articles/c9rkglz8ln23o?at_medium=RSS&at_campaign=rss",
     "source": "بي بي سي پښتو",
-    "cat": "امنیت"
+    "cat": "نړۍ"
+   },
+   {
+    "title": "شهباز شریف: له سعودي او ترکیې سره همکارۍ د بل چا پر ضد نه دي",
+    "summary": "د پاکستان لومړي وزیر شهباز شریف ویلي چې له سعودي عربستان او ترکیې سره د دوی دفاعي او ستراتیژیکې اړیکې د سیمې د سولې او پرمختګ لپاره دي. نوموړي ټینګار کړی چې دا همکارۍ د هېڅ کوم بل هېواد پر ضد نه دي جوړې شوې.",
+    "script": "د پاکستان لومړي وزیر شهباز شریف ویلي، له سعودي عربستان او ترکیې سره د دوی دفاعي او ستراتیژیکې اړیکې د سیمې د سولې او پرمختګ لپاره دي. نوموړي ټینګار کړی چې دا همکارۍ د هېڅ بل هېواد پر ضد نه دي جوړې شوې.",
+    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/d118/live/30363590-ec94-11f1-99a1-253766e7ad8b.jpg",
+    "imgs": [
+     "https://ichef.bbci.co.uk/news/1200/branded_pashto/d118/live/30363590-ec94-11f1-99a1-253766e7ad8b.jpg",
+     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/8273/live/3d229eb0-ec94-11f1-a094-5fdc692f3e33.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/f280/live/4755a6b0-ebf0-11f1-a13d-afbe46c7013a.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/27df/live/c409c890-ec8f-11f1-bf89-5bbb1169d5f9.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/851d/live/8e61d6f0-ec0e-11f1-99a1-253766e7ad8b.jpg.webp"
+    ],
+    "link": "https://www.bbc.com/pashto/articles/cklyw9nggygqo?at_medium=RSS&at_campaign=rss",
+    "source": "بي بي سي پښتو",
+    "cat": "سیاست"
+   },
+   {
+    "title": "نورستان کې په نږدې ۱۰۰ میلیونه افغانیو قیمتي ډبرې وپلورل شوې",
+    "summary": "د نورستان په کامدیش او برګمټال ولسوالیو کې استخراج شوې ۶۶۹ کیلوګرامه قیمتي ډبرې د آزادې بولۍ له لارې د نږدې ۱۰۰ میلیونه افغانیو په ارزښت کورنیو سوداګرو ته ورکړل شوې. د دغو ډبرو، چې بیروج او سپینلي پکې شامل دي، ۱۰ سلنه عواید د حکومت خزانې ته لګول شوي دي.",
+    "script": "د نورستان په کامدیش او برګمټال ولسوالیو کې ۶۶۹ کیلوګرامه قیمتي ډبرې، چې بیروج او سپینلي پکې شامل دي، د آزادې بولۍ له لارې د نږدې ۱۰۰ میلیونه افغانیو په ارزښت کورنیو سوداګرو ته وپلورل شوې. د یادو ډبرو لس سلنه عواید د حکومت خزانې ته تحویل شوي دي.",
+    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/27df/live/c409c890-ec8f-11f1-bf89-5bbb1169d5f9.jpg",
+    "imgs": [
+     "https://ichef.bbci.co.uk/news/1200/branded_pashto/27df/live/c409c890-ec8f-11f1-bf89-5bbb1169d5f9.jpg",
+     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/9e11/live/d35b98f0-ec8f-11f1-bf89-5bbb1169d5f9.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/0455/live/9331db80-ec90-11f1-bf89-5bbb1169d5f9.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/f280/live/4755a6b0-ebf0-11f1-a13d-afbe46c7013a.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/44a9/live/1cbc6180-eb43-11f1-a094-5fdc692f3e33.jpg.webp"
+    ],
+    "link": "https://www.bbc.com/pashto/articles/cwn83v15l5v1o?at_medium=RSS&at_campaign=rss",
+    "source": "بي بي سي پښتو",
+    "cat": "اقتصاد"
+   },
+   {
+    "title": "د انډونیزیا ولسمشر د پولیسو پر رییس د کودتا او ترور تور ولګاوه",
+    "summary": "د انډونیزیا ولسمشر پرابوو سوبیانټو ادعا کړې، چې د هېواد د پولیسو رییس لیسټیو سیګیټ پرابوو د حکومت د پرزولو او د ده د وژلو هڅه کړې ده. نوموړي دغه څرګندونې د یکشنبې په ورځ په یوه ګوندي غونډه کې وکړې.",
+    "script": "د انډونیزیا ولسمشر پرابوو سوبیانټو ادعا کړې، چې د پولیسو رییس لیسټیو سیګیټ پرابوو د حکومت پرزولو او د ده وژلو هڅه کړې ده. نوموړي دغه څرګندونې د یکشنبې په ورځ په یوه ګوندي غونډه کې وکړې. دا وو د نن خبرونه. له موږ سره د ملګرتیا مننه، د الله په امان.",
+    "img": "https://www.ariananews.af/wp-content/uploads/2026/11/Indonesia-president.jpg",
+    "imgs": [
+     "https://www.ariananews.af/wp-content/uploads/2026/11/Indonesia-president.jpg"
+    ],
+    "link": "https://www.ariananews.af/ps/%d8%af-%d9%be%d9%88%d9%84%db%8c%d8%b3%d9%88-%d8%b1%db%8c%db%8c%d8%b3-%d9%85%db%90-%d8%af-%d9%88%da%98%d9%84%d9%88-%d8%a7%d9%88-%d8%ad%da%a9%d9%88%d9%85%d8%aa-%d9%86%d8%b3%da%a9%d9%88%d8%b1%d9%88%d9%84/",
+    "source": "اریانا نیوز پښتو",
+    "cat": "نړۍ"
    }
   ],
   "voices": {},
-  "status": "done",
-  "redo": null,
-  "auto": true,
-  "render_started": 1796005079.8516297,
-  "video": "https://youtu.be/QOf0-6kIsiA"
+  "status": "waiting",
+  "redo": null
  },
  "done": [
   "2026-11-24-evening",
@@ -63,7 +116,8 @@
   "2026-11-29-noon",
   "2026-11-29-evening",
   "2026-11-30-morning",
-  "2026-11-30-noon"
+  "2026-11-30-noon",
+  "2026-11-30-evening"
  ],
  "yt_device": null,
  "yt_channel": "Bisram Tv",
@@ -82,6 +136,12 @@
   "https://www.bbc.com/pashto/articles/c6z0k85g3pgro?at_medium=RSS&at_campaign=rss",
   "https://www.ariananews.af/ps/%d9%86%d8%aa%d9%86%db%8c%d8%a7%d9%87%d9%88-%d9%be%db%8c%d8%b4%d9%86%d9%87%d8%a7%d8%af-%d9%88%d8%a7%da%af%d8%b0%d8%a7%d8%b1%db%8c-%d9%85%d9%88%d9%82%d8%aa-%d8%b5%d8%af%d8%b1%d8%a7%d8%b9%d8%b8%d9%85/",
   "https://www.bbc.com/pashto/articles/cxyvd6vd2675o?at_medium=RSS&at_campaign=rss",
-  "https://www.bbc.com/pashto/articles/c64gn7nxjpvyo?at_medium=RSS&at_campaign=rss"
+  "https://www.bbc.com/pashto/articles/c64gn7nxjpvyo?at_medium=RSS&at_campaign=rss",
+  "https://www.bbc.com/pashto/articles/c52e8mj0d4vpo?at_medium=RSS&at_campaign=rss",
+  "https://www.ariananews.af/ps/%d8%af-%d9%85%da%ab%da%93%db%8d-%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d9%be%d8%b1-%da%85%d8%a7%d8%b1%d9%88%d9%86%da%a9%d9%8a-%d8%ba%da%93%db%8c%d8%aa%d9%88%d8%a8-%d8%a8%d8%ad/",
+  "https://www.bbc.com/pashto/articles/c9rkglz8ln23o?at_medium=RSS&at_campaign=rss",
+  "https://www.bbc.com/pashto/articles/cklyw9nggygqo?at_medium=RSS&at_campaign=rss",
+  "https://www.bbc.com/pashto/articles/cwn83v15l5v1o?at_medium=RSS&at_campaign=rss",
+  "https://www.ariananews.af/ps/%d8%af-%d9%be%d9%88%d9%84%db%8c%d8%b3%d9%88-%d8%b1%db%8c%db%8c%d8%b3-%d9%85%db%90-%d8%af-%d9%88%da%98%d9%84%d9%88-%d8%a7%d9%88-%d8%ad%da%a9%d9%88%d9%85%d8%aa-%d9%86%d8%b3%da%a9%d9%88%d8%b1%d9%88%d9%84/"
  ]
 }
