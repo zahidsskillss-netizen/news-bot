@@ -612,9 +612,11 @@
 "https://www.ariananews.af/ps/%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af%d8%b1-%d8%b4%d8%a7%d8%ae%d8%b5-%d8%aa%d9%88%d8%b3%d8%b9%d9%87-%d8%a7%d9%86%d8%b3%d8%a7%d9%86%db%8c-%d9%85%d9%84%d9%84-%d9%85%d8%aa%d8%ad/",
 "https://www.ariananews.af/ps/%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d9%85%d9%84%da%ab%d8%b1%d9%88-%d9%85%d9%84%d8%aa%d9%88%d9%86%d9%88-%d8%af-%d8%a8%d8%b4%d8%b1%d9%8a-%d9%be%d8%b1%d8%a7%d8%ae%d8%aa%db%8c/",
 "https://www.ariananews.af/ps/%d9%85%d9%82%d8%a7%d9%85-%d8%a7%d8%b1%d8%b4%d8%af-%d8%a7%d9%85%d9%86%db%8c%d8%aa%db%8c-%d8%b1%d9%88%d8%b3%db%8c%d9%87-%d8%aa%d9%86%d8%b4%d9%87%d8%a7-%d9%85%db%8c%d8%a7%d9%86-%d8%a7%d9%81/",
-"https://www.ariananews.af/ps/%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d9%88-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d8%aa%d8%b1%d9%85%d9%86%da%81-%da%a9%da%93%da%a9%db%90%da%86-%d8%af-%d8%a8%d8%b1/"
+"https://www.ariananews.af/ps/%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d9%88-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d8%aa%d8%b1%d9%85%d9%86%da%81-%da%a9%da%93%da%a9%db%90%da%86-%d8%af-%d8%a8%d8%b1/",
+"https://www.ariananews.af/ps/tahawol-uncertainty-over-afghanistans-csto-status/",
+"https://www.ariananews.af/ps/%da%85%d8%a7%d8%b1-%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%da%a9%da%89%d9%88%d8%a7%d9%84%d9%88-%d9%be%d8%b1-%d9%88%da%93%d8%a7%d9%86%d8%af%db%90-%d8%b3%d8%aa%d9%88%d9%86%d8%b2%db%90-%d8%a7%d9%88/"
 ],
-"last_run": "2026-12-01T11:51:16.625915+00:00",
+"last_run": "2026-12-01T11:55:33.615150+00:00",
 "titles": [
 [
 "اندېښ",
@@ -3217,7 +3219,8 @@
 }
 ],
 "first_seen": {
-"https://www.ariananews.af/ps/%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d9%88-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d8%aa%d8%b1%d9%85%d9%86%da%81-%da%a9%da%93%da%a9%db%90%da%86-%d8%af-%d8%a8%d8%b1/": 1796124718.1116767
+"https://www.ariananews.af/ps/tahawol-uncertainty-over-afghanistans-csto-status/": 1796126112.8622015,
+"https://www.ariananews.af/ps/%da%85%d8%a7%d8%b1-%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%da%a9%da%89%d9%88%d8%a7%d9%84%d9%88-%d9%be%d8%b1-%d9%88%da%93%d8%a7%d9%86%d8%af%db%90-%d8%b3%d8%aa%d9%88%d9%86%d8%b2%db%90-%d8%a7%d9%88/": 1796126112.8622015
 },
 "last_post_ts": 1796124479.190566
 }
