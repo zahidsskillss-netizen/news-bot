@@ -610,7 +610,7 @@
 "https://www.bbc.com/pashto/articles/c9rkglg1rnzro?at_medium=RSS&at_campaign=rss",
 "https://shamshadnews.com/%d9%be%da%a9%d8%aa%db%8c%da%a9%d8%a7-%da%a9%db%90-%d8%af-%da%a9%d8%b1%db%90%da%a9%d9%bc-%d9%84%d9%88%d8%a8%d8%ba%d8%a7%d9%84%d9%8a-%d8%ac%d9%88%da%93%db%90%d8%af%d9%88-%d9%be%d8%b1%d9%88%da%98%d9%87/"
 ],
-"last_run": "2026-12-01T10:27:59.641514+00:00",
+"last_run": "2026-12-01T10:31:55.060241+00:00",
 "titles": [
 [
 "اندېښ",
@@ -3138,6 +3138,8 @@
 "link": "https://shamshadnews.com/%d9%be%da%a9%d8%aa%db%8c%da%a9%d8%a7-%da%a9%db%90-%d8%af-%da%a9%d8%b1%db%90%da%a9%d9%bc-%d9%84%d9%88%d8%a8%d8%ba%d8%a7%d9%84%d9%8a-%d8%ac%d9%88%da%93%db%90%d8%af%d9%88-%d9%be%d8%b1%d9%88%da%98%d9%87/"
 }
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.ariananews.af/ps/wfp-warns-hunger-in-afghanistan-spiraling-out-of-control-as-winter-approaches/": 1796121115.0600648
+},
 "last_post_ts": 1796120639.2107582
 }
