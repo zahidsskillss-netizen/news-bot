@@ -606,9 +606,10 @@
 "https://www.bbc.com/pashto/articles/cm702j21jy7lo?at_medium=RSS&at_campaign=rss",
 "https://www.ariananews.af/ps/%d8%a7%db%8c%d8%b1%d8%b9%d8%b1%d8%a8%db%8c%d9%87-%d8%af-%d8%b4%d8%aa%d8%b1%d8%ac%d9%87-%d8%a7%d9%88-%da%a9%d8%a7%d8%a8%d9%84-%d8%aa%d8%b1%d9%85%d9%86%da%81-%d9%88%d8%b1%da%81%d9%86%db%8d-%d8%a7%d9%84/",
 "https://www.ariananews.af/ps/%d8%af-%d8%b4%d9%85%d8%a7%d9%84%d9%8a-%da%a9%d9%88%d8%b1%db%8c%d8%a7-%d8%b1%d9%87%d8%a8%d8%b1-%d9%84%d9%87-%da%86%db%8c%d9%86-%d8%b3%d8%b1%d9%87-%d8%af-%d8%a7%da%93%db%8c%da%a9%d9%88-%d8%af-%d9%be/",
-"https://shamshadnews.com/%d8%af-%d8%ae%db%8c%d8%a8%d8%b1%d9%be%da%9a%d8%aa%d9%88%d9%86%d8%ae%d9%88%d8%a7-%d9%84%d9%87-%d8%af%db%8c%d8%b1-%d9%88%d9%84%d8%b3%d9%88%d8%a7%d9%84%db%8d-%d8%b4%d8%a7%d9%88%d8%ae%d9%88%d8%a7-%db%b4/"
+"https://shamshadnews.com/%d8%af-%d8%ae%db%8c%d8%a8%d8%b1%d9%be%da%9a%d8%aa%d9%88%d9%86%d8%ae%d9%88%d8%a7-%d9%84%d9%87-%d8%af%db%8c%d8%b1-%d9%88%d9%84%d8%b3%d9%88%d8%a7%d9%84%db%8d-%d8%b4%d8%a7%d9%88%d8%ae%d9%88%d8%a7-%db%b4/",
+"https://www.bbc.com/pashto/articles/c9rkglg1rnzro?at_medium=RSS&at_campaign=rss"
 ],
-"last_run": "2026-12-01T09:54:06.664373+00:00",
+"last_run": "2026-12-01T09:59:46.912326+00:00",
 "titles": [
 [
 "اندېښ",
@@ -2298,6 +2299,27 @@
 "ډيره",
 "کډوال",
 "۴۰"
+],
+[
+"افغان",
+"دي",
+"لوږې",
+"مخ",
+"مرستو",
+"نړیوالو",
+"پراخ",
+"کمښت",
+"کورنۍ",
+"کړې"
+],
+[
+"افغانستان",
+"امله",
+"بحران",
+"لوږې",
+"مرستو",
+"ژور",
+"کمېدو"
 ]
 ],
 "log": [
@@ -3067,8 +3089,34 @@
 "source": "شمشاد نیوز",
 "cat": "ټولنه",
 "link": "https://shamshadnews.com/%d8%af-%d8%ae%db%8c%d8%a8%d8%b1%d9%be%da%9a%d8%aa%d9%88%d9%86%d8%ae%d9%88%d8%a7-%d9%84%d9%87-%d8%af%db%8c%d8%b1-%d9%88%d9%84%d8%b3%d9%88%d8%a7%d9%84%db%8d-%d8%b4%d8%a7%d9%88%d8%ae%d9%88%d8%a7-%db%b4/"
+},
+{
+"t": "2026-12-01T09:59:46.910327+00:00",
+"title": "افغانستان کې د مرستو کمېدو له امله د لوږې بحران ژور شوی",
+"summary": "د ملګرو ملتونو د خوړو نړیوال پروګرام خبرداری ورکړی چې د مرستو کمښت او د ژمي راتګ په افغانستان کې د لوږې بحران نور هم سخت کړی دی. د راپورونو له مخې، د مرستو د نشتوالي له امله ګڼې کورنۍ د سختو ژمنیو سړو او خوارځواکۍ تر څنگ له جدي اقتصادي ستونزو سره مخ دي.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/d06b/live/0e04c300-ed6c-11f1-ae3c-8f16736f1535.png",
+"imgs": [
+"https://ichef.bbci.co.uk/news/1200/branded_pashto/d06b/live/0e04c300-ed6c-11f1-ae3c-8f16736f1535.png",
+"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/253b/live/9c9b67f0-ed6b-11f1-a094-5fdc692f3e33.png.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/fd40/live/af0421d0-ed56-11f1-a094-5fdc692f3e33.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/0972/live/d1cda620-ecb4-11f1-99b6-a35a62fa4264.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/27df/live/c409c890-ec8f-11f1-bf89-5bbb1169d5f9.jpg.webp"
+],
+"source": "بي بي سي پښتو",
+"cat": "ټولنه",
+"link": "https://www.bbc.com/pashto/articles/c9rkglg1rnzro?at_medium=RSS&at_campaign=rss"
 }
 ],
-"first_seen": {},
-"last_post_ts": 1796117682.8838148
+"first_seen": {
+"https://www.bbc.com/pashto/articles/c9rkglg1rnzro?at_medium=RSS&at_campaign=rss": 1796119075.4849527
+},
+"last_post_ts": 1796119186.9102905,
+"fb_queue": [
+{
+"title": "افغانستان کې د مرستو کمېدو له امله د لوږې بحران ژور شوی",
+"summary": "د ملګرو ملتونو د خوړو نړیوال پروګرام خبرداری ورکړی چې د مرستو کمښت او د ژمي راتګ په افغانستان کې د لوږې بحران نور هم سخت کړی دی. د راپورونو له مخې، د مرستو د نشتوالي له امله ګڼې کورنۍ د سختو ژمنیو سړو او خوارځواکۍ تر څنگ له جدي اقتصادي ستونزو سره مخ دي.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/d06b/live/0e04c300-ed6c-11f1-ae3c-8f16736f1535.png",
+"source": "بي بي سي پښتو"
+}
+]
 }
