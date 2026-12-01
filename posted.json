@@ -606,7 +606,7 @@
 "https://www.bbc.com/pashto/articles/cm702j21jy7lo?at_medium=RSS&at_campaign=rss",
 "https://www.ariananews.af/ps/%d8%a7%db%8c%d8%b1%d8%b9%d8%b1%d8%a8%db%8c%d9%87-%d8%af-%d8%b4%d8%aa%d8%b1%d8%ac%d9%87-%d8%a7%d9%88-%da%a9%d8%a7%d8%a8%d9%84-%d8%aa%d8%b1%d9%85%d9%86%da%81-%d9%88%d8%b1%da%81%d9%86%db%8d-%d8%a7%d9%84/"
 ],
-"last_run": "2026-12-01T07:48:37.756156+00:00",
+"last_run": "2026-12-01T07:52:32.111845+00:00",
 "titles": [
 [
 "اندېښ",
@@ -3005,16 +3005,7 @@
 }
 ],
 "first_seen": {
-"https://www.ariananews.af/ps/%d8%af-%d8%b4%d9%85%d8%a7%d9%84%d9%8a-%da%a9%d9%88%d8%b1%db%8c%d8%a7-%d8%b1%d9%87%d8%a8%d8%b1-%d9%84%d9%87-%da%86%db%8c%d9%86-%d8%b3%d8%b1%d9%87-%d8%af-%d8%a7%da%93%db%8c%da%a9%d9%88-%d8%af-%d9%be/": 1796110129.889994,
-"https://www.ariananews.af/ps/%d8%a7%db%8c%d8%b1%d8%b9%d8%b1%d8%a8%db%8c%d9%87-%d8%af-%d8%b4%d8%aa%d8%b1%d8%ac%d9%87-%d8%a7%d9%88-%da%a9%d8%a7%d8%a8%d9%84-%d8%aa%d8%b1%d9%85%d9%86%da%81-%d9%88%d8%b1%da%81%d9%86%db%8d-%d8%a7%d9%84/": 1796111308.0375075
+"https://www.ariananews.af/ps/%d8%af-%d8%b4%d9%85%d8%a7%d9%84%d9%8a-%da%a9%d9%88%d8%b1%db%8c%d8%a7-%d8%b1%d9%87%d8%a8%d8%b1-%d9%84%d9%87-%da%86%db%8c%d9%86-%d8%b3%d8%b1%d9%87-%d8%af-%d8%a7%da%93%db%8c%da%a9%d9%88-%d8%af-%d9%be/": 1796110129.889994
 },
-"last_post_ts": 1796111317.7546139,
-"fb_queue": [
-{
-"title": "د شارجه او کابل ترمنځ د ایرعربیه الوتنې پیلېږي",
-"summary": "ایرعربیه هوايي شرکت اعلان کړی چې د شارجه او کابل ترمنځ به خپلې ورځنۍ الوتنې بیا پیل کړي. د راپورونو له مخې، دا پرېکړه به د دواړو هېوادونو ترمنځ د مسافرینو لپاره د تګ راتګ پروسه اسانه او ارزانه کړي.",
-"img": "https://www.ariananews.af/wp-content/uploads/2026/12/air-arabia.png",
-"source": "اریانا نیوز پښتو"
-}
-]
+"last_post_ts": 1796111317.7546139
 }
