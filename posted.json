@@ -601,9 +601,11 @@
 "https://shamshadnews.com/%d9%85%d9%84%d9%8a-%d8%a8%d8%b3-%d8%af%d9%88%d9%84%d8%aa%d9%8a-%d8%b4%d8%b1%da%a9%d8%aa-%da%a9%d8%a7%d8%a8%d9%84-%da%9a%d8%a7%d8%b1-%da%a9%db%90-%d8%af-%d9%84%d9%88%db%8c%d9%88-%d8%a8%d8%b3%d9%88/",
 "https://shamshadnews.com/%d8%a7%d8%b3%d8%aa%d8%a7%d9%86%d9%87-%d9%bc%d8%a7%db%8c%d9%85%d8%b2-%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d9%88-%d9%85%d9%86%da%81%d9%86%db%8d-%d8%a7%d8%b3%db%8c%d8%a7/",
 "https://shamshadnews.com/%d8%b7%d9%84%d8%b9%d8%aa-%d8%a8%db%90%da%a9-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%aa%d9%87-%d8%ac%d9%85%d8%b9%d9%8a-%d8%a7%d9%85%d9%86%db%8c%d8%aa-%d8%aa%da%93%d9%88%d9%86-%d8%b3/",
-"https://shamshadnews.com/%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%b9%d8%b1%d8%a8%d8%b3%d8%aa%d8%a7%d9%86-%d8%aa%d9%87-%d8%af-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86%d9%8a-%da%81%d9%88%d8%a7%da%a9%d9%88%d9%86%d9%88-%d8%a7%d8%b3/"
+"https://shamshadnews.com/%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%b9%d8%b1%d8%a8%d8%b3%d8%aa%d8%a7%d9%86-%d8%aa%d9%87-%d8%af-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86%d9%8a-%da%81%d9%88%d8%a7%da%a9%d9%88%d9%86%d9%88-%d8%a7%d8%b3/",
+"https://shamshadnews.com/%d8%af-%d9%87%d8%b1%d8%a7%d8%aa-%da%ab%d8%a7%d8%b2%d9%88-%d9%88%db%90%d8%b4-%d8%b4%d8%a8%da%a9%db%90-%d8%af-%d8%aa%d9%88%d9%be%d9%88%da%ab%d8%b1%d8%a7%d9%81%d9%8a-%d8%a7%d9%88-%d8%ac%db%8c%d9%88%d8%af/",
+"https://www.bbc.com/pashto/articles/cm702j21jy7lo?at_medium=RSS&at_campaign=rss"
 ],
-"last_run": "2026-12-01T07:20:33.883745+00:00",
+"last_run": "2026-12-01T07:24:51.773739+00:00",
 "titles": [
 [
 "اندېښ",
@@ -2215,6 +2217,27 @@
 "پاکستاني",
 "ځواکونو",
 "کړکېچ"
+],
+[
+"دوو",
+"لار",
+"لوګر",
+"لویه",
+"موټرو",
+"مړه",
+"ټکر",
+"کابل",
+"کسان"
+],
+[
+"ترافیکي",
+"لار",
+"لوګر",
+"لویه",
+"ووژل",
+"پېښې",
+"کابل",
+"کسان"
 ]
 ],
 "log": [
@@ -2932,10 +2955,36 @@
 "source": "شمشاد نیوز",
 "cat": "نړۍ",
 "link": "https://shamshadnews.com/%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%b9%d8%b1%d8%a8%d8%b3%d8%aa%d8%a7%d9%86-%d8%aa%d9%87-%d8%af-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86%d9%8a-%da%81%d9%88%d8%a7%da%a9%d9%88%d9%86%d9%88-%d8%a7%d8%b3/"
+},
+{
+"t": "2026-12-01T07:24:51.772100+00:00",
+"title": "د کابل-لوګر پر لویه لار ترافیکي پېښې ۹ کسان ووژل",
+"summary": "د کابل او لوګر پر لویه لار د دوو موټرو ترمنځ د سخت ټکر په پایله کې ۹ کسان مړه شوي او درې نور ټپیان دي. دغه پېښه تېره شپه د دشت سقاوي په سیمه کې د یوه سراچه او یوه اکوا موټر ترمنځ شوې ده.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/fd40/live/af0421d0-ed56-11f1-a094-5fdc692f3e33.jpg",
+"imgs": [
+"https://ichef.bbci.co.uk/news/1200/branded_pashto/fd40/live/af0421d0-ed56-11f1-a094-5fdc692f3e33.jpg",
+"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/fd40/live/af0421d0-ed56-11f1-a094-5fdc692f3e33.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/0972/live/d1cda620-ecb4-11f1-99b6-a35a62fa4264.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/52aa/live/3b0f7fe0-ecc5-11f1-a094-5fdc692f3e33.png.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/27df/live/c409c890-ec8f-11f1-bf89-5bbb1169d5f9.jpg.webp"
+],
+"source": "بي بي سي پښتو",
+"cat": "ټولنه",
+"link": "https://www.bbc.com/pashto/articles/cm702j21jy7lo?at_medium=RSS&at_campaign=rss"
 }
 ],
 "first_seen": {
-"https://www.ariananews.af/ps/%da%a9%db%8c%d9%85-%d8%ac%d9%88%d9%86%da%af-%d8%a7%d9%88%d9%86%d8%8c-%d8%b1%d9%87%d8%a8%d8%b1-%da%a9%d9%88%d8%b1%db%8c%d8%a7%db%8c-%d8%b4%d9%85%d8%a7%d9%84%db%8c-%d8%a8%d8%b1%d8%a7%db%8c-%d8%aa%d9%82/": 1796109633.8835585
+"https://www.ariananews.af/ps/%da%a9%db%8c%d9%85-%d8%ac%d9%88%d9%86%da%af-%d8%a7%d9%88%d9%86%d8%8c-%d8%b1%d9%87%d8%a8%d8%b1-%da%a9%d9%88%d8%b1%db%8c%d8%a7%db%8c-%d8%b4%d9%85%d8%a7%d9%84%db%8c-%d8%a8%d8%b1%d8%a7%db%8c-%d8%aa%d9%82/": 1796109633.8835585,
+"https://www.bbc.com/pashto/articles/cm702j21jy7lo?at_medium=RSS&at_campaign=rss": 1796109873.819486,
+"https://shamshadnews.com/%d8%af-%d9%87%d8%b1%d8%a7%d8%aa-%da%ab%d8%a7%d8%b2%d9%88-%d9%88%db%90%d8%b4-%d8%b4%d8%a8%da%a9%db%90-%d8%af-%d8%aa%d9%88%d9%be%d9%88%da%ab%d8%b1%d8%a7%d9%81%d9%8a-%d8%a7%d9%88-%d8%ac%db%8c%d9%88%d8%af/": 1796109873.819486
 },
-"last_post_ts": 1796108473.2744882
+"last_post_ts": 1796109891.772062,
+"fb_queue": [
+{
+"title": "د کابل-لوګر پر لویه لار ترافیکي پېښې ۹ کسان ووژل",
+"summary": "د کابل او لوګر پر لویه لار د دوو موټرو ترمنځ د سخت ټکر په پایله کې ۹ کسان مړه شوي او درې نور ټپیان دي. دغه پېښه تېره شپه د دشت سقاوي په سیمه کې د یوه سراچه او یوه اکوا موټر ترمنځ شوې ده.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/fd40/live/af0421d0-ed56-11f1-a094-5fdc692f3e33.jpg",
+"source": "بي بي سي پښتو"
+}
+]
 }
