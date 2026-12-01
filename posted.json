@@ -608,9 +608,10 @@
 "https://www.ariananews.af/ps/%d8%af-%d8%b4%d9%85%d8%a7%d9%84%d9%8a-%da%a9%d9%88%d8%b1%db%8c%d8%a7-%d8%b1%d9%87%d8%a8%d8%b1-%d9%84%d9%87-%da%86%db%8c%d9%86-%d8%b3%d8%b1%d9%87-%d8%af-%d8%a7%da%93%db%8c%da%a9%d9%88-%d8%af-%d9%be/",
 "https://shamshadnews.com/%d8%af-%d8%ae%db%8c%d8%a8%d8%b1%d9%be%da%9a%d8%aa%d9%88%d9%86%d8%ae%d9%88%d8%a7-%d9%84%d9%87-%d8%af%db%8c%d8%b1-%d9%88%d9%84%d8%b3%d9%88%d8%a7%d9%84%db%8d-%d8%b4%d8%a7%d9%88%d8%ae%d9%88%d8%a7-%db%b4/",
 "https://www.bbc.com/pashto/articles/c9rkglg1rnzro?at_medium=RSS&at_campaign=rss",
-"https://shamshadnews.com/%d9%be%da%a9%d8%aa%db%8c%da%a9%d8%a7-%da%a9%db%90-%d8%af-%da%a9%d8%b1%db%90%da%a9%d9%bc-%d9%84%d9%88%d8%a8%d8%ba%d8%a7%d9%84%d9%8a-%d8%ac%d9%88%da%93%db%90%d8%af%d9%88-%d9%be%d8%b1%d9%88%da%98%d9%87/"
+"https://shamshadnews.com/%d9%be%da%a9%d8%aa%db%8c%da%a9%d8%a7-%da%a9%db%90-%d8%af-%da%a9%d8%b1%db%90%da%a9%d9%bc-%d9%84%d9%88%d8%a8%d8%ba%d8%a7%d9%84%d9%8a-%d8%ac%d9%88%da%93%db%90%d8%af%d9%88-%d9%be%d8%b1%d9%88%da%98%d9%87/",
+"https://www.ariananews.af/ps/%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af%d8%b1-%d8%b4%d8%a7%d8%ae%d8%b5-%d8%aa%d9%88%d8%b3%d8%b9%d9%87-%d8%a7%d9%86%d8%b3%d8%a7%d9%86%db%8c-%d9%85%d9%84%d9%84-%d9%85%d8%aa%d8%ad/"
 ],
-"last_run": "2026-12-01T10:43:30.629761+00:00",
+"last_run": "2026-12-01T10:47:45.687034+00:00",
 "titles": [
 [
 "اندېښ",
@@ -2339,6 +2340,29 @@
 "نیمګړی",
 "پکتیکا",
 "کرېکټ"
+],
+[
+"افغانستان",
+"انسانی",
+"توسعه",
+"جایگاه",
+"جهان",
+"در",
+"شاخص",
+"قرار",
+"متحد",
+"ملل",
+"گرفت",
+"۱۸۲"
+],
+[
+"افغانستان",
+"بشري",
+"شاخص",
+"ملتونو",
+"ملګرو",
+"پرمختیا",
+"۱۸۲م"
 ]
 ],
 "log": [
@@ -3136,8 +3160,30 @@
 "source": "شمشاد نیوز",
 "cat": "کرکټ",
 "link": "https://shamshadnews.com/%d9%be%da%a9%d8%aa%db%8c%da%a9%d8%a7-%da%a9%db%90-%d8%af-%da%a9%d8%b1%db%90%da%a9%d9%bc-%d9%84%d9%88%d8%a8%d8%ba%d8%a7%d9%84%d9%8a-%d8%ac%d9%88%da%93%db%90%d8%af%d9%88-%d9%be%d8%b1%d9%88%da%98%d9%87/"
+},
+{
+"t": "2026-12-01T10:47:45.684454+00:00",
+"title": "افغانستان د ملګرو ملتونو د بشري پرمختیا په شاخص کې ۱۸۲م شو",
+"summary": "ملګرو ملتونو په خپل تازه راپور کې افغانستان د نړۍ د ۱۹۳ هېوادونو او سیمو په کتار کې په ۱۸۲م مقام کې ځای په ځای کړی دی. دا شمېرې ښيي چې په هېواد کې د بشري پرمختیا کچه د تېر کال په پرتله یو پله لوېدلې او له ۲۰۲۰ کال راهیسې په ټولیز ډول اتم پله راټیټه شوې ده.",
+"img": "https://www.ariananews.af/wp-content/uploads/2026/12/Kabul.jpg",
+"imgs": [
+"https://www.ariananews.af/wp-content/uploads/2026/12/Kabul.jpg"
+],
+"source": "اریانا نیوز پښتو",
+"cat": "ټولنه",
+"link": "https://www.ariananews.af/ps/%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af%d8%b1-%d8%b4%d8%a7%d8%ae%d8%b5-%d8%aa%d9%88%d8%b3%d8%b9%d9%87-%d8%a7%d9%86%d8%b3%d8%a7%d9%86%db%8c-%d9%85%d9%84%d9%84-%d9%85%d8%aa%d8%ad/"
 }
 ],
-"first_seen": {},
-"last_post_ts": 1796120639.2107582
+"first_seen": {
+"https://www.ariananews.af/ps/%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af%d8%b1-%d8%b4%d8%a7%d8%ae%d8%b5-%d8%aa%d9%88%d8%b3%d8%b9%d9%87-%d8%a7%d9%86%d8%b3%d8%a7%d9%86%db%8c-%d9%85%d9%84%d9%84-%d9%85%d8%aa%d8%ad/": 1796122041.3018534
+},
+"last_post_ts": 1796122065.6844158,
+"fb_queue": [
+{
+"title": "افغانستان د ملګرو ملتونو د بشري پرمختیا په شاخص کې ۱۸۲م شو",
+"summary": "ملګرو ملتونو په خپل تازه راپور کې افغانستان د نړۍ د ۱۹۳ هېوادونو او سیمو په کتار کې په ۱۸۲م مقام کې ځای په ځای کړی دی. دا شمېرې ښيي چې په هېواد کې د بشري پرمختیا کچه د تېر کال په پرتله یو پله لوېدلې او له ۲۰۲۰ کال راهیسې په ټولیز ډول اتم پله راټیټه شوې ده.",
+"img": "https://www.ariananews.af/wp-content/uploads/2026/12/Kabul.jpg",
+"source": "اریانا نیوز پښتو"
+}
+]
 }
