@@ -2,106 +2,67 @@
  "offset": 68976448,
  "owner": 440243088,
  "current": {
-  "id": "20261130-1803",
-  "slot": "evening",
-  "label": "ماښامني",
-  "created": 1796045598.4745245,
+  "id": "20261201-1203",
+  "slot": "noon",
+  "label": "غرمني",
+  "created": 1796110388.6678753,
   "segs": [
    {
-    "title": "د اوسپنې پټلۍ له لارې د ۹۰۰ زره ټنو توکو واردات",
-    "summary": "د ټولګټو چارو وزارت په خبرتیا کې راغلي چې په تېره یوه میاشت کې شاوخوا ۸۸۶ زره ټنه تېلي او غیر تېلي توکي هېواد ته راوړل شوي دي. دغه سوداګریز توکي د حیرتان، آقینې، تورغونډۍ او خواف-هرات پټلۍ له لارې افغانستان ته رارسېدلي دي.",
-    "script": "السلام علیکم! د بصرام ټي وي ماښامني خبرونو ته ښه راغلاست. نن ۳۰ نومبر ۲۰۲۶ ده. لومړی خبر: دریوونکو ته سلام! \nد ټولګټو چارو وزارت په خبرتیا کې راغلي چې په تېره یوه میاشت کې شاوخوا ۸۸۶ زره ټنه تېلي او غیر تېلي توکي افغانستان ته راوړل شوي دي. \nدغه سوداګریز توکي د حیرتان، آقینې، تورغونډۍ او خواف-هرات د اوسپنې پټلۍ له لارې هېواد ته رارسېدلي دي.",
-    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/63f0/live/231bcde0-ecb0-11f1-8c26-c73f200610dd.jpg",
+    "title": "د کابل-لوګر پر لویه لار ترافیکي پېښې ۹ کسان ووژل",
+    "summary": "د کابل او لوګر پر لویه لار د دوو موټرو ترمنځ د سخت ټکر په پایله کې ۹ کسان مړه شوي او درې نور ټپیان دي. دغه پېښه تېره شپه د دشت سقاوي په سیمه کې د یوه سراچه او یوه اکوا موټر ترمنځ شوې ده.",
+    "script": "السلام علیکم! د بصرام ټي وي غرمني خبرونو ته ښه راغلاست. نن ۱ دسمبر ۲۰۲۶ ده. لومړی خبر: د کابل او لوګر پر لویه لار د دوو موټرو ترمنځ د سخت ټکر په پایله کې ۹ کسان مړه شوي او درې نور ټپیان دي. دغه مرګونې پېښه تېره شپه د دشت سقاوي په سیمه کې د یوه سراچه او یوه اکوا موټر د ټکر له امله رامنځته شوې ده.",
+    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/fd40/live/af0421d0-ed56-11f1-a094-5fdc692f3e33.jpg",
     "imgs": [
-     "https://ichef.bbci.co.uk/news/1200/branded_pashto/63f0/live/231bcde0-ecb0-11f1-8c26-c73f200610dd.jpg",
-     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/63f0/live/231bcde0-ecb0-11f1-8c26-c73f200610dd.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/d22d/live/8ad30340-ecb0-11f1-8c26-c73f200610dd.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/d118/live/30363590-ec94-11f1-99a1-253766e7ad8b.jpg.webp",
+     "https://ichef.bbci.co.uk/news/1200/branded_pashto/fd40/live/af0421d0-ed56-11f1-a094-5fdc692f3e33.jpg",
+     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/fd40/live/af0421d0-ed56-11f1-a094-5fdc692f3e33.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/0972/live/d1cda620-ecb4-11f1-99b6-a35a62fa4264.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/52aa/live/3b0f7fe0-ecc5-11f1-a094-5fdc692f3e33.png.webp",
      "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/27df/live/c409c890-ec8f-11f1-bf89-5bbb1169d5f9.jpg.webp"
     ],
-    "link": "https://www.bbc.com/pashto/articles/c52e8mj0d4vpo?at_medium=RSS&at_campaign=rss",
+    "link": "https://www.bbc.com/pashto/articles/cm702j21jy7lo?at_medium=RSS&at_campaign=rss",
     "source": "بي بي سي پښتو",
-    "cat": "اقتصاد"
+    "cat": "ټولنه"
    },
    {
-    "title": "د ټولیز امنیت تړون: افغانستان ته د څارونکي غړیتوب نه ورکوو",
-    "summary": "د ټولیز امنیت تړون ټولنې سرمنشي ویلي چې په دې سازمان کې افغانستان ته د څارونکي غړیتوب ورکولو مسله د دوی په اجنډا کې نشته. نوموړي په یوه مرکه کې څرګنده کړې چې د اوس لپاره په دې اړه هېڅ ډول بحث نه دی تر لاس لاندې.",
-    "script": "د ټولیز امنیت تړون سازمان سرمنشي ویلي، چې په دې سازمان کې افغانستان ته د څارونکي غړیتوب ورکولو مسله د دوی په اجنډا کې نشته. \n\nنوموړي په یوه مرکه کې څرګنده کړې، چې د اوس لپاره په دې اړه هېڅ ډول بحث نه دی تر لاس لاندې.",
-    "img": "https://www.ariananews.af/wp-content/uploads/2026/11/CSTO.jpg",
+    "title": "ایران: عربستان ته د پاکستاني ځواکونو استول کړکېچ زیاتوي",
+    "summary": "د ایران د بهرنیو چارو وزارت ویلي چې سعودي عربستان ته د پاکستاني سرتېرو استول به په سیمه کې ستونزې او نچینې نورې هم ډېرې کړي. تهران په دې باور دی چې دا ګام د سیمې په ګټه نه دی او امنیتي حالت لا پسې خرابولی شي.",
+    "script": "د ایران د بهرنیو چارو وزارت ویلي، چې سعودي عربستان ته د پاکستاني سرتېرو استول به په سیمه کې ستونزې او نچینې نورې هم ډېرې کړي. تهران په دې باور دی چې دا ګام د سیمې په ګټه نه دی او امنیتي حالت لا پسې خرابولی شي.",
+    "img": "https://shamshadnews.com/wp-content/uploads/2026/12/پاکستان.jpg",
     "imgs": [
-     "https://www.ariananews.af/wp-content/uploads/2026/11/CSTO.jpg"
+     "https://shamshadnews.com/wp-content/uploads/2026/12/پاکستان.jpg"
     ],
-    "link": "https://www.ariananews.af/ps/%d8%af-%d9%85%da%ab%da%93%db%8d-%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d9%be%d8%b1-%da%85%d8%a7%d8%b1%d9%88%d9%86%da%a9%d9%8a-%d8%ba%da%93%db%8c%d8%aa%d9%88%d8%a8-%d8%a8%d8%ad/",
-    "source": "اریانا نیوز پښتو",
-    "cat": "سیاست"
-   },
-   {
-    "title": "عراق اوه فرانسوي داعشیان په عمري بند محکوم کړل",
-    "summary": "عراقي محکمې د دوشنبې په ورځ اوه فرانسوي وګړي د داعش ډلې سره د همکارۍ او غړیتوب په تور په ابدي بند محکوم کړل. په دغو کسانو کې یو هغه تن هم شامل دی چې په ۲۰۱۶ کال کې یې په فرانسې کې د نیس ښار د خونړي برید پړه منلې وه.",
-    "script": "عراقي محکمې د دوشنبې په ورځ اوه فرانسوي وګړي د داعش ډلې سره د همکارۍ په تور په ابدي بند محکوم کړل. په دغو کسانو کې یو هغه تن هم شامل دی، چې په ۲۰۱۶ کال کې یې په فرانسې کې د نیس ښار د خونړي برید پړه منلې وه.",
-    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/079c/live/3bf95bc0-eca6-11f1-99a1-253766e7ad8b.jpg",
-    "imgs": [
-     "https://ichef.bbci.co.uk/news/1200/branded_pashto/079c/live/3bf95bc0-eca6-11f1-99a1-253766e7ad8b.jpg",
-     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/e943/live/4a7ae3d0-eca6-11f1-a094-5fdc692f3e33.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/27df/live/c409c890-ec8f-11f1-bf89-5bbb1169d5f9.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/d118/live/30363590-ec94-11f1-99a1-253766e7ad8b.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/f280/live/4755a6b0-ebf0-11f1-a13d-afbe46c7013a.jpg.webp"
-    ],
-    "link": "https://www.bbc.com/pashto/articles/c9rkglz8ln23o?at_medium=RSS&at_campaign=rss",
-    "source": "بي بي سي پښتو",
+    "link": "https://shamshadnews.com/%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%b9%d8%b1%d8%a8%d8%b3%d8%aa%d8%a7%d9%86-%d8%aa%d9%87-%d8%af-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86%d9%8a-%da%81%d9%88%d8%a7%da%a9%d9%88%d9%86%d9%88-%d8%a7%d8%b3/",
+    "source": "شمشاد نیوز",
     "cat": "نړۍ"
    },
    {
-    "title": "شهباز شریف: له سعودي او ترکیې سره همکارۍ د بل چا پر ضد نه دي",
-    "summary": "د پاکستان لومړي وزیر شهباز شریف ویلي چې له سعودي عربستان او ترکیې سره د دوی دفاعي او ستراتیژیکې اړیکې د سیمې د سولې او پرمختګ لپاره دي. نوموړي ټینګار کړی چې دا همکارۍ د هېڅ کوم بل هېواد پر ضد نه دي جوړې شوې.",
-    "script": "د پاکستان لومړي وزیر شهباز شریف ویلي، له سعودي عربستان او ترکیې سره د دوی دفاعي او ستراتیژیکې اړیکې د سیمې د سولې او پرمختګ لپاره دي. نوموړي ټینګار کړی چې دا همکارۍ د هېڅ بل هېواد پر ضد نه دي جوړې شوې.",
-    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/d118/live/30363590-ec94-11f1-99a1-253766e7ad8b.jpg",
+    "title": "په کابل کې د ملي بس نوي خدمتونه",
+    "summary": "ملي بس دولتي شرکت په پام کې لري چې د کابل ښار په کچه د لویو بسونو پر مټ ټرانسپورټي خدمتونه پیل کړي. دا ګام د ښاریانو د ترانسپورټي ستونزو د هوارولو په موخه اخیستل کېږي.",
+    "script": "ملي بس دولتي شرکت په پام کې لري چې د کابل ښار په کچه د لویو بسونو پر مټ نوي ټرانسپورټي خدمتونه پیل کړي. دا ګام د ښاریانو د ترانسپورټي ستونزو د هوارولو په موخه اخیستل کېږي، څو خلکو ته په ښاري تګ راتګ کې آسانتیاوې رامنځته شي.",
+    "img": "https://shamshadnews.com/wp-content/uploads/2026/12/ملي-بس.jpg",
     "imgs": [
-     "https://ichef.bbci.co.uk/news/1200/branded_pashto/d118/live/30363590-ec94-11f1-99a1-253766e7ad8b.jpg",
-     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/8273/live/3d229eb0-ec94-11f1-a094-5fdc692f3e33.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/f280/live/4755a6b0-ebf0-11f1-a13d-afbe46c7013a.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/27df/live/c409c890-ec8f-11f1-bf89-5bbb1169d5f9.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/851d/live/8e61d6f0-ec0e-11f1-99a1-253766e7ad8b.jpg.webp"
+     "https://shamshadnews.com/wp-content/uploads/2026/12/ملي-بس.jpg"
     ],
-    "link": "https://www.bbc.com/pashto/articles/cklyw9nggygqo?at_medium=RSS&at_campaign=rss",
-    "source": "بي بي سي پښتو",
-    "cat": "سیاست"
+    "link": "https://shamshadnews.com/%d9%85%d9%84%d9%8a-%d8%a8%d8%b3-%d8%af%d9%88%d9%84%d8%aa%d9%8a-%d8%b4%d8%b1%da%a9%d8%aa-%da%a9%d8%a7%d8%a8%d9%84-%da%9a%d8%a7%d8%b1-%da%a9%db%90-%d8%af-%d9%84%d9%88%db%8c%d9%88-%d8%a8%d8%b3%d9%88/",
+    "source": "شمشاد نیوز",
+    "cat": "ټولنه"
    },
    {
-    "title": "نورستان کې په نږدې ۱۰۰ میلیونه افغانیو قیمتي ډبرې وپلورل شوې",
-    "summary": "د نورستان په کامدیش او برګمټال ولسوالیو کې استخراج شوې ۶۶۹ کیلوګرامه قیمتي ډبرې د آزادې بولۍ له لارې د نږدې ۱۰۰ میلیونه افغانیو په ارزښت کورنیو سوداګرو ته ورکړل شوې. د دغو ډبرو، چې بیروج او سپینلي پکې شامل دي، ۱۰ سلنه عواید د حکومت خزانې ته لګول شوي دي.",
-    "script": "د نورستان په کامدیش او برګمټال ولسوالیو کې ۶۶۹ کیلوګرامه قیمتي ډبرې، چې بیروج او سپینلي پکې شامل دي، د آزادې بولۍ له لارې د نږدې ۱۰۰ میلیونه افغانیو په ارزښت کورنیو سوداګرو ته وپلورل شوې. د یادو ډبرو لس سلنه عواید د حکومت خزانې ته تحویل شوي دي.",
-    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/27df/live/c409c890-ec8f-11f1-bf89-5bbb1169d5f9.jpg",
+    "title": "د ابونصر فراهي بندر له لارې د تېلو واردات پیل شول",
+    "summary": "د ابونصر فراهي بندر څخه د تېلو واردات یو ځل بیا پیل شوي دي. همدارنګه، د دې بندر د فعالیتونو وخت هم ۲۴ ساعته ته لوړ شوی دی.",
+    "script": "د «بصرام ټي وي» قدرمنو لیدونکو، سلامونه!\n\nد ابونصر فراهي بندر له لارې د تېلو واردات یو ځل بیا پیل شول. چارواکي وايي، د همدې پرمختګ تر څنګ د دې بندر د فعالیتونو وخت هم ۲۴ ساعتونو ته لوړ شوی دی ترڅو سوداګریز فعالیتونه چټک شي. دا وو د نن خبرونه. له موږ سره د ملګرتیا مننه، د الله په امان.",
+    "img": "https://shamshadnews.com/wp-content/uploads/2026/12/مظلوم.jpg",
     "imgs": [
-     "https://ichef.bbci.co.uk/news/1200/branded_pashto/27df/live/c409c890-ec8f-11f1-bf89-5bbb1169d5f9.jpg",
-     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/9e11/live/d35b98f0-ec8f-11f1-bf89-5bbb1169d5f9.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/0455/live/9331db80-ec90-11f1-bf89-5bbb1169d5f9.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/f280/live/4755a6b0-ebf0-11f1-a13d-afbe46c7013a.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/44a9/live/1cbc6180-eb43-11f1-a094-5fdc692f3e33.jpg.webp"
+     "https://shamshadnews.com/wp-content/uploads/2026/12/مظلوم.jpg"
     ],
-    "link": "https://www.bbc.com/pashto/articles/cwn83v15l5v1o?at_medium=RSS&at_campaign=rss",
-    "source": "بي بي سي پښتو",
+    "link": "https://shamshadnews.com/%d9%84%d9%87-%d8%a7%d8%a8%d9%88%d9%86%d8%b5%d8%b1-%d9%81%d8%b1%d8%a7%d9%87%d9%8a-%d8%a8%d9%86%d8%af%d8%b1-%d8%af-%d8%aa%db%90%d9%84%d9%88-%d9%88%d8%a7%d8%b1%d8%af%d8%a7%d8%aa-%d8%a8%db%90%d8%b1%d8%aa/",
+    "source": "شمشاد نیوز",
     "cat": "اقتصاد"
-   },
-   {
-    "title": "د انډونیزیا ولسمشر د پولیسو پر رییس د کودتا او ترور تور ولګاوه",
-    "summary": "د انډونیزیا ولسمشر پرابوو سوبیانټو ادعا کړې، چې د هېواد د پولیسو رییس لیسټیو سیګیټ پرابوو د حکومت د پرزولو او د ده د وژلو هڅه کړې ده. نوموړي دغه څرګندونې د یکشنبې په ورځ په یوه ګوندي غونډه کې وکړې.",
-    "script": "د انډونیزیا ولسمشر پرابوو سوبیانټو ادعا کړې، چې د پولیسو رییس لیسټیو سیګیټ پرابوو د حکومت پرزولو او د ده وژلو هڅه کړې ده. نوموړي دغه څرګندونې د یکشنبې په ورځ په یوه ګوندي غونډه کې وکړې. دا وو د نن خبرونه. له موږ سره د ملګرتیا مننه، د الله په امان.",
-    "img": "https://www.ariananews.af/wp-content/uploads/2026/11/Indonesia-president.jpg",
-    "imgs": [
-     "https://www.ariananews.af/wp-content/uploads/2026/11/Indonesia-president.jpg"
-    ],
-    "link": "https://www.ariananews.af/ps/%d8%af-%d9%be%d9%88%d9%84%db%8c%d8%b3%d9%88-%d8%b1%db%8c%db%8c%d8%b3-%d9%85%db%90-%d8%af-%d9%88%da%98%d9%84%d9%88-%d8%a7%d9%88-%d8%ad%da%a9%d9%88%d9%85%d8%aa-%d9%86%d8%b3%da%a9%d9%88%d8%b1%d9%88%d9%84/",
-    "source": "اریانا نیوز پښتو",
-    "cat": "نړۍ"
    }
   ],
   "voices": {},
-  "status": "done",
-  "redo": null,
-  "auto": true,
-  "render_started": 1796048177.2241879,
-  "video": "https://youtu.be/euJVqSkfPSM"
+  "status": "waiting",
+  "redo": null
  },
  "done": [
   "2026-11-24-evening",
@@ -121,7 +82,8 @@
   "2026-11-30-morning",
   "2026-11-30-noon",
   "2026-11-30-evening",
-  "2026-12-01-morning"
+  "2026-12-01-morning",
+  "2026-12-01-noon"
  ],
  "yt_device": null,
  "yt_channel": "Bisram Tv",
@@ -146,6 +108,10 @@
   "https://www.bbc.com/pashto/articles/c9rkglz8ln23o?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.com/pashto/articles/cklyw9nggygqo?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.com/pashto/articles/cwn83v15l5v1o?at_medium=RSS&at_campaign=rss",
-  "https://www.ariananews.af/ps/%d8%af-%d9%be%d9%88%d9%84%db%8c%d8%b3%d9%88-%d8%b1%db%8c%db%8c%d8%b3-%d9%85%db%90-%d8%af-%d9%88%da%98%d9%84%d9%88-%d8%a7%d9%88-%d8%ad%da%a9%d9%88%d9%85%d8%aa-%d9%86%d8%b3%da%a9%d9%88%d8%b1%d9%88%d9%84/"
+  "https://www.ariananews.af/ps/%d8%af-%d9%be%d9%88%d9%84%db%8c%d8%b3%d9%88-%d8%b1%db%8c%db%8c%d8%b3-%d9%85%db%90-%d8%af-%d9%88%da%98%d9%84%d9%88-%d8%a7%d9%88-%d8%ad%da%a9%d9%88%d9%85%d8%aa-%d9%86%d8%b3%da%a9%d9%88%d8%b1%d9%88%d9%84/",
+  "https://www.bbc.com/pashto/articles/cm702j21jy7lo?at_medium=RSS&at_campaign=rss",
+  "https://shamshadnews.com/%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%b9%d8%b1%d8%a8%d8%b3%d8%aa%d8%a7%d9%86-%d8%aa%d9%87-%d8%af-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86%d9%8a-%da%81%d9%88%d8%a7%da%a9%d9%88%d9%86%d9%88-%d8%a7%d8%b3/",
+  "https://shamshadnews.com/%d9%85%d9%84%d9%8a-%d8%a8%d8%b3-%d8%af%d9%88%d9%84%d8%aa%d9%8a-%d8%b4%d8%b1%da%a9%d8%aa-%da%a9%d8%a7%d8%a8%d9%84-%da%9a%d8%a7%d8%b1-%da%a9%db%90-%d8%af-%d9%84%d9%88%db%8c%d9%88-%d8%a8%d8%b3%d9%88/",
+  "https://shamshadnews.com/%d9%84%d9%87-%d8%a7%d8%a8%d9%88%d9%86%d8%b5%d8%b1-%d9%81%d8%b1%d8%a7%d9%87%d9%8a-%d8%a8%d9%86%d8%af%d8%b1-%d8%af-%d8%aa%db%90%d9%84%d9%88-%d9%88%d8%a7%d8%b1%d8%af%d8%a7%d8%aa-%d8%a8%db%90%d8%b1%d8%aa/"
  ]
 }
