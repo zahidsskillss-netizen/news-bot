@@ -610,7 +610,7 @@
 "https://www.bbc.com/pashto/articles/c9rkglg1rnzro?at_medium=RSS&at_campaign=rss",
 "https://shamshadnews.com/%d9%be%da%a9%d8%aa%db%8c%da%a9%d8%a7-%da%a9%db%90-%d8%af-%da%a9%d8%b1%db%90%da%a9%d9%bc-%d9%84%d9%88%d8%a8%d8%ba%d8%a7%d9%84%d9%8a-%d8%ac%d9%88%da%93%db%90%d8%af%d9%88-%d9%be%d8%b1%d9%88%da%98%d9%87/"
 ],
-"last_run": "2026-12-01T10:23:59.212584+00:00",
+"last_run": "2026-12-01T10:27:59.641514+00:00",
 "titles": [
 [
 "اندېښ",
@@ -3138,16 +3138,6 @@
 "link": "https://shamshadnews.com/%d9%be%da%a9%d8%aa%db%8c%da%a9%d8%a7-%da%a9%db%90-%d8%af-%da%a9%d8%b1%db%90%da%a9%d9%bc-%d9%84%d9%88%d8%a8%d8%ba%d8%a7%d9%84%d9%8a-%d8%ac%d9%88%da%93%db%90%d8%af%d9%88-%d9%be%d8%b1%d9%88%da%98%d9%87/"
 }
 ],
-"first_seen": {
-"https://shamshadnews.com/%d9%be%da%a9%d8%aa%db%8c%da%a9%d8%a7-%da%a9%db%90-%d8%af-%da%a9%d8%b1%db%90%da%a9%d9%bc-%d9%84%d9%88%d8%a8%d8%ba%d8%a7%d9%84%d9%8a-%d8%ac%d9%88%da%93%db%90%d8%af%d9%88-%d9%be%d8%b1%d9%88%da%98%d9%87/": 1796120137.1619854
-},
-"last_post_ts": 1796120639.2107582,
-"fb_queue": [
-{
-"title": "پکتیکا کې د کرېکټ نیمګړی لوبغالی",
-"summary": "په پکتیکا کې پر ۶۰ جریبه ځمکه د کرېکټ د یو معیاري لوبغالي جوړولو کار، چې کلونه وړاندې پیل شوی و، لا هم په نیمګړې توګه پاتې دی. ځايي ورزشکاران وایي چې د مناسبو اسانتیاوو نشتوالي دوی له ګڼو ستونزو سره مخ کړي دي.",
-"img": "https://shamshadnews.com/wp-content/uploads/2026/12/پکتیکا-کرېکټ-لوبغالی.jpg",
-"source": "شمشاد نیوز"
-}
-]
+"first_seen": {},
+"last_post_ts": 1796120639.2107582
 }
