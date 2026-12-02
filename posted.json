@@ -623,9 +623,12 @@
 "https://www.bbc.com/pashto/articles/cqx2e5yr93ldo?at_medium=RSS&at_campaign=rss",
 "https://shamshadnews.com/%d9%85%d8%aa%d9%82%d9%8a-%d8%a7%db%8c%da%a9%d9%88-%d8%ba%d9%88%d9%86%da%89%d9%87-%da%a9%db%90-%d8%af-%d8%b3%db%8c%d9%85%db%90-%d8%af-%d9%86%da%9a%d9%84%d9%88%d9%88%d9%86%da%a9%d9%8a-%d9%bc%da%a9/",
 "https://www.ariananews.af/ps/%d9%85%d8%aa%d9%82%db%8c-%d9%88-%d8%b1%d8%a6%db%8c%d8%b3-%db%8c%d9%88%d9%86%d8%a7%d9%85%d8%a7-%d8%af%d8%b1%d8%a8%d8%a7%d8%b1%d9%87-%d9%88%d8%b6%d8%b9%db%8c%d8%aa-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3/",
-"https://shamshadnews.com/%d9%87%d8%b1%d8%a7%d8%aa-%da%a9%db%90-%d8%af-%d9%85%d8%b3%d8%a7%d9%81%d8%b1-%d9%88%da%93%d9%88%d9%86%da%a9%d9%88-%d9%85%d9%88%d9%bc%d8%b1%d9%88-%d9%86%da%93%db%8c%d9%88%d8%a7%d9%84-%d8%aa%d8%b1%d9%85/"
+"https://shamshadnews.com/%d9%87%d8%b1%d8%a7%d8%aa-%da%a9%db%90-%d8%af-%d9%85%d8%b3%d8%a7%d9%81%d8%b1-%d9%88%da%93%d9%88%d9%86%da%a9%d9%88-%d9%85%d9%88%d9%bc%d8%b1%d9%88-%d9%86%da%93%db%8c%d9%88%d8%a7%d9%84-%d8%aa%d8%b1%d9%85/",
+"https://shamshadnews.com/%d8%b4%d9%88%db%8c%da%ab%d9%88-%d9%be%d8%b1-%da%89%db%8c%d9%88%d8%b1%d9%86%da%89-%da%a9%d8%b1%da%9a%db%90-%d8%b1%d9%88%d8%a7%d9%86-%d9%88%d8%b6%d8%b9%db%8c%d8%aa-%d8%af-%d8%a8%d8%b1%db%8c%d9%bc%d8%a7/",
+"https://www.ariananews.af/ps/%d9%85%d8%aa%d9%82%d9%8a-%d8%af-%db%8c%d9%88%d9%86%d8%a7%d9%85%d8%a7-%d9%84%d9%87-%d9%85%d8%b4%d8%b1%db%90-%d8%b3%d8%b1%d9%87-%d8%af-%d9%86%da%93%db%8c%d9%88%d8%a7%d9%84%db%90-%d9%bc%d9%88%d9%84%d9%86/",
+"https://www.ariananews.af/ps/%d9%be%d9%87-%d9%85%d8%b1%da%a9%d8%b2%d9%8a-%d8%a7%d9%81%d8%b1%db%8c%d9%82%d8%a7-%da%a9%db%90-%d9%84%d9%87-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d8%af-%d8%a7%db%8c%d8%b3%d8%aa%d9%84-%d8%b4%d9%88%db%8c/"
 ],
-"last_run": "2026-12-02T05:49:08.679539+00:00",
+"last_run": "2026-12-02T05:53:49.476973+00:00",
 "titles": [
 [
 "اندېښ",
@@ -2504,6 +2507,24 @@
 "نړیوال",
 "هرات",
 "پرانستل"
+],
+[
+"افریقا",
+"امریکا",
+"اورلګېدلی",
+"ایستل",
+"شویو",
+"مرکز",
+"مرکزي",
+"کډوالو"
+],
+[
+"افریقا",
+"اور",
+"لګېدلی",
+"مرکز",
+"مرکزي",
+"کډوالو"
 ]
 ],
 "log": [
@@ -3391,6 +3412,18 @@
 "source": "شمشاد نیوز",
 "cat": "ټولنه",
 "link": "https://shamshadnews.com/%d9%87%d8%b1%d8%a7%d8%aa-%da%a9%db%90-%d8%af-%d9%85%d8%b3%d8%a7%d9%81%d8%b1-%d9%88%da%93%d9%88%d9%86%da%a9%d9%88-%d9%85%d9%88%d9%bc%d8%b1%d9%88-%d9%86%da%93%db%8c%d9%88%d8%a7%d9%84-%d8%aa%d8%b1%d9%85/"
+},
+{
+"t": "2026-12-02T05:53:49.474516+00:00",
+"title": "مرکزي افریقا کې د کډوالو پر مرکز اور لګېدلی",
+"summary": "د مرکزي افریقا په هغه مرکز کې اور لګېدلی چې له امریکا ایستل شوي کډوال په کې ساتل کېږي. یو افغان کډوال وايي، اور د برښنا د نوسان له امله رامنځته شوی او نوموړی توانېدلی چې له ودانۍ ځان وژغوري.",
+"img": "https://www.ariananews.af/wp-content/uploads/2026/12/Bangui.jpg",
+"imgs": [
+"https://www.ariananews.af/wp-content/uploads/2026/12/Bangui.jpg"
+],
+"source": "اریانا نیوز پښتو",
+"cat": "نړۍ",
+"link": "https://www.ariananews.af/ps/%d9%be%d9%87-%d9%85%d8%b1%da%a9%d8%b2%d9%8a-%d8%a7%d9%81%d8%b1%db%8c%d9%82%d8%a7-%da%a9%db%90-%d9%84%d9%87-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d8%af-%d8%a7%db%8c%d8%b3%d8%aa%d9%84-%d8%b4%d9%88%db%8c/"
 }
 ],
 "first_seen": {
@@ -3398,5 +3431,13 @@
 "https://shamshadnews.com/%d8%b4%d9%88%db%8c%da%ab%d9%88-%d9%be%d8%b1-%da%89%db%8c%d9%88%d8%b1%d9%86%da%89-%da%a9%d8%b1%da%9a%db%90-%d8%b1%d9%88%d8%a7%d9%86-%d9%88%d8%b6%d8%b9%db%8c%d8%aa-%d8%af-%d8%a8%d8%b1%db%8c%d9%bc%d8%a7/": 1796189847.802306,
 "https://www.ariananews.af/ps/%d9%be%d9%87-%d9%85%d8%b1%da%a9%d8%b2%d9%8a-%d8%a7%d9%81%d8%b1%db%8c%d9%82%d8%a7-%da%a9%db%90-%d9%84%d9%87-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d8%af-%d8%a7%db%8c%d8%b3%d8%aa%d9%84-%d8%b4%d9%88%db%8c/": 1796190318.3826826
 },
-"last_post_ts": 1796189376.469673
+"last_post_ts": 1796190829.4744806,
+"fb_queue": [
+{
+"title": "مرکزي افریقا کې د کډوالو پر مرکز اور لګېدلی",
+"summary": "د مرکزي افریقا په هغه مرکز کې اور لګېدلی چې له امریکا ایستل شوي کډوال په کې ساتل کېږي. یو افغان کډوال وايي، اور د برښنا د نوسان له امله رامنځته شوی او نوموړی توانېدلی چې له ودانۍ ځان وژغوري.",
+"img": "https://www.ariananews.af/wp-content/uploads/2026/12/Bangui.jpg",
+"source": "اریانا نیوز پښتو"
+}
+]
 }
