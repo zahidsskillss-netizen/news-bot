@@ -638,9 +638,10 @@
 "https://www.ariananews.af/ps/%d8%ac%d8%b1%d9%85%d9%86%d9%8a-%db%b2%db%b1-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d9%88%da%ab%da%93%d9%8a-%d8%af-%d8%ac%d8%b1%d9%85%d9%88%d9%86%d9%88-%d9%be%d8%b1-%d8%aa%d9%88%d8%b1-%d8%a7%d9%81%d8%ba%d8%a7/",
 "https://www.bbc.com/pashto/articles/c9dr1nn4krdmo?at_medium=RSS&at_campaign=rss",
 "https://www.ariananews.af/ps/%d8%a7%d9%85%db%8c%d8%b1%d8%ae%d8%a7%d9%86-%d9%85%d8%aa%d9%82%d9%8a-%d8%af-%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af%d9%8a-%d9%87%d9%85%da%a9%d8%a7%d8%b1%db%8c%d9%88-%d9%bc%d9%88%d9%84%d9%86%db%90-%d9%be/",
-"https://www.ariananews.af/ps/abdul-hai-qanit-afghanistan-has-an-opportunity-to-connect-countries-and-civilizations/"
+"https://www.ariananews.af/ps/abdul-hai-qanit-afghanistan-has-an-opportunity-to-connect-countries-and-civilizations/",
+"https://shamshadnews.com/%d9%be%d9%88%d9%87%d9%86%db%90-%d9%88%d8%b2%d8%a7%d8%b1%d8%aa-%d8%af-%da%9a%d9%88%d9%88%d9%86%db%8c%d8%b2-%d9%86%d8%b8%d8%a7%d9%85-%d8%a8%d8%ad%d8%b1%d8%a7%d9%86%d9%8a-%d8%ad%d8%a7%d9%84%d8%aa-%d9%be/"
 ],
-"last_run": "2026-12-02T09:31:01.043240+00:00",
+"last_run": "2026-12-02T09:35:04.617457+00:00",
 "titles": [
 [
 "اندېښ",
@@ -2620,6 +2621,27 @@
 "وویستل",
 "کسان",
 "۲۱"
+],
+[
+"ادعا",
+"بحراني",
+"حالت",
+"رد",
+"ملتونو",
+"ملګرو",
+"نظام",
+"وزارت",
+"پوهنې",
+"ښوونیز",
+"کړه"
+],
+[
+"راپور",
+"رد",
+"ملتونو",
+"ملګرو",
+"وزارت",
+"پوهنې"
 ]
 ],
 "log": [
@@ -3567,8 +3589,30 @@
 "source": "اریانا نیوز پښتو",
 "cat": "نړۍ",
 "link": "https://www.ariananews.af/ps/%d8%a2%d9%84%d9%85%d8%a7%d9%86-%db%b2%db%b1-%d8%b4%d9%87%d8%b1%d9%88%d9%86%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d9%85%d8%aa%d9%87%d9%85-%d8%a8%d9%87-%d8%ac%d8%b1%d8%a7%db%8c%d9%85-%d8%b3%d9%86%da%af/"
+},
+{
+"t": "2026-12-02T09:35:04.614776+00:00",
+"title": "پوهنې وزارت د ملګرو ملتونو راپور رد کړ",
+"summary": "د افغانستان پوهنې وزارت په هېواد کې د ښوونیز نظام د بحراني کېدو په اړه د ملګرو ملتونو وروستۍ ادعا په کلکه رد کړې ده. یاد وزارت ویلي چې په ښوونیز سکتور کې پرمختګونه شوي او شته ستونزې د حل په حال کې دي.",
+"img": "https://shamshadnews.com/wp-content/uploads/2026/12/پوهنې-وزارت-1.jpg",
+"imgs": [
+"https://shamshadnews.com/wp-content/uploads/2026/12/پوهنې-وزارت-1.jpg"
+],
+"source": "شمشاد نیوز",
+"cat": "ټولنه",
+"link": "https://shamshadnews.com/%d9%be%d9%88%d9%87%d9%86%db%90-%d9%88%d8%b2%d8%a7%d8%b1%d8%aa-%d8%af-%da%9a%d9%88%d9%88%d9%86%db%8c%d8%b2-%d9%86%d8%b8%d8%a7%d9%85-%d8%a8%d8%ad%d8%b1%d8%a7%d9%86%d9%8a-%d8%ad%d8%a7%d9%84%d8%aa-%d9%be/"
 }
 ],
-"first_seen": {},
-"last_post_ts": 1796198661.1180701
+"first_seen": {
+"https://shamshadnews.com/%d9%be%d9%88%d9%87%d9%86%db%90-%d9%88%d8%b2%d8%a7%d8%b1%d8%aa-%d8%af-%da%9a%d9%88%d9%88%d9%86%db%8c%d8%b2-%d9%86%d8%b8%d8%a7%d9%85-%d8%a8%d8%ad%d8%b1%d8%a7%d9%86%d9%8a-%d8%ad%d8%a7%d9%84%d8%aa-%d9%be/": 1796204093.8155508
+},
+"last_post_ts": 1796204104.6147385,
+"fb_queue": [
+{
+"title": "پوهنې وزارت د ملګرو ملتونو راپور رد کړ",
+"summary": "د افغانستان پوهنې وزارت په هېواد کې د ښوونیز نظام د بحراني کېدو په اړه د ملګرو ملتونو وروستۍ ادعا په کلکه رد کړې ده. یاد وزارت ویلي چې په ښوونیز سکتور کې پرمختګونه شوي او شته ستونزې د حل په حال کې دي.",
+"img": "https://shamshadnews.com/wp-content/uploads/2026/12/پوهنې-وزارت-1.jpg",
+"source": "شمشاد نیوز"
+}
+]
 }
