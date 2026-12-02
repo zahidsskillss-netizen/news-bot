@@ -632,9 +632,10 @@
 "https://www.ariananews.af/ps/%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7%d9%8a%d9%8a-%d9%85%db%8c%d9%84%db%8c%d8%a7%d8%b1%da%89%d8%b1-%d9%88%d8%a7%d8%b1%d9%86-%d8%a8%d8%a7%d9%81%db%8c%d9%bc-%d8%af-%db%b9%db%b6-%da%a9%d9%84%d9%86%db%8d/",
 "https://www.ariananews.af/ps/%d8%af-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d8%a7%d9%88-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%d8%b3%d9%bc%d8%b1%d8%a7%d9%bc%db%8c%da%98%db%8c%da%a9%d9%87-%d9%85%d9%84%da%ab%d8%b1/",
 "https://shamshadnews.com/%d8%b9%d8%a7%d9%85%db%90-%d8%b1%d9%88%d8%ba%d8%aa%db%8c%d8%a7-%d9%88%d8%b2%d8%a7%d8%b1%d8%aa-%d9%bc%d9%88%d9%84-%d9%87%db%90%d9%88%d8%a7%d8%af-%da%a9%db%90-%d8%b4%d8%a7%d9%88%d8%ae%d9%88%d8%a7-%db%b2/",
-"https://www.bbc.com/pashto/articles/cqrkg7l8ng6ro?at_medium=RSS&at_campaign=rss"
+"https://www.bbc.com/pashto/articles/cqrkg7l8ng6ro?at_medium=RSS&at_campaign=rss",
+"https://www.ariananews.af/ps/%d8%a2%d9%84%d9%85%d8%a7%d9%86-%db%b2%db%b1-%d8%b4%d9%87%d8%b1%d9%88%d9%86%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d9%85%d8%aa%d9%87%d9%85-%d8%a8%d9%87-%d8%ac%d8%b1%d8%a7%db%8c%d9%85-%d8%b3%d9%86%da%af/"
 ],
-"last_run": "2026-12-02T07:59:27.874211+00:00",
+"last_run": "2026-12-02T08:04:21.121148+00:00",
 "titles": [
 [
 "اندېښ",
@@ -2593,6 +2594,27 @@
 "ده",
 "سیمې",
 "همکاري"
+],
+[
+"آلمان",
+"اخراج",
+"افغان",
+"به",
+"جرایم",
+"را",
+"سنگین",
+"شهروند",
+"متهم",
+"کرد",
+"۲۱"
+],
+[
+"آلمان",
+"افغان",
+"تورن",
+"وویستل",
+"کسان",
+"۲۱"
 ]
 ],
 "log": [
@@ -3528,8 +3550,30 @@
 "source": "اریانا نیوز پښتو",
 "cat": "نړۍ",
 "link": "https://www.ariananews.af/ps/%d8%af-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d8%a7%d9%88-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%d8%b3%d9%bc%d8%b1%d8%a7%d9%bc%db%8c%da%98%db%8c%da%a9%d9%87-%d9%85%d9%84%da%ab%d8%b1/"
+},
+{
+"t": "2026-12-02T08:04:21.118105+00:00",
+"title": "آلمان ۲۱ افغان تورن کسان وویستل",
+"summary": "د آلمان کورنیو چارو وزارت ویلي چې ۲۱ تنه افغانان یې د درنو جرمونو په تور په یوه چارتر الوتکه کې له هیواده شړلي دي. دا په روان حکومت کې د دې ډول اخراج لسمه الوتنه بلل شوې ده.",
+"img": "https://www.ariananews.af/wp-content/uploads/2026/12/Plane.jpg",
+"imgs": [
+"https://www.ariananews.af/wp-content/uploads/2026/12/Plane.jpg"
+],
+"source": "اریانا نیوز پښتو",
+"cat": "نړۍ",
+"link": "https://www.ariananews.af/ps/%d8%a2%d9%84%d9%85%d8%a7%d9%86-%db%b2%db%b1-%d8%b4%d9%87%d8%b1%d9%88%d9%86%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d9%85%d8%aa%d9%87%d9%85-%d8%a8%d9%87-%d8%ac%d8%b1%d8%a7%db%8c%d9%85-%d8%b3%d9%86%da%af/"
 }
 ],
-"first_seen": {},
-"last_post_ts": 1796195747.4427316
+"first_seen": {
+"https://www.ariananews.af/ps/%d8%a2%d9%84%d9%85%d8%a7%d9%86-%db%b2%db%b1-%d8%b4%d9%87%d8%b1%d9%88%d9%86%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d9%85%d8%aa%d9%87%d9%85-%d8%a8%d9%87-%d8%ac%d8%b1%d8%a7%db%8c%d9%85-%d8%b3%d9%86%da%af/": 1796198602.7203472
+},
+"last_post_ts": 1796198661.1180701,
+"fb_queue": [
+{
+"title": "آلمان ۲۱ افغان تورن کسان وویستل",
+"summary": "د آلمان کورنیو چارو وزارت ویلي چې ۲۱ تنه افغانان یې د درنو جرمونو په تور په یوه چارتر الوتکه کې له هیواده شړلي دي. دا په روان حکومت کې د دې ډول اخراج لسمه الوتنه بلل شوې ده.",
+"img": "https://www.ariananews.af/wp-content/uploads/2026/12/Plane.jpg",
+"source": "اریانا نیوز پښتو"
+}
+]
 }
