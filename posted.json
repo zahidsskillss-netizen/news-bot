@@ -645,9 +645,10 @@
 "https://www.ariananews.af/ps/%d8%a7%d8%b3%d9%84%d8%a7%d9%85%d9%8a-%d8%a7%d9%85%d8%a7%d8%b1%d8%aa-%d9%be%d9%87-%d8%ae%d9%be%d9%84%d9%88-%d9%be%d8%b1%db%90%da%a9%da%93%d9%88-%da%a9%db%90-%d8%b4%d8%b1%d8%b9%d9%8a-%d8%a7%d8%ad%da%a9/",
 "https://www.ariananews.af/ps/%d8%b9%d8%a7%d9%85%db%90-%d8%b1%d9%88%d8%ba%d8%aa%db%8c%d8%a7-%d9%88%d8%b2%d8%a7%d8%b1%d8%aa-%d9%be%d8%b1-%d8%b7%d8%a8%d9%8a-%d9%86%d8%b3%d8%ae%d9%88-%d8%af-%da%9a%da%81%d9%88-%d8%af-%d9%86%d9%88/",
 "https://shamshadnews.com/%d8%ac%d9%88%d8%b2%d8%ac%d8%a7%d9%86-%da%a9%db%90-%d8%af-%da%86%d8%b1%da%ab%d8%a7%d9%86%d9%88-%d8%af%d8%a7%d9%86%db%90-%d8%aa%d9%88%d9%84%db%8c%d8%af%d9%88%d9%84%d9%88-%da%a9%d8%a7%d8%b1%d8%ae%d9%88/",
-"https://www.ariananews.af/ps/%d8%b1%d8%a7%d8%b4%d8%af-%d8%ae%d8%a7%d9%86-%d9%be%d9%87-%d8%b4%d9%84%d8%a2%d9%88%d8%b1%db%8c%d8%b2-%da%a9%d8%b1%da%a9%d9%bc-%da%a9%db%90-%d9%84%d9%88%d9%85%da%93%d9%86%db%8c-%d8%aa%d9%88/"
+"https://www.ariananews.af/ps/%d8%b1%d8%a7%d8%b4%d8%af-%d8%ae%d8%a7%d9%86-%d9%be%d9%87-%d8%b4%d9%84%d8%a2%d9%88%d8%b1%db%8c%d8%b2-%da%a9%d8%b1%da%a9%d9%bc-%da%a9%db%90-%d9%84%d9%88%d9%85%da%93%d9%86%db%8c-%d8%aa%d9%88/",
+"https://www.bbc.com/pashto/articles/cxp80z5mnq12o?at_medium=RSS&at_campaign=rss"
 ],
-"last_run": "2026-12-02T11:48:48.409323+00:00",
+"last_run": "2026-12-02T11:52:55.959679+00:00",
 "titles": [
 [
 "اندېښ",
@@ -2716,6 +2717,25 @@
 "ریکارډ",
 "شل",
 "کرکټ"
+],
+[
+"ترمنځ",
+"خوښې",
+"خپلې",
+"دیني",
+"عقیدې",
+"غوره",
+"مسلک",
+"کړم",
+"یم"
+],
+[
+"اغوستلو",
+"بندیز",
+"حجاب",
+"مذهبي",
+"څارنوالانو",
+"ډنمارک"
 ]
 ],
 "log": [
@@ -3711,8 +3731,34 @@
 "source": "اریانا نیوز پښتو",
 "cat": "کرکټ",
 "link": "https://www.ariananews.af/ps/%d8%b1%d8%a7%d8%b4%d8%af-%d8%ae%d8%a7%d9%86-%d9%be%d9%87-%d8%b4%d9%84%d8%a2%d9%88%d8%b1%db%8c%d8%b2-%da%a9%d8%b1%da%a9%d9%bc-%da%a9%db%90-%d9%84%d9%88%d9%85%da%93%d9%86%db%8c-%d8%aa%d9%88/"
+},
+{
+"t": "2026-12-02T11:52:55.956883+00:00",
+"title": "ډنمارک کې پر څارنوالانو د مذهبي حجاب اغوستلو بندیز",
+"summary": "ډنمارک قضايي او څارنوالۍ ادارې پر کارکوونکو د مذهبي حجاب اغوستل بند کړي دي. د زهرا صدیقي په نوم یوه څارنواله وايي د همدې پرېکړې له امله نوره نشي کولای خپله دنده پر مخ بوځي او باید بله دنده وټاکي.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/426b/live/789f8e40-ee46-11f1-95b3-bff07e36c896.jpg",
+"imgs": [
+"https://ichef.bbci.co.uk/news/1200/branded_pashto/426b/live/789f8e40-ee46-11f1-95b3-bff07e36c896.jpg",
+"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/0c77/live/582a3030-ee45-11f1-99b6-a35a62fa4264.png.webp",
+"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/22fd/live/61dccb10-ee45-11f1-99b6-a35a62fa4264.png.webp",
+"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/d701/live/686f6140-ee45-11f1-99b6-a35a62fa4264.png.webp",
+"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/738d/live/6d782320-ee45-11f1-99b6-a35a62fa4264.png.webp"
+],
+"source": "بي بي سي پښتو",
+"cat": "نړۍ",
+"link": "https://www.bbc.com/pashto/articles/cxp80z5mnq12o?at_medium=RSS&at_campaign=rss"
 }
 ],
-"first_seen": {},
-"last_post_ts": 1796209107.208917
+"first_seen": {
+"https://www.bbc.com/pashto/articles/cxp80z5mnq12o?at_medium=RSS&at_campaign=rss": 1796212359.963885
+},
+"last_post_ts": 1796212375.956845,
+"fb_queue": [
+{
+"title": "ډنمارک کې پر څارنوالانو د مذهبي حجاب اغوستلو بندیز",
+"summary": "ډنمارک قضايي او څارنوالۍ ادارې پر کارکوونکو د مذهبي حجاب اغوستل بند کړي دي. د زهرا صدیقي په نوم یوه څارنواله وايي د همدې پرېکړې له امله نوره نشي کولای خپله دنده پر مخ بوځي او باید بله دنده وټاکي.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/426b/live/789f8e40-ee46-11f1-95b3-bff07e36c896.jpg",
+"source": "بي بي سي پښتو"
+}
+]
 }
