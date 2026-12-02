@@ -622,9 +622,10 @@
 "https://www.bbc.com/pashto/articles/crq5vqep1q9go?at_medium=RSS&at_campaign=rss",
 "https://www.bbc.com/pashto/articles/cqx2e5yr93ldo?at_medium=RSS&at_campaign=rss",
 "https://shamshadnews.com/%d9%85%d8%aa%d9%82%d9%8a-%d8%a7%db%8c%da%a9%d9%88-%d8%ba%d9%88%d9%86%da%89%d9%87-%da%a9%db%90-%d8%af-%d8%b3%db%8c%d9%85%db%90-%d8%af-%d9%86%da%9a%d9%84%d9%88%d9%88%d9%86%da%a9%d9%8a-%d9%bc%da%a9/",
-"https://www.ariananews.af/ps/%d9%85%d8%aa%d9%82%db%8c-%d9%88-%d8%b1%d8%a6%db%8c%d8%b3-%db%8c%d9%88%d9%86%d8%a7%d9%85%d8%a7-%d8%af%d8%b1%d8%a8%d8%a7%d8%b1%d9%87-%d9%88%d8%b6%d8%b9%db%8c%d8%aa-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3/"
+"https://www.ariananews.af/ps/%d9%85%d8%aa%d9%82%db%8c-%d9%88-%d8%b1%d8%a6%db%8c%d8%b3-%db%8c%d9%88%d9%86%d8%a7%d9%85%d8%a7-%d8%af%d8%b1%d8%a8%d8%a7%d8%b1%d9%87-%d9%88%d8%b6%d8%b9%db%8c%d8%aa-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3/",
+"https://shamshadnews.com/%d9%87%d8%b1%d8%a7%d8%aa-%da%a9%db%90-%d8%af-%d9%85%d8%b3%d8%a7%d9%81%d8%b1-%d9%88%da%93%d9%88%d9%86%da%a9%d9%88-%d9%85%d9%88%d9%bc%d8%b1%d9%88-%d9%86%da%93%db%8c%d9%88%d8%a7%d9%84-%d8%aa%d8%b1%d9%85/"
 ],
-"last_run": "2026-12-02T05:25:36.188899+00:00",
+"last_run": "2026-12-02T05:29:36.472180+00:00",
 "titles": [
 [
 "اندېښ",
@@ -2485,6 +2486,24 @@
 "متقي",
 "مشرې",
 "یوناما"
+],
+[
+"اخیستنې",
+"ترمینل",
+"مسافر",
+"موټرو",
+"نړیوال",
+"هرات",
+"وسپارل",
+"وړونکو",
+"ګټه"
+],
+[
+"ترمینل",
+"موټرو",
+"نړیوال",
+"هرات",
+"پرانستل"
 ]
 ],
 "log": [
@@ -3360,6 +3379,18 @@
 "source": "اریانا نیوز پښتو",
 "cat": "سیاست",
 "link": "https://www.ariananews.af/ps/%d9%85%d8%aa%d9%82%db%8c-%d9%88-%d8%b1%d8%a6%db%8c%d8%b3-%db%8c%d9%88%d9%86%d8%a7%d9%85%d8%a7-%d8%af%d8%b1%d8%a8%d8%a7%d8%b1%d9%87-%d9%88%d8%b6%d8%b9%db%8c%d8%aa-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3/"
+},
+{
+"t": "2026-12-02T05:29:36.469706+00:00",
+"title": "هرات کې د موټرو نړیوال ترمینل پرانستل شو",
+"summary": "په هرات ولایت کې د مسافر وړونکو موټرو لپاره یو نوی او معیاري نړیوال ترمینل په رسمي توګه پرانستل شو. مسوولین وايي چې د دې مرکز په فعالېدو سره به د ښار له شمالي برخې څخه ټول ترانسپورتي فعالیتونه دې نوي ځای ته انتقال شي.",
+"img": "https://shamshadnews.com/wp-content/uploads/2026/12/هرات-ترمینل.jpg",
+"imgs": [
+"https://shamshadnews.com/wp-content/uploads/2026/12/هرات-ترمینل.jpg"
+],
+"source": "شمشاد نیوز",
+"cat": "ټولنه",
+"link": "https://shamshadnews.com/%d9%87%d8%b1%d8%a7%d8%aa-%da%a9%db%90-%d8%af-%d9%85%d8%b3%d8%a7%d9%81%d8%b1-%d9%88%da%93%d9%88%d9%86%da%a9%d9%88-%d9%85%d9%88%d9%bc%d8%b1%d9%88-%d9%86%da%93%db%8c%d9%88%d8%a7%d9%84-%d8%aa%d8%b1%d9%85/"
 }
 ],
 "first_seen": {
@@ -3367,5 +3398,13 @@
 "https://www.ariananews.af/ps/%d9%85%d8%aa%d9%82%d9%8a-%d8%af-%db%8c%d9%88%d9%86%d8%a7%d9%85%d8%a7-%d9%84%d9%87-%d9%85%d8%b4%d8%b1%db%90-%d8%b3%d8%b1%d9%87-%d8%af-%d9%86%da%93%db%8c%d9%88%d8%a7%d9%84%db%90-%d9%bc%d9%88%d9%84%d9%86/": 1796188199.2497432,
 "https://www.ariananews.af/ps/%d8%a2%d8%aa%d8%b4%d8%b3%d9%88%d8%b2%db%8c-%d8%af%d8%b1-%d9%85%d8%b1%da%a9%d8%b2-%d9%86%da%af%d9%87%d8%af%d8%a7%d8%b1%db%8c-%d9%85%d9%87%d8%a7%d8%ac%d8%b1%db%8c%d9%86-%d8%a7%d8%ae%d8%b1%d8%a7/": 1796189136.1886377
 },
-"last_post_ts": 1796187962.5169446
+"last_post_ts": 1796189376.469673,
+"fb_queue": [
+{
+"title": "هرات کې د موټرو نړیوال ترمینل پرانستل شو",
+"summary": "په هرات ولایت کې د مسافر وړونکو موټرو لپاره یو نوی او معیاري نړیوال ترمینل په رسمي توګه پرانستل شو. مسوولین وايي چې د دې مرکز په فعالېدو سره به د ښار له شمالي برخې څخه ټول ترانسپورتي فعالیتونه دې نوي ځای ته انتقال شي.",
+"img": "https://shamshadnews.com/wp-content/uploads/2026/12/هرات-ترمینل.jpg",
+"source": "شمشاد نیوز"
+}
+]
 }
