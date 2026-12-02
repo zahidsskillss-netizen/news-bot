@@ -632,7 +632,7 @@
 "https://www.ariananews.af/ps/%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7%d9%8a%d9%8a-%d9%85%db%8c%d9%84%db%8c%d8%a7%d8%b1%da%89%d8%b1-%d9%88%d8%a7%d8%b1%d9%86-%d8%a8%d8%a7%d9%81%db%8c%d9%bc-%d8%af-%db%b9%db%b6-%da%a9%d9%84%d9%86%db%8d/",
 "https://www.ariananews.af/ps/%d8%af-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d8%a7%d9%88-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%d8%b3%d9%bc%d8%b1%d8%a7%d9%bc%db%8c%da%98%db%8c%da%a9%d9%87-%d9%85%d9%84%da%ab%d8%b1/"
 ],
-"last_run": "2026-12-02T07:15:47.444689+00:00",
+"last_run": "2026-12-02T07:19:48.730568+00:00",
 "titles": [
 [
 "اندېښ",
@@ -3528,16 +3528,6 @@
 "link": "https://www.ariananews.af/ps/%d8%af-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d8%a7%d9%88-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%d8%b3%d9%bc%d8%b1%d8%a7%d9%bc%db%8c%da%98%db%8c%da%a9%d9%87-%d9%85%d9%84%da%ab%d8%b1/"
 }
 ],
-"first_seen": {
-"https://www.ariananews.af/ps/%d8%af-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d8%a7%d9%88-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%d8%b3%d9%bc%d8%b1%d8%a7%d9%bc%db%8c%da%98%db%8c%da%a9%d9%87-%d9%85%d9%84%da%ab%d8%b1/": 1796195736.690259
-},
-"last_post_ts": 1796195747.4427316,
-"fb_queue": [
-{
-"title": "د امریکا او آذربایجان همکاري د سیمې په ثبات کې اغېزمنه ده",
-"summary": "زلمی خلیلزاد وايي، د امریکا او آذربایجان ترمنځ سټراټیژیکه ملګرتیا د سیمې د ثبات لپاره ډېره مهمه ده. د نوموړي په خبره، دا اړیکې د منځني ختیځ، اروپا او منځنۍ آسیا په پرمختګ او سوکالۍ کې هم رول لوبولای شي.",
-"img": "https://www.ariananews.af/wp-content/uploads/2025/09/Khalilzad.jpg",
-"source": "اریانا نیوز پښتو"
-}
-]
+"first_seen": {},
+"last_post_ts": 1796195747.4427316
 }
