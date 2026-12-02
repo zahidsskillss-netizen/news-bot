@@ -634,7 +634,7 @@
 "https://shamshadnews.com/%d8%b9%d8%a7%d9%85%db%90-%d8%b1%d9%88%d8%ba%d8%aa%db%8c%d8%a7-%d9%88%d8%b2%d8%a7%d8%b1%d8%aa-%d9%bc%d9%88%d9%84-%d9%87%db%90%d9%88%d8%a7%d8%af-%da%a9%db%90-%d8%b4%d8%a7%d9%88%d8%ae%d9%88%d8%a7-%db%b2/",
 "https://www.bbc.com/pashto/articles/cqrkg7l8ng6ro?at_medium=RSS&at_campaign=rss"
 ],
-"last_run": "2026-12-02T07:36:12.694947+00:00",
+"last_run": "2026-12-02T07:40:03.933550+00:00",
 "titles": [
 [
 "اندېښ",
@@ -3530,9 +3530,6 @@
 "link": "https://www.ariananews.af/ps/%d8%af-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d8%a7%d9%88-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%d8%b3%d9%bc%d8%b1%d8%a7%d9%bc%db%8c%da%98%db%8c%da%a9%d9%87-%d9%85%d9%84%da%ab%d8%b1/"
 }
 ],
-"first_seen": {
-"https://www.bbc.com/pashto/articles/cqrkg7l8ng6ro?at_medium=RSS&at_campaign=rss": 1796196221.2570891,
-"https://shamshadnews.com/%d8%b9%d8%a7%d9%85%db%90-%d8%b1%d9%88%d8%ba%d8%aa%db%8c%d8%a7-%d9%88%d8%b2%d8%a7%d8%b1%d8%aa-%d9%bc%d9%88%d9%84-%d9%87%db%90%d9%88%d8%a7%d8%af-%da%a9%db%90-%d8%b4%d8%a7%d9%88%d8%ae%d9%88%d8%a7-%db%b2/": 1796196962.360667
-},
+"first_seen": {},
 "last_post_ts": 1796195747.4427316
 }
