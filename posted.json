@@ -647,9 +647,10 @@
 "https://shamshadnews.com/%d8%ac%d9%88%d8%b2%d8%ac%d8%a7%d9%86-%da%a9%db%90-%d8%af-%da%86%d8%b1%da%ab%d8%a7%d9%86%d9%88-%d8%af%d8%a7%d9%86%db%90-%d8%aa%d9%88%d9%84%db%8c%d8%af%d9%88%d9%84%d9%88-%da%a9%d8%a7%d8%b1%d8%ae%d9%88/",
 "https://www.ariananews.af/ps/%d8%b1%d8%a7%d8%b4%d8%af-%d8%ae%d8%a7%d9%86-%d9%be%d9%87-%d8%b4%d9%84%d8%a2%d9%88%d8%b1%db%8c%d8%b2-%da%a9%d8%b1%da%a9%d9%bc-%da%a9%db%90-%d9%84%d9%88%d9%85%da%93%d9%86%db%8c-%d8%aa%d9%88/",
 "https://www.bbc.com/pashto/articles/cxp80z5mnq12o?at_medium=RSS&at_campaign=rss",
-"https://www.bbc.com/pashto/articles/c9y7rvjykjpzo?at_medium=RSS&at_campaign=rss"
+"https://www.bbc.com/pashto/articles/c9y7rvjykjpzo?at_medium=RSS&at_campaign=rss",
+"https://www.bbc.com/pashto/articles/c6m25800p8zzo?at_medium=RSS&at_campaign=rss"
 ],
-"last_run": "2026-12-02T18:16:13.266612+00:00",
+"last_run": "2026-12-02T18:20:31.871971+00:00",
 "titles": [
 [
 "اندېښ",
@@ -2756,6 +2757,27 @@
 "شوه",
 "ډوبه",
 "یوه"
+],
+[
+"افغانستان",
+"درېدل",
+"روغتونونو",
+"روغتیايي",
+"مرستو",
+"مرکزونو",
+"نړیوالو",
+"۱۴",
+"۵۶۰"
+],
+[
+"افغانستان",
+"درېږي",
+"روغتونونو",
+"روغتیايي",
+"مرستې",
+"مرکزونو",
+"۱۴",
+"۵۶۰"
 ]
 ],
 "log": [
@@ -3783,8 +3805,34 @@
 "source": "بي بي سي پښتو",
 "cat": "اقتصاد",
 "link": "https://www.bbc.com/pashto/articles/c9y7rvjykjpzo?at_medium=RSS&at_campaign=rss"
+},
+{
+"t": "2026-12-02T18:20:31.869905+00:00",
+"title": "په افغانستان کې د ۵۶۰ روغتیايي مرکزونو او ۱۴ روغتونونو مرستې درېږي",
+"summary": "نړیوال او د اسیا پراختیايي بانکونو د عامې روغتیا وزارت ته خبر ورکړی، چې د ۲۰۲۷ کال د جنورۍ له لومړۍ نېټې به په افغانستان کې د یونیسف تر ملاتړ لاندې د ۵۴۶ روغتیايي مرکزونو او ۱۴ روغتونونو مالي ملاتړ پای ته ورسوي. دا پرېکړه به په هېواد کې د روغتیايي خدمتونو پر وړاندې نوي ننګونې رامنځته کړي.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/49bf/live/635c9800-ee6b-11f1-b90e-97940d1d4fba.jpg",
+"imgs": [
+"https://ichef.bbci.co.uk/news/1200/branded_pashto/49bf/live/635c9800-ee6b-11f1-b90e-97940d1d4fba.jpg",
+"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/49bf/live/635c9800-ee6b-11f1-b90e-97940d1d4fba.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/605a/live/02601a10-ee46-11f1-a094-5fdc692f3e33.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/426b/live/789f8e40-ee46-11f1-95b3-bff07e36c896.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/4b16/live/b446ea50-ee65-11f1-aca5-a54ec43fd11f.jpg.webp"
+],
+"source": "بي بي سي پښتو",
+"cat": "روغتیا",
+"link": "https://www.bbc.com/pashto/articles/c6m25800p8zzo?at_medium=RSS&at_campaign=rss"
 }
 ],
-"first_seen": {},
-"last_post_ts": 1796215891.8208034
+"first_seen": {
+"https://www.bbc.com/pashto/articles/c6m25800p8zzo?at_medium=RSS&at_campaign=rss": 1796235620.8766572
+},
+"last_post_ts": 1796235631.8698676,
+"fb_queue": [
+{
+"title": "په افغانستان کې د ۵۶۰ روغتیايي مرکزونو او ۱۴ روغتونونو مرستې درېږي",
+"summary": "نړیوال او د اسیا پراختیايي بانکونو د عامې روغتیا وزارت ته خبر ورکړی، چې د ۲۰۲۷ کال د جنورۍ له لومړۍ نېټې به په افغانستان کې د یونیسف تر ملاتړ لاندې د ۵۴۶ روغتیايي مرکزونو او ۱۴ روغتونونو مالي ملاتړ پای ته ورسوي. دا پرېکړه به په هېواد کې د روغتیايي خدمتونو پر وړاندې نوي ننګونې رامنځته کړي.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/49bf/live/635c9800-ee6b-11f1-b90e-97940d1d4fba.jpg",
+"source": "بي بي سي پښتو"
+}
+]
 }
