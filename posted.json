@@ -628,9 +628,10 @@
 "https://www.ariananews.af/ps/%d9%85%d8%aa%d9%82%d9%8a-%d8%af-%db%8c%d9%88%d9%86%d8%a7%d9%85%d8%a7-%d9%84%d9%87-%d9%85%d8%b4%d8%b1%db%90-%d8%b3%d8%b1%d9%87-%d8%af-%d9%86%da%93%db%8c%d9%88%d8%a7%d9%84%db%90-%d9%bc%d9%88%d9%84%d9%86/",
 "https://www.ariananews.af/ps/%d9%be%d9%87-%d9%85%d8%b1%da%a9%d8%b2%d9%8a-%d8%a7%d9%81%d8%b1%db%8c%d9%82%d8%a7-%da%a9%db%90-%d9%84%d9%87-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d8%af-%d8%a7%db%8c%d8%b3%d8%aa%d9%84-%d8%b4%d9%88%db%8c/",
 "https://www.ariananews.af/ps/%d9%be%d9%87-%d9%85%d8%b1%da%a9%d9%80%d8%b2%d9%8a-%d8%a7%d9%81%d8%b1%db%8c%d9%82%d8%a7-%da%a9%db%90-%d9%84%d9%87-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%da%85%d8%ae%d9%80%d9%80%d9%87-%d8%af-%d8%a7%db%8c/",
-"https://www.ariananews.af/ps/%d9%be%d9%88%d8%aa%db%8c%d9%86-%d8%a7%d9%88-%d8%b4%d9%87%d8%a8%d8%a7%d8%b2-%d8%b4%d8%b1%db%8c%d9%81-%d8%af-%d8%a7%d9%85%d9%86%db%8c%d8%aa%d9%8a-%da%ab%d9%88%d8%a7%da%9a%d9%88%d9%86%d9%88-%d8%af-%d9%85/"
+"https://www.ariananews.af/ps/%d9%be%d9%88%d8%aa%db%8c%d9%86-%d8%a7%d9%88-%d8%b4%d9%87%d8%a8%d8%a7%d8%b2-%d8%b4%d8%b1%db%8c%d9%81-%d8%af-%d8%a7%d9%85%d9%86%db%8c%d8%aa%d9%8a-%da%ab%d9%88%d8%a7%da%9a%d9%88%d9%86%d9%88-%d8%af-%d9%85/",
+"https://www.ariananews.af/ps/%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7%d9%8a%d9%8a-%d9%85%db%8c%d9%84%db%8c%d8%a7%d8%b1%da%89%d8%b1-%d9%88%d8%a7%d8%b1%d9%86-%d8%a8%d8%a7%d9%81%db%8c%d9%bc-%d8%af-%db%b9%db%b6-%da%a9%d9%84%d9%86%db%8d/"
 ],
-"last_run": "2026-12-02T06:40:32.760532+00:00",
+"last_run": "2026-12-02T06:44:37.850765+00:00",
 "titles": [
 [
 "اندېښ",
@@ -2551,6 +2552,23 @@
 "پوتین",
 "ګواښونو",
 "ګډو"
+],
+[
+"امریکايي",
+"بافیټ",
+"عمر",
+"مړ",
+"میلیارډر",
+"وارن",
+"کلنۍ",
+"۹۶"
+],
+[
+"امریکايي",
+"بافیټ",
+"میلیارډر",
+"وارن",
+"وفات"
 ]
 ],
 "log": [
@@ -3462,8 +3480,30 @@
 "source": "اریانا نیوز پښتو",
 "cat": "نړۍ",
 "link": "https://www.ariananews.af/ps/%d9%be%d9%88%d8%aa%db%8c%d9%86-%d8%a7%d9%88-%d8%b4%d9%87%d8%a8%d8%a7%d8%b2-%d8%b4%d8%b1%db%8c%d9%81-%d8%af-%d8%a7%d9%85%d9%86%db%8c%d8%aa%d9%8a-%da%ab%d9%88%d8%a7%da%9a%d9%88%d9%86%d9%88-%d8%af-%d9%85/"
+},
+{
+"t": "2026-12-02T06:44:37.848100+00:00",
+"title": "امریکايي میلیارډر وارن بافیټ وفات شو",
+"summary": "د «اوماها وړاندویونکي» په نوم پیژندل شوی امریکايي میلیارډر وارن بافیټ د ۹۶ کلنۍ په عمر مړ شو. نوموړي برکشایر هاټاوی شرکت له یوه کوچني بنسټ څخه تر یو ټریلیون ډالرو زیات ارزښت لرونکي سوداګریز ګروپ ته لوړ کړی و.",
+"img": "https://www.ariananews.af/wp-content/uploads/2026/12/Warren-Buffett.jpg",
+"imgs": [
+"https://www.ariananews.af/wp-content/uploads/2026/12/Warren-Buffett.jpg"
+],
+"source": "اریانا نیوز پښتو",
+"cat": "نړۍ",
+"link": "https://www.ariananews.af/ps/%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7%d9%8a%d9%8a-%d9%85%db%8c%d9%84%db%8c%d8%a7%d8%b1%da%89%d8%b1-%d9%88%d8%a7%d8%b1%d9%86-%d8%a8%d8%a7%d9%81%db%8c%d9%bc-%d8%af-%db%b9%db%b6-%da%a9%d9%84%d9%86%db%8d/"
 }
 ],
-"first_seen": {},
-"last_post_ts": 1796192457.3126354
+"first_seen": {
+"https://www.ariananews.af/ps/%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7%d9%8a%d9%8a-%d9%85%db%8c%d9%84%db%8c%d8%a7%d8%b1%da%89%d8%b1-%d9%88%d8%a7%d8%b1%d9%86-%d8%a8%d8%a7%d9%81%db%8c%d9%bc-%d8%af-%db%b9%db%b6-%da%a9%d9%84%d9%86%db%8d/": 1796193865.9694538
+},
+"last_post_ts": 1796193877.8480656,
+"fb_queue": [
+{
+"title": "امریکايي میلیارډر وارن بافیټ وفات شو",
+"summary": "د «اوماها وړاندویونکي» په نوم پیژندل شوی امریکايي میلیارډر وارن بافیټ د ۹۶ کلنۍ په عمر مړ شو. نوموړي برکشایر هاټاوی شرکت له یوه کوچني بنسټ څخه تر یو ټریلیون ډالرو زیات ارزښت لرونکي سوداګریز ګروپ ته لوړ کړی و.",
+"img": "https://www.ariananews.af/wp-content/uploads/2026/12/Warren-Buffett.jpg",
+"source": "اریانا نیوز پښتو"
+}
+]
 }
