@@ -2,57 +2,121 @@
  "offset": 68976448,
  "owner": 440243088,
  "current": {
-  "id": "20261203-1200",
-  "slot": "noon",
-  "label": "غرمني",
-  "created": 1796283057.4608784,
+  "id": "20261203-1802",
+  "slot": "evening",
+  "label": "ماښامني",
+  "created": 1796304774.9909396,
   "segs": [
    {
-    "title": "د فوتسال غوره لیګ سیالۍ پیلېږي",
-    "summary": "د افغانستان د فوتسال پوهنتون/غوره لیګ سیالۍ د لیندۍ په شپاړسمه پیل کیږي. د دې سیالیو ټولې لوبې به په ټول هېواد کې په ژوندۍ بڼه نشر شي ترڅو مینووال یې په اسانۍ تعقیب کړي.",
-    "script": "السلام علیکم! د بصرام ټي وي غرمني خبرونو ته ښه راغلاست. نن ۳ دسمبر ۲۰۲۶ ده. لومړی خبر: د افغانستان د فوتسال غوره لیګ سیالۍ د لیندۍ په شپاړسمه نېټه پیلېږي. د مسؤلینو په وینا، د دې سیالیو ټولې لوبې به په ټول هېواد کې په ژوندۍ بڼه نشر شي، ترڅو مینووال یې په اسانۍ سره تعقیب کړي.",
-    "img": "https://www.ariananews.af/wp-content/uploads/2025/07/AFPL-3.jpg",
+    "title": "د افغانستان غوره لیګ د ICC تایید ترلاسه کړ",
+    "summary": "د کرېکټ نړیوالې شورا د افغانستان شل‌آوریزه غوره لیګ په رسمي توګه منظور کړ. دغه سیالۍ به د راتلونکې ډسمبر په ۲۷مه نېټه پيل شي، چې د افغان کرېکټ لپاره یو مهم پرمختګ ګڼل کېږي.",
+    "script": "السلام علیکم! د بصرام ټي وي ماښامني خبرونو ته ښه راغلاست. نن ۳ دسمبر ۲۰۲۶ ده. لومړی خبر: د کرېکټ نړیوالې شورا د افغانستان شل‌آوریزه غوره لیګ په رسمي توګه منظور کړ. دغه مهمې سیالۍ به د راتلونکې ډسمبر په ۲۷مه نېټه پیل شي، چې د افغان کرېکټ لپاره یو ستر پرمختګ ګڼل کېږي.",
+    "img": "https://www.ariananews.af/wp-content/uploads/2026/12/ball.jpg",
     "imgs": [
-     "https://www.ariananews.af/wp-content/uploads/2025/07/AFPL-3.jpg"
+     "https://www.ariananews.af/wp-content/uploads/2026/12/ball.jpg"
     ],
-    "link": "https://www.ariananews.af/ps/%d9%84%db%8c%da%af-%d8%a8%d8%b1%d8%aa%d8%b1-%d9%81%d9%88%d8%aa%d8%b3%d8%a7%d9%84-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%db%b1%db%b6-%d9%82%d9%88%d8%b3-%d8%a8%d8%a7-%d9%be%d9%88%d8%b4/",
+    "link": "https://www.ariananews.af/ps/afghanistan-premier-league-receives-official-icc-approval-set-to-begin-december-27/",
     "source": "اریانا نیوز پښتو",
-    "cat": "سپورت"
+    "cat": "کرکټ"
    },
    {
-    "title": "د نویو ایالتونو طرحه؛ د عمران خان ملاتړ مهم وباله شو",
-    "summary": "حکومتي سرچینې وایي چې د پاکستان پوځ نویو ایالتونو جوړولو ته یوه طرحه چمتو کړې ده. د سرچینو په خبره، په دې طرحه کې د زنداني شوي پيژندل شوي سیاستوال عمران خان ملاتړ مهم او اړین ګڼل شوی دی.",
-    "script": "د بصرام ټي وي لیدونکو ته سلام!\n\nحکومتي سرچینې وايي، د پاکستان پوځ د نویو ایالتونو جوړولو یوه نوې طرحه چمتو کړې ده. د سرچینو په خبره، په دې طرحه کې د زنداني شوي سیاستوال عمران خان ملاتړ مهم او اړین ګڼل شوی دی.",
-    "img": "https://www.ariananews.af/wp-content/uploads/2026/12/Imran-Khan.jpg",
+    "title": "افغانستان کې د معلولیت لرونکو کسانو د مرستو په اړه اندېښنې",
+    "summary": "د طالبانو حکومت په هېواد کې د شاوخوا دوه لکه معلولینو د ثبت او ورسره د مرستو خبر ورکوي. خو بل لخوا ملګري ملتونه او څېړنیز بنسټونه په افغانستان کې د معلولیت لرونکو کسانو شمېر تر دوه نیم میلیونو پورې اټکل کوي.",
+    "script": "د طالبانو حکومت په هېواد کې د شاوخوا دوه لکه معلولینو د ثبت او مرستو خبر ورکوي. خو ملګري ملتونه او څېړنیز بنسټونه په افغانستان کې د معلولیت لرونکو کسانو شمېر تر دوه نیم میلیونو پورې اټکل کوي او په دې برخه کې اندېښنې څرګندوي.",
+    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/e3c7/live/78bff200-ef0b-11f1-99b6-a35a62fa4264.jpg",
     "imgs": [
-     "https://www.ariananews.af/wp-content/uploads/2026/12/Imran-Khan.jpg"
+     "https://ichef.bbci.co.uk/news/1200/branded_pashto/e3c7/live/78bff200-ef0b-11f1-99b6-a35a62fa4264.jpg",
+     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/5626/live/38ef14e0-ef0a-11f1-99a1-253766e7ad8b.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/ca51/live/54ffaeb0-ef0a-11f1-99b6-a35a62fa4264.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/79a5/live/689335c0-ee6d-11f1-b90e-97940d1d4fba.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/49bf/live/635c9800-ee6b-11f1-b90e-97940d1d4fba.jpg.webp"
     ],
-    "link": "https://www.ariananews.af/ps/%d8%af-%d9%86%d9%88%db%8c%d9%88-%d8%a7%db%8c%d8%a7%d9%84%d8%aa%d9%88%d9%86%d9%88-%d8%af-%d8%ac%d9%88%da%93%d9%88%d9%84%d9%88-%d9%be%d9%87-%d8%b7%d8%b1%d8%ad%d9%87-%da%a9%db%90-%d8%af-%d8%b9%d9%85/",
+    "link": "https://www.bbc.com/pashto/articles/cwlylgz332e4o?at_medium=RSS&at_campaign=rss",
+    "source": "بي بي سي پښتو",
+    "cat": "ټولنه"
+   },
+   {
+    "title": "متقي او عراقچي د اړیکو پراخولو غوښتنه وکړه",
+    "summary": "د افغانستان او ایران بهرنیو چارو وزیرانو په یوه لیدنه کې د سیاسي، اقتصادي او سوداګریزو اړیکو پر لا پیاوړتیا خبرې وکړې. دواړو لوریو همدارنګه د قونسلي خدمتونو او د ویزو د اسانتیاوو په زیاتولو هم ټینګار وکړ.",
+    "script": "د افغانستان او ایران بهرنیو چارو وزیرانو په یوه لیدنه کې، د سیاسي، اقتصادي او سوداګریزو اړیکو پر لا پیاوړتیا خبرې وکړې. دواړو لوریو په خپلو خبرو کې، د قونسلي خدمتونو او د ویزو د اسانتیاوو په زیاتولو هم کلک ټینګار وکړ.",
+    "img": "https://www.ariananews.af/wp-content/uploads/2026/12/iran-fm-and-mutaqqi.jpg",
+    "imgs": [
+     "https://www.ariananews.af/wp-content/uploads/2026/12/iran-fm-and-mutaqqi.jpg"
+    ],
+    "link": "https://www.ariananews.af/ps/%d9%85%d8%aa%d9%82%d9%8a-%d8%a7%d9%88-%d8%b9%d8%b1%d8%a7%d9%82%da%86%d9%8a-%d8%af-%d8%b3%db%8c%d8%a7%d8%b3%d9%8a%d8%8c-%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af%d9%8a-%d8%a7%d9%88-%d8%b3%d9%88%d8%af%d8%a7/",
     "source": "اریانا نیوز پښتو",
     "cat": "سیاست"
    },
    {
-    "title": "د پاکستان پوځ او تحریک انصاف ترمنځ پټې خبرې",
-    "summary": "رویترز خبر ورکړی چې د پاکستان پوځ او د عمران خان په مشرۍ تحریک انصاف ګوند استازو په وروستیو کې پټې او غیررسمي خبرې اترې کړې دي. د راپور له مخې، د دې خبرو په پایله کې عمران خان ته ځینې اسانتیاوې لکه روغتیايي خدمتونه او له کورنۍ سره لیدنه شوې او دوه خویندې یې هم له بنده خلاصې شوې دي.",
-    "script": "رویترز خبر ورکړی، چې د پاکستان پوځ او د عمران خان په مشرۍ تحریک انصاف ګوند استازو پټې او غیررسمي خبرې کړې دي. د راپور له مخې، د دې خبرو په پایله کې عمران خان ته روغتیايي خدمتونه او له کورنۍ سره د لیدنې اسانتیا برابرې شوې، او دوه خویندې یې هم له بنده خوشې شوې دي. دا وو د نن خبرونه. له موږ سره د ملګرتیا مننه، د الله په امان.",
-    "img": "https://www.ariananews.af/wp-content/uploads/2026/12/Imran-Khan.jpg",
+    "title": "متقي او د ایکو سرمنشي د اقتصادي اړیکو په پراخه کولو غږیدلي",
+    "summary": "د افغانستان د بهرنیو چارو سرپرست وزیر په تهران کې د ایکو له سرمنشي سره کتلي دي. په دې لیدنه کې دواړو لورو پر سیمه‌یزو اقتصادي همکاریو او سوداګریزو اړیکو خبرې اترې کړې دي.",
+    "script": "د افغانستان د بهرنیو چارو سرپرست وزیر په تهران کې د ایکو له سرمنشي سره کتلي دي. په دې لیدنه کې دواړو لورو پر سیمه‌یزو اقتصادي همکاریو، سوداګریزو اړیکو او د هغو پر پراخولو خبرې اترې کړې دي.",
+    "img": "https://www.ariananews.af/wp-content/uploads/2026/12/Muttaqi-Iran-ECO.jpg",
     "imgs": [
-     "https://www.ariananews.af/wp-content/uploads/2026/12/Imran-Khan.jpg"
+     "https://www.ariananews.af/wp-content/uploads/2026/12/Muttaqi-Iran-ECO.jpg"
     ],
-    "link": "https://www.ariananews.af/ps/%d8%aa%d9%84%d8%a7%d8%b4-%d8%a7%d8%b1%d8%af%d9%88%db%8c-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d8%a8%d8%b1%d8%a7%db%8c-%d8%a7%db%8c%d8%ac%d8%a7%d8%af-%d8%a7%db%8c%d8%a7%d9%84%d8%aa%d9%87/",
+    "link": "https://www.ariananews.af/ps/%d8%a7%d9%85%db%8c%d8%b1-%d8%ae%d8%a7%d9%86-%d9%85%d8%aa%d9%82%d9%8a-%d8%a7%d9%88-%d8%af-%d8%a7%db%8c%da%a9%d9%88-%d8%b3%d8%b1%d9%85%d9%86%d8%b4%d9%8a-%d9%be%d8%b1-%d8%b3%db%8c%d9%85%d9%87/",
     "source": "اریانا نیوز پښتو",
     "cat": "سیاست"
+   },
+   {
+    "title": "د ایران او افغانستان ترمنځ د اورګاډي پټلۍ غځېږي",
+    "summary": "د ایران د پارلمان یو استازی وايي چې د دواړو هېوادونو ترمنځ د اورګاډي پټلۍ تر روزنک سټېشن پورې رسېدلې ده. نوموړي زیاته کړې چې په راتلونکو شپږو میاشتو کې به دغه پټلۍ د رباط پرین په لوري ۴۳ کیلومتره نور هم پراخه شي.",
+    "script": "د ایران او افغانستان ترمنځ د اورګاډي پټلۍ د روزنک تر سټېشن پورې رسېدلې ده. د ایران د پارلمان یو استازی وايي، چې په راتلونکو شپږو میاشتو کې به دغه پټلۍ د رباط پرین په لوري ۴۳ کیلومتره نور هم پراخه شي.",
+    "img": "https://www.ariananews.af/wp-content/uploads/2026/10/Mazar-i-Sharif-railway.jpg",
+    "imgs": [
+     "https://www.ariananews.af/wp-content/uploads/2026/10/Mazar-i-Sharif-railway.jpg"
+    ],
+    "link": "https://www.ariananews.af/ps/%da%af%d8%b3%d8%aa%d8%b1%d8%b4-%d8%ae%d8%b7-%d8%a2%d9%87%d9%86-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a8%d9%87-%d8%b3%d9%88%db%8c-%da%86%db%8c%d9%86%d8%9b-%d9%85%d8%b3%db%8c%d8%b1/",
+    "source": "اریانا نیوز پښتو",
+    "cat": "اقتصاد"
+   },
+   {
+    "title": "په هېواد کې د اورښتونو او طبیعي پېښو اټکل شوی",
+    "summary": "اړوندو بنسټونو د نړیوالو معلوماتو پر بنسټ خبرداری ورکړی، چې د روان کال د ډسمبر له درېیمې تر نهمې نېټې پورې به د هېواد په ځینو سیمو کې بېلابېلې طبیعي پېښې او اورښتونه وشي. دا خبرداری د پېښو پر وړاندې د چمتووالي په موخه خپور شوی دی.",
+    "script": "بصرام ټي وي ته درنو لیدونکو؛ اړوندو بنسټونو د نړیوالو معلوماتو پر بنسټ خبرداری ورکړی، چې د روان کال د ډسمبر له درېیمې تر نهمې نېټې پورې به د هېواد په ځینو سیمو کې بېلابېلې طبیعي پېښې او اورښتونه وشي. دا خبرداری د پېښو پر وړاندې د چمتووالي په موخه خپور شوی دی.",
+    "img": "https://www.ariananews.af/wp-content/uploads/2026/12/Rain.jpg",
+    "imgs": [
+     "https://www.ariananews.af/wp-content/uploads/2026/12/Rain.jpg"
+    ],
+    "link": "https://www.ariananews.af/ps/%d9%be%d9%87-%d8%b1%d8%a7%d8%aa%d9%84%d9%88%d9%86%da%a9%d9%88-%d9%88%d8%b1%da%81%d9%88-%da%a9%db%90-%d8%af-%d8%a7%d9%88%d8%b1%da%9a%d8%aa%d9%88%d9%86%d9%88-%d9%be%d9%87-%d8%a7%da%93%d9%87-%d8%ae%d8%a8/",
+    "source": "اریانا نیوز پښتو",
+    "cat": "ټولنه"
+   },
+   {
+    "title": "ترمپ سوریې ته د امریکايي پوځي مرستو اجازه ورکړه",
+    "summary": "د امریکا ولسمشر ډونلډ ترمپ سوریه د هغو هوايي او ځمکنیو مرستو مستحقه بللې چې د متحده ایالاتو له لوري ورکول کېږي. د بشار الاسد د حکومت له پرزېدو راهیسې، دا د واش او دمشق ترمنځ د پوځي اړیکو د عادي کولو په لاره کې تر ټولو وروستی ګام بلل کېږي. واشینګټن د ۲۰۲۴ کال له دسمبر میاشتې وروسته پر سوریې د لګول شویو بندیزونو د ل لرې کولو پروسه پیل کړې ده.",
+    "script": "د امریکا ولسمشر ډونلډ ټرمپ سوریه د هغو هوايي او ځمکنیو مرستو مستحقه بللې، چې د متحده ایالاتو له لوري ورکول کېږي. د بشار الاسد د حکومت له پرزېدو راهیسې، دا د واشنګټن او دمشق ترمنځ د پوځي اړیکو د عادي کولو په لاره کې تر ټولو وروستی ګام دی. واشینګټن د ۲۰۲۴ کال له دسمبر راهیسې پر سوریې د لګول شویو بندیزونو د لرې کولو پروسه پیل کړې ده.",
+    "img": "https://www.ariananews.af/wp-content/uploads/2026/12/Trump-Sharaa.jpg",
+    "imgs": [
+     "https://www.ariananews.af/wp-content/uploads/2026/12/Trump-Sharaa.jpg"
+    ],
+    "link": "https://www.ariananews.af/ps/%d8%aa%d8%b1%d9%85%d9%be-%d8%a8%d8%a7-%d8%a7%d8%b1%d8%a7%d8%a6%d9%87-%da%a9%d9%85%da%a9%d9%87%d8%a7%db%8c-%d9%86%d8%b8%d8%a7%d9%85%db%8c-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d8%a8%d9%87/",
+    "source": "اریانا نیوز پښتو",
+    "cat": "نړۍ"
+   },
+   {
+    "title": "روبیو: د اوکرایین جګړې پراخېدو خطر شته",
+    "summary": "د امریکا د بهرنیو چارو وزیر مارکو روبیو خبرداری ورکړی چې د اوکرایین جګړه ښايي نورو هېوادونو ته هم وغځېږي. نوموړي په دې شخړه کې د بې‌پيلوټه الوتکو زیاتېدونکې کارونه او پر ناښکېلو هېوادونو بریدونه د اندېښنې وړ بللي دي.",
+    "script": "د امریکا د بهرنیو چارو وزیر مارکو روبیو خبرداری ورکړی، چې د اوکرایین جګړه ښايي نورو هېوادونو ته هم وغځېږي. \n\nنوموړي په دې شخړه کې د بې‌پیلوټه الوتکو زیاتېدونکې کارونه او پر ناښکېلو هېوادونو بریدونه د جدي اندېښنې وړ بللي دي. دا وو د نن خبرونه. له موږ سره د ملګرتیا مننه، د الله په امان.",
+    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/79a5/live/689335c0-ee6d-11f1-b90e-97940d1d4fba.jpg",
+    "imgs": [
+     "https://ichef.bbci.co.uk/news/1200/branded_pashto/79a5/live/689335c0-ee6d-11f1-b90e-97940d1d4fba.jpg",
+     "https://ichef.bbci.co.uk/images/ic/512xn/p0pr0f92.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/426b/live/789f8e40-ee46-11f1-95b3-bff07e36c896.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/605a/live/02601a10-ee46-11f1-a094-5fdc692f3e33.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/49bf/live/635c9800-ee6b-11f1-b90e-97940d1d4fba.jpg.webp"
+    ],
+    "link": "https://www.bbc.com/pashto/articles/cm9q8pldgdjdo?at_medium=RSS&at_campaign=rss",
+    "source": "بي بي سي پښتو",
+    "cat": "نړۍ"
    }
   ],
   "voices": {},
-  "status": "done",
-  "redo": null,
-  "auto": true,
-  "render_started": 1796285629.8053434,
-  "video": "https://youtu.be/96chSxKOzik"
+  "status": "waiting",
+  "redo": null
  },
  "done": [
-  "2026-11-27-morning",
   "2026-11-27-noon",
   "2026-11-27-evening",
   "2026-11-28-morning",
@@ -71,7 +135,8 @@
   "2026-12-02-noon",
   "2026-12-02-evening",
   "2026-12-03-morning",
-  "2026-12-03-noon"
+  "2026-12-03-noon",
+  "2026-12-03-evening"
  ],
  "yt_device": null,
  "yt_channel": "Bisram Tv",
@@ -126,6 +191,14 @@
   "https://www.ariananews.af/ps/%d8%a2%d9%84%d9%85%d8%a7%d9%86-%db%b2%db%b1-%d8%b4%d9%87%d8%b1%d9%88%d9%86%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d9%85%d8%aa%d9%87%d9%85-%d8%a8%d9%87-%d8%ac%d8%b1%d8%a7%db%8c%d9%85-%d8%b3%d9%86%da%af/",
   "https://www.ariananews.af/ps/%d9%84%db%8c%da%af-%d8%a8%d8%b1%d8%aa%d8%b1-%d9%81%d9%88%d8%aa%d8%b3%d8%a7%d9%84-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%db%b1%db%b6-%d9%82%d9%88%d8%b3-%d8%a8%d8%a7-%d9%be%d9%88%d8%b4/",
   "https://www.ariananews.af/ps/%d8%af-%d9%86%d9%88%db%8c%d9%88-%d8%a7%db%8c%d8%a7%d9%84%d8%aa%d9%88%d9%86%d9%88-%d8%af-%d8%ac%d9%88%da%93%d9%88%d9%84%d9%88-%d9%be%d9%87-%d8%b7%d8%b1%d8%ad%d9%87-%da%a9%db%90-%d8%af-%d8%b9%d9%85/",
-  "https://www.ariananews.af/ps/%d8%aa%d9%84%d8%a7%d8%b4-%d8%a7%d8%b1%d8%af%d9%88%db%8c-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d8%a8%d8%b1%d8%a7%db%8c-%d8%a7%db%8c%d8%ac%d8%a7%d8%af-%d8%a7%db%8c%d8%a7%d9%84%d8%aa%d9%87/"
+  "https://www.ariananews.af/ps/%d8%aa%d9%84%d8%a7%d8%b4-%d8%a7%d8%b1%d8%af%d9%88%db%8c-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d8%a8%d8%b1%d8%a7%db%8c-%d8%a7%db%8c%d8%ac%d8%a7%d8%af-%d8%a7%db%8c%d8%a7%d9%84%d8%aa%d9%87/",
+  "https://www.ariananews.af/ps/afghanistan-premier-league-receives-official-icc-approval-set-to-begin-december-27/",
+  "https://www.bbc.com/pashto/articles/cwlylgz332e4o?at_medium=RSS&at_campaign=rss",
+  "https://www.ariananews.af/ps/%d9%85%d8%aa%d9%82%d9%8a-%d8%a7%d9%88-%d8%b9%d8%b1%d8%a7%d9%82%da%86%d9%8a-%d8%af-%d8%b3%db%8c%d8%a7%d8%b3%d9%8a%d8%8c-%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af%d9%8a-%d8%a7%d9%88-%d8%b3%d9%88%d8%af%d8%a7/",
+  "https://www.ariananews.af/ps/%d8%a7%d9%85%db%8c%d8%b1-%d8%ae%d8%a7%d9%86-%d9%85%d8%aa%d9%82%d9%8a-%d8%a7%d9%88-%d8%af-%d8%a7%db%8c%da%a9%d9%88-%d8%b3%d8%b1%d9%85%d9%86%d8%b4%d9%8a-%d9%be%d8%b1-%d8%b3%db%8c%d9%85%d9%87/",
+  "https://www.ariananews.af/ps/%da%af%d8%b3%d8%aa%d8%b1%d8%b4-%d8%ae%d8%b7-%d8%a2%d9%87%d9%86-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a8%d9%87-%d8%b3%d9%88%db%8c-%da%86%db%8c%d9%86%d8%9b-%d9%85%d8%b3%db%8c%d8%b1/",
+  "https://www.ariananews.af/ps/%d9%be%d9%87-%d8%b1%d8%a7%d8%aa%d9%84%d9%88%d9%86%da%a9%d9%88-%d9%88%d8%b1%da%81%d9%88-%da%a9%db%90-%d8%af-%d8%a7%d9%88%d8%b1%da%9a%d8%aa%d9%88%d9%86%d9%88-%d9%be%d9%87-%d8%a7%da%93%d9%87-%d8%ae%d8%a8/",
+  "https://www.ariananews.af/ps/%d8%aa%d8%b1%d9%85%d9%be-%d8%a8%d8%a7-%d8%a7%d8%b1%d8%a7%d8%a6%d9%87-%da%a9%d9%85%da%a9%d9%87%d8%a7%db%8c-%d9%86%d8%b8%d8%a7%d9%85%db%8c-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d8%a8%d9%87/",
+  "https://www.bbc.com/pashto/articles/cm9q8pldgdjdo?at_medium=RSS&at_campaign=rss"
  ]
 }
