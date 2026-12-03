@@ -671,9 +671,10 @@
 "https://www.ariananews.af/ps/%d8%b1%d9%88%d8%b3%db%8c%db%90-%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d9%88-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d8%aa%d8%b1%d9%85%d9%86%da%81-%d8%af-%d8%a7%da%93/",
 "https://www.ariananews.af/ps/%d9%be%d9%87-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%da%a9%db%90-%d8%af-%db%b5%db%b6%db%b0-%d8%b1%d9%88%d8%ba%d8%aa%db%8c%d8%a7%d9%8a%d9%8a-%d9%85%d8%b1%da%a9%d8%b2%d9%88%d9%86%d9%88/",
 "https://www.bbc.com/pashto/articles/c65y12x1qyjpo?at_medium=RSS&at_campaign=rss",
-"https://www.bbc.com/pashto/articles/c539g4jxz9pxo?at_medium=RSS&at_campaign=rss"
+"https://www.bbc.com/pashto/articles/c539g4jxz9pxo?at_medium=RSS&at_campaign=rss",
+"https://www.bbc.com/pashto/articles/c6rmgl3ge1rvo?at_medium=RSS&at_campaign=rss"
 ],
-"last_run": "2026-12-03T15:58:02.235123+00:00",
+"last_run": "2026-12-03T16:02:12.660565+00:00",
 "titles": [
 [
 "اندېښ",
@@ -3053,6 +3054,27 @@
 "نصاب",
 "ښوونځیو",
 "کېږي"
+],
+[
+"ارزښت",
+"امریکا",
+"بانک",
+"تورن",
+"دغه",
+"ستر",
+"غورځېدل",
+"ولې",
+"ونډو",
+"پاکستاني",
+"کړی",
+"یوه"
+],
+[
+"ارزښت",
+"بانک",
+"ولوېد",
+"ونډو",
+"پاکستاني"
 ]
 ],
 "log": [
@@ -4252,8 +4274,34 @@
 "source": "بي بي سي پښتو",
 "cat": "ټولنه",
 "link": "https://www.bbc.com/pashto/articles/c539g4jxz9pxo?at_medium=RSS&at_campaign=rss"
+},
+{
+"t": "2026-12-03T16:02:12.657234+00:00",
+"title": "د پاکستاني بانک ونډو ارزښت ولوېد",
+"summary": "د امریکا له لوري د یوه پاکستاني بانک پر وړاندې د ممکنو اقداماتو د خبرتیا وروسته، د پاکستان د ونډو په بازار کې د یاد بانک ونډې لس سلنه راپرېوتې. د امریکا مالیې وزارت دغه بانک تورن کړی چې له ایران سره یې د مالي راکړو ورکړو په تر ترسره کولو د واشنګټن بندیزونه تر پښو لاندې کړي دي.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/07ef/live/b3081760-eed6-11f1-a64f-31cf57881c52.jpg",
+"imgs": [
+"https://ichef.bbci.co.uk/news/1200/branded_pashto/07ef/live/b3081760-eed6-11f1-a64f-31cf57881c52.jpg",
+"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/07ef/live/b3081760-eed6-11f1-a64f-31cf57881c52.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/c402/live/ce05c980-eef5-11f1-a094-5fdc692f3e33.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/a7f5/live/8323b5a0-ef25-11f1-a094-5fdc692f3e33.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/79a5/live/689335c0-ee6d-11f1-b90e-97940d1d4fba.jpg.webp"
+],
+"source": "بي بي سي پښتو",
+"cat": "اقتصاد",
+"link": "https://www.bbc.com/pashto/articles/c6rmgl3ge1rvo?at_medium=RSS&at_campaign=rss"
 }
 ],
-"first_seen": {},
-"last_post_ts": 1796308323.6221972
+"first_seen": {
+"https://www.bbc.com/pashto/articles/c6rmgl3ge1rvo?at_medium=RSS&at_campaign=rss": 1796313721.9416816
+},
+"last_post_ts": 1796313732.6571922,
+"fb_queue": [
+{
+"title": "د پاکستاني بانک ونډو ارزښت ولوېد",
+"summary": "د امریکا له لوري د یوه پاکستاني بانک پر وړاندې د ممکنو اقداماتو د خبرتیا وروسته، د پاکستان د ونډو په بازار کې د یاد بانک ونډې لس سلنه راپرېوتې. د امریکا مالیې وزارت دغه بانک تورن کړی چې له ایران سره یې د مالي راکړو ورکړو په تر ترسره کولو د واشنګټن بندیزونه تر پښو لاندې کړي دي.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/07ef/live/b3081760-eed6-11f1-a64f-31cf57881c52.jpg",
+"source": "بي بي سي پښتو"
+}
+]
 }
