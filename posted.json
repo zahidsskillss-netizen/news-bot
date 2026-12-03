@@ -663,9 +663,10 @@
 "https://www.ariananews.af/ps/%d9%be%d9%87-%d8%b1%d8%a7%d8%aa%d9%84%d9%88%d9%86%da%a9%d9%88-%d9%88%d8%b1%da%81%d9%88-%da%a9%db%90-%d8%af-%d8%a7%d9%88%d8%b1%da%9a%d8%aa%d9%88%d9%86%d9%88-%d9%be%d9%87-%d8%a7%da%93%d9%87-%d8%ae%d8%a8/",
 "https://www.ariananews.af/ps/%d8%aa%d8%a3%da%a9%db%8c%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d9%88-%d8%a7%da%a9%d9%88-%d8%a8%d8%b1-%da%af%d8%b3%d8%aa%d8%b1%d8%b4-%d9%87%d9%85%da%a9%d8%a7%d8%b1%db%8c/",
 "https://www.ariananews.af/ps/%d9%be%d8%a7%db%8c%d8%a7%d9%86-%d8%ad%d9%85%d8%a7%db%8c%d8%aa-%d9%85%d8%a7%d9%84%db%8c-%d8%a7%d8%b2-%db%b5%db%b6%db%b0-%d9%85%d8%b1%da%a9%d8%b2-%d8%b5%d8%ad%db%8c-%d9%88-%d8%b4%d9%81%d8%a7%d8%ae%d8%a7/",
-"https://www.ariananews.af/ps/%da%af%d8%b3%d8%aa%d8%b1%d8%b4-%d8%ae%d8%b7-%d8%a2%d9%87%d9%86-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a8%d9%87-%d8%b3%d9%88%db%8c-%da%86%db%8c%d9%86%d8%9b-%d9%85%d8%b3%db%8c%d8%b1/"
+"https://www.ariananews.af/ps/%da%af%d8%b3%d8%aa%d8%b1%d8%b4-%d8%ae%d8%b7-%d8%a2%d9%87%d9%86-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a8%d9%87-%d8%b3%d9%88%db%8c-%da%86%db%8c%d9%86%d8%9b-%d9%85%d8%b3%db%8c%d8%b1/",
+"https://www.ariananews.af/ps/%d8%a7%d9%85%db%8c%d8%b1-%d8%ae%d8%a7%d9%86-%d9%85%d8%aa%d9%82%d9%8a-%d8%a7%d9%88-%d8%af-%d8%a7%db%8c%da%a9%d9%88-%d8%b3%d8%b1%d9%85%d9%86%d8%b4%d9%8a-%d9%be%d8%b1-%d8%b3%db%8c%d9%85%d9%87/"
 ],
-"last_run": "2026-12-03T11:05:00.673323+00:00",
+"last_run": "2026-12-03T11:09:15.602977+00:00",
 "titles": [
 [
 "اندېښ",
@@ -2967,6 +2968,29 @@
 "ترمنځ",
 "غځېږي",
 "پټلۍ"
+],
+[
+"اقتصادي",
+"امیر",
+"ایکو",
+"خان",
+"خبرې",
+"سرمنشي",
+"سیمه",
+"متقي",
+"همکاریو",
+"وکړې",
+"ییزو"
+],
+[
+"اقتصادي",
+"اړیکو",
+"ایکو",
+"سرمنشي",
+"غږیدلي",
+"متقي",
+"پراخه",
+"کولو"
 ]
 ],
 "log": [
@@ -4110,11 +4134,31 @@
 "source": "اریانا نیوز پښتو",
 "cat": "اقتصاد",
 "link": "https://www.ariananews.af/ps/%da%af%d8%b3%d8%aa%d8%b1%d8%b4-%d8%ae%d8%b7-%d8%a2%d9%87%d9%86-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a8%d9%87-%d8%b3%d9%88%db%8c-%da%86%db%8c%d9%86%d8%9b-%d9%85%d8%b3%db%8c%d8%b1/"
+},
+{
+"t": "2026-12-03T11:09:15.599840+00:00",
+"title": "متقي او د ایکو سرمنشي د اقتصادي اړیکو په پراخه کولو غږیدلي",
+"summary": "د افغانستان د بهرنیو چارو سرپرست وزیر په تهران کې د ایکو له سرمنشي سره کتلي دي. په دې لیدنه کې دواړو لورو پر سیمه‌یزو اقتصادي همکاریو او سوداګریزو اړیکو خبرې اترې کړې دي.",
+"img": "https://www.ariananews.af/wp-content/uploads/2026/12/Muttaqi-Iran-ECO.jpg",
+"imgs": [
+"https://www.ariananews.af/wp-content/uploads/2026/12/Muttaqi-Iran-ECO.jpg"
+],
+"source": "اریانا نیوز پښتو",
+"cat": "سیاست",
+"link": "https://www.ariananews.af/ps/%d8%a7%d9%85%db%8c%d8%b1-%d8%ae%d8%a7%d9%86-%d9%85%d8%aa%d9%82%d9%8a-%d8%a7%d9%88-%d8%af-%d8%a7%db%8c%da%a9%d9%88-%d8%b3%d8%b1%d9%85%d9%86%d8%b4%d9%8a-%d9%be%d8%b1-%d8%b3%db%8c%d9%85%d9%87/"
 }
 ],
 "first_seen": {
 "https://www.ariananews.af/ps/%d8%a7%d9%85%db%8c%d8%b1-%d8%ae%d8%a7%d9%86-%d9%85%d8%aa%d9%82%d9%8a-%d8%a7%d9%88-%d8%af-%d8%a7%db%8c%da%a9%d9%88-%d8%b3%d8%b1%d9%85%d9%86%d8%b4%d9%8a-%d9%be%d8%b1-%d8%b3%db%8c%d9%85%d9%87/": 1796295433.4869435,
 "https://www.ariananews.af/ps/%d9%be%d9%87-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%da%a9%db%90-%d8%af-%db%b5%db%b6%db%b0-%d8%b1%d9%88%d8%ba%d8%aa%db%8c%d8%a7%d9%8a%d9%8a-%d9%85%d8%b1%da%a9%d8%b2%d9%88%d9%86%d9%88/": 1796295900.6730325
 },
-"last_post_ts": 1796294717.1962776
+"last_post_ts": 1796296155.599802,
+"fb_queue": [
+{
+"title": "متقي او د ایکو سرمنشي د اقتصادي اړیکو په پراخه کولو غږیدلي",
+"summary": "د افغانستان د بهرنیو چارو سرپرست وزیر په تهران کې د ایکو له سرمنشي سره کتلي دي. په دې لیدنه کې دواړو لورو پر سیمه‌یزو اقتصادي همکاریو او سوداګریزو اړیکو خبرې اترې کړې دي.",
+"img": "https://www.ariananews.af/wp-content/uploads/2026/12/Muttaqi-Iran-ECO.jpg",
+"source": "اریانا نیوز پښتو"
+}
+]
 }
