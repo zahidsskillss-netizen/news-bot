@@ -658,7 +658,7 @@
 "https://www.bbc.com/pashto/articles/cm9q8pldgdjdo?at_medium=RSS&at_campaign=rss",
 "https://www.ariananews.af/ps/%d8%aa%d8%b1%d9%85%d9%be-%d8%a8%d8%a7-%d8%a7%d8%b1%d8%a7%d8%a6%d9%87-%da%a9%d9%85%da%a9%d9%87%d8%a7%db%8c-%d9%86%d8%b8%d8%a7%d9%85%db%8c-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d8%a8%d9%87/"
 ],
-"last_run": "2026-12-03T09:04:39.746708+00:00",
+"last_run": "2026-12-03T09:08:39.224156+00:00",
 "titles": [
 [
 "اندېښ",
@@ -4008,16 +4008,6 @@
 "link": "https://www.ariananews.af/ps/%d8%aa%d8%b1%d9%85%d9%be-%d8%a8%d8%a7-%d8%a7%d8%b1%d8%a7%d8%a6%d9%87-%da%a9%d9%85%da%a9%d9%87%d8%a7%db%8c-%d9%86%d8%b8%d8%a7%d9%85%db%8c-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d8%a8%d9%87/"
 }
 ],
-"first_seen": {
-"https://www.ariananews.af/ps/%d8%aa%d8%b1%d9%85%d9%be-%d8%a8%d8%a7-%d8%a7%d8%b1%d8%a7%d8%a6%d9%87-%da%a9%d9%85%da%a9%d9%87%d8%a7%db%8c-%d9%86%d8%b8%d8%a7%d9%85%db%8c-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d8%a8%d9%87/": 1796288661.870286
-},
-"last_post_ts": 1796288679.7435653,
-"fb_queue": [
-{
-"title": "ترمپ سوریې ته د امریکايي پوځي مرستو اجازه ورکړه",
-"summary": "د امریکا ولسمشر ډونلډ ترمپ سوریه د هغو هوايي او ځمکنیو مرستو مستحقه بللې چې د متحده ایالاتو له لوري ورکول کېږي. د بشار الاسد د حکومت له پرزېدو راهیسې، دا د واش او دمشق ترمنځ د پوځي اړیکو د عادي کولو په لاره کې تر ټولو وروستی ګام بلل کېږي. واشینګټن د ۲۰۲۴ کال له دسمبر میاشتې وروسته پر سوریې د لګول شویو بندیزونو د ل لرې کولو پروسه پیل کړې ده.",
-"img": "https://www.ariananews.af/wp-content/uploads/2026/12/Trump-Sharaa.jpg",
-"source": "اریانا نیوز پښتو"
-}
-]
+"first_seen": {},
+"last_post_ts": 1796288679.7435653
 }
