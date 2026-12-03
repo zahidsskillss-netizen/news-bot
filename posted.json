@@ -674,7 +674,7 @@
 "https://www.bbc.com/pashto/articles/c539g4jxz9pxo?at_medium=RSS&at_campaign=rss",
 "https://www.bbc.com/pashto/articles/c6rmgl3ge1rvo?at_medium=RSS&at_campaign=rss"
 ],
-"last_run": "2026-12-03T16:02:12.660565+00:00",
+"last_run": "2026-12-03T16:06:13.491147+00:00",
 "titles": [
 [
 "اندېښ",
@@ -4292,16 +4292,6 @@
 "link": "https://www.bbc.com/pashto/articles/c6rmgl3ge1rvo?at_medium=RSS&at_campaign=rss"
 }
 ],
-"first_seen": {
-"https://www.bbc.com/pashto/articles/c6rmgl3ge1rvo?at_medium=RSS&at_campaign=rss": 1796313721.9416816
-},
-"last_post_ts": 1796313732.6571922,
-"fb_queue": [
-{
-"title": "د پاکستاني بانک ونډو ارزښت ولوېد",
-"summary": "د امریکا له لوري د یوه پاکستاني بانک پر وړاندې د ممکنو اقداماتو د خبرتیا وروسته، د پاکستان د ونډو په بازار کې د یاد بانک ونډې لس سلنه راپرېوتې. د امریکا مالیې وزارت دغه بانک تورن کړی چې له ایران سره یې د مالي راکړو ورکړو په تر ترسره کولو د واشنګټن بندیزونه تر پښو لاندې کړي دي.",
-"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/07ef/live/b3081760-eed6-11f1-a64f-31cf57881c52.jpg",
-"source": "بي بي سي پښتو"
-}
-]
+"first_seen": {},
+"last_post_ts": 1796313732.6571922
 }
