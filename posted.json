@@ -666,7 +666,7 @@
 "https://www.ariananews.af/ps/%da%af%d8%b3%d8%aa%d8%b1%d8%b4-%d8%ae%d8%b7-%d8%a2%d9%87%d9%86-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a8%d9%87-%d8%b3%d9%88%db%8c-%da%86%db%8c%d9%86%d8%9b-%d9%85%d8%b3%db%8c%d8%b1/",
 "https://www.ariananews.af/ps/%d8%a7%d9%85%db%8c%d8%b1-%d8%ae%d8%a7%d9%86-%d9%85%d8%aa%d9%82%d9%8a-%d8%a7%d9%88-%d8%af-%d8%a7%db%8c%da%a9%d9%88-%d8%b3%d8%b1%d9%85%d9%86%d8%b4%d9%8a-%d9%be%d8%b1-%d8%b3%db%8c%d9%85%d9%87/"
 ],
-"last_run": "2026-12-03T11:09:15.602977+00:00",
+"last_run": "2026-12-03T11:13:12.245026+00:00",
 "titles": [
 [
 "اندېښ",
@@ -4149,16 +4149,7 @@
 }
 ],
 "first_seen": {
-"https://www.ariananews.af/ps/%d8%a7%d9%85%db%8c%d8%b1-%d8%ae%d8%a7%d9%86-%d9%85%d8%aa%d9%82%d9%8a-%d8%a7%d9%88-%d8%af-%d8%a7%db%8c%da%a9%d9%88-%d8%b3%d8%b1%d9%85%d9%86%d8%b4%d9%8a-%d9%be%d8%b1-%d8%b3%db%8c%d9%85%d9%87/": 1796295433.4869435,
 "https://www.ariananews.af/ps/%d9%be%d9%87-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%da%a9%db%90-%d8%af-%db%b5%db%b6%db%b0-%d8%b1%d9%88%d8%ba%d8%aa%db%8c%d8%a7%d9%8a%d9%8a-%d9%85%d8%b1%da%a9%d8%b2%d9%88%d9%86%d9%88/": 1796295900.6730325
 },
-"last_post_ts": 1796296155.599802,
-"fb_queue": [
-{
-"title": "متقي او د ایکو سرمنشي د اقتصادي اړیکو په پراخه کولو غږیدلي",
-"summary": "د افغانستان د بهرنیو چارو سرپرست وزیر په تهران کې د ایکو له سرمنشي سره کتلي دي. په دې لیدنه کې دواړو لورو پر سیمه‌یزو اقتصادي همکاریو او سوداګریزو اړیکو خبرې اترې کړې دي.",
-"img": "https://www.ariananews.af/wp-content/uploads/2026/12/Muttaqi-Iran-ECO.jpg",
-"source": "اریانا نیوز پښتو"
-}
-]
+"last_post_ts": 1796296155.599802
 }
