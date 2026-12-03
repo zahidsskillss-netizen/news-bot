@@ -108,7 +108,6 @@
   "video": "https://youtu.be/M1o373-EAMk"
  },
  "done": [
-  "2026-11-26-morning",
   "2026-11-26-evening",
   "2026-11-27-morning",
   "2026-11-27-noon",
@@ -127,7 +126,8 @@
   "2026-12-01-evening",
   "2026-12-02-morning",
   "2026-12-02-noon",
-  "2026-12-02-evening"
+  "2026-12-02-evening",
+  "2026-12-03-morning"
  ],
  "yt_device": null,
  "yt_channel": "Bisram Tv",
