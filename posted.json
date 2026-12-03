@@ -654,7 +654,7 @@
 "https://www.ariananews.af/ps/%d8%aa%d9%84%d8%a7%d8%b4-%d8%a7%d8%b1%d8%af%d9%88%db%8c-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d8%a8%d8%b1%d8%a7%db%8c-%d8%a7%db%8c%d8%ac%d8%a7%d8%af-%d8%a7%db%8c%d8%a7%d9%84%d8%aa%d9%87/",
 "https://www.ariananews.af/ps/%d8%af-%d9%86%d9%88%db%8c%d9%88-%d8%a7%db%8c%d8%a7%d9%84%d8%aa%d9%88%d9%86%d9%88-%d8%af-%d8%ac%d9%88%da%93%d9%88%d9%84%d9%88-%d9%be%d9%87-%d8%b7%d8%b1%d8%ad%d9%87-%da%a9%db%90-%d8%af-%d8%b9%d9%85/"
 ],
-"last_run": "2026-12-03T06:08:31.415492+00:00",
+"last_run": "2026-12-03T06:12:28.464019+00:00",
 "titles": [
 [
 "اندېښ",
@@ -3899,16 +3899,6 @@
 "link": "https://www.ariananews.af/ps/%d8%af-%d9%86%d9%88%db%8c%d9%88-%d8%a7%db%8c%d8%a7%d9%84%d8%aa%d9%88%d9%86%d9%88-%d8%af-%d8%ac%d9%88%da%93%d9%88%d9%84%d9%88-%d9%be%d9%87-%d8%b7%d8%b1%d8%ad%d9%87-%da%a9%db%90-%d8%af-%d8%b9%d9%85/"
 }
 ],
-"first_seen": {
-"https://www.ariananews.af/ps/%d8%af-%d9%86%d9%88%db%8c%d9%88-%d8%a7%db%8c%d8%a7%d9%84%d8%aa%d9%88%d9%86%d9%88-%d8%af-%d8%ac%d9%88%da%93%d9%88%d9%84%d9%88-%d9%be%d9%87-%d8%b7%d8%b1%d8%ad%d9%87-%da%a9%db%90-%d8%af-%d8%b9%d9%85/": 1796277625.2598677
-},
-"last_post_ts": 1796278111.4126136,
-"fb_queue": [
-{
-"title": "د نویو ایالتونو طرحه؛ د عمران خان ملاتړ مهم وباله شو",
-"summary": "حکومتي سرچینې وایي چې د پاکستان پوځ نویو ایالتونو جوړولو ته یوه طرحه چمتو کړې ده. د سرچینو په خبره، په دې طرحه کې د زنداني شوي پيژندل شوي سیاستوال عمران خان ملاتړ مهم او اړین ګڼل شوی دی.",
-"img": "https://www.ariananews.af/wp-content/uploads/2026/12/Imran-Khan.jpg",
-"source": "اریانا نیوز پښتو"
-}
-]
+"first_seen": {},
+"last_post_ts": 1796278111.4126136
 }
