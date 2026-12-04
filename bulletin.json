@@ -2,69 +2,49 @@
  "offset": 68976448,
  "owner": 440243088,
  "current": {
-  "id": "20261204-0603",
-  "slot": "morning",
-  "label": "سهارني",
-  "created": 1796347992.6616266,
+  "id": "20261204-1203",
+  "slot": "noon",
+  "label": "غرمني",
+  "created": 1796369586.3653142,
   "segs": [
    {
-    "title": "الجزایر کې د ماشومانو د لمانځه کمپاین په سر خبریالې ته د بند غوښتنه",
-    "summary": "په الجزایر کې یوې خبریالې د ماشومانو د سهار لمانځه ته د هڅونې د کمپاین او د ملا امامانو په اړه انتقادي نظر څرګند کړی و. د همدې مسلې په ترڅ کې څارنوالانو د نومبر په ۲۹مه د دغې خبریالې لپاره د دوو کلونو بند سزا غوښتنه کړې ده.",
-    "script": "السلام علیکم! د بصرام ټي وي سهارني خبرونو ته ښه راغلاست. نن ۴ دسمبر ۲۰۲۶ ده. لومړی خبر: په الجزایر کې یوې خبریالې د ماشومانو د سهار لمانځه ته د هڅونې او ملا امامانو په اړه انتقادي نظر څرګند کړی و. د همدې مسلې په ترڅ کې، څارنوالانو د نومبر په ۲۹مه نېټه د دغې خبریالې لپاره د دوو کلونو بند سزا غوښتنه کړې ده.",
-    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/9e4f/live/98dcc310-eefc-11f1-99a1-253766e7ad8b.jpg",
+    "title": "د نړۍ د میلیاردرانو شمېر تاریخي ریکارډ ته ورسېد",
+    "summary": "تازه راپورونه ښيي چې په نړیواله کچه د میلیاردرانو شونېر تر بل هر وخته زیات شوی دی. د ونډو د بازار پرمختګ او په مصنوعي ځیرکتیا کې فعال شرکتونه د دې لویې شتمنۍ اصلي لاملونه بلل شوي دي.",
+    "script": "السلام علیکم! د بصرام ټي وي غرمني خبرونو ته ښه راغلاست. نن ۴ دسمبر ۲۰۲۶ ده. لومړی خبر: د «بصرام ټي وي» قدرمنو لیدونکو، په نړیواله کچه د میلیاردرانو شمېر تر بل هر وخته زیات شوی او تاریخي ریکارډ یې ثبت کړی دی. تازه راپورونه ښيي چې د ونډو د بازار پرمختګ او په مصنوعي ځیرکتیا کې فعال شرکتونه، د دې لویې شتمنۍ اصلي لاملونه بلل شوي دي.",
+    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/6571/live/aadb1bf0-efa3-11f1-a094-5fdc692f3e33.jpg",
     "imgs": [
-     "https://ichef.bbci.co.uk/news/1200/branded_pashto/9e4f/live/98dcc310-eefc-11f1-99a1-253766e7ad8b.jpg",
-     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/9e4f/live/98dcc310-eefc-11f1-99a1-253766e7ad8b.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/a7f5/live/8323b5a0-ef25-11f1-a094-5fdc692f3e33.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/c402/live/ce05c980-eef5-11f1-a094-5fdc692f3e33.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/79a5/live/689335c0-ee6d-11f1-b90e-97940d1d4fba.jpg.webp"
+     "https://ichef.bbci.co.uk/news/1200/branded_pashto/6571/live/aadb1bf0-efa3-11f1-a094-5fdc692f3e33.jpg",
+     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/6571/live/aadb1bf0-efa3-11f1-a094-5fdc692f3e33.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/f1b7/live/b69abd80-efa6-11f1-99a1-253766e7ad8b.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/9e4f/live/98dcc310-eefc-11f1-99a1-253766e7ad8b.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/a7f5/live/8323b5a0-ef25-11f1-a094-5fdc692f3e33.jpg.webp"
     ],
-    "link": "https://www.bbc.com/pashto/articles/cmz9dvgyzxgxo?at_medium=RSS&at_campaign=rss",
-    "source": "بي بي سي پښتو",
-    "cat": "نړۍ"
-   },
-   {
-    "title": "د پاکستاني بانک ونډو ارزښت ولوېد",
-    "summary": "د امریکا له لوري د یوه پاکستاني بانک پر وړاندې د ممکنو اقداماتو د خبرتیا وروسته، د پاکستان د ونډو په بازار کې د یاد بانک ونډې لس سلنه راپرېوتې. د امریکا مالیې وزارت دغه بانک تورن کړی چې له ایران سره یې د مالي راکړو ورکړو په تر ترسره کولو د واشنګټن بندیزونه تر پښو لاندې کړي دي.",
-    "script": "د امریکا له لوري د یوه پاکستاني بانک د ممکنو اقداماتو د خبرتیا وروسته، د پاکستان د ونډو په بازار کې د یاد بانک ونډې لس سلنه راپرېوتې. د امریکا مالیې وزارت دغه بانک تورن کړی، چې له ایران سره یې د مالي راکړو ورکړو په تر ترسره کولو د واشنګټن بندیزونه تر پښو لاندې کړي دي.",
-    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/07ef/live/b3081760-eed6-11f1-a64f-31cf57881c52.jpg",
-    "imgs": [
-     "https://ichef.bbci.co.uk/news/1200/branded_pashto/07ef/live/b3081760-eed6-11f1-a64f-31cf57881c52.jpg",
-     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/07ef/live/b3081760-eed6-11f1-a64f-31cf57881c52.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/c402/live/ce05c980-eef5-11f1-a094-5fdc692f3e33.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/a7f5/live/8323b5a0-ef25-11f1-a094-5fdc692f3e33.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/79a5/live/689335c0-ee6d-11f1-b90e-97940d1d4fba.jpg.webp"
-    ],
-    "link": "https://www.bbc.com/pashto/articles/c6rmgl3ge1rvo?at_medium=RSS&at_campaign=rss",
+    "link": "https://www.bbc.com/pashto/articles/cqy0e511r8z6o?at_medium=RSS&at_campaign=rss",
     "source": "بي بي سي پښتو",
     "cat": "اقتصاد"
    },
    {
-    "title": "د ښوونځیو او مدرسو نصاب یو کېږي",
-    "summary": "د طالبانو حکومت چارواکو تایید کړې چې له لومړي تر شپږم ټولګي پورې د ښوونځیو او مدرسو نصاب سره یو شوی دی. دغه نوی ګډ نصاب به په راتلونکي تعلیمي کال کې په ټولو مکتبونو او ديني مدرسو کې تطبیق شي. د یاد نصاب د کتابونو چاپولو لپاره هم ضروري بودیجه ځانګړې شوې ده.",
-    "script": "د طالبانو حکومت چارواکو تایید کړې چې له لومړي تر شپږم ټولګي پورې د ښوونځیو او مدرسو نصاب سره یو شوی دی. دغه نوی ګډ نصاب به په راتلونکي تعلیمي کال کې په ټولو مکتبونو او دیني مدرسو کې تطبیق شي. د یاد نصاب د کتابونو د چاپولو لپاره هم ضروري بودیجه ځانګړې شوې ده. دا وو د نن خبرونه. له موږ سره د ملګرتیا مننه، د الله په امان.",
-    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/a7f5/live/8323b5a0-ef25-11f1-a094-5fdc692f3e33.jpg",
+    "title": "تهران کې د اکو غونډه؛ د ایران اقتصادي هیلې",
+    "summary": "د اکو سازمان په غونډه کې چې د افغانستان، تاجکستان او پاکستان استازي هم په‌کې دي، ایران تمه لري چې دا ناسته به د اقتصادي بندیزونو په ماتولو کې اغېزمنه تمامه شي. ورمهال، ځینو امریکايي سناتورانو د نویو اقداماتو لپاره چمتووالی ښودلی دی.",
+    "script": "په تهران کې د اکو سازمان غونډه پیل شوه، چې د افغانستان، تاجکستان او پاکستان استازي هم په‌کې برخه لري. ایران تمه لري چې دا ناسته به د اقتصادي بندیزونو په ماتولو کې اغېزمنه تمامه شي. ورمهال، ځینو امریکايي سناتورانو د ایران پر وړاندې د نویو اقداماتو لپاره چمتووالی ښودلی دی. دا وو د نن خبرونه. له موږ سره د ملګرتیا مننه، د الله په امان.",
+    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/f1b7/live/b69abd80-efa6-11f1-99a1-253766e7ad8b.jpg",
     "imgs": [
-     "https://ichef.bbci.co.uk/news/1200/branded_pashto/a7f5/live/8323b5a0-ef25-11f1-a094-5fdc692f3e33.jpg",
-     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/a7f5/live/8323b5a0-ef25-11f1-a094-5fdc692f3e33.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/fa9c/live/95967510-ef25-11f1-a094-5fdc692f3e33.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/c402/live/ce05c980-eef5-11f1-a094-5fdc692f3e33.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e3c7/live/78bff200-ef0b-11f1-99b6-a35a62fa4264.jpg.webp"
+     "https://ichef.bbci.co.uk/news/1200/branded_pashto/f1b7/live/b69abd80-efa6-11f1-99a1-253766e7ad8b.jpg",
+     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/f1b7/live/b69abd80-efa6-11f1-99a1-253766e7ad8b.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/9e4f/live/98dcc310-eefc-11f1-99a1-253766e7ad8b.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/a7f5/live/8323b5a0-ef25-11f1-a094-5fdc692f3e33.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/07ef/live/b3081760-eed6-11f1-a64f-31cf57881c52.jpg.webp"
     ],
-    "link": "https://www.bbc.com/pashto/articles/c539g4jxz9pxo?at_medium=RSS&at_campaign=rss",
+    "link": "https://www.bbc.com/pashto/articles/ck62pn0ple75o?at_medium=RSS&at_campaign=rss",
     "source": "بي بي سي پښتو",
-    "cat": "ټولنه"
+    "cat": "نړۍ"
    }
   ],
   "voices": {},
-  "status": "done",
-  "redo": null,
-  "auto": true,
-  "render_started": 1796350552.1960225,
-  "video": "https://youtu.be/pFRm_ns2egc"
+  "status": "waiting",
+  "redo": null
  },
  "done": [
-  "2026-11-27-evening",
   "2026-11-28-morning",
   "2026-11-28-noon",
   "2026-11-28-evening",
@@ -83,7 +63,8 @@
   "2026-12-03-morning",
   "2026-12-03-noon",
   "2026-12-03-evening",
-  "2026-12-04-morning"
+  "2026-12-04-morning",
+  "2026-12-04-noon"
  ],
  "yt_device": null,
  "yt_channel": "Bisram Tv",
@@ -149,6 +130,8 @@
   "https://www.bbc.com/pashto/articles/cm9q8pldgdjdo?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.com/pashto/articles/cmz9dvgyzxgxo?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.com/pashto/articles/c6rmgl3ge1rvo?at_medium=RSS&at_campaign=rss",
-  "https://www.bbc.com/pashto/articles/c539g4jxz9pxo?at_medium=RSS&at_campaign=rss"
+  "https://www.bbc.com/pashto/articles/c539g4jxz9pxo?at_medium=RSS&at_campaign=rss",
+  "https://www.bbc.com/pashto/articles/cqy0e511r8z6o?at_medium=RSS&at_campaign=rss",
+  "https://www.bbc.com/pashto/articles/ck62pn0ple75o?at_medium=RSS&at_campaign=rss"
  ]
 }
