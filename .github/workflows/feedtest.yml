@@ -1,0 +1,25 @@
+name: feedtest
+on: workflow_dispatch
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q -r requirements.txt
+      - run: |
+          python - <<'PY'
+          import feedparser, requests, bot, time
+          for line in open('feeds_test.txt'):
+              name,url=[x.strip() for x in line.split('|',1)]
+              try:
+                  r=requests.get(url,headers=bot.UA,timeout=25); f=feedparser.parse(r.content)
+                  ts=[bot.entry_time(e) for e in f.entries]; nw=max(ts) if ts else 0
+                  ck=sum(1 for e in f.entries if bot.is_cricket(e))
+                  img=""
+                  if f.entries:
+                      d,imgs=bot.page_info(f.entries[0].get('link','')); img=f"{len(imgs)} desc{len(d)}"
+                  print(f"RES {name}: http {r.status_code} items {len(f.entries)} cricket {ck} newest {time.strftime('%m-%d %H:%M',time.gmtime(nw))} imgs {img} | {f.entries[0].get('title','')[:50] if f.entries else r.text[:80].replace(chr(10),' ')}")
+              except Exception as e: print(f"RES {name}: ERR {str(e)[:80]}")
+          PY
