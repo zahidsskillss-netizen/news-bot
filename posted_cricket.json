@@ -511,16 +511,19 @@
 "https://www.crictracker.com/cricket-news/vaibhav-sooryavanshi-set-to-taste-captaincy-in-list-a-cricket-during-vijay-hazare-trophy/",
 "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV3c2Y0R1YWVfMmwtakNuM2RxanhESEQwY3JYajhUNEtYdC0yQkNmeEQxQ2s3XzVSV00yYVlBRHlXUkJhMDJFTTdNX1JPblpoY2RveGltZkFrQ21xWksyQ1Z4RmR1U0ZFYjNoRU82RFJIQjhWUGFEeEI1UXJkbEhEVFNVMC1MVng1cGlWXzRzYjVtYVlCWE0tWFVNbjZDeHMydGtzbTZwVXF1UQ?oc=5",
 "https://www.crictracker.com/cricket-news/everyone-has-their-own-point-of-view-yograj-singh-on-gautam-gambhirs-nri-remarks/",
-"https://www.crictracker.com/cricket-news/sunil-gavaskar-is-the-best-player-in-the-world-these-things-can-be-avoided-mohammad-azharuddin-reacts-to-gautam-gambhirs-outburst/"
+"https://www.crictracker.com/cricket-news/sunil-gavaskar-is-the-best-player-in-the-world-these-things-can-be-avoided-mohammad-azharuddin-reacts-to-gautam-gambhirs-outburst/",
+"https://acb.af/en-US/post/wazir-mohammad-akbar-khan-provincial-grade-ii-event-begins-on-november-25",
+"https://acb.af/en-US/post/mahipar-stars-win-the-e-abdalifct2026-powered-by-supercola"
 ],
-"first_seen": {},
-"fb_queue": [
-{
-"title": "۲۰ کلن لوان درې پریټوریوس نړیوال کرکټ کې نوی ریکارډ جوړ کړ",
-"summary": "د سویلي افریقا شل کلن لوبغاړي لوان درې پریټوریوس د بنګله دېش پر وړاندې خپله لومړنۍ یو ورځنۍ سلیزه ووهله. نوموړي په ګکېبرهه کې په دې تاریخي لاسته راوړنې سره خپلې لوبډلې ته په روانه لړۍ کې دوه پر صفر برلاسی ور په برخه کړ. دغې سلیزې هغه ته په نړیوال کرکټ کې یو نادر ویاړ ور په برخه کړ.",
-"img": "https://media.crictracker.com/media/attachments/1796453442245_FotoJet-(31)-(1).jpeg",
-"source": "CricTracker"
+"first_seen": {
+"https://acb.af/en-US/post/wazir-mohammad-akbar-khan-provincial-grade-ii-event-begins-on-november-25": 1796489504.7217464,
+"https://acb.af/en-US/post/mahipar-stars-win-the-e-abdalifct2026-powered-by-supercola": 1796489504.7217464,
+"https://acb.af/en-US/post/mahipar-stars-and-hindukush-strikers-qualified-for-the-final-of-the-abdalifct2026": 1796489504.7217464,
+"https://acb.af/en-US/post/pamir-legends-defeat-maiwand-champions-by-294-runs-in-the-11th-first-class-match": 1796489504.7217464,
+"https://acb.af/en-US/post/mahipar-stars-register-their-third-victory": 1796489504.7217464,
+"https://acb.af/en-US/post/maiwand-champions-defeat-pamir-legends-in-the-ninth-match": 1796489504.7217464
 },
+"fb_queue": [
 {
 "title": "د نیوزیلینډ پر وړاندې د استرالیا په غوره شوې لوبډله کې د ځینو لوبغاړو شاملېدل",
 "summary": "د نیوزیلینډ پر وړاندې راتلونکو سیالیو لپاره کوري روچیکيولي او جک کلیټن د خپلو غوره شمېرو پر بنسټ استرالیايي لوبډلې ته غوره شوي دي. دغه ټاکنې پر ځای بلل کېږي، خو د غوراوي کمېټې ځینو نورو وروستیو پرېکړو بیا پوښتنې راپورته کړې دي. دغو نویو پرېکړو د کرکټ څارونکي حیران کړي دي.",
@@ -694,9 +697,15 @@
 "summary": "پخواني هندي کپتان محمد ازهرالدین د ګوتم ګمبھیر او سنیل ګواسکر ترمنځ په روانه شخړه کې د ګواسکر ننګه کړې ده. نوموړي پر ګمبھیر غږ کړی چې په داسې مسایلو کې دې له زغم څخه کار واخلي.",
 "img": "https://media.crictracker.com/media/attachments/1785218442584_Untitled-design---2026-07-28T113036.jpeg",
 "source": "CricTracker"
+},
+{
+"title": "ماهیپر ستورو د احمدشاه ابدالي فرسټ کلاس اتلولي وګټله",
+"summary": "د ماهیپر ستورو لوبډلې د هندوکش سټرایکرز په ماتولو سره د احمدشاه ابدالي فرسټ کلاس سیالیو د نهم پړاو اتلولي خپله کړه. د دې لوبې په پایلوبه کې ماهیپر ستورو سیاله لوبډله د ۲۰۳ منډو په توپیر ماته کړه.",
+"img": "https://api.acb.af/storage/posts/6acc93798bdf1_1791791993.jpeg",
+"source": "د ACB کورنۍ سیالۍ"
 }
 ],
-"last_post_ts": 1796488535.1841655,
+"last_post_ts": 1796489521.06543,
 "titles": [
 [
 "000",
@@ -1779,6 +1788,41 @@
 "غبرګون",
 "ګمبھیر",
 "ګواسکر"
+],
+[
+"ابدالي",
+"اتلولي",
+"احمدشاه",
+"انډ",
+"اي",
+"خپل",
+"ستورو",
+"سوپرکولا",
+"سټرایکرز",
+"سیالیو",
+"فرسټ",
+"لوبډلې",
+"ماهیپر",
+"نهم",
+"نوم",
+"هندوکش",
+"وړاندې",
+"پایلوبه",
+"پړاو",
+"کلاس",
+"کورني",
+"کوونکو",
+"کړه"
+],
+[
+"ابدالي",
+"اتلولي",
+"احمدشاه",
+"ستورو",
+"فرسټ",
+"ماهیپر",
+"وګټله",
+"کلاس"
 ]
 ],
 "log": [
@@ -2367,9 +2411,25 @@
 "source": "CricTracker",
 "cat": "کرکټ",
 "link": "https://www.crictracker.com/cricket-news/sunil-gavaskar-is-the-best-player-in-the-world-these-things-can-be-avoided-mohammad-azharuddin-reacts-to-gautam-gambhirs-outburst/"
+},
+{
+"t": "2026-12-05T16:52:01.065471+00:00",
+"title": "ماهیپر ستورو د احمدشاه ابدالي فرسټ کلاس اتلولي وګټله",
+"summary": "د ماهیپر ستورو لوبډلې د هندوکش سټرایکرز په ماتولو سره د احمدشاه ابدالي فرسټ کلاس سیالیو د نهم پړاو اتلولي خپله کړه. د دې لوبې په پایلوبه کې ماهیپر ستورو سیاله لوبډله د ۲۰۳ منډو په توپیر ماته کړه.",
+"img": "https://api.acb.af/storage/posts/6acc93798bdf1_1791791993.jpeg",
+"imgs": [
+"https://api.acb.af/storage/posts/6acc93798bdf1_1791791993.jpeg",
+"https://api.acb.af/storage/posts/6acc93798a4db_1791791993.jpeg",
+"https://api.acb.af/storage/posts/6acc93798c7b2_1791791993.jpeg",
+"https://api.acb.af/storage/posts/6b13e5421ee74_1796465986.jpeg",
+"https://api.acb.af/storage/posts/6b041353cf46e_1795429203.jpeg"
+],
+"source": "د ACB کورنۍ سیالۍ",
+"cat": "کرکټ",
+"link": "https://acb.af/en-US/post/mahipar-stars-win-the-e-abdalifct2026-powered-by-supercola"
 }
 ],
-"last_run": "2026-12-05T16:47:41.539266+00:00",
+"last_run": "2026-12-05T16:52:01.067582+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
