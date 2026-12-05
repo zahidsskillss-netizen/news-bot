@@ -1,0 +1,9 @@
+# د وطن کرکټ انفو سرچینې — هره کرښه: نوم | RSS
+# که نوم په * پای ته ورسېږي، له هغې سرچینې یوازې د کرکټ خبرونه اخیستل کېږي.
+ESPNcricinfo افغانستان | https://www.espncricinfo.com/rss/content/story/feeds/40.xml
+ESPNcricinfo | https://www.espncricinfo.com/rss/content/story/feeds/0.xml
+BBC Sport | https://feeds.bbci.co.uk/sport/cricket/rss.xml
+Wisden | https://www.wisden.com/feed
+CricTracker | https://www.crictracker.com/feed/
+بي بي سي پښتو* | https://feeds.bbci.co.uk/pashto/rss.xml
+اریانا نیوز* | https://www.ariananews.af/ps/feed/

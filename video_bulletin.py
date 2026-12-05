@@ -187,6 +187,28 @@ def handle(st, msg):
     elif text == "/build":
         if cur and (cur["voices"] or cur.get("full")):
             cur["status"] = "ready"
+    elif text.startswith("/cricket"):
+        tok = text.split(maxsplit=1)[1].strip() if len(text.split()) > 1 else ""
+        try:
+            tg("deleteMessage", chat_id=chat, message_id=msg.get("message_id"))  # Token په چټ کې پاتې نه شي
+        except Exception:
+            pass
+        if not re.fullmatch(r"\d+:[\w-]{30,}", tok):
+            say(st, "🏏 د کرکټ روباټ Token داسې ولېږئ:\n<code>/cricket 123456:ABC…</code>")
+        else:
+            import fb
+            r = requests.get(f"https://api.telegram.org/bot{tok}/getMe", timeout=20).json()
+            if not r.get("ok"):
+                say(st, "⚠️ دا Token سم نه دی.")
+            else:
+                fb.encrypt_to(os.path.join(HERE, "cricket_token.enc"), {"token": tok}, KEY)
+                ch = json.load(open(os.path.join(HERE, "config_cricket.json"), encoding="utf-8")).get("TELEGRAM_CHANNEL")
+                m = requests.get(f"https://api.telegram.org/bot{tok}/getChatMember",
+                                 params={"chat_id": ch, "user_id": r["result"]["id"]}, timeout=20).json()
+                st_ = (m.get("result") or {}).get("status")
+                say(st, f"✅ د کرکټ روباټ وصل شو: @{r['result']['username']}\n"
+                        + (f"✅ په {ch} کې Admin دی — خبرونه به پیل شي." if st_ in ("administrator", "creator")
+                           else f"⚠️ روباټ لا په {ch} کې Admin نه دی. مهرباني وکړئ Admin یې کړئ (د پیغام لېږلو اجازه)."))
     elif text == "/auto":
         if cur and cur["status"] == "waiting":
             cur["auto"] = True

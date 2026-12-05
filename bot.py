@@ -68,7 +68,7 @@ def load_feeds():
             if not line or line.startswith("#") or "|" not in line:
                 continue
             name, url = [p.strip() for p in line.split("|", 1)]
-            feeds.append((name, url))
+            feeds.append((name, url))      # که نوم په * پای ته رسېږي: یوازې د کرکټ خبرونه
     return feeds
 
 
@@ -461,8 +461,9 @@ def main():
         except Exception as e:
             print(f"⚠️ {name} راونه رسېد: {e}")
             continue
+        only_cricket = name.endswith("*")              # په سرچینه کې یوازې د کرکټ خبرونه
         for e in feed.entries:
-            if not is_news(e):
+            if not is_news(e) or (only_cricket and not is_cricket(e)):
                 continue
             link = e.get("link") or e.get("id")
             if link and link not in seen:
