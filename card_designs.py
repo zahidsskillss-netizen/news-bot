@@ -6,7 +6,7 @@ import random
 
 from PIL import Image, ImageDraw, ImageFilter
 
-from card import (BLUE, BLUE_DARK, NAVY, WHITE, YELLOW, RED, GREY, HEAD, BODY, TEXT, LATIN, W, H,
+from card import (logo, BLUE, BLUE_DARK, NAVY, WHITE, YELLOW, RED, GREY, HEAD, BODY, TEXT, LATIN, W, H,
                   font, tw, wrap, fit, rtl, block_h, logo_badge, logo_clean, cover, shade,
                   today)
 
@@ -339,4 +339,84 @@ def style10(title, summary, handle, photo, source):
     return img.convert("RGB")
 
 
-DESIGNS = {6: style6, 7: style7, 8: style8, 9: style9, 10: style10}
+# ---------- ۱۱: News Update (بشپړ انځور، لاندې تور) — د جهان کرکټ انفو ----------
+def _icon(kind, size):
+    im = Image.new("RGBA", (size, size), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    s = size
+    if kind == "tg":
+        d.ellipse((0, 0, s - 1, s - 1), fill=(42, 171, 238))
+        d.polygon([(s * .22, s * .50), (s * .76, s * .28), (s * .66, s * .74), (s * .50, s * .62), (s * .40, s * .72),
+                   (s * .41, s * .58)], fill=WHITE)
+    elif kind == "fb":
+        d.rounded_rectangle((0, 0, s - 1, s - 1), s // 5, fill=(24, 119, 242))
+        f = font(LATIN, int(s * .9))
+        d.text((s * .58, s * .58), "f", font=f, fill=WHITE, anchor="mm")
+    else:
+        d.rounded_rectangle((0, s * .15, s - 1, s * .85), s // 4, fill=(255, 0, 0))
+        d.polygon([(s * .40, s * .32), (s * .70, s * .50), (s * .40, s * .68)], fill=WHITE)
+    return im
+
+
+def style11(title, summary, handle, photo, source):
+    img = (cover(photo, W, H) if photo else placeholder(W, H)).convert("RGBA")
+    if not photo:                                  # انځور نشته: لوی لوګو په منځ کې
+        big = logo(560)
+        img.alpha_composite(big, ((W - big.width) // 2, 250))
+    import numpy as np
+    yy = np.linspace(0, 1, H)[:, None]
+    top = np.clip((0.36 - yy) / 0.36, 0, 1) * 170
+    bot = np.clip((yy - 0.42) / 0.30, 0, 1) ** 1.3 * 250
+    a = np.maximum(top, bot).astype("uint8")
+    sh = np.zeros((H, W, 4), "uint8")
+    sh[..., 3] = np.repeat(a, W, axis=1)
+    img.alpha_composite(Image.fromarray(sh, "RGBA"))
+    d = ImageDraw.Draw(img)
+    RED_ = (232, 30, 44)
+    # لوګو (پورته کیڼ)
+    lg = logo(250)
+    img.alpha_composite(lg, (36, 26))
+    # سرلیکي نښه: «د کرکټ تازه خبرونه» — «تازه» سور
+    fh = font(HEAD, 86)
+    words = [("د کرکټ", WHITE), ("تازه", RED_), ("خبرونه", WHITE)]
+    x = W - 56
+    for wd, col in words:
+        rtl(d, (x, 46), wd, fh, col, "ra")
+        x -= tw(d, wd, fh) + 22
+    # د نېټې کپسول (ښي، لاندې)
+    fp = font(BODY, 32)
+    dt = today()
+    pw = tw(d, dt, fp) + 60
+    d.rounded_rectangle((W - 56 - pw, 168, W - 56, 224), 10, fill=(240, 80, 80, 235))
+    rtl(d, (W - 56 - pw / 2, 194), dt, fp, WHITE, "mm")
+    # سرلیک (لاندې، ښي) — دویمه کرښه سره
+    f, lines = fit(d, title, HEAD, [78, 70, 62, 56], W - 130, 3)
+    for i in range(len(lines) - 1):             # «د»، «په»… د کرښې په پای کې نه پاتې کېږي
+        ws = lines[i].split()
+        if len(ws) > 2 and ws[-1] in ("د", "په", "له", "تر", "پر", "او", "چې"):
+            lines[i] = " ".join(ws[:-1])
+            lines[i + 1] = ws[-1] + " " + lines[i + 1]
+    lh = int(f.size * 1.32)
+    y = 862 - lh * len(lines)
+    for i, ln in enumerate(lines):
+        rtl(d, (W - 60, y), ln, f, RED_ if (i == 1 or (len(lines) == 1 and False)) else WHITE, "ra")
+        y += lh
+    # سرچینه (کیڼ)
+    if source:
+        fs = font(BODY, 26)
+        rtl(d, (60, 905), f"سرچینه: {source}", fs, (220, 220, 220), "la")
+    # ټولنیزې شبکې
+    name = handle.split("/")[-1].lstrip("@") if handle else ""
+    fl = font(LATIN, 30)
+    items = [("fb", name), ("tg", name), ("yt", name)]
+    widths = [44 + 14 + d.textbbox((0, 0), v, font=fl)[2] for _, v in items]
+    gap = 46
+    x = (W - (sum(widths) + gap * (len(items) - 1))) // 2
+    for (k, v), wdt in zip(items, widths):
+        img.alpha_composite(_icon(k, 44), (int(x), 990))
+        d.text((x + 58, 1012), v, font=fl, fill=WHITE, anchor="lm")
+        x += wdt + gap
+    return img.convert("RGB")
+
+
+DESIGNS = {6: style6, 7: style7, 8: style8, 9: style9, 10: style10, 11: style11}
