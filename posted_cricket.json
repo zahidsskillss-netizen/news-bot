@@ -351,7 +351,8 @@
 "https://www.cricinfo.com/ci/content/story/1565710.html?ex_cid=OTC-RSS",
 "https://www.cricinfo.com/ci/content/story/1565645.html?ex_cid=OTC-RSS",
 "https://www.cricinfo.com/ci/content/story/1565645.html?ex_cid=OTC-RSS",
-"https://www.crictracker.com/cricket-news/suryakumar-yadav-joins-virat-kohli-and-rohit-sharma-in-elite-t20-10000-run-club-2021/"
+"https://www.crictracker.com/cricket-news/suryakumar-yadav-joins-virat-kohli-and-rohit-sharma-in-elite-t20-10000-run-club-2021/",
+"https://www.cricinfo.com/ci/content/story/1565712.html?ex_cid=OTC-RSS"
 ],
 "first_seen": {
 "https://www.cricinfo.com/ci/content/story/1565712.html?ex_cid=OTC-RSS": 1796449561.4683871
@@ -362,9 +363,15 @@
 "summary": "د هند کرکټ ملي لوبډلې تکړه توپوهونکی، سوریاکومار یادوف په شل اوریزو سیالیو کې د لس زره منډو پړاو ته ورسېد. نوموړي دا ریکارډ په ناګپور کې د ممبيي لوبډلې په استازیتوب د سید مشتاق علي جام سیالیو پر مهال جوړ کړ. یادوف له ویرات کولي او روهیت شرما وروسته درېیم هندی لوبغاړی شو چې دې سترې لاسته راوړنې ته رسېږي.",
 "img": "https://media.crictracker.com/media/attachments/1721301622916_Rohit-Sharma,Virat-Kohli-and-Suryakumar-Yadav.jpeg",
 "source": "CricTracker"
+},
+{
+"title": "د هند د کرکټ ملي لوبډلې په غوراوي کې نوي بدلونونه",
+"summary": "د هند کرکټ بورډ غوراوي کمېټې په یو ورځنیو سیالیو کې د اکشر پټېل پر ځای روېندرا جدیجا ته لومړیتوب ورکړی او سنجو سمسون یې یو ځل بیا له پامه غورځولی دی. داسې ښکاري چې ټاکونکي د وېبهاو سوریاونشي شاملول نور نه شي ځنډولی. دغو پرېکړو د لوبغاړو د غوراوي پر څرنګوالي یو لړ پوښتنې راپورته کړې دي.",
+"img": "http://p.imgci.com/db/PICTURES/CMS/424000/424073.jpg",
+"source": "ESPNcricinfo"
 }
 ],
-"last_post_ts": 1796449100.0410469,
+"last_post_ts": 1796449835.4815493,
 "titles": [
 [
 "000",
@@ -394,6 +401,29 @@
 "کرکټ",
 "کړې",
 "یادوف"
+],
+[
+"Axar",
+"India",
+"Jadeja",
+"ODIs",
+"Samson",
+"Why",
+"again",
+"dropped",
+"in",
+"is",
+"over",
+"selection"
+],
+[
+"بدلونونه",
+"غوراوي",
+"لوبډلې",
+"ملي",
+"نوي",
+"هند",
+"کرکټ"
 ]
 ],
 "log": [
@@ -410,7 +440,19 @@
 "source": "CricTracker",
 "cat": "کرکټ",
 "link": "https://www.crictracker.com/cricket-news/suryakumar-yadav-joins-virat-kohli-and-rohit-sharma-in-elite-t20-10000-run-club-2021/"
+},
+{
+"t": "2026-12-05T05:50:35.481584+00:00",
+"title": "د هند د کرکټ ملي لوبډلې په غوراوي کې نوي بدلونونه",
+"summary": "د هند کرکټ بورډ غوراوي کمېټې په یو ورځنیو سیالیو کې د اکشر پټېل پر ځای روېندرا جدیجا ته لومړیتوب ورکړی او سنجو سمسون یې یو ځل بیا له پامه غورځولی دی. داسې ښکاري چې ټاکونکي د وېبهاو سوریاونشي شاملول نور نه شي ځنډولی. دغو پرېکړو د لوبغاړو د غوراوي پر څرنګوالي یو لړ پوښتنې راپورته کړې دي.",
+"img": "http://p.imgci.com/db/PICTURES/CMS/424000/424073.jpg",
+"imgs": [
+"http://p.imgci.com/db/PICTURES/CMS/424000/424073.jpg"
+],
+"source": "ESPNcricinfo",
+"cat": "کرکټ",
+"link": "https://www.cricinfo.com/ci/content/story/1565712.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-05T05:46:01.468416+00:00"
+"last_run": "2026-12-05T05:50:35.482257+00:00"
 }
