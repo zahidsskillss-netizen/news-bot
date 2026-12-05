@@ -1,6 +1,9 @@
 # د جهان کرکټ انفو سرچینې — هره کرښه: نوم | RSS
 # که نوم په * پای ته ورسېږي، له هغې سرچینې یوازې د کرکټ خبرونه اخیستل کېږي.
 # افغاني کرکټ
+# (html: — RSS نه لري؛ پاڼه لوستل کېږي: پاڼه|د خبر د لینک برخه)
+د افغانستان کرکټ بورډ | html:https://acb.af/ps-AF/media/posts/latest-news|/post/
+د ACB کورنۍ سیالۍ | html:https://acb.af/ps-AF/media/domestic|/post/
 ESPNcricinfo افغانستان | https://www.espncricinfo.com/rss/content/story/feeds/40.xml
 Google News افغان کرکټ | https://news.google.com/rss/search?q=Afghanistan+cricket+when:2d&hl=en-US&gl=US&ceid=US:en
 CricTracker افغانستان | https://www.crictracker.com/cricket-teams/afghanistan/feed/

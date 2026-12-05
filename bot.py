@@ -589,6 +589,12 @@ def main():
             print(f"⚠️ {name} راونه رسېد: {e}")
             continue
         only_cricket = name.endswith("*")              # په سرچینه کې یوازې د کرکټ خبرونه
+        if url.startswith("html:") and url not in state.setdefault("seeded", []):
+            # نېټه نه لري: لومړی ځل اوسني خبرونه زاړه ګڼل کېږي، یوازې له دې وروسته نوي خبرونه
+            state["posted"].extend(e.get("link") for e in feed.entries)
+            state["seeded"].append(url)
+            print(f"  🌱 {name}: {len(feed.entries)} اوسني خبرونه زاړه وګڼل شول")
+            continue
         for e in feed.entries:
             if not is_news(e) or (only_cricket and not is_cricket(e)):
                 continue
