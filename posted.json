@@ -681,9 +681,11 @@
 "https://www.bbc.com/pashto/articles/cqx2xl8gxj4lo?at_medium=RSS&at_campaign=rss",
 "https://www.bbc.com/pashto/articles/cm5y1x17xgwvo?at_medium=RSS&at_campaign=rss",
 "https://www.bbc.com/pashto/articles/crd61z58ly86o?at_medium=RSS&at_campaign=rss",
-"https://www.bbc.com/pashto/articles/cvze70l851p2o?at_medium=RSS&at_campaign=rss"
+"https://www.bbc.com/pashto/articles/cvze70l851p2o?at_medium=RSS&at_campaign=rss",
+"https://www.bbc.com/pashto/articles/ckz74g0ldr8vo?at_medium=RSS&at_campaign=rss",
+"https://www.bbc.com/pashto/articles/c50mdg820xyjo?at_medium=RSS&at_campaign=rss"
 ],
-"last_run": "2026-12-05T11:52:43.786619+00:00",
+"last_run": "2026-12-05T11:56:59.813624+00:00",
 "titles": [
 [
 "اندېښ",
@@ -3211,6 +3213,25 @@
 "پای",
 "پایه",
 "پیسو"
+],
+[
+"اور",
+"تنه",
+"تونل",
+"لګېدو",
+"مړه",
+"يوه",
+"چين",
+"کبله",
+"۲۶"
+],
+[
+"اورلګېدنې",
+"تونل",
+"ووژل",
+"چین",
+"کسان",
+"۲۶"
 ]
 ],
 "log": [
@@ -4522,8 +4543,35 @@
 "source": "بي بي سي پښتو",
 "cat": "اقتصاد",
 "link": "https://www.bbc.com/pashto/articles/cvze70l851p2o?at_medium=RSS&at_campaign=rss"
+},
+{
+"t": "2026-12-05T11:56:59.811476+00:00",
+"title": "چین کې د تونل اورلګېدنې ۲۶ کسان ووژل",
+"summary": "د چین په یوه لویه لاره کې د باروړونکې لارۍ د اور اخیستو له امله د تونل دننه لږ تر لږه ۲۶ کسان مړه شوي دي. د پېښې پر مهال د زیات لوګي خپرېدو له امله ګاډي او مسافر په تونل کې بند پاتې وو.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/b9ca/live/5e135f40-f06f-11f1-b723-01dcedbb92b1.jpg",
+"imgs": [
+"https://ichef.bbci.co.uk/news/1200/branded_pashto/b9ca/live/5e135f40-f06f-11f1-b723-01dcedbb92b1.jpg",
+"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/b9ca/live/5e135f40-f06f-11f1-b723-01dcedbb92b1.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/3429/live/fc17c730-f051-11f1-99a1-253766e7ad8b.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/36a4/live/7158fae0-f076-11f1-a094-5fdc692f3e33.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/ee82/live/78535f50-f091-11f1-99a1-253766e7ad8b.jpg.webp"
+],
+"source": "بي بي سي پښتو",
+"cat": "نړۍ",
+"link": "https://www.bbc.com/pashto/articles/c50mdg820xyjo?at_medium=RSS&at_campaign=rss"
 }
 ],
-"first_seen": {},
-"last_post_ts": 1796465015.889673
+"first_seen": {
+"https://www.bbc.com/pashto/articles/ckz74g0ldr8vo?at_medium=RSS&at_campaign=rss": 1796471793.8628821,
+"https://www.bbc.com/pashto/articles/c50mdg820xyjo?at_medium=RSS&at_campaign=rss": 1796471793.8628821
+},
+"last_post_ts": 1796471819.811443,
+"fb_queue": [
+{
+"title": "چین کې د تونل اورلګېدنې ۲۶ کسان ووژل",
+"summary": "د چین په یوه لویه لاره کې د باروړونکې لارۍ د اور اخیستو له امله د تونل دننه لږ تر لږه ۲۶ کسان مړه شوي دي. د پېښې پر مهال د زیات لوګي خپرېدو له امله ګاډي او مسافر په تونل کې بند پاتې وو.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/b9ca/live/5e135f40-f06f-11f1-b723-01dcedbb92b1.jpg",
+"source": "بي بي سي پښتو"
+}
+]
 }
