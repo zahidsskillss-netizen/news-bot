@@ -17,5 +17,5 @@ jobs:
           f=bot.scrape_list("https://acb.af/ps-AF/media/posts/latest-news|/post/")
           for e in f.entries[:6]:
               d,imgs=bot.page_info(e.link)
-              print("GT", e.title[:70], "|", e.link[-50:], "| desc", len(d), "imgs", len(imgs), "| cricket", bot.is_cricket(e), bot.is_news(e))
+              print("GT", e.title[:70], "||", d[:80], "|", e.link[-50:], "| desc", len(d), "imgs", len(imgs), "| cricket", bot.is_cricket(e), bot.is_news(e))
           PY

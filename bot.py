@@ -51,6 +51,14 @@ REQUIRE_PHOTO = (setting("REQUIRE_PHOTO") or "").lower() in ("1", "true", "yes")
 PRIORITY_WORDS = [w.strip().lower() for w in setting("PRIORITY_WORDS").split(",") if w.strip()]
 
 
+def _html(r):
+    """د پاڼې متن په سم کوډ (ډېری پښتو پاڼې UTF-8 دي، خو سرپاڼه یې نه وايي)."""
+    try:
+        return r.content.decode("utf-8")
+    except UnicodeDecodeError:
+        return r.text
+
+
 class _Feed:
     def __init__(self, entries):
         self.entries = entries
@@ -65,7 +73,7 @@ def scrape_list(spec):
     r = requests.get(page.strip(), headers=UA, timeout=30)
     r.raise_for_status()
     out, seen_l = [], set()
-    for m in re.finditer(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', r.text, re.S | re.I):
+    for m in re.finditer(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', _html(r), re.S | re.I):
         href = urljoin(page, unescape(m.group(1)))
         if pat and pat.strip() not in href:
             continue
@@ -82,7 +90,7 @@ def scrape_list(spec):
     for e in out[:12]:                         # بې سرلیکه: له پاڼې og:title
         if len(e["title"].split()) < 4:
             try:
-                h = requests.get(e["link"], headers=UA, timeout=20).text
+                h = _html(requests.get(e["link"], headers=UA, timeout=20))
                 t = re.search(r'<meta[^>]+property="og:title"[^>]+content="([^"]+)"', h) or \
                     re.search(r"<title>(.*?)</title>", h, re.S)
                 if t:
@@ -256,7 +264,7 @@ def page_info(url):
     """د خبر له پاڼې لنډیز او انځورونه راخلي → (desc, [image urls])."""
     desc, imgs = "", []
     try:
-        t = requests.get(url, headers=UA, timeout=20).text
+        t = _html(requests.get(url, headers=UA, timeout=20))
         meta = _meta_tags(t)
         for k in ("og:description", "description", "twitter:description"):
             if meta.get(k):
