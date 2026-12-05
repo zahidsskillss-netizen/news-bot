@@ -1,0 +1,14 @@
+ESPNcricinfo | https://www.espncricinfo.com/rss/content/story/feeds/0.xml
+ESPNcricinfo AFG | https://www.espncricinfo.com/rss/content/story/feeds/40.xml
+BBC Sport Cricket | https://feeds.bbci.co.uk/sport/cricket/rss.xml
+ICC | https://www.icc-cricket.com/rss/news
+Cricbuzz | https://www.cricbuzz.com/rss-feeds/cricket-news
+ACB | https://www.cricket.af/feed/
+ACB2 | https://cricket.af/feed
+Ariana Sport EN | https://www.ariananews.af/category/sport/feed/
+Ariana PS | https://www.ariananews.af/ps/feed/
+BBC Pashto | https://feeds.bbci.co.uk/pashto/rss.xml
+GoogleNews AFG cricket | https://news.google.com/rss/search?q=Afghanistan+cricket&hl=en-US&gl=US&ceid=US:en
+Wisden | https://www.wisden.com/feed
+CricketAddictor | https://www.cricketaddictor.com/feed/
+CricTracker | https://www.crictracker.com/feed/

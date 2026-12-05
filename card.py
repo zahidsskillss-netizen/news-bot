@@ -87,7 +87,9 @@ def block_h(lines, f, gap):
 
 
 def logo(width):
-    lg = Image.open(os.path.join(ASSETS, "logo.png")).convert("RGBA")
+    _pf = os.environ.get("PROFILE", "").strip()
+    _lp = os.path.join(ASSETS, _pf, "logo.png") if _pf else ""
+    lg = Image.open(_lp if _lp and os.path.exists(_lp) else os.path.join(ASSETS, "logo.png")).convert("RGBA")
     return lg.resize((width, int(lg.height * width / lg.width)), Image.LANCZOS)
 
 

@@ -16,7 +16,10 @@ import requests
 from card import make_card
 import fb
 
-_CFG_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "config.json")
+# PROFILE: د بل چینل لپاره (لکه «cricket») — خپل config، سرچینې، تاریخچه، لوګو او روباټ
+PROFILE = os.environ.get("PROFILE", "").strip()
+_SUFFIX = f"_{PROFILE}" if PROFILE else ""
+_CFG_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), f"config{_SUFFIX}.json")
 try:
     with open(_CFG_PATH, encoding="utf-8") as _f:
         _CFG = json.load(_f)
@@ -30,6 +33,11 @@ def setting(name):
 
 
 TOKEN = setting("TELEGRAM_BOT_TOKEN")
+MAIN_TOKEN = TOKEN                               # د اصلي روباټ Token — د کوډ شوو فایلونو کیلي
+if PROFILE:
+    # د دې چینل روباټ Token د اصلي روباټ له لارې (/cricket …) کوډ شوی ساتل شوی
+    _tok = fb._decrypt(os.path.join(os.path.dirname(os.path.abspath(__file__)), f"{PROFILE}_token.enc"), MAIN_TOKEN)
+    TOKEN = (_tok or {}).get("token", "")
 CHANNEL = setting("TELEGRAM_CHANNEL")          # لکه: @mynewschannel
 SIGNATURE = setting("CHANNEL_SIGNATURE")       # د هر پوسټ په پای کې (اختیاري)
 CARD_STYLE = setting("CARD_STYLE") or "1"   # 1-5، یا "auto" چې هر ځل بدل شي
@@ -44,8 +52,10 @@ GEMINI_MODELS = [m for m in [setting("GEMINI_MODEL"), "gemini-flash-latest", "ge
 DRY_RUN = os.environ.get("DRY_RUN") == "1"                        # یوازې ازموینه، نشر نه کوي
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-STATE_FILE = os.path.join(HERE, "posted.json")
-FEEDS_FILE = os.path.join(HERE, "feeds.txt")
+STATE_FILE = os.path.join(HERE, f"posted{_SUFFIX}.json")
+FEEDS_FILE = os.path.join(HERE, f"feeds{_SUFFIX}.txt")
+BRAND = setting("BRAND") or "بصرام ټي وي"
+AI_FOCUS = setting("AI_FOCUS")                  # د چینل ځانګړی موضوع (لکه یوازې کرکټ)
 UA = {"User-Agent": "Mozilla/5.0 (GhoraNewsBot)"}
 
 
@@ -231,13 +241,14 @@ GH_TOKEN = os.environ.get("GITHUB_TOKEN", "").strip()            # په GitHub A
 GH_MODEL = os.environ.get("GH_MODEL", "openai/gpt-4.1-mini").strip()
 
 PROMPT = (
-    "ته د «بصرام ټي وي» خبري چینل لیکوال یې. لاندې خبر په بشپړه توګه په خپلو نویو ټکو او "
+    f"ته د «{BRAND}» خبري چینل لیکوال یې. لاندې خبر په بشپړه توګه په خپلو نویو ټکو او "
     "نوې جملې جوړښت سره په روانه، سمه پښتو کې بیا ولیکه. د اصلي متن جملې مه کاپي کوه. "
     "که خبر په بله ژبه وي، پښتو ته یې وژباړه. حقایق، نومونه او شمېرې مه بدلوه، "
     "هېڅ شی ورته مه زیاتوه، خپل نظر مه ورکوه، او د خبري اژانس نوم مه یادوه. "
     "د متن د نشتوالي یا کمښت په اړه هېڅ مه لیکه؛ یوازې له موجودو معلوماتو کار واخله.\n"
     "په دیني موضوعاتو کې درناوی وساته.\n"
     "همدارنګه وټاکه:\n"
+    + (("- " + AI_FOCUS + "\n") if AI_FOCUS else "") +
     "- ډول: که دا ریښتینی خبر وي «خبر» ولیکه؛ که درس، پروګرام، اعلان، مرکه‌یي خپرونه، "
     "ورځنۍ لنډیز، سرګرمي یا بل شی وي «نه» ولیکه.\n"
     "- اسلامي: «نامناسب» ولیکه که خبر په لاندې هر یوه کې وي، که نه «مناسب»:\n"
@@ -417,7 +428,7 @@ def main():
         print(f"🤖 روباټ: @{me['result']['username']} | AI: {'هو' if GEMINI_KEY else 'نه'}")
 
     global FB
-    FB = fb.get_page(TOKEN, FB_PAGE_NAME) if (TOKEN and not DRY_RUN) else None
+    FB = fb.get_page(TOKEN, FB_PAGE_NAME) if (TOKEN and not DRY_RUN and not PROFILE) else None
     if FB:
         print(f"📘 فیسبوک: {FB[2]}")
 
