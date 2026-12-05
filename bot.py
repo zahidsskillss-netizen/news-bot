@@ -46,7 +46,16 @@ HANDLE = setting("CARD_HANDLE") or ("t.me/" + CHANNEL.lstrip("@") if CHANNEL els
 MAX_PER_RUN = 1                                                  # په هر ځل یو خبر
 MIN_GAP_MIN = int(setting("MIN_GAP_MIN") or 20)                   # د دوو خبرونو ترمنځ لږ تر لږه دقیقې
 MIN_SCORE = int(setting("MIN_SCORE") or 4)                        # له دې ټیټ ارزښت خبرونه نه خپرېږي
-MAX_AGE_H = 8                                                     # له دې زاړه خبرونه پرېښودل کېږي
+MAX_AGE_H = int(setting("MAX_AGE_H") or 8)                         # له دې زاړه خبرونه پرېښودل کېږي
+PRIORITY_WORDS = [w.strip().lower() for w in setting("PRIORITY_WORDS").split(",") if w.strip()]
+
+
+def priority(entry):
+    """لومړیتوب: که PRIORITY_WORDS وي (لکه د افغانستان کرکټ)، هغه؛ که نه، کرکټ."""
+    if not PRIORITY_WORDS:
+        return is_cricket(entry)
+    text = (entry.get("title", "") + " " + entry.get("summary", ""))[:800].lower()
+    return any(w in text for w in PRIORITY_WORDS)
 GEMINI_KEY = setting("GEMINI_API_KEY")         # اختیاري: د AI لنډیز/ژباړې لپاره
 GEMINI_MODELS = [m for m in [setting("GEMINI_MODEL"), "gemini-flash-latest", "gemini-3.8-flash", "gemini-flash-lite-latest"] if m]
 DRY_RUN = os.environ.get("DRY_RUN") == "1"                        # یوازې ازموینه، نشر نه کوي
@@ -508,7 +517,7 @@ def main():
             fresh.append((born, name, e, link))
     items = fresh
     # کرکټ ته لومړیتوب، بیا نوي خبرونه لومړی
-    items.sort(key=lambda x: (is_cricket(x[2]), x[0]), reverse=True)
+    items.sort(key=lambda x: (priority(x[2]), x[0]), reverse=True)
     last = state.get("last_post_ts", 0)
     wait = MIN_GAP_MIN * 60 - (now - last)
     print(f"\n🆕 نوي خبرونه: {len(items)}" + (f" — تر بل خبر {int(wait // 60) + 1} دقیقې پاتې" if wait > 0 else ""))
@@ -526,6 +535,12 @@ def main():
         if posted_now >= MAX_PER_RUN or tries >= 6:
             break
         title = clean_text(e.get("title", ""), 200)
+        gnews = "news.google.com" in (link or "")
+        if gnews:                                   # Google News: «سرلیک - رسنۍ»
+            src = (e.get("source") or {}).get("title") or ""
+            if src and title.endswith(" - " + src):
+                title = title[: -len(src) - 3].strip()
+            name = src or name
         if is_duplicate(title, state):
             print(f"  ♻️ دا خبر مخکې خپور شوی، پرېښودل شو: {title[:50]}")
             state["posted"].append(link)
@@ -533,7 +548,7 @@ def main():
         summary = clean_text(e.get("summary", ""))
         if summary == title:
             summary = ""
-        page_desc, page_img = page_info(link)
+        page_desc, page_img = page_info(link) if not gnews else ("", [])
         if len(summary) < 40:
             summary = page_desc or summary
         if not summary:
