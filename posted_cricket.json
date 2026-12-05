@@ -456,7 +456,10 @@
 "https://www.cricinfo.com/ci/content/story/1565630.html?ex_cid=OTC-RSS",
 "https://www.crictracker.com/cricket-news/never-paid-attention-cheteshwar-pujara-reveals-his-reaction-to-sledging-from-pat-cummins/",
 "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMlVSRXlhNWpQX3VzZ25uV3BaM1FyY0VXWUFsTjh5WmpvUENFTjVDc1QtTm5sc3pPUkVBcUVOMWRDTEZDWU1BaWZMSUR4OVgxU2RWR1BuVVFmSlVSc2s5SE9ld0N0STJSS2hjRkcxUnNWN0IxeUl1U1g5QUZhS3dqMmxQbkpqNDBURUlWa0hpaFZGd0tER2hVb2RkZEp3b2M?oc=5",
-"https://www.crictracker.com/cricket-news/completely-untrue-mark-waugh-rejects-stuart-laws-retirement-claims-1690/"
+"https://www.crictracker.com/cricket-news/completely-untrue-mark-waugh-rejects-stuart-laws-retirement-claims-1690/",
+"https://news.google.com/rss/articles/CBMiSkFVX3lxTE9WMk4tck5hZ1E0UmFkR3Z2WU9sNV85ZTIyWjhRU2hwdmNOV0tkVVV5eEt2WmdiVXdScVh3a2taajZ6TWtjT0RXM093?oc=5",
+"https://www.wisden.com/series/australia-vs-new-zealand-m-202627/cricket-news/weatherald-cashes-in-konstas-stumbles-sheffield-shield",
+"https://www.crictracker.com/cricket-news/totally-a-regressive-step-ex-india-pacer-takes-aim-at-selectors-over-jadejas-odi-return-4090/"
 ],
 "first_seen": {
 "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVkJmQU9sZnpUSXZaZXZ6R2liVDNQY0lpRGZZVmxKMzN6ZGFoSF9CVUZWRm5mcElQRDdYcmRTZ09qSWlkUU9nUjFyY2VManBNRWNlb3h6d3dsMHljWGVFaExuakhtWmUza3lQU3dxYVZScUpSaThNZUFOZUg3MHdHWkJUMFRySTBkSHlwUy10aF8tVGtXaHJ1OS1oUTZid2w0WmxPUDFudVQ?oc=5": 1796453820.47922,
@@ -591,9 +594,15 @@
 "summary": "د استرالیا پخواني کرکټر مارک وا د سټوارټ لا هغه څرګندونې په بشپړ ډول بې‌بنسټه وبللې چې ګواکې د ده د یوې خبرې له امله هغه له نړیوال کرکټه تقاعد کړی و. لا ویلي و چې په ۱۹۹۹ کال کې د جامو بدلولو په خونه کې د مارک وا د یوې تبصرې له امله یې له لوبو لاس واخیست. مارک وا اوس دا کیسه رد کړې او حقیقت یې نه بولي.",
 "img": "https://media.crictracker.com/media/attachments/1759583718241_Mark-Waugh.jpeg",
 "source": "CricTracker"
+},
+{
+"title": "د جدیجا پر بیرته راتګ د هند پخواني لوبغاړي نيوکه",
+"summary": "د هند پخواني چټک بریدګر ګوډا ګنیش د سریلانکا پر وړاندې راتلونکې یو ورځنۍ لړۍ لپاره د رویندرا جدیجا پر بیا ځلي ټاکل کېدو کلکې نیوکې کړې دي. هغه دا پرېکړه د شا تګ په لوري یو ګام بللې ده.",
+"img": "https://media.crictracker.com/media/attachments/1782035922395_FotoJet---2026-06-21T152816.jpeg",
+"source": "CricTracker"
 }
 ],
-"last_post_ts": 1796464469.8891428,
+"last_post_ts": 1796465216.686362,
 "titles": [
 [
 "000",
@@ -1023,6 +1032,31 @@
 "وا",
 "کلکه",
 "کړې"
+],
+[
+"Ex",
+"India",
+"Jadeja",
+"ODI",
+"Totally",
+"aim",
+"at",
+"over",
+"pacer",
+"regressive",
+"return",
+"selectors",
+"step",
+"takes"
+],
+[
+"بیرته",
+"جدیجا",
+"راتګ",
+"لوبغاړي",
+"نيوکه",
+"هند",
+"پخواني"
 ]
 ],
 "log": [
@@ -1242,9 +1276,22 @@
 "source": "CricTracker",
 "cat": "کرکټ",
 "link": "https://www.crictracker.com/cricket-news/completely-untrue-mark-waugh-rejects-stuart-laws-retirement-claims-1690/"
+},
+{
+"t": "2026-12-05T10:06:56.686398+00:00",
+"title": "د جدیجا پر بیرته راتګ د هند پخواني لوبغاړي نيوکه",
+"summary": "د هند پخواني چټک بریدګر ګوډا ګنیش د سریلانکا پر وړاندې راتلونکې یو ورځنۍ لړۍ لپاره د رویندرا جدیجا پر بیا ځلي ټاکل کېدو کلکې نیوکې کړې دي. هغه دا پرېکړه د شا تګ په لوري یو ګام بللې ده.",
+"img": "https://media.crictracker.com/media/attachments/1782035922395_FotoJet---2026-06-21T152816.jpeg",
+"imgs": [
+"https://media.crictracker.com/media/attachments/1782035922395_FotoJet---2026-06-21T152816.jpeg",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75"
+],
+"source": "CricTracker",
+"cat": "کرکټ",
+"link": "https://www.crictracker.com/cricket-news/totally-a-regressive-step-ex-india-pacer-takes-aim-at-selectors-over-jadejas-odi-return-4090/"
 }
 ],
-"last_run": "2026-12-05T10:02:31.710852+00:00",
+"last_run": "2026-12-05T10:06:56.687803+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
