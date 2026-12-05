@@ -60,6 +60,28 @@ UA = {"User-Agent": "Mozilla/5.0 (GhoraNewsBot)"}
 
 
 # ---------- مرستندویه ----------
+def set_channel_photo():
+    """که CHANNEL_PHOTO بدل شوی وي، د چینل انځور (پروفایل) پخپله بدلوي."""
+    path = setting("CHANNEL_PHOTO")
+    if not path or DRY_RUN or not TOKEN:
+        return
+    path = os.path.join(HERE, path)
+    if not os.path.exists(path):
+        return
+    import hashlib
+    h = hashlib.sha1(open(path, "rb").read()).hexdigest()[:12] + CHANNEL
+    st = load_state()
+    if st.get("channel_photo") == h:
+        return
+    with open(path, "rb") as f:
+        r = requests.post(f"https://api.telegram.org/bot{TOKEN}/setChatPhoto", data={"chat_id": CHANNEL},
+                          files={"photo": f}, timeout=60).json()
+    print("🖼️ د چینل انځور:", "بدل شو" if r.get("ok") else r.get("description"))
+    if r.get("ok"):
+        st["channel_photo"] = h
+        save_state(st)
+
+
 def load_feeds():
     feeds = []
     with open(FEEDS_FILE, encoding="utf-8") as f:
@@ -429,6 +451,7 @@ def main():
 
     global FB
     FB = fb.get_page(TOKEN, FB_PAGE_NAME) if (TOKEN and not DRY_RUN and not PROFILE) else None
+    set_channel_photo()
     if FB:
         print(f"📘 فیسبوک: {FB[2]}")
 

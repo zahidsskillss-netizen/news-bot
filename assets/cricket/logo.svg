@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="sea" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1E88E5"/>
+      <stop offset="1" stop-color="#0D3B8C"/>
+    </linearGradient>
+    <linearGradient id="ball" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F0393F"/>
+      <stop offset="1" stop-color="#A50E18"/>
+    </linearGradient>
+    <linearGradient id="bat" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F6D58E"/>
+      <stop offset="1" stop-color="#D9A441"/>
+    </linearGradient>
+    <clipPath id="globeclip"><circle cx="512" cy="400" r="235"/></clipPath>
+  </defs>
+
+  <!-- سپین شالید -->
+  <rect width="1024" height="1024" fill="#FFFFFF"/>
+
+  <!-- نړۍ (جهان) -->
+  <circle cx="512" cy="400" r="235" fill="url(#sea)"/>
+  <g clip-path="url(#globeclip)" fill="#7CC4FF" opacity="0.55">
+    <path d="M330 300 q40 -50 95 -30 q30 15 20 45 q-10 30 -55 35 q-35 5 -45 40 q-12 35 -45 20 q-25 -20 -10 -60 z"/>
+    <path d="M520 210 q60 -15 105 15 q35 25 20 60 q-15 30 -60 25 q-40 -5 -55 25 q-15 35 -45 15 q-25 -25 -5 -70 q10 -55 40 -70 z"/>
+    <path d="M610 400 q50 -10 80 30 q25 40 0 85 q-30 45 -80 40 q-45 -10 -40 -60 q5 -80 40 -95 z"/>
+    <path d="M420 470 q35 -10 55 20 q15 30 -10 55 q-30 20 -55 0 q-20 -30 10 -75 z"/>
+  </g>
+  <g fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="5">
+    <ellipse cx="512" cy="400" rx="235" ry="80"/>
+    <ellipse cx="512" cy="400" rx="110" ry="235"/>
+    <line x1="277" y1="400" x2="747" y2="400"/>
+    <line x1="512" y1="165" x2="512" y2="635"/>
+  </g>
+
+  <!-- مدار (orbit) -->
+  <path d="M215 470 C 260 600, 760 600, 812 430" fill="none" stroke="#00A651" stroke-width="22" stroke-linecap="round"/>
+  <path d="M812 430 l-46 6 l30 34 z" fill="#00A651"/>
+
+  <!-- لښته (bat) -->
+  <g transform="rotate(-38 512 400)">
+    <rect x="497" y="150" width="30" height="120" rx="12" fill="#2B2B2B"/>
+    <rect x="493" y="160" width="38" height="12" rx="4" fill="#555"/>
+    <rect x="493" y="185" width="38" height="12" rx="4" fill="#555"/>
+    <rect x="493" y="210" width="38" height="12" rx="4" fill="#555"/>
+    <path d="M482 268 h60 q10 0 10 12 v300 q0 30 -40 38 q-40 -8 -40 -38 v-300 q0 -12 10 -12 z"
+          fill="url(#bat)" stroke="#8A5A12" stroke-width="6"/>
+    <line x1="512" y1="290" x2="512" y2="590" stroke="#C48A2C" stroke-width="5"/>
+  </g>
+
+  <!-- توپ (ball) -->
+  <circle cx="650" cy="520" r="78" fill="url(#ball)" stroke="#7A0A12" stroke-width="5"/>
+  <path d="M600 462 q42 58 0 118" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-dasharray="10 9"/>
+  <path d="M700 462 q-42 58 0 118" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-dasharray="10 9"/>
+  <circle cx="625" cy="492" r="14" fill="#FFFFFF" opacity="0.35"/>
+
+  <!-- نوم -->
+  <text x="512" y="770" text-anchor="middle" font-family="Ghora Lalezar Pashto" font-size="150"
+        fill="#0D3B8C" direction="rtl">جهان</text>
+  <text x="512" y="870" text-anchor="middle" font-family="Vazirmatn" font-weight="bold" font-size="92"
+        letter-spacing="6" fill="#E21B2C">CRICINFO</text>
+</svg>

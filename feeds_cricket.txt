@@ -1,4 +1,4 @@
-# د وطن کرکټ انفو سرچینې — هره کرښه: نوم | RSS
+# د جهان کرکټ انفو سرچینې — هره کرښه: نوم | RSS
 # که نوم په * پای ته ورسېږي، له هغې سرچینې یوازې د کرکټ خبرونه اخیستل کېږي.
 ESPNcricinfo افغانستان | https://www.espncricinfo.com/rss/content/story/feeds/40.xml
 ESPNcricinfo | https://www.espncricinfo.com/rss/content/story/feeds/0.xml

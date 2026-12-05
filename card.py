@@ -106,6 +106,8 @@ def logo_clean(width):
     """لوګو پرته له شالید؛ یوازې نرۍ سپینه ځلا چې تورې برخې یې په تیاره ځای کې هم ښکاره شي."""
     from PIL import ImageFilter
     lg = logo(width)
+    if lg.height > lg.width * 0.8:                  # اوږد (ولاړ) لوګو: د لوړوالي له مخې کوچنی کېږي
+        lg = logo(int(width * 0.8 * lg.width / lg.height))
     pad = 12
     out = Image.new("RGBA", (lg.width + pad * 2, lg.height + pad * 2), (0, 0, 0, 0))
     a = lg.getchannel("A")
