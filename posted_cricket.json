@@ -431,7 +431,8 @@
 "https://www.bbc.co.uk/sport/cricket/articles/cwdd1nyl178zo?at_medium=RSS&at_campaign=rss",
 "https://www.cricinfo.com/ci/content/story/1565705.html?ex_cid=OTC-RSS",
 "https://news.google.com/rss/articles/CBMieEFVX3lxTFBrV3pJR3JNVjNVLXZXbzVpcnRCX3RTQ1lsVjlWUVo2cHhyclhpR3N4dWdNUFljeldwdTJ5NEt3T3FCemRKM0NlZmFVdHpnNU1WLUQzSVNadF80RkltbVdWdnFSNjFZZXdVbVZUWDU4ckdxOXhHalFXag?oc=5",
-"https://www.crictracker.com/cricket-news/he-will-retire-when-he-wants-nsw-coach-brad-haddin-backs-nathan-lyon-after-spinner-stars-in-sheffield-shield/"
+"https://www.crictracker.com/cricket-news/he-will-retire-when-he-wants-nsw-coach-brad-haddin-backs-nathan-lyon-after-spinner-stars-in-sheffield-shield/",
+"https://www.wisden.com/series/australia-vs-new-zealand-m-202627/cricket-news/nathan-lyon-test-snub-first-five-for-two-years-sheffield-shield"
 ],
 "first_seen": {
 "https://www.crictracker.com/cricket-appeal/india-vs-sri-lanka-3-big-names-who-were-left-out-of-indias-squad-3712/": 1796452289.1652873,
@@ -460,8 +461,7 @@
 "https://news.google.com/rss/articles/CBMizgFBVV95cUxQREgzZElNZFFDVnZxQ29YM09FUXMwNzVreEFTV2pjX1ZzNFJZNUdDUGRsWVBZSmgwZFBaRG44Q21qcURVMjZfa2kwUnJRUEhtWmxTVkZlNUVFaFBsdDMxcVg0dVVIWHpjMndXelllbUVPeGZRajhqakVSR0htTTIydl9EbU9JMVF6dkEyeVUwRW9OZUFxXzJOaG02RXhPYm9LbEpiekhQREt1ZkxZdWFWS0dNOWhNTmNPak5SaXBGN2g2a2ZRd3NKY3BDREdSUdIBzgFBVV95cUxQREgzZElNZFFDVnZxQ29YM09FUXMwNzVreEFTV2pjX1ZzNFJZNUdDUGRsWVBZSmgwZFBaRG44Q21qcURVMjZfa2kwUnJRUEhtWmxTVkZlNUVFaFBsdDMxcVg0dVVIWHpjMndXelllbUVPeGZRajhqakVSR0htTTIydl9EbU9JMVF6dkEyeVUwRW9OZUFxXzJOaG02RXhPYm9LbEpiekhQREt1ZkxZdWFWS0dNOWhNTmNPak5SaXBGN2g2a2ZRd3NKY3BDREdSUQ?oc=5": 1796458103.1171484,
 "https://www.crictracker.com/cricket-news/lhuan-dre-pretorius-creates-history-at-20-achieves-rare-international-feat-3741/": 1796458575.4156718,
 "https://www.wisden.com/series/australia-vs-new-zealand-m-202627/cricket-news/nathan-lyon-test-snub-first-five-for-two-years-sheffield-shield": 1796460946.0697563,
-"https://news.google.com/rss/articles/CBMidEFVX3lxTE44Q0VnZ3hQZVVpQWRuYXNKTG1mTlFGYkNaNE5HVDR6NE5sSFd0RDg2a05XTkxvT3VQQmswMXVqckl3ZG9mNXZkZHRjNjR4RlVFWloxYWV5OFd2anFCdmR2Y3JfZnhlNnE1MFZhaExna0FmZzdq?oc=5": 1796461183.1935182,
-"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNUZSVVd5UW1CZnA1ZWsyWEZMdXRoTlBwN25nZ1NoTEdYRDlUUk5jUmhJRjVSbFRSU2VQdkxRcEpjZmUwbzBSN3kwenhUQVZtVUhFWTI5Zk5pMGRBMXRBb2RlclhidVE1bU04d0pyWjZmUk02Q1U4Y2xvWmlqdFdPSkpOU3ZKaloyQm1KSHYzYmZhejFpck9Bejl6clkxUzNyNDF6ZlNQRTdWUQ?oc=5": 1796461183.1935182
+"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOU056bHVFQThzMncxVWsxa2c5R2JIOGlocGFHNnJjRENzVHlkZ0tjdTVkU3BKdWtLejhYWGM4Wjd0aHdNUGNfRzV1ZFZWc2VVQ3lseDloSDBKS1BsQ3BKT19SZ2QtX05XTGR5YW40Ql9ZX243bGlncjg5aTU4SG9yZ0FDVmVxeVdDbUQ1dktpbFB5bmw5LU1hVVI3RHZfZkEzUXBiakU1clc?oc=5": 1796461422.2409298
 },
 "fb_queue": [
 {
@@ -541,9 +541,15 @@
 "summary": "د اسټرالیا په کورنيو سیالیو کې د سپینر ناتن لیون له ښو پرمختګونو وروسته، د نیو ساوت ویلز روزونکي براد هډین د هغه کلک ملاتړ څرګند کړی دی. نوموړي ویلی چې لیون به په خپله خوښه له کرکټه د خدای پامانۍ پرېکړه وکړي.",
 "img": "https://media.crictracker.com/media/attachments/1739022370488_Nathan-Lyon.webp",
 "source": "CricTracker"
+},
+{
+"title": "ناتن لیون په شیفیلډ شیلډ سیالیو کې پنځه وېکټې واخیستې",
+"summary": "استرالیايي سپینر ناتن لیون د سیډني په کرکټ لوبغالي کې د ویسټرن استرالیا پر وړاندې د نیو ساوت ویلز لوبډلې په پاره کې ۱۵۳ منډو ورکولو سره ۵ لوبغاړي وسوځول. دا په تېرو دوو کلونو کې په لومړي ځل وه چې نوموړي په یوه اننګز کې پنځه وېکټې ترلاسه کړې.",
+"img": "https://www.wisden.com/static-assets/waf-images/ec/33/40/16-9/z7TexNPHHK.png",
+"source": "Wisden"
 }
 ],
-"last_post_ts": 1796460706.5792103,
+"last_post_ts": 1796461435.9038477,
 "titles": [
 [
 "000",
@@ -850,6 +856,33 @@
 "ناتن",
 "هډین",
 "وکړ"
+],
+[
+"Lyon",
+"Nathan",
+"Test",
+"at",
+"back",
+"first",
+"five",
+"for",
+"hits",
+"in",
+"over",
+"snub",
+"two",
+"with",
+"years"
+],
+[
+"سیالیو",
+"شیفیلډ",
+"شیلډ",
+"لیون",
+"ناتن",
+"واخیستې",
+"وېکټې",
+"پنځه"
 ]
 ],
 "log": [
@@ -1000,8 +1033,24 @@
 "source": "CricTracker",
 "cat": "کرکټ",
 "link": "https://www.crictracker.com/cricket-news/he-will-retire-when-he-wants-nsw-coach-brad-haddin-backs-nathan-lyon-after-spinner-stars-in-sheffield-shield/"
+},
+{
+"t": "2026-12-05T09:03:55.903881+00:00",
+"title": "ناتن لیون په شیفیلډ شیلډ سیالیو کې پنځه وېکټې واخیستې",
+"summary": "استرالیايي سپینر ناتن لیون د سیډني په کرکټ لوبغالي کې د ویسټرن استرالیا پر وړاندې د نیو ساوت ویلز لوبډلې په پاره کې ۱۵۳ منډو ورکولو سره ۵ لوبغاړي وسوځول. دا په تېرو دوو کلونو کې په لومړي ځل وه چې نوموړي په یوه اننګز کې پنځه وېکټې ترلاسه کړې.",
+"img": "https://www.wisden.com/static-assets/waf-images/ec/33/40/16-9/z7TexNPHHK.png",
+"imgs": [
+"https://www.wisden.com/static-assets/waf-images/ec/33/40/16-9/z7TexNPHHK.png",
+"https://www.wisden.com/static-assets/waf-images/ec/33/40/16-9/z7TexNPHHK.png?v=23.07&amp;w=1200",
+"https://www.wisden.com/static-assets/waf-images/e1/80/fe/4-3/pzhFkervU3.png?v=23.07&amp;w=600",
+"https://www.wisden.com/static-assets/waf-images/9c/fa/ab/4-3/KAK9xahBnm.jpg?v=23.07&amp;w=600",
+"https://www.wisden.com/static-assets/waf-images/45/c5/4b/4-3/NumLy2NPhb.png?v=23.07&amp;w=600"
+],
+"source": "Wisden",
+"cat": "کرکټ",
+"link": "https://www.wisden.com/series/australia-vs-new-zealand-m-202627/cricket-news/nathan-lyon-test-snub-first-five-for-two-years-sheffield-shield"
 }
 ],
-"last_run": "2026-12-05T08:59:43.193825+00:00",
+"last_run": "2026-12-05T09:03:55.905285+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo"
 }
