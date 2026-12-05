@@ -47,7 +47,21 @@ MAX_PER_RUN = 1                                                  # په هر ځ�
 MIN_GAP_MIN = int(setting("MIN_GAP_MIN") or 20)                   # د دوو خبرونو ترمنځ لږ تر لږه دقیقې
 MIN_SCORE = int(setting("MIN_SCORE") or 4)                        # له دې ټیټ ارزښت خبرونه نه خپرېږي
 MAX_AGE_H = int(setting("MAX_AGE_H") or 8)                         # له دې زاړه خبرونه پرېښودل کېږي
+REQUIRE_PHOTO = (setting("REQUIRE_PHOTO") or "").lower() in ("1", "true", "yes")
 PRIORITY_WORDS = [w.strip().lower() for w in setting("PRIORITY_WORDS").split(",") if w.strip()]
+
+
+def gnews_url(link):
+    """news.google.com/rss/articles/… → د خبر اصلي پته (چې انځور او متن ترې واخیستل شي)."""
+    try:
+        from googlenewsdecoder import gnewsdecoder
+        r = gnewsdecoder(link, interval=1)
+        if r.get("status") and r.get("decoded_url"):
+            return r["decoded_url"]
+        print("  gnews:", r.get("message"))
+    except Exception as ex:
+        print("  gnews:", ex)
+    return None
 
 
 def priority(entry):
@@ -548,7 +562,12 @@ def main():
         summary = clean_text(e.get("summary", ""))
         if summary == title:
             summary = ""
-        page_desc, page_img = page_info(link) if not gnews else ("", [])
+        real = gnews_url(link) if gnews else link     # د Google News اصلي لینک
+        page_desc, page_img = page_info(real) if real else ("", [])
+        if REQUIRE_PHOTO and not page_img and not find_image(e):
+            print(f"  ⏭️ انځور نه لري، پرېښودل شو: {title[:50]}")
+            state["posted"].append(link)
+            continue
         if len(summary) < 40:
             summary = page_desc or summary
         if not summary:
@@ -579,7 +598,11 @@ def main():
             print(f"  ♻️ ورته خبر مخکې خپور شوی، پرېښودل شو: {title[:50]}")
             state["posted"].append(link)
             continue
-        photo = download_image(page_img + [find_image(e)], referer=link)
+        photo = download_image(page_img + [find_image(e)], referer=real or link)
+        if photo is None and REQUIRE_PHOTO:
+            print(f"  ⏭️ انځور نه شو راښکته کېدای، پرېښودل شو: {title[:50]}")
+            state["posted"].append(link)
+            continue
         n = len(state["posted"])
         style = (n % 5) + 1 if CARD_STYLE == "auto" else CARD_STYLE
         card_path = os.path.join("/tmp", f"card_{n}.jpg")
