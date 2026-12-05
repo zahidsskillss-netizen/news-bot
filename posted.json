@@ -686,7 +686,7 @@
 "https://www.bbc.com/pashto/articles/c50mdg820xyjo?at_medium=RSS&at_campaign=rss",
 "https://www.bbc.com/pashto/articles/ckg5rnq7v030o?at_medium=RSS&at_campaign=rss"
 ],
-"last_run": "2026-12-05T12:47:57.599491+00:00",
+"last_run": "2026-12-05T12:51:53.944435+00:00",
 "titles": [
 [
 "اندېښ",
@@ -4602,16 +4602,6 @@
 "link": "https://www.bbc.com/pashto/articles/ckg5rnq7v030o?at_medium=RSS&at_campaign=rss"
 }
 ],
-"first_seen": {
-"https://www.bbc.com/pashto/articles/ckg5rnq7v030o?at_medium=RSS&at_campaign=rss": 1796474864.712201
-},
-"last_post_ts": 1796474877.5969222,
-"fb_queue": [
-{
-"title": "سعودي عربستان نوي بانکنوټونه او د سرو زرو سکې خپروي",
-"summary": "سعودي عربستان هوډ لري چې د خپلې بنسټ اېښودنې د ۳۰۰مې کلیزې په ویاړ یو نوی بانکنوټ او دوه یادګاري د سرو زرو سکې بازار ته وړاندې کړي. دغه پرېکړه د دغه هېواد د ولیعهد محمد بن سلمان په لارښوونه شوې ده.",
-"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/5f50/live/ebf72d20-f0a9-11f1-a094-5fdc692f3e33.png",
-"source": "بي بي سي پښتو"
-}
-]
+"first_seen": {},
+"last_post_ts": 1796474877.5969222
 }
