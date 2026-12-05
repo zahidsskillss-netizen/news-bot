@@ -469,7 +469,8 @@
 "https://www.crictracker.com/cricket-news/no-better-place-than-chennai-josh-hazlewood-excited-for-historic-bbl-game-in-india/",
 "https://www.crictracker.com/cricket-match-predictions/ilt20-2026-match-21-dcp-vs-dv-match-prediction-who-will-win-todays-match-between-dubai-capitals-vs-desert-vipers-9798/",
 "https://www.crictracker.com/cricket-news/harshitha-samarawickrama-named-sri-lanka-womens-captain-succeeding-chamari-athapaththu-3311/",
-"https://www.crictracker.com/cricket-news/sir-alastair-cook-issues-healthy-warning-to-vaibhav-sooryavanshi-about-test-cricket-1735/"
+"https://www.crictracker.com/cricket-news/sir-alastair-cook-issues-healthy-warning-to-vaibhav-sooryavanshi-about-test-cricket-1735/",
+"https://www.wisden.com/cricket-news/pak-u19-vs-eng-u19-live-streaming-and-tv-channels"
 ],
 "first_seen": {
 "https://www.crictracker.com/cricket-news/a-coach-wont-take-our-catches-shanto-rues-fielding-lapses-after-bangladeshs-second-odi-defeat-vs-sa-5522/": 1796463222.7834196,
@@ -490,7 +491,9 @@
 "https://news.google.com/rss/articles/CBMifkFVX3lxTE1zWkw0TVUzbHZscnFFODdTU3AwOEtrd1JDaTBwcFdYQ2NuYW9WaUlPbTltU2RRZnZlZFZtbV96dHRacXV4TGNzSVp3Q2NfNGNUb0E1VENyb1ZhbzZEbmk2cDZGZ3BXb1F3Z0lYSG1oSERoRmFGTUZKNlJGMWtudw?oc=5": 1796470548.1418252,
 "https://www.crictracker.com/cricket-news/has-been-scoring-0-1-aakash-chopras-blunt-liam-livingstone-warning-to-csk-ahead-of-ipl-2027/": 1796471061.454992,
 "https://www.crictracker.com/cricket-news/kl-rahul-mayank-agarwal-react-as-devdutt-padikkal-announces-engagement-0978/": 1796471061.454992,
-"https://www.wisden.com/cricket-news/pak-u19-vs-eng-u19-live-streaming-and-tv-channels": 1796471304.7315207
+"https://www.wisden.com/cricket-news/pak-u19-vs-eng-u19-live-streaming-and-tv-channels": 1796471304.7315207,
+"https://www.bbc.co.uk/sport/cricket/scorecard/e-242457?at_medium=RSS&at_campaign=rss": 1796471545.1339233,
+"https://www.crictracker.com/cricket-appeal/5-players-who-were-left-out-of-indias-squad-for-sri-lanka-series-0884/": 1796471545.1339233
 },
 "fb_queue": [
 {
@@ -648,9 +651,15 @@
 "summary": "د انګلستان پخواني پیاوړي توپوهونکي سر الیسټر کک د پنځلس کلن هندي لوبغاړي ویبهو سوریاونشي وړتیا ستایلې او په ټېسټ لوبو کې یې د هغه د بریا هیله څرګنده کړې ده. نوموړي په ورته وخت کې خبرداری ورکړی چې دا نوی ځوان به په اوږده فارمټ کې له بېساري او خورا سخت فشار سره مخ شي.",
 "img": "https://media.crictracker.com/media/attachments/1795519134914_Vaibhav-Sooryavanshi-.jpeg",
 "source": "CricTracker"
+},
+{
+"title": "د پاکستان او انګلستان ترمنځ د ځوانانو کرکټ لړۍ",
+"summary": "د انګلستان د ځوانانو کرکټ ملي لوبډله د دسمبر په پنځمه پاکستان ته سفر کوي. په دې سفر کې به دواړه لوبډلې درې یوه ورځنۍ او یوه ټېسټ لوبه ترسره کړي. کرکټ مینه وال کولای شي د دې سیالیو لیدلو لپاره اړوند ټلویزیوني چینلونه وکاروي.",
+"img": "https://www.wisden.com/static-assets/waf-images/97/9f/75/16-9/tBntPcJmfF.png",
+"source": "Wisden"
 }
 ],
-"last_post_ts": 1796470817.3136783,
+"last_post_ts": 1796471568.292092,
 "titles": [
 [
 "000",
@@ -1284,6 +1293,36 @@
 "ټېسټ",
 "کرکټ",
 "کک"
+],
+[
+"ENG",
+"England",
+"PAK",
+"Pakistan",
+"TV",
+"U19",
+"Where",
+"YODIs",
+"and",
+"channels",
+"for",
+"live",
+"match",
+"of",
+"streaming",
+"timings",
+"to",
+"tour",
+"vs",
+"watch"
+],
+[
+"انګلستان",
+"ترمنځ",
+"لړۍ",
+"پاکستان",
+"ځوانانو",
+"کرکټ"
 ]
 ],
 "log": [
@@ -1611,9 +1650,25 @@
 "source": "CricTracker",
 "cat": "کرکټ",
 "link": "https://www.crictracker.com/cricket-news/sir-alastair-cook-issues-healthy-warning-to-vaibhav-sooryavanshi-about-test-cricket-1735/"
+},
+{
+"t": "2026-12-05T11:52:48.292128+00:00",
+"title": "د پاکستان او انګلستان ترمنځ د ځوانانو کرکټ لړۍ",
+"summary": "د انګلستان د ځوانانو کرکټ ملي لوبډله د دسمبر په پنځمه پاکستان ته سفر کوي. په دې سفر کې به دواړه لوبډلې درې یوه ورځنۍ او یوه ټېسټ لوبه ترسره کړي. کرکټ مینه وال کولای شي د دې سیالیو لیدلو لپاره اړوند ټلویزیوني چینلونه وکاروي.",
+"img": "https://www.wisden.com/static-assets/waf-images/97/9f/75/16-9/tBntPcJmfF.png",
+"imgs": [
+"https://www.wisden.com/static-assets/waf-images/97/9f/75/16-9/tBntPcJmfF.png",
+"https://www.wisden.com/static-assets/waf-images/97/9f/75/16-9/tBntPcJmfF.png?v=23.07&amp;w=1200",
+"https://www.wisden.com/static-assets/waf-images/91/d4/a6/4-3/a2UFFchy7V.png?v=23.07&amp;w=600",
+"https://www.wisden.com/static-assets/waf-images/ec/33/40/4-3/z7TexNPHHK.png?v=23.07&amp;w=600",
+"https://www.wisden.com/static-assets/waf-images/e1/80/fe/4-3/pzhFkervU3.png?v=23.07&amp;w=600"
+],
+"source": "Wisden",
+"cat": "کرکټ",
+"link": "https://www.wisden.com/cricket-news/pak-u19-vs-eng-u19-live-streaming-and-tv-channels"
 }
 ],
-"last_run": "2026-12-05T11:48:24.731821+00:00",
+"last_run": "2026-12-05T11:52:48.293705+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
