@@ -51,6 +51,53 @@ REQUIRE_PHOTO = (setting("REQUIRE_PHOTO") or "").lower() in ("1", "true", "yes")
 PRIORITY_WORDS = [w.strip().lower() for w in setting("PRIORITY_WORDS").split(",") if w.strip()]
 
 
+class _Feed:
+    def __init__(self, entries):
+        self.entries = entries
+
+
+def scrape_list(spec):
+    """«پاڼه|د لینک بڼه» — د یوې ویب‌پاڼې د خبرونو لیست (لکه ACB) RSS ته ورته کوي.
+    سرلیک له لینک یا پاڼې؛ متن او انځور وروسته له page_info."""
+    from html import unescape
+    from urllib.parse import urljoin
+    page, _, pat = spec.partition("|")
+    r = requests.get(page.strip(), headers=UA, timeout=30)
+    r.raise_for_status()
+    out, seen_l = [], set()
+    for m in re.finditer(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', r.text, re.S | re.I):
+        href = urljoin(page, unescape(m.group(1)))
+        if pat and pat.strip() not in href:
+            continue
+        text = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", unescape(m.group(2)))).strip()
+        if href in seen_l and not text:
+            continue
+        if href in seen_l:
+            for e in out:                      # که لومړی لینک بې متنه و (انځور)، سرلیک ورزیاتوو
+                if e["link"] == href and len(text) > len(e["title"]):
+                    e["title"] = text
+            continue
+        seen_l.add(href)
+        out.append({"link": href, "title": text, "summary": ""})
+    for e in out[:12]:                         # بې سرلیکه: له پاڼې og:title
+        if len(e["title"].split()) < 4:
+            try:
+                h = requests.get(e["link"], headers=UA, timeout=20).text
+                t = re.search(r'<meta[^>]+property="og:title"[^>]+content="([^"]+)"', h) or \
+                    re.search(r"<title>(.*?)</title>", h, re.S)
+                if t:
+                    e["title"] = unescape(t.group(1)).split(" | ")[0].strip()
+            except Exception:
+                pass
+    return _Feed([_Entry(e) for e in out[:12] if e["title"]])
+
+
+class _Entry(dict):
+    """feedparser ته ورته (e.get / e.link)."""
+    def __getattr__(self, k):
+        return self.get(k)
+
+
 def gnews_url(link):
     """news.google.com/rss/articles/… → د خبر اصلي پته (چې انځور او متن ترې واخیستل شي)."""
     import json as _j
@@ -520,9 +567,12 @@ def main():
 
     for name, url in load_feeds():
         try:
-            r = requests.get(url, headers=UA, timeout=30)
-            r.raise_for_status()
-            feed = feedparser.parse(r.content)
+            if url.startswith("html:"):            # RSS نه لري: د خبرونو پاڼه لوستل
+                feed = scrape_list(url[5:])
+            else:
+                r = requests.get(url, headers=UA, timeout=30)
+                r.raise_for_status()
+                feed = feedparser.parse(r.content)
             newest = max((entry_time(x) for x in feed.entries), default=0)
             fresh_n = sum(1 for x in feed.entries if (x.get("link") or x.get("id")) not in seen)
             print(f"✅ {name}: {len(feed.entries)} خبرونه، نوي: {fresh_n}، تر ټولو نوی: "
