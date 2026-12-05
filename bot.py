@@ -53,12 +53,35 @@ PRIORITY_WORDS = [w.strip().lower() for w in setting("PRIORITY_WORDS").split(","
 
 def gnews_url(link):
     """news.google.com/rss/articles/… → د خبر اصلي پته (چې انځور او متن ترې واخیستل شي)."""
+    import json as _j
+    from urllib.parse import quote, urlparse
     try:
-        from googlenewsdecoder import gnewsdecoder
-        r = gnewsdecoder(link, interval=1)
-        if r.get("status") and r.get("decoded_url"):
-            return r["decoded_url"]
-        print("  gnews:", r.get("message"))
+        aid = urlparse(link).path.rstrip("/").split("/")[-1]
+        h = {"User-Agent": UA["User-Agent"], "Cookie": "CONSENT=YES+cb.20240101-00-p0.en+FX+000"}
+        html = ""
+        for base in ("https://news.google.com/articles/", "https://news.google.com/rss/articles/"):
+            r = requests.get(base + aid, headers=h, timeout=20)
+            if "data-n-a-sg" in r.text:
+                html = r.text
+                break
+        sg = re.search(r'data-n-a-sg="([^"]+)"', html)
+        ts = re.search(r'data-n-a-ts="([^"]+)"', html)
+        if not (sg and ts):
+            print("  gnews: نښې ونه موندل شوې", r.status_code)
+            return None
+        inner = ('["garturlreq",[["X","X",["X","X"],null,null,1,1,"US:en",null,1,null,null,null,null,null,0,1],'
+                 f'"X","X",1,[1,1,1],1,1,null,0,0,null,0],"{aid}",{ts.group(1)},"{sg.group(1)}"]')
+        body = "f.req=" + quote(_j.dumps([[["Fbv4je", inner, None, "generic"]]]))
+        r = requests.post("https://news.google.com/_/DotsSplashUi/data/batchexecute", data=body, timeout=20,
+                          headers={**h, "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8"})
+        chunk = r.text.split("\n\n", 1)[1] if "\n\n" in r.text else r.text
+        data = _j.loads(chunk)
+        for row in data:
+            if isinstance(row, list) and len(row) > 2 and row[1] == "Fbv4je" and row[2]:
+                url = _j.loads(row[2])[1]
+                if url.startswith("http"):
+                    return url
+        print("  gnews: ځواب کې لینک نه و")
     except Exception as ex:
         print("  gnews:", ex)
     return None
