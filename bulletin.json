@@ -2,53 +2,49 @@
  "offset": 68976448,
  "owner": 440243088,
  "current": {
-  "id": "20261204-1203",
-  "slot": "noon",
-  "label": "غرمني",
-  "created": 1796369586.3653142,
+  "id": "20261205-0602",
+  "slot": "morning",
+  "label": "سهارني",
+  "created": 1796434362.972812,
   "segs": [
    {
-    "title": "د نړۍ د میلیاردرانو شمېر تاریخي ریکارډ ته ورسېد",
-    "summary": "تازه راپورونه ښيي چې په نړیواله کچه د میلیاردرانو شونېر تر بل هر وخته زیات شوی دی. د ونډو د بازار پرمختګ او په مصنوعي ځیرکتیا کې فعال شرکتونه د دې لویې شتمنۍ اصلي لاملونه بلل شوي دي.",
-    "script": "السلام علیکم! د بصرام ټي وي غرمني خبرونو ته ښه راغلاست. نن ۴ دسمبر ۲۰۲۶ ده. لومړی خبر: د «بصرام ټي وي» قدرمنو لیدونکو، په نړیواله کچه د میلیاردرانو شمېر تر بل هر وخته زیات شوی او تاریخي ریکارډ یې ثبت کړی دی. تازه راپورونه ښيي چې د ونډو د بازار پرمختګ او په مصنوعي ځیرکتیا کې فعال شرکتونه، د دې لویې شتمنۍ اصلي لاملونه بلل شوي دي.",
-    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/6571/live/aadb1bf0-efa3-11f1-a094-5fdc692f3e33.jpg",
+    "title": "ایران: تر اوو شرطونو پورې د هرمز تنګی ت تړلی دی",
+    "summary": "د ایران د ملي امنیت عالي شورا منشي محسن رضایي ویلي چې د دوی د ۷ شرطونو تر پوره کېدو پورې به د هرمز تنګی تړلی وي. نوموړي د امریکا ولسمشر ډونلډ ټرمپ داسې یو څوک وباله چې د ماتې زړورتیا نه لري.",
+    "script": "السلام علیکم! د بصرام ټي وي سهارني خبرونو ته ښه راغلاست. نن ۵ دسمبر ۲۰۲۶ ده. لومړی خبر: د ایران د ملي امنیت عالي شورا منشي محسن رضايي ویلي، چې د دوی د اوو شرطونو تر پوره کېدو پورې به د هرمز تنګی تړلی وي. نوموړي د امریکا ولسمشر ډونلډ ټرمپ داسې یو کس بللی، چې د ماتې منلو زړورتیا نه لري. د ایران دغه لوړپوړي چارواکي ټینګار کړی، چې لار به تر هغو خلاصه نه شي ترڅو یې غوښتنې ونه منل شي.",
+    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/3386/live/8df87b60-efbf-11f1-a094-5fdc692f3e33.jpg",
     "imgs": [
-     "https://ichef.bbci.co.uk/news/1200/branded_pashto/6571/live/aadb1bf0-efa3-11f1-a094-5fdc692f3e33.jpg",
-     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/6571/live/aadb1bf0-efa3-11f1-a094-5fdc692f3e33.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/f1b7/live/b69abd80-efa6-11f1-99a1-253766e7ad8b.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/9e4f/live/98dcc310-eefc-11f1-99a1-253766e7ad8b.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/a7f5/live/8323b5a0-ef25-11f1-a094-5fdc692f3e33.jpg.webp"
+     "https://ichef.bbci.co.uk/news/1200/branded_pashto/3386/live/8df87b60-efbf-11f1-a094-5fdc692f3e33.jpg",
+     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/3386/live/8df87b60-efbf-11f1-a094-5fdc692f3e33.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/4584/live/cd6bc090-e6eb-11f1-838b-c7ffc4ab34eb.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/d5dc/live/e4b8e390-ef6a-11f1-9636-ad2d671f972f.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/4c19/live/c1234400-efbc-11f1-a094-5fdc692f3e33.jpg.webp"
     ],
-    "link": "https://www.bbc.com/pashto/articles/cqy0e511r8z6o?at_medium=RSS&at_campaign=rss",
-    "source": "بي بي سي پښتو",
-    "cat": "اقتصاد"
-   },
-   {
-    "title": "تهران کې د اکو غونډه؛ د ایران اقتصادي هیلې",
-    "summary": "د اکو سازمان په غونډه کې چې د افغانستان، تاجکستان او پاکستان استازي هم په‌کې دي، ایران تمه لري چې دا ناسته به د اقتصادي بندیزونو په ماتولو کې اغېزمنه تمامه شي. ورمهال، ځینو امریکايي سناتورانو د نویو اقداماتو لپاره چمتووالی ښودلی دی.",
-    "script": "په تهران کې د اکو سازمان غونډه پیل شوه، چې د افغانستان، تاجکستان او پاکستان استازي هم په‌کې برخه لري. ایران تمه لري چې دا ناسته به د اقتصادي بندیزونو په ماتولو کې اغېزمنه تمامه شي. ورمهال، ځینو امریکايي سناتورانو د ایران پر وړاندې د نویو اقداماتو لپاره چمتووالی ښودلی دی. دا وو د نن خبرونه. له موږ سره د ملګرتیا مننه، د الله په امان.",
-    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/f1b7/live/b69abd80-efa6-11f1-99a1-253766e7ad8b.jpg",
-    "imgs": [
-     "https://ichef.bbci.co.uk/news/1200/branded_pashto/f1b7/live/b69abd80-efa6-11f1-99a1-253766e7ad8b.jpg",
-     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/f1b7/live/b69abd80-efa6-11f1-99a1-253766e7ad8b.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/9e4f/live/98dcc310-eefc-11f1-99a1-253766e7ad8b.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/a7f5/live/8323b5a0-ef25-11f1-a094-5fdc692f3e33.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/07ef/live/b3081760-eed6-11f1-a64f-31cf57881c52.jpg.webp"
-    ],
-    "link": "https://www.bbc.com/pashto/articles/ck62pn0ple75o?at_medium=RSS&at_campaign=rss",
+    "link": "https://www.bbc.com/pashto/articles/cqx2xl8gxj4lo?at_medium=RSS&at_campaign=rss",
     "source": "بي بي سي پښتو",
     "cat": "نړۍ"
+   },
+   {
+    "title": "د شپږ کلنې نجلۍ نادرې ناروغۍ مور یې اندېښمنه کړې",
+    "summary": "یوه شپږ کلنه نجلۍ په داسې یوه نادر روغتیايي حالت اخته ده چې د بدن بڼه یې د زړو خلکو په څېر ښکاري. د ماشومې مور وايي چې د خلکو ناوړه غبرګونونو او خبرو سخت ځورولې ده.",
+    "script": "یوه شپږ کلنه نجلۍ په یوه نادره ناروغۍ اخته ده. د دې روغتیايي حالت له امله، د هغې د بدن بڼه د زړو خلکو په څېر ښکاري. د دغې ماشومې مور وايي، د لور ناروغۍ او د خلکو ناوړه غبرګونونو سختې اندېښمنې کړې او ځورولې ده. د نوموړې په وینا، د خلکو خبرې ورته ډېرې دردونکې دي. دا وو د نن خبرونه. له موږ سره د ملګرتیا مننه، د الله په امان.",
+    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/4584/live/cd6bc090-e6eb-11f1-838b-c7ffc4ab34eb.jpg",
+    "imgs": [
+     "https://ichef.bbci.co.uk/news/1200/branded_pashto/4584/live/cd6bc090-e6eb-11f1-838b-c7ffc4ab34eb.jpg",
+     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/4584/live/cd6bc090-e6eb-11f1-838b-c7ffc4ab34eb.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/d5dc/live/e4b8e390-ef6a-11f1-9636-ad2d671f972f.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/4c19/live/c1234400-efbc-11f1-a094-5fdc692f3e33.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6571/live/aadb1bf0-efa3-11f1-a094-5fdc692f3e33.jpg.webp"
+    ],
+    "link": "https://www.bbc.com/pashto/articles/c5n4e0nj8ye7o?at_medium=RSS&at_campaign=rss",
+    "source": "بي بي سي پښتو",
+    "cat": "روغتیا"
    }
   ],
   "voices": {},
-  "status": "done",
-  "redo": null,
-  "auto": true,
-  "render_started": 1796372150.5661888,
-  "video": "https://youtu.be/gmhg7qN3LUU"
+  "status": "waiting",
+  "redo": null
  },
  "done": [
-  "2026-11-28-noon",
   "2026-11-28-evening",
   "2026-11-29-morning",
   "2026-11-29-noon",
@@ -67,7 +63,8 @@
   "2026-12-03-evening",
   "2026-12-04-morning",
   "2026-12-04-noon",
-  "2026-12-04-evening"
+  "2026-12-04-evening",
+  "2026-12-05-morning"
  ],
  "yt_device": null,
  "yt_channel": "Bisram Tv",
@@ -135,6 +132,8 @@
   "https://www.bbc.com/pashto/articles/c6rmgl3ge1rvo?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.com/pashto/articles/c539g4jxz9pxo?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.com/pashto/articles/cqy0e511r8z6o?at_medium=RSS&at_campaign=rss",
-  "https://www.bbc.com/pashto/articles/ck62pn0ple75o?at_medium=RSS&at_campaign=rss"
+  "https://www.bbc.com/pashto/articles/ck62pn0ple75o?at_medium=RSS&at_campaign=rss",
+  "https://www.bbc.com/pashto/articles/cqx2xl8gxj4lo?at_medium=RSS&at_campaign=rss",
+  "https://www.bbc.com/pashto/articles/c5n4e0nj8ye7o?at_medium=RSS&at_campaign=rss"
  ]
 }
