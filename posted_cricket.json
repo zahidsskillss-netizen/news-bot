@@ -467,7 +467,9 @@
 "https://www.crictracker.com/cricket-news/reports-gujarat-titans-punjab-kings-gearing-up-for-massive-ipl-2027-trade-deal/",
 "https://news.google.com/rss/articles/CBMipAFBVV95cUxOczZZLUtLQUxXajh4cHRUVWd5ckFQMGRwUGZSd21ULThURDV4dUtHallWWThtMDF5ajhoeldSaWVtam5JZEo5dlVaZnY0MEtEaVAzdmJkdFFrQjdlV1ZsclIyeGkwRl9lMEw1aFk0M2NIMl9aVzhSdEZZZ3I4ZmE4cGM1a3pJSGRqcTFLOXFod19iemtjbk03Zk1ndGhVRUpKNDhvaw?oc=5",
 "https://www.crictracker.com/cricket-news/no-better-place-than-chennai-josh-hazlewood-excited-for-historic-bbl-game-in-india/",
-"https://www.crictracker.com/cricket-match-predictions/ilt20-2026-match-21-dcp-vs-dv-match-prediction-who-will-win-todays-match-between-dubai-capitals-vs-desert-vipers-9798/"
+"https://www.crictracker.com/cricket-match-predictions/ilt20-2026-match-21-dcp-vs-dv-match-prediction-who-will-win-todays-match-between-dubai-capitals-vs-desert-vipers-9798/",
+"https://www.crictracker.com/cricket-news/harshitha-samarawickrama-named-sri-lanka-womens-captain-succeeding-chamari-athapaththu-3311/",
+"https://www.crictracker.com/cricket-news/sir-alastair-cook-issues-healthy-warning-to-vaibhav-sooryavanshi-about-test-cricket-1735/"
 ],
 "first_seen": {
 "https://www.crictracker.com/cricket-news/harshitha-samarawickrama-named-sri-lanka-womens-captain-succeeding-chamari-athapaththu-3311/": 1796463222.7834196,
@@ -639,9 +641,15 @@
 "summary": "د ۲۰۱۶ کال د نړیوالو شل اوریزو لړۍ (ILT20) په لړ کې به د دوبۍ کپیتلز او ډیزرټ وایپرز لوبډلې د ډسمبر په شپږمه نېټه د دوبۍ په نړیوال لوبغالي کې د یوې په زړه پورې لوبې لپاره د ۹۲م ځل لپاره مخامخ شي.",
 "img": "https://media.crictracker.com/media/attachments/1796464360392_Dubai-Capitals-vs-Desert-Vipers.jpeg",
 "source": "CricTracker"
+},
+{
+"title": "الیسټر کک: ویبهو سوریاونشي دې ټېسټ کرکټ کې د فشار پر وړاندې احتیاط وکړي",
+"summary": "د انګلستان پخواني پیاوړي توپوهونکي سر الیسټر کک د پنځلس کلن هندي لوبغاړي ویبهو سوریاونشي وړتیا ستایلې او په ټېسټ لوبو کې یې د هغه د بریا هیله څرګنده کړې ده. نوموړي په ورته وخت کې خبرداری ورکړی چې دا نوی ځوان به په اوږده فارمټ کې له بېساري او خورا سخت فشار سره مخ شي.",
+"img": "https://media.crictracker.com/media/attachments/1795519134914_Vaibhav-Sooryavanshi-.jpeg",
+"source": "CricTracker"
 }
 ],
-"last_post_ts": 1796470065.5524697,
+"last_post_ts": 1796470817.3136783,
 "titles": [
 [
 "000",
@@ -1249,6 +1257,32 @@
 "سیالي",
 "وایپرز",
 "ډیزرټ"
+],
+[
+"Alastair",
+"Cook",
+"Sir",
+"Sooryavanshi",
+"Test",
+"Vaibhav",
+"about",
+"cricket",
+"healthy",
+"issues",
+"to",
+"warning"
+],
+[
+"احتیاط",
+"الیسټر",
+"سوریاونشي",
+"فشار",
+"وړاندې",
+"وکړي",
+"ویبهو",
+"ټېسټ",
+"کرکټ",
+"کک"
 ]
 ],
 "log": [
@@ -1563,9 +1597,22 @@
 "source": "CricTracker",
 "cat": "کرکټ",
 "link": "https://www.crictracker.com/cricket-match-predictions/ilt20-2026-match-21-dcp-vs-dv-match-prediction-who-will-win-todays-match-between-dubai-capitals-vs-desert-vipers-9798/"
+},
+{
+"t": "2026-12-05T11:40:17.313730+00:00",
+"title": "الیسټر کک: ویبهو سوریاونشي دې ټېسټ کرکټ کې د فشار پر وړاندې احتیاط وکړي",
+"summary": "د انګلستان پخواني پیاوړي توپوهونکي سر الیسټر کک د پنځلس کلن هندي لوبغاړي ویبهو سوریاونشي وړتیا ستایلې او په ټېسټ لوبو کې یې د هغه د بریا هیله څرګنده کړې ده. نوموړي په ورته وخت کې خبرداری ورکړی چې دا نوی ځوان به په اوږده فارمټ کې له بېساري او خورا سخت فشار سره مخ شي.",
+"img": "https://media.crictracker.com/media/attachments/1795519134914_Vaibhav-Sooryavanshi-.jpeg",
+"imgs": [
+"https://media.crictracker.com/media/attachments/1795519134914_Vaibhav-Sooryavanshi-.jpeg",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75"
+],
+"source": "CricTracker",
+"cat": "کرکټ",
+"link": "https://www.crictracker.com/cricket-news/sir-alastair-cook-issues-healthy-warning-to-vaibhav-sooryavanshi-about-test-cricket-1735/"
 }
 ],
-"last_run": "2026-12-05T11:35:48.142106+00:00",
+"last_run": "2026-12-05T11:40:17.315855+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
