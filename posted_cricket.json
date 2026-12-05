@@ -513,16 +513,13 @@
 "https://www.crictracker.com/cricket-news/everyone-has-their-own-point-of-view-yograj-singh-on-gautam-gambhirs-nri-remarks/",
 "https://www.crictracker.com/cricket-news/sunil-gavaskar-is-the-best-player-in-the-world-these-things-can-be-avoided-mohammad-azharuddin-reacts-to-gautam-gambhirs-outburst/",
 "https://acb.af/en-US/post/wazir-mohammad-akbar-khan-provincial-grade-ii-event-begins-on-november-25",
-"https://acb.af/en-US/post/mahipar-stars-win-the-e-abdalifct2026-powered-by-supercola"
+"https://acb.af/en-US/post/mahipar-stars-win-the-e-abdalifct2026-powered-by-supercola",
+"https://www.crictracker.com/cricket-news/vinod-kambli-hospitalised-at-jupiter-hospital-thane-with-blood-clot-in-brain/"
 ],
-"first_seen": {},
-"fb_queue": [
-{
-"title": "د نیوزیلینډ پر وړاندې د استرالیا په غوره شوې لوبډله کې د ځینو لوبغاړو شاملېدل",
-"summary": "د نیوزیلینډ پر وړاندې راتلونکو سیالیو لپاره کوري روچیکيولي او جک کلیټن د خپلو غوره شمېرو پر بنسټ استرالیايي لوبډلې ته غوره شوي دي. دغه ټاکنې پر ځای بلل کېږي، خو د غوراوي کمېټې ځینو نورو وروستیو پرېکړو بیا پوښتنې راپورته کړې دي. دغو نویو پرېکړو د کرکټ څارونکي حیران کړي دي.",
-"img": "http://p.imgci.com/db/PICTURES/CMS/426000/426078.jpg",
-"source": "ESPNcricinfo"
+"first_seen": {
+"https://www.crictracker.com/cricket-news/vinod-kambli-hospitalised-at-jupiter-hospital-thane-with-blood-clot-in-brain/": 1796490264.887258
 },
+"fb_queue": [
 {
 "title": "چیتشور پوجارا د پیټ کمنز د توندو خبرو په اړه غبرګون وښود",
 "summary": "د هند پخواني توپوهونکي، چیتشور پوجارا، په ډاګه کړې چې د لوبو پر مهال یې د استرالیا د چټک توپ اچوونکي پیټ کمنز توندو خبرو ته هېڅ پام نه کاوه. دا پېښې د بارډر-ګاواسکر ټرافي په ګډون د دواړو لوبډلو په متقابلو سیالیو کې رامنځته شوې وې. هغه وویل چې د لوبې په اوږدو کې د کمنز دا ډول هڅو پر ده هېڅ اغېز نه کاوه.",
@@ -696,9 +693,15 @@
 "summary": "د ماهیپر ستورو لوبډلې د هندوکش سټرایکرز په ماتولو سره د احمدشاه ابدالي فرسټ کلاس سیالیو د نهم پړاو اتلولي خپله کړه. د دې لوبې په پایلوبه کې ماهیپر ستورو سیاله لوبډله د ۲۰۳ منډو په توپیر ماته کړه.",
 "img": "https://api.acb.af/storage/posts/6acc93798bdf1_1791791993.jpeg",
 "source": "د ACB کورنۍ سیالۍ"
+},
+{
+"title": "پخوانی هندی لوبغاړی ونود کامبلي روغتون ته انتقال شو",
+"summary": "د هند پخوانی چپ‌لاسی بیټر ونود کامبلي په مغز کې د وینو د پتلې ټوټې (blood clot) موندلو وروسته د ډسمبر په ۳ مه د تانې په ژوپیټر روغتون کې بستر شو.",
+"img": "https://media.crictracker.com/media/featureimage/2019/12/Vinod-Kambli.jpg",
+"source": "CricTracker"
 }
 ],
-"last_post_ts": 1796489521.06543,
+"last_post_ts": 1796490275.5518682,
 "titles": [
 [
 "000",
@@ -1816,6 +1819,29 @@
 "ماهیپر",
 "وګټله",
 "کلاس"
+],
+[
+"Hospital",
+"Jupiter",
+"Kambli",
+"Thane",
+"Vinod",
+"at",
+"blood",
+"brain",
+"clot",
+"hospitalised",
+"in",
+"with"
+],
+[
+"انتقال",
+"روغتون",
+"لوبغاړی",
+"هندی",
+"ونود",
+"پخوانی",
+"کامبلي"
 ]
 ],
 "log": [
@@ -2420,9 +2446,23 @@
 "source": "د ACB کورنۍ سیالۍ",
 "cat": "کرکټ",
 "link": "https://acb.af/en-US/post/mahipar-stars-win-the-e-abdalifct2026-powered-by-supercola"
+},
+{
+"t": "2026-12-05T17:04:35.551900+00:00",
+"title": "پخوانی هندی لوبغاړی ونود کامبلي روغتون ته انتقال شو",
+"summary": "د هند پخوانی چپ‌لاسی بیټر ونود کامبلي په مغز کې د وینو د پتلې ټوټې (blood clot) موندلو وروسته د ډسمبر په ۳ مه د تانې په ژوپیټر روغتون کې بستر شو.",
+"img": "https://media.crictracker.com/media/featureimage/2019/12/Vinod-Kambli.jpg",
+"imgs": [
+"https://media.crictracker.com/media/featureimage/2019/12/Vinod-Kambli.jpg",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fverified_badge.d38dfdcb.png&amp;w=40&amp;q=75",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75"
+],
+"source": "CricTracker",
+"cat": "کرکټ",
+"link": "https://www.crictracker.com/cricket-news/vinod-kambli-hospitalised-at-jupiter-hospital-thane-with-blood-clot-in-brain/"
 }
 ],
-"last_run": "2026-12-05T17:00:22.755943+00:00",
+"last_run": "2026-12-05T17:04:35.553722+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
