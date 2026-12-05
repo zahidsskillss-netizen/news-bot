@@ -506,6 +506,8 @@ def fb_caption(title, summary, source=None):
     if source:
         parts.append(f"سرچینه: {source}")
     parts.append(f"📢 ټلګرام: {HANDLE}")
+    if setting("FB_TAGS"):
+        parts.append(setting("FB_TAGS"))
     return "\n\n".join(parts)
 
 
@@ -551,7 +553,11 @@ def main():
         print(f"🤖 روباټ: @{me['result']['username']} | AI: {'هو' if GEMINI_KEY else 'نه'}")
 
     global FB
-    FB = fb.get_page(TOKEN, FB_PAGE_NAME) if (TOKEN and not DRY_RUN and not PROFILE) else None
+    if PROFILE:   # د دې چینل خپله فیسبوک پاڼه (د /facebook په وخت جوړېږي)
+        FB = fb.get_page(MAIN_TOKEN, FB_PAGE_NAME, os.path.join(HERE, f"fb_page_{PROFILE}.enc"), strict=True) \
+            if (TOKEN and not DRY_RUN and os.path.exists(os.path.join(HERE, f"fb_page_{PROFILE}.enc"))) else None
+    else:
+        FB = fb.get_page(TOKEN, FB_PAGE_NAME) if (TOKEN and not DRY_RUN) else None
     set_channel_photo()
     if FB:
         print(f"📘 فیسبوک: {FB[2]}")

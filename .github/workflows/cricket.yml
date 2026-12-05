@@ -34,7 +34,7 @@ jobs:
         run: |
           git config user.name "cricket-bot"
           git config user.email "news-bot@users.noreply.github.com"
-          [ -f posted_cricket.json ] && git add posted_cricket.json
+          for f in posted_cricket.json fb_page_cricket.enc; do [ -f "$f" ] && git add "$f"; done
           git diff --cached --quiet && exit 0
           git commit -m "cricket posted update"
           for i in 1 2 3 4 5; do

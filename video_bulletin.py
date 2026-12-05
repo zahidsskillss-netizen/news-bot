@@ -232,8 +232,20 @@ def handle(st, msg):
             say(st, "📘 نوی Token داسې ولېږئ:\n<code>/facebook EAAxxxx…</code>")
         else:
             import fb
-            ok, info = fb.reconnect(KEY, tok, "Bisram")
-            say(st, f"✅ فیسبوک بیا وصل شو: {info}" if ok else f"⚠️ فیسبوک وصل نه شو: {info}")
+            ok, info = fb.reconnect(KEY, tok, "Bisram,بصرام")
+            if not ok:
+                say(st, f"⚠️ فیسبوک وصل نه شو: {info}")
+            else:
+                lines = [f"✅ فیسبوک بیا وصل شو: {info}"]
+                ccfg = os.path.join(HERE, "config_cricket.json")
+                if os.path.exists(ccfg):
+                    cname = json.load(open(ccfg, encoding="utf-8")).get("FB_PAGE_NAME") or "Jahan"
+                    got = fb.reconnect_extra(KEY, cname, os.path.join(HERE, "fb_page_cricket.enc"))
+                    lines.append(f"✅ د کرکټ پاڼه: {got}" if got else
+                                 "⚠️ د کرکټ پاڼه ونه موندل شوه. پاڼې چې Token ورته اجازه لري: "
+                                 + "، ".join(fb.all_pages(KEY)) + "\nپه Graph API Explorer کې د Token جوړولو پر مهال "
+                                 "دواړه پاڼې وټاکئ.")
+                say(st, "\n".join(lines))
     elif text == "/youtube":
         try:
             dev = yt.start_device(KEY)

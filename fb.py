@@ -34,9 +34,11 @@ def _decrypt(path, key_source):
         return None
 
 
-def get_page(key_source, page_name=""):
-    """(page_id, page_token, page_name) ورکوي، یا None."""
-    page = _decrypt(PAGE_FILE, key_source)
+def get_page(key_source, page_name="", page_file=None, strict=False):
+    """(page_id, page_token, page_name) ورکوي، یا None.
+    page_file: د هرې پاڼې جلا فایل (لکه fb_page_cricket.enc). strict: که نوم سمون ونه خوري، هېڅ."""
+    page_file = page_file or PAGE_FILE
+    page = _decrypt(page_file, key_source)
     if page:
         return page["id"], page["token"], page.get("name", "")
 
@@ -59,10 +61,38 @@ def get_page(key_source, page_name=""):
         print(f"❌ فیسبوک: هېڅ پاڼه پیدا نه شوه: {(r.get('error') or {}).get('message', '')}")
         return None
     print("📘 فیسبوک پاڼې: " + "، ".join(p["name"] for p in pages))
-    chosen = next((p for p in pages if page_name and page_name.lower() in p["name"].lower()), pages[0])
-    encrypt_to(PAGE_FILE, {"id": chosen["id"], "token": chosen["access_token"], "name": chosen["name"]}, key_source)
+    names = [n.strip().lower() for n in (page_name or "").split(",") if n.strip()]
+    chosen = next((p for p in pages if any(n in p["name"].lower() for n in names)), None)
+    if not chosen:
+        if strict:
+            print(f"❌ فیسبوک: «{page_name}» پاڼه پیدا نه شوه")
+            return None
+        chosen = pages[0]
+    encrypt_to(page_file, {"id": chosen["id"], "token": chosen["access_token"], "name": chosen["name"]}, key_source)
     print(f"✅ فیسبوک پاڼه وټاکل شوه: {chosen['name']}")
     return chosen["id"], chosen["access_token"], chosen["name"]
+
+
+def all_pages(key_source):
+    """د User Token ټولې پاڼې (نومونه) — د راپور لپاره."""
+    sec = _decrypt(SECRET_FILE, key_source) or {}
+    try:
+        r = requests.get(f"{API}/oauth/access_token", params={
+            "grant_type": "fb_exchange_token", "client_id": sec["app_id"],
+            "client_secret": sec["app_secret"], "fb_exchange_token": sec["user_token"]}, timeout=30).json()
+        r = requests.get(f"{API}/me/accounts", params={"access_token": r["access_token"], "fields": "name",
+                                                       "limit": 100}, timeout=30).json()
+        return [p["name"] for p in r.get("data") or []]
+    except Exception:
+        return []
+
+
+def reconnect_extra(key_source, page_name, page_file):
+    """د بلې پاڼې (لکه کرکټ) Token له همغه User Token نه."""
+    if os.path.exists(page_file):
+        os.remove(page_file)
+    page = get_page(key_source, page_name, page_file, strict=True)
+    return page[2] if page else None
 
 
 def reconnect(key_source, user_token, page_name=""):
