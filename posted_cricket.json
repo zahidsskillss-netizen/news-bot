@@ -532,7 +532,8 @@
 "https://www.cricinfo.com/ci/content/story/1565779.html?ex_cid=OTC-RSS"
 ],
 "first_seen": {
-"https://www.crictracker.com/cricket-news/from-ravindra-jadeja-jasprit-bumrah-to-andrew-flintoff-cricketers-born-on-december-6/": 1796536624.824181
+"https://www.crictracker.com/cricket-news/from-ravindra-jadeja-jasprit-bumrah-to-andrew-flintoff-cricketers-born-on-december-6/": 1796536624.824181,
+"https://www.crictracker.com/cricket-news/watch-virat-kohli-builds-his-ultimate-odi-batter-three-indians-make-the-cut-rohit-sharma-and-ms-dhoni-left-out-0229/": 1796536870.462195
 },
 "fb_queue": [
 {
@@ -2556,7 +2557,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1565779.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-06T05:57:04.824305+00:00",
+"last_run": "2026-12-06T06:01:10.462316+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
