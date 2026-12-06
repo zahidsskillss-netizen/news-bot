@@ -302,13 +302,16 @@
 "https://www.engadget.com/2334046/why-laptops-need-plugged-in-best-gaming-performance/",
 "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
 "https://thenextweb.com/news/youtube-ai-music-subscription-royalties-voice-detection",
-"https://thenextweb.com/news/satya-nadella-two-frontiers-intelligence-ai-cost"
+"https://thenextweb.com/news/satya-nadella-two-frontiers-intelligence-ai-cost",
+"https://www.engadget.com/2334324/fitness-tracker-alternatives-to-ditch-fitbit/",
+"https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
 ],
 "first_seen": {
 "https://thenextweb.com/news/ai-safety-auditors-deadline-trump-task-force-accord": 1796574577.934635,
 "https://www.engadget.com/2337303/watch-chinas-tianwen-2-space-probe-pluck-a-sample-from-the-surface-of-an-asteroid/": 1796574816.5463848,
 "https://www.engadget.com/2334273/old-tech-habits-you-can-let-go-of/": 1796583976.084731,
-"https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store": 1796584438.858025
+"https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store": 1796584438.858025,
+"https://www.engadget.com/2334324/fitness-tracker-alternatives-to-ditch-fitbit/": 1796584674.5969665
 },
 "fb_queue": [
 {
@@ -376,9 +379,15 @@
 "summary": "د مایکرو سافټ مشر ستیا نادیلا په یوه تازه لیکنه کې ویلي چې اوسني د مصنوعي ځیرکتیا (AI) ماډلونه د ورځنیو دفتري چارو ترسره کولو لپاره پوره وړتیا لري. نوموړي پر لینکډین خپره شوې مقاله کې سپارښتنه کړې چې شرکتونه دې د مصنوعي ځیرکتیا کارونه د هر کار له ارزښت سره سم تنظیم کړي.",
 "img": "https://media.thenextweb.com/2026/10/satya-nadella-davos-2026-world-economic-forum.jpg",
 "source": "The Next Web"
+},
+{
+"title": "اپل د مصنوعي ځیرکتیا لپاره جلا پلورنځی جوړوي",
+"summary": "راپورونه وایي چې اپل شرکت هڅه کوي ترڅو د خپلو مصنوعي ځیرکتیا استازو (AI agents) لپاره یو ځانګړی اپلیکېشن پلورنځی جوړ کړي. دغه شرکت غواړي په سیري (Siri) کې د پرمختګ ترڅو د بهرنیو خدماتو سره د یوځای کولو ترڅنګ، نوې او پراخې اسانتیاوې خپلو کاروونکو ته وړاندې کړي.",
+"img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0%2C10.727837220746%2C100%2C78.544325558509&w=1200",
+"source": "The Verge"
 }
 ],
-"last_post_ts": 1796583742.924124,
+"last_post_ts": 1796584697.6524184,
 "titles": [
 [
 "AI",
@@ -613,6 +622,25 @@
 "ځواکمنه",
 "ځیرکتیا",
 "کارونو"
+],
+[
+"AI",
+"App",
+"Apple",
+"Store",
+"agents",
+"an",
+"build",
+"could",
+"for"
+],
+[
+"اپل",
+"جلا",
+"جوړوي",
+"مصنوعي",
+"پلورنځی",
+"ځیرکتیا"
 ]
 ],
 "log": [
@@ -773,8 +801,21 @@
 "source": "The Next Web",
 "cat": "ټکنالوژي",
 "link": "https://thenextweb.com/news/satya-nadella-two-frontiers-intelligence-ai-cost"
+},
+{
+"t": "2026-12-06T19:18:17.652452+00:00",
+"title": "اپل د مصنوعي ځیرکتیا لپاره جلا پلورنځی جوړوي",
+"summary": "راپورونه وایي چې اپل شرکت هڅه کوي ترڅو د خپلو مصنوعي ځیرکتیا استازو (AI agents) لپاره یو ځانګړی اپلیکېشن پلورنځی جوړ کړي. دغه شرکت غواړي په سیري (Siri) کې د پرمختګ ترڅو د بهرنیو خدماتو سره د یوځای کولو ترڅنګ، نوې او پراخې اسانتیاوې خپلو کاروونکو ته وړاندې کړي.",
+"img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0%2C10.727837220746%2C100%2C78.544325558509&w=1200",
+"imgs": [
+"https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0%2C10.727837220746%2C100%2C78.544325558509&w=1200",
+"https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+],
+"source": "The Verge",
+"cat": "ټکنالوژي",
+"link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
 }
 ],
-"last_run": "2026-12-06T19:13:58.858144+00:00",
+"last_run": "2026-12-06T19:18:17.653657+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
