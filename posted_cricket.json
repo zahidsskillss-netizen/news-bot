@@ -533,19 +533,15 @@
 "https://www.cricinfo.com/ci/content/story/1565780.html?ex_cid=OTC-RSS",
 "https://www.crictracker.com/cricket-news/watch-virat-kohli-builds-his-ultimate-odi-batter-three-indians-make-the-cut-rohit-sharma-and-ms-dhoni-left-out-0229/",
 "https://www.crictracker.com/cricket-news/from-ravindra-jadeja-jasprit-bumrah-to-andrew-flintoff-cricketers-born-on-december-6/",
-"https://www.crictracker.com/cricket-news/its-clear-the-team-management-is-not-happy-aakash-chopra-on-bhuvneshwar-kumar-being-dropped-from-t20i-squad-3779/"
+"https://www.crictracker.com/cricket-news/its-clear-the-team-management-is-not-happy-aakash-chopra-on-bhuvneshwar-kumar-being-dropped-from-t20i-squad-3779/",
+"https://www.crictracker.com/cricket-appeal/ipl-2027-auction-top-5-uncapped-indian-players-shortlisted/",
+"https://www.crictracker.com/cricket-news/apologise-or-resign-javed-akhtar-demands-gautam-gambhir-step-down-over-gavaskar-remarks-3856/"
 ],
 "first_seen": {
 "https://www.crictracker.com/cricket-news/apologise-or-resign-javed-akhtar-demands-gautam-gambhir-step-down-over-gavaskar-remarks-3856/": 1796538166.59414,
 "https://www.crictracker.com/cricket-appeal/ipl-2027-auction-top-5-uncapped-indian-players-shortlisted/": 1796538642.808553
 },
 "fb_queue": [
-{
-"title": "ډیرل میچل: استرالیا سره ټېسټ لوبو ته بشپړ چمتو او هیله‌من یو",
-"summary": "د نیوزیلینډ د کرکټ ملي لوبډلې لوبغاړی ډیرل میچل د استرالیا پر وړاندې د څلورو ټېسټ سیالیو راتلونکې لړۍ ته بې‌صبرانه انتظار باسي. دا سیالۍ به د روان کال د ډسمبر پر نهمه نېټه پیل شي. نیوزیلینډ هڅه کوي چې له ۱۹۸۵-۸۶ کلونو وروسته د لومړي ځل لپاره په استرالیا کې تاریخي بریا خپله کړي.",
-"img": "https://media.crictracker.com/media/featureimage/Daryl-Mitchell-in-Test.jpg",
-"source": "CricTracker"
-},
 {
 "title": "د پنجاب او ګجرات ترمنځ د لوبغاړو بدلېدل",
 "summary": "د آی پي ایل ۲۰۲۷ کوچني پېر ته په غبرګون کې، ګجرات ټایټنز د پنجاب کینګز څخه سوریانش شیج ترلاسه کوي. په همدې لړ کې ګورنور سنګ برار بیا د پنجاب لوبډلې ته ځي.",
@@ -719,9 +715,15 @@
 "summary": "اکاش چوپړا ویلي چې له نیوزیلینډ سره په لوبو کې د کمزوري عملکرد له امله ښکاري چې د هندي لوبډلې مدیریت له پهویشور کمار څخه راضي نه دی. نوموړی د سریلانکا پر وړاندې په یو ورځنیو او شل اوریزو لوبډلو کې نه دی لل شوی.",
 "img": "https://media.crictracker.com/media/attachments/1793363154580_Bhuvneshwar-Kumar--123-.jpeg",
 "source": "CricTracker"
+},
+{
+"title": "جاوید اختر د ګمبھیر د استعفا غوښتنه وکړه",
+"summary": "نامتو هندي سندرغاړي جاوید اختر د هند د کرکټ لوبډلې پر روزونکي ګوتم ګمبھیر تور پورې کړی چې د متبصرو پر وړاندې یې ناسمې خبرې کړې دي. نوموړي له ګمبھیر څخه غوښتي چې یا دې بښنه وغواړي او یا دې هم له خپله دندې لاس پر سر شي.",
+"img": "https://media.crictracker.com/media/attachments/1796211482021_Sunil-Gavaskar-and-Gautam-Gambhir.jpeg",
+"source": "CricTracker"
 }
 ],
-"last_post_ts": 1796538653.632398,
+"last_post_ts": 1796539389.7749653,
 "titles": [
 [
 "000",
@@ -1997,6 +1999,29 @@
 "چوپړا",
 "کمار",
 "کېدو"
+],
+[
+"Akhtar",
+"Apologise",
+"Gambhir",
+"Gautam",
+"Gavaskar",
+"Javed",
+"demands",
+"down",
+"or",
+"over",
+"remarks",
+"resign",
+"step"
+],
+[
+"اختر",
+"استعفا",
+"جاوید",
+"غوښتنه",
+"وکړه",
+"ګمبھیر"
 ]
 ],
 "log": [
@@ -2686,9 +2711,23 @@
 "source": "CricTracker",
 "cat": "کرکټ",
 "link": "https://www.crictracker.com/cricket-news/its-clear-the-team-management-is-not-happy-aakash-chopra-on-bhuvneshwar-kumar-being-dropped-from-t20i-squad-3779/"
+},
+{
+"t": "2026-12-06T06:43:09.775006+00:00",
+"title": "جاوید اختر د ګمبھیر د استعفا غوښتنه وکړه",
+"summary": "نامتو هندي سندرغاړي جاوید اختر د هند د کرکټ لوبډلې پر روزونکي ګوتم ګمبھیر تور پورې کړی چې د متبصرو پر وړاندې یې ناسمې خبرې کړې دي. نوموړي له ګمبھیر څخه غوښتي چې یا دې بښنه وغواړي او یا دې هم له خپله دندې لاس پر سر شي.",
+"img": "https://media.crictracker.com/media/attachments/1796211482021_Sunil-Gavaskar-and-Gautam-Gambhir.jpeg",
+"imgs": [
+"https://media.crictracker.com/media/attachments/1796211482021_Sunil-Gavaskar-and-Gautam-Gambhir.jpeg",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75",
+"https://media.crictracker.com/web/small/media/attachments/1786512592252_Untitled-design---2026-08-12T105949.webp"
+],
+"source": "CricTracker",
+"cat": "کرکټ",
+"link": "https://www.crictracker.com/cricket-news/apologise-or-resign-javed-akhtar-demands-gautam-gambhir-step-down-over-gavaskar-remarks-3856/"
 }
 ],
-"last_run": "2026-12-06T06:38:49.636950+00:00",
+"last_run": "2026-12-06T06:43:09.779021+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
