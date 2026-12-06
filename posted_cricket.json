@@ -540,20 +540,16 @@
 "https://news.google.com/rss/articles/CBMipwFBVV95cUxOejFva0hVd1h1RzVRcHVseHlJQXk5cWR4ZkhncXJZWjZOWGxiUXdxZDBqQXBqVFlRSmttWXU1b3JuT3hYZ3VjYXU0d1dtM1N1WVFQaUJMQzVlV2VJcTZOR0czR2lQOUhEZHEtdzFfMGgxbldta0djcXMwUkFfa0NiYjVHV1ZJUzJ4MVRxUjI0bDV0b0RSMVBodGVGd2pJaWF0OUhpcDIyYw?oc=5",
 "https://www.crictracker.com/cricket-news/nothing-can-compare-to-that-night-travis-head-ranks-2023-wc-final-ton-against-india-as-his-no-1-career-moment-2606/",
 "https://www.crictracker.com/cricket-news/focus-on-playing-as-a-batter-rohit-sharmas-advice-to-harmanpreet-kaur-ahead-of-inaugural-womens-champions-trophy-0513/",
-"https://www.cricinfo.com/ci/content/story/1565789.html?ex_cid=OTC-RSS"
+"https://www.cricinfo.com/ci/content/story/1565789.html?ex_cid=OTC-RSS",
+"https://www.cricinfo.com/ci/content/story/1565788.html?ex_cid=OTC-RSS"
 ],
 "first_seen": {
 "https://www.crictracker.com/cricket-news/sophie-devine-announces-wbbl-retirement-after-final-defeat-against-sixers-9712/": 1796543278.8564026,
 "https://www.cricinfo.com/ci/content/story/1565788.html?ex_cid=OTC-RSS": 1796544007.048568,
-"https://www.crictracker.com/cricket-news/dear-cricket-ravindra-jadeja-sends-message-after-odi-recall-for-sri-lanka-series-6951/": 1796544504.7206295
+"https://www.crictracker.com/cricket-news/dear-cricket-ravindra-jadeja-sends-message-after-odi-recall-for-sri-lanka-series-6951/": 1796544504.7206295,
+"https://www.crictracker.com/cricket-news/nzc-provides-crucial-update-on-kiwi-franchise-in-big-bash-league/": 1796544749.9760199
 },
 "fb_queue": [
-{
-"title": "د پاکستان او انګلستان ترمنځ د ځوانانو کرکټ لړۍ",
-"summary": "د انګلستان د ځوانانو کرکټ ملي لوبډله د دسمبر په پنځمه پاکستان ته سفر کوي. په دې سفر کې به دواړه لوبډلې درې یوه ورځنۍ او یوه ټېسټ لوبه ترسره کړي. کرکټ مینه وال کولای شي د دې سیالیو لیدلو لپاره اړوند ټلویزیوني چینلونه وکاروي.",
-"img": "https://www.wisden.com/static-assets/waf-images/97/9f/75/16-9/tBntPcJmfF.png",
-"source": "Wisden"
-},
 {
 "title": "سیډني سیکسرز د ډبلیو بي بي ایل اتلولي وګټله",
 "summary": "د سیډني سیکسرز لوبډلې په یوه ورونۍ او خورا په زړه پورې لوبه کې پرت سکورچرز ته په ماتې ورکولو سره د ۲۰۲۶ کال د ښځینه بېګ بېش لیګ (WBBL) اتلولي خپله کړه. دا بریا د املیا ګارډنر په عالي لوبغاړۍ تر لاسه شوه.",
@@ -727,9 +723,15 @@
 "summary": "جېک ویدرالډ په شیفیلډ شیلډ سیالیو کې د غوره ځلېدو له امله یو ځل بیا د استرالیا په ملي لوبډله کې ځای ترلاسه کړی دی. ورته مهال، د لوېدیځې استرالیا سپین توپ اچونکی کوري روکیچیولي هم د خپلو سپین غوراويو په لړ کې د لومړۍ لوبې کولو لپاره تر ارزونې لاندې دی. استرالیا هڅه کوي چې خپلو سپین غوراويو ته پراختیا ورکړي.",
 "img": "http://p.imgci.com/db/PICTURES/CMS/426100/426115.jpg",
 "source": "ESPNcricinfo"
+},
+{
+"title": "ټرویس هېډ په پرت ښار کې د مینه والو د غبرګون په اړه هیله څرګنده کړه",
+"summary": "د استرالیا کرکټ ملي لوبډلې لوبغاړي ټرویس هېډ تمه ښودلې چې په پرت ښار کې به نندارچیان د خپل هېواد لوبډله ونه غندي. دا اندېښنه وروسته له هغې راپورته شوه چې ښايي ځايي مینه وال د خپل سيمه‌یيز لوبغاړي کیمرون بنکرافټ د ننګه کولو په موخه دا کار وکړي. نوموړي هیله څرګنده کړې چې خلک به یوازې د کرکټ له لوبې خوند اخیستو لپاره لوبغالي ته راشي.",
+"img": "http://p.imgci.com/db/PICTURES/CMS/373100/373145.jpg",
+"source": "ESPNcricinfo"
 }
 ],
-"last_post_ts": 1796544014.9213562,
+"last_post_ts": 1796544758.796417,
 "titles": [
 [
 "000",
@@ -2132,6 +2134,32 @@
 "وروسته",
 "ویدرالډ",
 "ځلېدو"
+],
+[
+"Australia",
+"Head",
+"Perth",
+"booed",
+"doesn",
+"getting",
+"happen",
+"hope",
+"in",
+"it",
+"on",
+"potentially"
+],
+[
+"غبرګون",
+"مینه",
+"هیله",
+"هېډ",
+"والو",
+"ټرویس",
+"پرت",
+"څرګنده",
+"ښار",
+"کړه"
 ]
 ],
 "log": [
@@ -2886,9 +2914,21 @@
 "source": "ESPNcricinfo",
 "cat": "کرکټ",
 "link": "https://www.cricinfo.com/ci/content/story/1565789.html?ex_cid=OTC-RSS"
+},
+{
+"t": "2026-12-06T08:12:38.796458+00:00",
+"title": "ټرویس هېډ په پرت ښار کې د مینه والو د غبرګون په اړه هیله څرګنده کړه",
+"summary": "د استرالیا کرکټ ملي لوبډلې لوبغاړي ټرویس هېډ تمه ښودلې چې په پرت ښار کې به نندارچیان د خپل هېواد لوبډله ونه غندي. دا اندېښنه وروسته له هغې راپورته شوه چې ښايي ځايي مینه وال د خپل سيمه‌یيز لوبغاړي کیمرون بنکرافټ د ننګه کولو په موخه دا کار وکړي. نوموړي هیله څرګنده کړې چې خلک به یوازې د کرکټ له لوبې خوند اخیستو لپاره لوبغالي ته راشي.",
+"img": "http://p.imgci.com/db/PICTURES/CMS/373100/373145.jpg",
+"imgs": [
+"http://p.imgci.com/db/PICTURES/CMS/373100/373145.jpg"
+],
+"source": "ESPNcricinfo",
+"cat": "کرکټ",
+"link": "https://www.cricinfo.com/ci/content/story/1565788.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-06T08:08:24.720774+00:00",
+"last_run": "2026-12-06T08:12:38.798908+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
