@@ -531,18 +531,13 @@
 "https://www.crictracker.com/cricket-news/fact-check-did-gautam-gambhir-attend-rinku-singhs-wedding-2319/",
 "https://www.cricinfo.com/ci/content/story/1565779.html?ex_cid=OTC-RSS",
 "https://www.cricinfo.com/ci/content/story/1565780.html?ex_cid=OTC-RSS",
-"https://www.crictracker.com/cricket-news/watch-virat-kohli-builds-his-ultimate-odi-batter-three-indians-make-the-cut-rohit-sharma-and-ms-dhoni-left-out-0229/"
+"https://www.crictracker.com/cricket-news/watch-virat-kohli-builds-his-ultimate-odi-batter-three-indians-make-the-cut-rohit-sharma-and-ms-dhoni-left-out-0229/",
+"https://www.crictracker.com/cricket-news/from-ravindra-jadeja-jasprit-bumrah-to-andrew-flintoff-cricketers-born-on-december-6/"
 ],
 "first_seen": {
 "https://www.crictracker.com/cricket-news/from-ravindra-jadeja-jasprit-bumrah-to-andrew-flintoff-cricketers-born-on-december-6/": 1796536624.824181
 },
 "fb_queue": [
-{
-"title": "پيټ کمنز د بارډر-ګاوسکر جام تر ایشیز ډېر سخت او ننګوونکی وباله",
-"summary": "د استرالیا لوبډلمشر پيټ کمنز ویلي چې د هند پر وړاندې د بارډر-ګاوسکر جام سیالۍ د ایشیز ټېسټ لوبو په پرتله ډېرې سختې دي. دا څرګندونې داسې مهال کېږي چې استرالیا به په ۲۰۲۷ کال کې د پنځو ټېسټ لوبو د لړۍ لپاره هند ته سفر کوي. د دغه سفر لومړۍ لوبه به د ۲۰۲۷ کال د جنورۍ په ۲۱مه نېټه په ناګپور کې پیل شي.",
-"img": "https://media.crictracker.com/media/attachments/1780836536354_Untitled-design---2026-06-07T181853.jpeg",
-"source": "CricTracker"
-},
 {
 "title": "پنجاب او ګجرات لوبډلو دوه لوبغاړي بدل کړل",
 "summary": "د پنجاب کینګز او ګجرات ټایټنز کرکټ فرنچایزونو د ۲۰۲۵ کال په تر ټولو لوی بولۍ کې اخیستل شوي دوه نه تجربه لرونکي لوبغاړي، هریانش شیج او ګورنور برار، له یو بل سره تبادله کړل. یاد دواړه لوبغاړي لا په نړیواله کچه ندي لوبیدلي.",
@@ -716,9 +711,15 @@
 "summary": "هندي ستوري ویرات کوهلي په یوه مرکه کې د یوې ورځنۍ کرکټ د تر ټولو پیاوړي او مثالي لوبغاړي د جوړولو لپاره اووه افسانوي لوبغاړي وټاکل. په دې نوملړ کې درې هندي لوبغاړي ځای شول، خو په زړه پورې دا ده چې روهیت شرما او ایم ایس دوني پکې نه وو یاد شوي.",
 "img": "https://media.crictracker.com/media/attachments/1790574162768_Virat-Kohli-and-Sachin-Tendulkar.jpeg",
 "source": "CricTracker"
+},
+{
+"title": "د ډسمبر شپږمه: د کرکټ د نامتو ستورو زوکړې ورځ",
+"summary": "د ډسمبر شپږمه د کرکټ په تاریخ کې د څو وتلو کورنیو او بهرنیو لوبغاړو د زیږون ورځ ده. په دې ورځ د هند او نورو هېوادونو ګڼو نوموتیو لوبغاړو نړۍ ته سترګې غړولې دي.",
+"img": "https://media.crictracker.com/media/attachments/1781601219178_Untitled-design---2026-06-16T144313.jpeg",
+"source": "CricTracker"
 }
 ],
-"last_post_ts": 1796537176.7882836,
+"last_post_ts": 1796537927.2364047,
 "titles": [
 [
 "000",
@@ -1941,6 +1942,28 @@
 "ورځنی",
 "ویرات",
 "کوهلي"
+],
+[
+"Andrew",
+"Bumrah",
+"Cricketers",
+"December",
+"Flintoff",
+"From",
+"Jadeja",
+"Jasprit",
+"Ravindra",
+"born",
+"on",
+"to"
+],
+[
+"زوکړې",
+"ستورو",
+"شپږمه",
+"نامتو",
+"ډسمبر",
+"کرکټ"
 ]
 ],
 "log": [
@@ -2602,9 +2625,24 @@
 "source": "CricTracker",
 "cat": "کرکټ",
 "link": "https://www.crictracker.com/cricket-news/watch-virat-kohli-builds-his-ultimate-odi-batter-three-indians-make-the-cut-rohit-sharma-and-ms-dhoni-left-out-0229/"
+},
+{
+"t": "2026-12-06T06:18:47.236448+00:00",
+"title": "د ډسمبر شپږمه: د کرکټ د نامتو ستورو زوکړې ورځ",
+"summary": "د ډسمبر شپږمه د کرکټ په تاریخ کې د څو وتلو کورنیو او بهرنیو لوبغاړو د زیږون ورځ ده. په دې ورځ د هند او نورو هېوادونو ګڼو نوموتیو لوبغاړو نړۍ ته سترګې غړولې دي.",
+"img": "https://media.crictracker.com/media/attachments/1781601219178_Untitled-design---2026-06-16T144313.jpeg",
+"imgs": [
+"https://media.crictracker.com/media/attachments/1781601219178_Untitled-design---2026-06-16T144313.jpeg",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fverified_badge.d38dfdcb.png&amp;w=40&amp;q=75",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75",
+"https://media.crictracker.com/web/small/media/attachments/1782035922395_FotoJet---2026-06-21T152816.webp"
+],
+"source": "CricTracker",
+"cat": "کرکټ",
+"link": "https://www.crictracker.com/cricket-news/from-ravindra-jadeja-jasprit-bumrah-to-andrew-flintoff-cricketers-born-on-december-6/"
 }
 ],
-"last_run": "2026-12-06T06:14:32.713956+00:00",
+"last_run": "2026-12-06T06:18:47.239089+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
