@@ -532,18 +532,15 @@
 "https://www.cricinfo.com/ci/content/story/1565779.html?ex_cid=OTC-RSS",
 "https://www.cricinfo.com/ci/content/story/1565780.html?ex_cid=OTC-RSS",
 "https://www.crictracker.com/cricket-news/watch-virat-kohli-builds-his-ultimate-odi-batter-three-indians-make-the-cut-rohit-sharma-and-ms-dhoni-left-out-0229/",
-"https://www.crictracker.com/cricket-news/from-ravindra-jadeja-jasprit-bumrah-to-andrew-flintoff-cricketers-born-on-december-6/"
+"https://www.crictracker.com/cricket-news/from-ravindra-jadeja-jasprit-bumrah-to-andrew-flintoff-cricketers-born-on-december-6/",
+"https://www.crictracker.com/cricket-news/its-clear-the-team-management-is-not-happy-aakash-chopra-on-bhuvneshwar-kumar-being-dropped-from-t20i-squad-3779/"
 ],
 "first_seen": {
-"https://www.crictracker.com/cricket-news/apologise-or-resign-javed-akhtar-demands-gautam-gambhir-step-down-over-gavaskar-remarks-3856/": 1796538166.59414
+"https://www.crictracker.com/cricket-news/apologise-or-resign-javed-akhtar-demands-gautam-gambhir-step-down-over-gavaskar-remarks-3856/": 1796538166.59414,
+"https://www.crictracker.com/cricket-news/its-clear-the-team-management-is-not-happy-aakash-chopra-on-bhuvneshwar-kumar-being-dropped-from-t20i-squad-3779/": 1796538642.808553,
+"https://www.crictracker.com/cricket-appeal/ipl-2027-auction-top-5-uncapped-indian-players-shortlisted/": 1796538642.808553
 },
 "fb_queue": [
-{
-"title": "پنجاب او ګجرات لوبډلو دوه لوبغاړي بدل کړل",
-"summary": "د پنجاب کینګز او ګجرات ټایټنز کرکټ فرنچایزونو د ۲۰۲۵ کال په تر ټولو لوی بولۍ کې اخیستل شوي دوه نه تجربه لرونکي لوبغاړي، هریانش شیج او ګورنور برار، له یو بل سره تبادله کړل. یاد دواړه لوبغاړي لا په نړیواله کچه ندي لوبیدلي.",
-"img": "http://p.imgci.com/db/PICTURES/CMS/424900/424916.jpg",
-"source": "ESPNcricinfo"
-},
 {
 "title": "ډیرل میچل: استرالیا سره ټېسټ لوبو ته بشپړ چمتو او هیله‌من یو",
 "summary": "د نیوزیلینډ د کرکټ ملي لوبډلې لوبغاړی ډیرل میچل د استرالیا پر وړاندې د څلورو ټېسټ سیالیو راتلونکې لړۍ ته بې‌صبرانه انتظار باسي. دا سیالۍ به د روان کال د ډسمبر پر نهمه نېټه پیل شي. نیوزیلینډ هڅه کوي چې له ۱۹۸۵-۸۶ کلونو وروسته د لومړي ځل لپاره په استرالیا کې تاریخي بریا خپله کړي.",
@@ -717,9 +714,15 @@
 "summary": "د ډسمبر شپږمه د کرکټ په تاریخ کې د څو وتلو کورنیو او بهرنیو لوبغاړو د زیږون ورځ ده. په دې ورځ د هند او نورو هېوادونو ګڼو نوموتیو لوبغاړو نړۍ ته سترګې غړولې دي.",
 "img": "https://media.crictracker.com/media/attachments/1781601219178_Untitled-design---2026-06-16T144313.jpeg",
 "source": "CricTracker"
+},
+{
+"title": "د هندي لوبډلې څخه د پهویشور کمار ل لرې کېدو په اړه د اکاش چوپړا څرګندونې",
+"summary": "اکاش چوپړا ویلي چې له نیوزیلینډ سره په لوبو کې د کمزوري عملکرد له امله ښکاري چې د هندي لوبډلې مدیریت له پهویشور کمار څخه راضي نه دی. نوموړی د سریلانکا پر وړاندې په یو ورځنیو او شل اوریزو لوبډلو کې نه دی لل شوی.",
+"img": "https://media.crictracker.com/media/attachments/1793363154580_Bhuvneshwar-Kumar--123-.jpeg",
+"source": "CricTracker"
 }
 ],
-"last_post_ts": 1796537927.2364047,
+"last_post_ts": 1796538653.632398,
 "titles": [
 [
 "000",
@@ -1964,6 +1967,37 @@
 "نامتو",
 "ډسمبر",
 "کرکټ"
+],
+[
+"Aakash",
+"Bhuvneshwar",
+"Chopra",
+"It",
+"Kumar",
+"T20I",
+"being",
+"clear",
+"dropped",
+"from",
+"happy",
+"is",
+"management",
+"not",
+"on",
+"squad",
+"team",
+"the"
+],
+[
+"اکاش",
+"لرې",
+"لوبډلې",
+"هندي",
+"پهویشور",
+"څرګندونې",
+"چوپړا",
+"کمار",
+"کېدو"
 ]
 ],
 "log": [
@@ -2640,9 +2674,22 @@
 "source": "CricTracker",
 "cat": "کرکټ",
 "link": "https://www.crictracker.com/cricket-news/from-ravindra-jadeja-jasprit-bumrah-to-andrew-flintoff-cricketers-born-on-december-6/"
+},
+{
+"t": "2026-12-06T06:30:53.632439+00:00",
+"title": "د هندي لوبډلې څخه د پهویشور کمار ل لرې کېدو په اړه د اکاش چوپړا څرګندونې",
+"summary": "اکاش چوپړا ویلي چې له نیوزیلینډ سره په لوبو کې د کمزوري عملکرد له امله ښکاري چې د هندي لوبډلې مدیریت له پهویشور کمار څخه راضي نه دی. نوموړی د سریلانکا پر وړاندې په یو ورځنیو او شل اوریزو لوبډلو کې نه دی لل شوی.",
+"img": "https://media.crictracker.com/media/attachments/1793363154580_Bhuvneshwar-Kumar--123-.jpeg",
+"imgs": [
+"https://media.crictracker.com/media/attachments/1793363154580_Bhuvneshwar-Kumar--123-.jpeg",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75"
+],
+"source": "CricTracker",
+"cat": "کرکټ",
+"link": "https://www.crictracker.com/cricket-news/its-clear-the-team-management-is-not-happy-aakash-chopra-on-bhuvneshwar-kumar-being-dropped-from-t20i-squad-3779/"
 }
 ],
-"last_run": "2026-12-06T06:26:46.019698+00:00",
+"last_run": "2026-12-06T06:30:53.634031+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
