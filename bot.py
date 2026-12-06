@@ -42,7 +42,11 @@ CHANNEL = setting("TELEGRAM_CHANNEL")          # لکه: @mynewschannel
 SIGNATURE = setting("CHANNEL_SIGNATURE")       # د هر پوسټ په پای کې (اختیاري)
 CARD_STYLE = setting("CARD_STYLE") or "1"   # 1-5، یا "auto" چې هر ځل بدل شي
 FB_PAGE_NAME = setting("FB_PAGE_NAME")         # که څو پاڼې لرئ، د پاڼې نوم
+if PROFILE and not CHANNEL:                       # چینل د /connect په وخت پخپله موندل شوی
+    CHANNEL = (_tok or {}).get("channel", "")
 HANDLE = setting("CARD_HANDLE") or ("t.me/" + CHANNEL.lstrip("@") if CHANNEL else "")  # پر کارت لیکل کېږي
+if setting("CARD_HEADER"):
+    os.environ["CARD_HEADER"] = setting("CARD_HEADER")
 MAX_PER_RUN = 1                                                  # په هر ځل یو خبر
 MIN_GAP_MIN = int(setting("MIN_GAP_MIN") or 20)                   # د دوو خبرونو ترمنځ لږ تر لږه دقیقې
 MIN_SCORE = int(setting("MIN_SCORE") or 4)                        # له دې ټیټ ارزښت خبرونه نه خپرېږي
@@ -104,6 +108,17 @@ class _Entry(dict):
     """feedparser ته ورته (e.get / e.link)."""
     def __getattr__(self, k):
         return self.get(k)
+
+
+FILTER_WORDS = [w.strip().lower() for w in setting("FILTER_WORDS").split(",") if w.strip()]
+
+
+def topic_match(entry):
+    """د * سرچینو لپاره: FILTER_WORDS (که وي)، که نه کرکټ."""
+    if not FILTER_WORDS:
+        return is_cricket(entry)
+    text = (entry.get("title", "") + " " + entry.get("summary", ""))[:800].lower()
+    return any(w in text for w in FILTER_WORDS)
 
 
 def gnews_url(link):
@@ -594,7 +609,7 @@ def main():
         except Exception as e:
             print(f"⚠️ {name} راونه رسېد: {e}")
             continue
-        only_cricket = name.endswith("*")              # په سرچینه کې یوازې د کرکټ خبرونه
+        only_cricket = name.endswith("*")              # په سرچینه کې یوازې د چینل موضوع (کرکټ یا FILTER_WORDS)
         if url.startswith("html:") and url not in state.setdefault("seeded", []):
             # نېټه نه لري: لومړی ځل اوسني خبرونه زاړه ګڼل کېږي، یوازې له دې وروسته نوي خبرونه
             state["posted"].extend(e.get("link") for e in feed.entries)
@@ -602,7 +617,7 @@ def main():
             print(f"  🌱 {name}: {len(feed.entries)} اوسني خبرونه زاړه وګڼل شول")
             continue
         for e in feed.entries:
-            if not is_news(e) or (only_cricket and not is_cricket(e)):
+            if not is_news(e) or (only_cricket and not topic_match(e)):
                 continue
             link = e.get("link") or e.get("id")
             if link and link not in seen:

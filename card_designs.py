@@ -1,3 +1,4 @@
+import os
 """
 د Bisram TV ۵ نوي ډیزاینونه (۶ تر ۱۰) — د زاهد د بېلګو له مخې، په پښتو (ښي-کیڼ) بڼه.
 ۶ ورځپاڼه · ۷ سپین کارت · ۸ براوزر · ۹ بشپړ انځور · ۱۰ خبرپاڼه
@@ -375,10 +376,13 @@ def style11(title, summary, handle, photo, source):
     RED_ = (232, 30, 44)
     # لوګو (پورته کیڼ)
     lg = logo(250)
+    if lg.width > lg.height * 2:                   # پلن لوګو لږ لوی
+        lg = logo(320)
     img.alpha_composite(lg, (36, 26))
     # سرلیکي نښه: «د کرکټ تازه خبرونه» — «تازه» سور
     fh = font(HEAD, 86)
-    words = [("د کرکټ", WHITE), ("تازه", RED_), ("خبرونه", WHITE)]
+    hdr = (os.environ.get("CARD_HEADER") or "د کرکټ|تازه|خبرونه").split("|")
+    words = [(w, RED_ if i == 1 else WHITE) for i, w in enumerate(hdr)]
     x = W - 56
     for wd, col in words:
         rtl(d, (x, 46), wd, fh, col, "ra")
