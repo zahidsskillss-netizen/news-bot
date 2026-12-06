@@ -582,21 +582,18 @@
 "https://www.crictracker.com/cricket-news/nathan-lyons-2017-relationship-controversy-left-australian-teammates-feeling-betrayed-reveals-khawaja-7742/",
 "https://www.crictracker.com/cricket-match-predictions/sa-vs-ban-3rd-odi-match-prediction-who-will-win-todays-match-between-south-africa-vs-bangladesh/",
 "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeWljdFhEUFVBLXJZZWp2QllTekJmVUVCOF9YQloyVnFPWXEtN3pwODhuUGlIam1VN3BVdUlQeXFxc0hyaWJDSWQxLThrVElyajlGSW5JMzhSanZaMmx6WEEwWllLYlZrNjBNcUd4cTJfcWRfcnE4VnlIODhfQ2Jxcm1jdUlfektkUTJWREthdjVPOC1SQmo1VkljSzNvcHNZeE44amFlcVBWa0l6V05rOGxJelpZSDZN?oc=5",
-"https://www.crictracker.com/cricket-news/tristan-stubbs-surpasses-david-miller-to-create-new-south-african-odi-record-0391/"
+"https://www.crictracker.com/cricket-news/tristan-stubbs-surpasses-david-miller-to-create-new-south-african-odi-record-0391/",
+"https://www.crictracker.com/cricket-news/india-vs-sri-lanka-3-players-who-returned-to-indias-odi-squad-3550/",
+"https://www.cricinfo.com/ci/content/story/1565882.html?ex_cid=OTC-RSS"
 ],
 "first_seen": {
 "https://www.cricinfo.com/ci/content/story/1565882.html?ex_cid=OTC-RSS": 1796563238.1478336,
 "https://www.cricinfo.com/ci/content/story/1565887.html?ex_cid=OTC-RSS": 1796563238.1478336,
 "https://www.crictracker.com/cricket-news/i-feel-helpless-in-the-whole-thing-i-cant-do-anything-to-fix-it-ricky-ponting-on-sandpaper-gate/": 1796563238.1478336,
-"https://www.crictracker.com/cricket-news/batting-depth-gives-south-africa-selectors-headaches-says-batting-coach-ashwell-prince-1048/": 1796563478.942134
+"https://www.crictracker.com/cricket-news/batting-depth-gives-south-africa-selectors-headaches-says-batting-coach-ashwell-prince-1048/": 1796563478.942134,
+"https://www.crictracker.com/cricket-news/india-vs-sri-lanka-3-players-who-returned-to-indias-odi-squad-3550/": 1796563721.0624187
 },
 "fb_queue": [
-{
-"title": "د ګمبھیر په خبرو د یوګراج سینګ غبرګون",
-"summary": "پخواني هندي کرکټ همکار یوګراج سینګ د ملي لوبډلې روزونکي ګمبھیر د هغو څرګندونو په اړه له روانو ناندریو ځان لیرې کړی، چې په کې یې د بهر مېشتو هنديانو او پخوانیو لوبغاړو په هکله خبرې کړې وې. نوموړي ویلي چې هر څوک خپل نظر لري.",
-"img": "https://media.crictracker.com/media/attachments/1751970492619_Yograj-Singh-and-Gautam-Gambhir.jpeg",
-"source": "CricTracker"
-},
 {
 "title": "د ګمبھیر او ګواسکر په شخړه کې د ازهرالدین غبرګون",
 "summary": "پخواني هندي کپتان محمد ازهرالدین د ګوتم ګمبھیر او سنیل ګواسکر ترمنځ په روانه شخړه کې د ګواسکر ننګه کړې ده. نوموړي پر ګمبھیر غږ کړی چې په داسې مسایلو کې دې له زغم څخه کار واخلي.",
@@ -770,9 +767,15 @@
 "summary": "۲۵ کلن ټرسټن سټبز په ګکېربها کې خپله دویمه یوه ورځنۍ سلیزه ووهله او د ډېوېډ ملر پخوانی ریکارډ یې مات کړ. د نوموړي په دې ښه لوبدند سره سویلي افریقا خپله سیالي وګټله او په لړۍ کې یې برلاسی وموند.",
 "img": "https://media.crictracker.com/media/attachments/1778150930473_Untitled-design---2026-05-07T161843.jpeg",
 "source": "CricTracker"
+},
+{
+"title": "سویلي افریقا پر بنګله‌دېش د بریا په لټه کې",
+"summary": "سویلي افریقا تر دې دمه د یو ورځنیو لوبو لړۍ خپله کړې ده. دوی هڅه کوي چې په راتلونکې لوبه کې هم بریا خپله کړي او لړۍ په ۳-۰ پای ته ورسوي.",
+"img": "http://p.imgci.com/db/PICTURES/CMS/426000/426098.jpg",
+"source": "ESPNcricinfo"
 }
 ],
-"last_post_ts": 1796563000.0598166,
+"last_post_ts": 1796563735.8911428,
 "titles": [
 [
 "000",
@@ -2577,6 +2580,24 @@
 "ملر",
 "ټرسټن",
 "ډېوېډ"
+],
+[
+"Bangladesh",
+"Deflated",
+"board",
+"desperate",
+"get",
+"on",
+"the",
+"to"
+],
+[
+"افریقا",
+"بریا",
+"بنګله",
+"دېش",
+"سویلي",
+"لټه"
 ]
 ],
 "log": [
@@ -3559,9 +3580,21 @@
 "source": "CricTracker",
 "cat": "کرکټ",
 "link": "https://www.crictracker.com/cricket-news/tristan-stubbs-surpasses-david-miller-to-create-new-south-african-odi-record-0391/"
+},
+{
+"t": "2026-12-06T13:28:55.891178+00:00",
+"title": "سویلي افریقا پر بنګله‌دېش د بریا په لټه کې",
+"summary": "سویلي افریقا تر دې دمه د یو ورځنیو لوبو لړۍ خپله کړې ده. دوی هڅه کوي چې په راتلونکې لوبه کې هم بریا خپله کړي او لړۍ په ۳-۰ پای ته ورسوي.",
+"img": "http://p.imgci.com/db/PICTURES/CMS/426000/426098.jpg",
+"imgs": [
+"http://p.imgci.com/db/PICTURES/CMS/426000/426098.jpg"
+],
+"source": "ESPNcricinfo",
+"cat": "کرکټ",
+"link": "https://www.cricinfo.com/ci/content/story/1565882.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-06T13:24:38.942303+00:00",
+"last_run": "2026-12-06T13:28:55.894129+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
