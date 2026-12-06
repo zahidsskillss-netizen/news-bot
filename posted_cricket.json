@@ -539,18 +539,15 @@
 "https://www.cricinfo.com/ci/content/story/1565785.html?ex_cid=OTC-RSS",
 "https://news.google.com/rss/articles/CBMipwFBVV95cUxOejFva0hVd1h1RzVRcHVseHlJQXk5cWR4ZkhncXJZWjZOWGxiUXdxZDBqQXBqVFlRSmttWXU1b3JuT3hYZ3VjYXU0d1dtM1N1WVFQaUJMQzVlV2VJcTZOR0czR2lQOUhEZHEtdzFfMGgxbldta0djcXMwUkFfa0NiYjVHV1ZJUzJ4MVRxUjI0bDV0b0RSMVBodGVGd2pJaWF0OUhpcDIyYw?oc=5",
 "https://www.crictracker.com/cricket-news/nothing-can-compare-to-that-night-travis-head-ranks-2023-wc-final-ton-against-india-as-his-no-1-career-moment-2606/",
-"https://www.crictracker.com/cricket-news/focus-on-playing-as-a-batter-rohit-sharmas-advice-to-harmanpreet-kaur-ahead-of-inaugural-womens-champions-trophy-0513/"
+"https://www.crictracker.com/cricket-news/focus-on-playing-as-a-batter-rohit-sharmas-advice-to-harmanpreet-kaur-ahead-of-inaugural-womens-champions-trophy-0513/",
+"https://www.cricinfo.com/ci/content/story/1565789.html?ex_cid=OTC-RSS"
 ],
 "first_seen": {
-"https://www.crictracker.com/cricket-news/sophie-devine-announces-wbbl-retirement-after-final-defeat-against-sixers-9712/": 1796543278.8564026
+"https://www.crictracker.com/cricket-news/sophie-devine-announces-wbbl-retirement-after-final-defeat-against-sixers-9712/": 1796543278.8564026,
+"https://www.cricinfo.com/ci/content/story/1565788.html?ex_cid=OTC-RSS": 1796544007.048568,
+"https://www.cricinfo.com/ci/content/story/1565789.html?ex_cid=OTC-RSS": 1796544007.048568
 },
 "fb_queue": [
-{
-"title": "الیسټر کک: ویبهو سوریاونشي دې ټېسټ کرکټ کې د فشار پر وړاندې احتیاط وکړي",
-"summary": "د انګلستان پخواني پیاوړي توپوهونکي سر الیسټر کک د پنځلس کلن هندي لوبغاړي ویبهو سوریاونشي وړتیا ستایلې او په ټېسټ لوبو کې یې د هغه د بریا هیله څرګنده کړې ده. نوموړي په ورته وخت کې خبرداری ورکړی چې دا نوی ځوان به په اوږده فارمټ کې له بېساري او خورا سخت فشار سره مخ شي.",
-"img": "https://media.crictracker.com/media/attachments/1795519134914_Vaibhav-Sooryavanshi-.jpeg",
-"source": "CricTracker"
-},
 {
 "title": "د پاکستان او انګلستان ترمنځ د ځوانانو کرکټ لړۍ",
 "summary": "د انګلستان د ځوانانو کرکټ ملي لوبډله د دسمبر په پنځمه پاکستان ته سفر کوي. په دې سفر کې به دواړه لوبډلې درې یوه ورځنۍ او یوه ټېسټ لوبه ترسره کړي. کرکټ مینه وال کولای شي د دې سیالیو لیدلو لپاره اړوند ټلویزیوني چینلونه وکاروي.",
@@ -724,9 +721,15 @@
 "summary": "د هند د کرکټ پخواني لوبمشر روهیت شرما د ښځینه وو نویو اتلانو ټرافي سیالیو په درشل کې له هرمنپریت کور سره خپله تجربه شریکه کړه. هغه ورته مشوره ورکړه چې د لوبډلمشرۍ پر ځای دې پام یوازې پر خپله توپ وهنه او نورو کنټرولېدونکو چارو راټول کړي.",
 "img": "https://media.crictracker.com/media/attachments/1784525076441_sfefe3wfg.jpeg",
 "source": "CricTracker"
+},
+{
+"title": "ویدرالډ د غوره ځلېدو وروسته بېرته د استرالیا ملي لوبډلې ته وبلل شو",
+"summary": "جېک ویدرالډ په شیفیلډ شیلډ سیالیو کې د غوره ځلېدو له امله یو ځل بیا د استرالیا په ملي لوبډله کې ځای ترلاسه کړی دی. ورته مهال، د لوېدیځې استرالیا سپین توپ اچونکی کوري روکیچیولي هم د خپلو سپین غوراويو په لړ کې د لومړۍ لوبې کولو لپاره تر ارزونې لاندې دی. استرالیا هڅه کوي چې خپلو سپین غوراويو ته پراختیا ورکړي.",
+"img": "http://p.imgci.com/db/PICTURES/CMS/426100/426115.jpg",
+"source": "ESPNcricinfo"
 }
 ],
-"last_post_ts": 1796543289.4646325,
+"last_post_ts": 1796544014.9213562,
 "titles": [
 [
 "000",
@@ -2108,6 +2111,27 @@
 "لارښوونه",
 "هرمنپریت",
 "کور"
+],
+[
+"Australia",
+"Shield",
+"Weatherald",
+"after",
+"earns",
+"recall",
+"run",
+"stunning"
+],
+[
+"استرالیا",
+"بېرته",
+"غوره",
+"لوبډلې",
+"ملي",
+"وبلل",
+"وروسته",
+"ویدرالډ",
+"ځلېدو"
 ]
 ],
 "log": [
@@ -2850,9 +2874,21 @@
 "source": "CricTracker",
 "cat": "کرکټ",
 "link": "https://www.crictracker.com/cricket-news/focus-on-playing-as-a-batter-rohit-sharmas-advice-to-harmanpreet-kaur-ahead-of-inaugural-womens-champions-trophy-0513/"
+},
+{
+"t": "2026-12-06T08:00:14.921390+00:00",
+"title": "ویدرالډ د غوره ځلېدو وروسته بېرته د استرالیا ملي لوبډلې ته وبلل شو",
+"summary": "جېک ویدرالډ په شیفیلډ شیلډ سیالیو کې د غوره ځلېدو له امله یو ځل بیا د استرالیا په ملي لوبډله کې ځای ترلاسه کړی دی. ورته مهال، د لوېدیځې استرالیا سپین توپ اچونکی کوري روکیچیولي هم د خپلو سپین غوراويو په لړ کې د لومړۍ لوبې کولو لپاره تر ارزونې لاندې دی. استرالیا هڅه کوي چې خپلو سپین غوراويو ته پراختیا ورکړي.",
+"img": "http://p.imgci.com/db/PICTURES/CMS/426100/426115.jpg",
+"imgs": [
+"http://p.imgci.com/db/PICTURES/CMS/426100/426115.jpg"
+],
+"source": "ESPNcricinfo",
+"cat": "کرکټ",
+"link": "https://www.cricinfo.com/ci/content/story/1565789.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-06T07:56:05.478928+00:00",
+"last_run": "2026-12-06T08:00:14.923783+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
