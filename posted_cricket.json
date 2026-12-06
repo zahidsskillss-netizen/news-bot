@@ -584,20 +584,18 @@
 "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeWljdFhEUFVBLXJZZWp2QllTekJmVUVCOF9YQloyVnFPWXEtN3pwODhuUGlIam1VN3BVdUlQeXFxc0hyaWJDSWQxLThrVElyajlGSW5JMzhSanZaMmx6WEEwWllLYlZrNjBNcUd4cTJfcWRfcnE4VnlIODhfQ2Jxcm1jdUlfektkUTJWREthdjVPOC1SQmo1VkljSzNvcHNZeE44amFlcVBWa0l6V05rOGxJelpZSDZN?oc=5",
 "https://www.crictracker.com/cricket-news/tristan-stubbs-surpasses-david-miller-to-create-new-south-african-odi-record-0391/",
 "https://www.crictracker.com/cricket-news/india-vs-sri-lanka-3-players-who-returned-to-indias-odi-squad-3550/",
-"https://www.cricinfo.com/ci/content/story/1565882.html?ex_cid=OTC-RSS"
+"https://www.cricinfo.com/ci/content/story/1565882.html?ex_cid=OTC-RSS",
+"https://www.crictracker.com/cricket-news/erin-burns-announces-wbbl-retirement-after-2026-final/",
+"https://www.crictracker.com/cricket-news/the-ipl-is-very-long-faf-du-plessis-weighs-in-on-marco-jansens-shocking-ipl-retirement-5603/"
 ],
 "first_seen": {
 "https://www.cricinfo.com/ci/content/story/1565887.html?ex_cid=OTC-RSS": 1796563238.1478336,
 "https://www.crictracker.com/cricket-news/i-feel-helpless-in-the-whole-thing-i-cant-do-anything-to-fix-it-ricky-ponting-on-sandpaper-gate/": 1796563238.1478336,
-"https://www.crictracker.com/cricket-news/batting-depth-gives-south-africa-selectors-headaches-says-batting-coach-ashwell-prince-1048/": 1796563478.942134
+"https://www.crictracker.com/cricket-news/batting-depth-gives-south-africa-selectors-headaches-says-batting-coach-ashwell-prince-1048/": 1796563478.942134,
+"https://www.crictracker.com/cricket-news/erin-burns-announces-wbbl-retirement-after-2026-final/": 1796564671.758601,
+"https://www.crictracker.com/cricket-news/the-ipl-is-very-long-faf-du-plessis-weighs-in-on-marco-jansens-shocking-ipl-retirement-5603/": 1796564671.758601
 },
 "fb_queue": [
-{
-"title": "د ګمبھیر او ګواسکر په شخړه کې د ازهرالدین غبرګون",
-"summary": "پخواني هندي کپتان محمد ازهرالدین د ګوتم ګمبھیر او سنیل ګواسکر ترمنځ په روانه شخړه کې د ګواسکر ننګه کړې ده. نوموړي پر ګمبھیر غږ کړی چې په داسې مسایلو کې دې له زغم څخه کار واخلي.",
-"img": "https://media.crictracker.com/media/attachments/1785218442584_Untitled-design---2026-07-28T113036.jpeg",
-"source": "CricTracker"
-},
 {
 "title": "ماهیپر ستورو د احمدشاه ابدالي فرسټ کلاس اتلولي وګټله",
 "summary": "د ماهیپر ستورو لوبډلې د هندوکش سټرایکرز په ماتولو سره د احمدشاه ابدالي فرسټ کلاس سیالیو د نهم پړاو اتلولي خپله کړه. د دې لوبې په پایلوبه کې ماهیپر ستورو سیاله لوبډله د ۲۰۳ منډو په توپیر ماته کړه.",
@@ -771,9 +769,15 @@
 "summary": "سویلي افریقا تر دې دمه د یو ورځنیو لوبو لړۍ خپله کړې ده. دوی هڅه کوي چې په راتلونکې لوبه کې هم بریا خپله کړي او لړۍ په ۳-۰ پای ته ورسوي.",
 "img": "http://p.imgci.com/db/PICTURES/CMS/426000/426098.jpg",
 "source": "ESPNcricinfo"
+},
+{
+"title": "ډوپلیسی د مارکو جانسن د آی پي ایل پرېښودو په اړه غبرګون وښود",
+"summary": "سویلي افریقايي چټک توپ اچونکي مارکو جانسن د ۲۰۲۷ کال یو ورځني نړیوال جام ته د چمتووالي او شخصي هوساینې په موخه له انډین پریمیر لیګ (آی پي ایل) څخه د څه‌کېدو پرېکړه وکړه. فاف ډوپلیسی د هغه د دې پرېکړې په اړه ویلي چې یاد لیګ ډېر اوږد دی.",
+"img": "https://media.crictracker.com/media/attachments/1747456925442_Faf-Du-Plessis.jpeg",
+"source": "CricTracker"
 }
 ],
-"last_post_ts": 1796563735.8911428,
+"last_post_ts": 1796564682.6264603,
 "titles": [
 [
 "000",
@@ -2596,6 +2600,34 @@
 "دېش",
 "سویلي",
 "لټه"
+],
+[
+"Faf",
+"IPL",
+"Jansen",
+"Marco",
+"Plessis",
+"The",
+"du",
+"in",
+"is",
+"long",
+"on",
+"retirement",
+"shocking",
+"very",
+"weighs"
+],
+[
+"آی",
+"ایل",
+"جانسن",
+"غبرګون",
+"مارکو",
+"وښود",
+"پرېښودو",
+"پي",
+"ډوپلیسی"
 ]
 ],
 "log": [
@@ -3590,9 +3622,24 @@
 "source": "ESPNcricinfo",
 "cat": "کرکټ",
 "link": "https://www.cricinfo.com/ci/content/story/1565882.html?ex_cid=OTC-RSS"
+},
+{
+"t": "2026-12-06T13:44:42.626498+00:00",
+"title": "ډوپلیسی د مارکو جانسن د آی پي ایل پرېښودو په اړه غبرګون وښود",
+"summary": "سویلي افریقايي چټک توپ اچونکي مارکو جانسن د ۲۰۲۷ کال یو ورځني نړیوال جام ته د چمتووالي او شخصي هوساینې په موخه له انډین پریمیر لیګ (آی پي ایل) څخه د څه‌کېدو پرېکړه وکړه. فاف ډوپلیسی د هغه د دې پرېکړې په اړه ویلي چې یاد لیګ ډېر اوږد دی.",
+"img": "https://media.crictracker.com/media/attachments/1747456925442_Faf-Du-Plessis.jpeg",
+"imgs": [
+"https://media.crictracker.com/media/attachments/1747456925442_Faf-Du-Plessis.jpeg",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fverified_badge.d38dfdcb.png&amp;w=40&amp;q=75",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75",
+"https://media.crictracker.com/web/small/media/attachments/1793508998129_Marco-Jansen.webp"
+],
+"source": "CricTracker",
+"cat": "کرکټ",
+"link": "https://www.crictracker.com/cricket-news/the-ipl-is-very-long-faf-du-plessis-weighs-in-on-marco-jansens-shocking-ipl-retirement-5603/"
 }
 ],
-"last_run": "2026-12-06T13:36:45.643404+00:00",
+"last_run": "2026-12-06T13:44:42.628369+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
