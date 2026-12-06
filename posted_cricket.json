@@ -524,9 +524,12 @@
 "https://news.google.com/rss/articles/CBMiigFBVV95cUxNX1ZEallvOW5SWkxQYmRrRHdJZHZVYkRYM0Q2WDdzLWxwOWRFRk1OdWFQUWNQeXREeThCQWtuaWdTdllBVGtIMVo5X2RlRXFqZDBsOFVVaUVVenkzU3FpbWx0clZiOGV1NUxBbHE3UnJ6UVBBVlgwZ3Noa0hMbVFQMnY5UG8yQ2xraEE?oc=5",
 "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU0hYSFA2SWZMZDd0RmNmZHJqT3RQMVM4X0VUaW5JUnppcGpxLVNxM25saWlBVmpPUTVJeGtmRDVqcEl4VlBYUW0wUmtsWFFZWGxqYXRFTWZUZnlOaFU4VnlEU0ZMRXpQeE4tMEE5c1BCVmtaM1pQMktSYzhhYjJSLWRyajBPOS1HYXNvSG9qR2RqQXFKc0NDMWFZQlZPWURnNjNibmE0UXROUG9odFZrcWlZQUs?oc=5",
 "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR0FVNFp6clNsN3dPYWg2TzRtbmg0TWxRYmE0OTdZbkdXLXY2SVpYYjlmUmh2Rk5sV2lDeGh0QjRsVTNmUndGN2lCN3NyS2xGTWpfTVBjM1EtSlJfai1CcWp1ZUNRVkZhNEVFcUxWMVVPTjRYTGZSWGk4TVcyb1RRc0lfLVhPbzY0NlVST3NUcVM2UXVtX2Y0VzJrejU2TVpDbHJ3Y3daQW00TkZGYmhrR1lFbVRRWmNC?oc=5",
-"https://news.google.com/rss/articles/CBMiT0FVX3lxTE0yQnhDQXEyMlVOMVlkdkEwRUprUWpkOTlSLWptZTM3RE9DTXVQcVVYUzVESkhyUnVhcFZqVk81OXRQVVRNcWVLNkRPZXExcjQ?oc=5"
+"https://news.google.com/rss/articles/CBMiT0FVX3lxTE0yQnhDQXEyMlVOMVlkdkEwRUprUWpkOTlSLWptZTM3RE9DTXVQcVVYUzVESkhyUnVhcFZqVk81OXRQVVRNcWVLNkRPZXExcjQ?oc=5",
+"https://www.cricinfo.com/ci/content/story/1565777.html?ex_cid=OTC-RSS"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.cricinfo.com/ci/content/story/1565777.html?ex_cid=OTC-RSS": 1796529040.8869164
+},
 "fb_queue": [
 {
 "title": "مارک وا د سټوارټ لا د تقاعد په اړه شوې ادعاوې په کلکه رد کړې",
@@ -2518,7 +2521,7 @@
 "link": "https://acb.af/en-US/post/afghanabdalyan-defeat-hong-kong-to-end-asia-cup-campaign-on-a-winning-note"
 }
 ],
-"last_run": "2026-12-06T03:46:33.264578+00:00",
+"last_run": "2026-12-06T03:50:44.203478+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
