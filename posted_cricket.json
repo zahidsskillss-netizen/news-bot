@@ -573,16 +573,13 @@
 "https://www.crictracker.com/cricket-news/i-feel-gt-will-benefit-more-from-this-trade-aakash-chopra-on-gurnoor-brar-suryansh-shedge-swap/",
 "https://www.cricinfo.com/ci/content/story/1565881.html?ex_cid=OTC-RSS",
 "https://www.crictracker.com/cricket-analysis/india-vs-sri-lanka-indias-strongest-playing-xi-for-the-odi-series-7182/",
-"https://www.wisden.com/cricket-news/vrinda-dinesh-hits-five-sixes-over-en-route-fourth-fifty-five-t20-innings"
+"https://www.wisden.com/cricket-news/vrinda-dinesh-hits-five-sixes-over-en-route-fourth-fifty-five-t20-innings",
+"https://www.crictracker.com/cricket-news/he-reminded-me-of-hardik-pandya-aakash-chopras-huge-statement-after-naman-dhirs-snub-for-ind-vs-sl-odis/"
 ],
-"first_seen": {},
-"fb_queue": [
-{
-"title": "د کرکټ نړیوال جام غوراوي پړاو؛ عربي اماراتو جرسي ته ماتې ورکړه",
-"summary": "د کرکټ نړیوال جام د غوراوي پړاو په پیل شویو سیالیو کې، جرسي لوبډلې د عربي متحده اماراتو پر وړاندې په خپله لومړۍ لوبه کې درنه ماتې وخوړه. جرسي د دې سیالیو پيل ډېر سخت تجربه کړ.",
-"img": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/ab5f/live/3e0a8e90-f082-11f1-9b2c-21ae2dafa001.jpg",
-"source": "BBC Sport"
+"first_seen": {
+"https://www.crictracker.com/cricket-news/he-reminded-me-of-hardik-pandya-aakash-chopras-huge-statement-after-naman-dhirs-snub-for-ind-vs-sl-odis/": 1796560499.2101676
 },
+"fb_queue": [
 {
 "title": "وسیم جعفر د لکنو د ۴۷ کروړو روپیو پر لګښت شک څرګند کړ",
 "summary": "پخواني هندوستاني لوبغاړي وسیم جعفر د آی پي ایل د راتلونکي پړاو لپاره د لکنو سوپر ګایینټس پر لوبډلمشرۍ او د لوبغاړو پر پېرلو اندېښنه ښودلې ده. نوموړي ویلي، سره له دې چې دغه لوبډله لویه بودیجه لري، خو بیا هم د یوه متوازن او قوي ترکیب جوړول ورته ستونزمن برښي.",
@@ -756,9 +753,15 @@
 "summary": "د هند «الف» لوبډلې لوبغاړې وریندا دنیش په یوه اور کې پنځه پرله‌پسې شپږیزې ترلاسه کړې. هغې په یوازې ۲۷ توپونو د ۸۳ منډو په کولو سره خپله لوبډله بریا ته ورسوله.",
 "img": "https://www.wisden.com/static-assets/waf-images/74/ef/8e/16-9/zNpgRYgEsF.jpg",
 "source": "Wisden"
+},
+{
+"title": "د اکارش چوپړا څرګندونې د نمن دھیر په اړه",
+"summary": "اکاش چوپړا ویلي چې هند د نیوزیلینډ په سفر کې د نمن دھیر له ښه ځلېدو سره سره، د واشنګټن سندر غوښتنه کړې ده. نوموړي نمن دھیر د هاردیک پاندیا سره پرتله کړی دی.",
+"img": "https://media.crictracker.com/media/attachments/1792740692965_Naman-Dhir-.jpeg",
+"source": "CricTracker"
 }
 ],
-"last_post_ts": 1796559769.6106508,
+"last_post_ts": 1796560559.445629,
 "titles": [
 [
 "000",
@@ -2488,6 +2491,34 @@
 "ووهلې",
 "پنځه",
 "یوه"
+],
+[
+"Aakash",
+"Chopra",
+"Dhir",
+"Hardik",
+"He",
+"IND",
+"Naman",
+"ODIs",
+"Pandya",
+"SL",
+"after",
+"for",
+"huge",
+"me",
+"of",
+"reminded",
+"snub",
+"statement",
+"vs"
+],
+[
+"اکارش",
+"دھیر",
+"نمن",
+"څرګندونې",
+"چوپړا"
 ]
 ],
 "log": [
@@ -3426,9 +3457,23 @@
 "source": "Wisden",
 "cat": "کرکټ",
 "link": "https://www.wisden.com/cricket-news/vrinda-dinesh-hits-five-sixes-over-en-route-fourth-fifty-five-t20-innings"
+},
+{
+"t": "2026-12-06T12:35:59.445671+00:00",
+"title": "د اکارش چوپړا څرګندونې د نمن دھیر په اړه",
+"summary": "اکاش چوپړا ویلي چې هند د نیوزیلینډ په سفر کې د نمن دھیر له ښه ځلېدو سره سره، د واشنګټن سندر غوښتنه کړې ده. نوموړي نمن دھیر د هاردیک پاندیا سره پرتله کړی دی.",
+"img": "https://media.crictracker.com/media/attachments/1792740692965_Naman-Dhir-.jpeg",
+"imgs": [
+"https://media.crictracker.com/media/attachments/1792740692965_Naman-Dhir-.jpeg",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fverified_badge.d38dfdcb.png&amp;w=40&amp;q=75",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75"
+],
+"source": "CricTracker",
+"cat": "کرکټ",
+"link": "https://www.crictracker.com/cricket-news/he-reminded-me-of-hardik-pandya-aakash-chopras-huge-statement-after-naman-dhirs-snub-for-ind-vs-sl-odis/"
 }
 ],
-"last_run": "2026-12-06T12:30:54.272512+00:00",
+"last_run": "2026-12-06T12:35:59.447774+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
