@@ -528,16 +528,13 @@
 "https://www.cricinfo.com/ci/content/story/1565777.html?ex_cid=OTC-RSS",
 "https://news.google.com/rss/articles/CBMisAFBVV95cUxPS2lrS3FNcmNVSWR5eURpZEJwazdIU1J3R1ZqZm5zS3lsemRwYUlnRk5NS3VhdGp0WlgxWmx5dk9ldjBZcGZ0T3FGcnJLam90R3FiejBWVVBvOFpRU2JIalBGenFmTVFmYjFEOU5xbnRGODU5Wl8zVlVnVWF3QU92ZlNOUFc3akZwdUFCdlFyTDExZXluN0tMNDZjXzJMUUFIZGZqZzNlMHVuS0hncmJycdIBrAFBVV95cUxQVWt1a0FQUldtUldMOEJoOFptWjB1M08tcjItbGc5RnVMRERKY0wyeXk5cnZESFZlUkVfUEZBandnXzhDWC0wczVGVS1FM1Y2SkpaNHNOdUJhb1NxZ3RlX3M2VEhHbTgwVXQxRmNaZS1mLUJrZ3hnRzduSGUtVFR1d0NjMzRXeWlVZmNFN3h5bDZTdkZ2TjBUYk5MdmdjNDBQQWd2M2hXTWRtZzFR?oc=5",
 "https://www.crictracker.com/cricket-news/i-felt-like-i-could-have-vomited-ashleigh-gardner-on-wbbl-final-thriller-6613/",
-"https://www.crictracker.com/cricket-news/fact-check-did-gautam-gambhir-attend-rinku-singhs-wedding-2319/"
+"https://www.crictracker.com/cricket-news/fact-check-did-gautam-gambhir-attend-rinku-singhs-wedding-2319/",
+"https://www.cricinfo.com/ci/content/story/1565779.html?ex_cid=OTC-RSS"
 ],
-"first_seen": {},
-"fb_queue": [
-{
-"title": "مارک وا د سټوارټ لا د تقاعد په اړه شوې ادعاوې په کلکه رد کړې",
-"summary": "د استرالیا پخواني کرکټر مارک وا د سټوارټ لا هغه څرګندونې په بشپړ ډول بې‌بنسټه وبللې چې ګواکې د ده د یوې خبرې له امله هغه له نړیوال کرکټه تقاعد کړی و. لا ویلي و چې په ۱۹۹۹ کال کې د جامو بدلولو په خونه کې د مارک وا د یوې تبصرې له امله یې له لوبو لاس واخیست. مارک وا اوس دا کیسه رد کړې او حقیقت یې نه بولي.",
-"img": "https://media.crictracker.com/media/attachments/1759583718241_Mark-Waugh.jpeg",
-"source": "CricTracker"
+"first_seen": {
+"https://www.cricinfo.com/ci/content/story/1565779.html?ex_cid=OTC-RSS": 1796536315.1252704
 },
+"fb_queue": [
 {
 "title": "د جدیجا پر بیرته راتګ د هند پخواني لوبغاړي نيوکه",
 "summary": "د هند پخواني چټک بریدګر ګوډا ګنیش د سریلانکا پر وړاندې راتلونکې یو ورځنۍ لړۍ لپاره د رویندرا جدیجا پر بیا ځلي ټاکل کېدو کلکې نیوکې کړې دي. هغه دا پرېکړه د شا تګ په لوري یو ګام بللې ده.",
@@ -711,9 +708,15 @@
 "summary": "افغان ابدالیانو لوبډلې د ځوانانو اسیا جام په وروستۍ لوبه کې هانګ کانګ ته په اوو وېکټو ماتې ورکړه. افغان لوبغاړو په دې سیالیو کې په یوه غوره او هر اړخیزه بریا سره خپل سفر پای ته ورساوه.",
 "img": "https://api.acb.af/storage/posts/6b041353ce46f_1795429203.jpeg",
 "source": "د افغانستان کرکټ بورډ"
+},
+{
+"title": "ملایچزوک لویدیځې استرالیا ته بریا وګټله",
+"summary": "کیران ایلیوټ په دغه لومړۍ درجې لوبه کې د نهو وېکټو ترڅنګ په مهمو منډو سره خپله ټولګړې لوبه بشپړه کړه. ملایچزوک هم په خپله لومړۍ درجې ډبو کې په ښه سپن بولۍ سره لویدیځې استرالیا ته بریا ورپه برخه کړه.",
+"img": "http://p.imgci.com/db/PICTURES/CMS/426100/426140.jpg",
+"source": "ESPNcricinfo"
 }
 ],
-"last_post_ts": 1796501184.9942746,
+"last_post_ts": 1796536376.5319114,
 "titles": [
 [
 "000",
@@ -1886,6 +1889,25 @@
 "هانګ",
 "ورکړه",
 "کانګ"
+],
+[
+"Australia",
+"Malajczuk",
+"Western",
+"class",
+"debut",
+"first",
+"on",
+"spins",
+"to",
+"victory"
+],
+[
+"استرالیا",
+"بریا",
+"لویدیځې",
+"ملایچزوک",
+"وګټله"
 ]
 ],
 "log": [
@@ -2520,9 +2542,21 @@
 "source": "د افغانستان کرکټ بورډ",
 "cat": "کرکټ",
 "link": "https://acb.af/en-US/post/afghanabdalyan-defeat-hong-kong-to-end-asia-cup-campaign-on-a-winning-note"
+},
+{
+"t": "2026-12-06T05:52:56.531944+00:00",
+"title": "ملایچزوک لویدیځې استرالیا ته بریا وګټله",
+"summary": "کیران ایلیوټ په دغه لومړۍ درجې لوبه کې د نهو وېکټو ترڅنګ په مهمو منډو سره خپله ټولګړې لوبه بشپړه کړه. ملایچزوک هم په خپله لومړۍ درجې ډبو کې په ښه سپن بولۍ سره لویدیځې استرالیا ته بریا ورپه برخه کړه.",
+"img": "http://p.imgci.com/db/PICTURES/CMS/426100/426140.jpg",
+"imgs": [
+"http://p.imgci.com/db/PICTURES/CMS/426100/426140.jpg"
+],
+"source": "ESPNcricinfo",
+"cat": "کرکټ",
+"link": "https://www.cricinfo.com/ci/content/story/1565779.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-06T05:47:53.611566+00:00",
+"last_run": "2026-12-06T05:52:56.533619+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
