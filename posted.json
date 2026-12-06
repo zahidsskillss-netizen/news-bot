@@ -691,9 +691,10 @@
 "https://www.ariananews.af/ps/%d8%af-%d8%b1%d9%88%d8%ba%d8%aa%db%8c%d8%a7%d9%8a%d9%8a-%d9%85%d8%b1%da%a9%d8%b2%d9%88%d9%86%d9%88-%d8%af-%d8%aa%da%93%d9%84%d9%88-%d9%be%d9%87-%d8%a7%da%93%d9%87-%d9%87%db%90%da%85-%d9%87%d9%88%da%a9/",
 "https://www.ariananews.af/ps/%d8%a8%d8%a7%d9%86%da%a9-%d8%ac%d9%87%d8%a7%d9%86%db%8c-%d8%af%d8%b1-%d9%be%db%8c-%d8%aa%d8%a3%d9%85%db%8c%d9%86-%db%b1%db%b0%db%b0-%d9%85%db%8c%d9%84%db%8c%d8%a7%d8%b1%d8%af-%d8%af%d8%a7%d9%84%d8%b1/",
 "https://shamshadnews.com/%d8%a7%d8%ad%d9%85%d8%af-%d8%ae%d8%a7%d9%86-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d8%aa%d9%87%d8%9b-%d9%84%d9%87-%da%a9%d8%a7%d8%a8%d9%84-%d8%b3%d8%b1%d9%87-%d8%aa%d8%b1%db%8c%d9%86%da%ab%d9%84/",
-"https://www.ariananews.af/ps/%d8%af%db%8c%d8%af%d8%a7%d8%b1-%d8%b3%d9%81%db%8c%d8%b1-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a8%d8%a7-%d8%b1%d8%a6%db%8c%d8%b3%d8%ac%d9%85%d9%87%d9%88%d8%b1-%d8%a7%d9%88/"
+"https://www.ariananews.af/ps/%d8%af%db%8c%d8%af%d8%a7%d8%b1-%d8%b3%d9%81%db%8c%d8%b1-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a8%d8%a7-%d8%b1%d8%a6%db%8c%d8%b3%d8%ac%d9%85%d9%87%d9%88%d8%b1-%d8%a7%d9%88/",
+"https://www.bbc.com/pashto/articles/ckreg0rl82r7o?at_medium=RSS&at_campaign=rss"
 ],
-"last_run": "2026-12-06T07:45:04.994812+00:00",
+"last_run": "2026-12-06T07:49:32.430662+00:00",
 "titles": [
 [
 "اندېښ",
@@ -3325,6 +3326,25 @@
 "سفیر",
 "لیدنه",
 "ولسمشر"
+],
+[
+"دوحې",
+"سیمه",
+"غوښتنه",
+"فورم",
+"همکارۍ",
+"کمولو",
+"کړکېچونو",
+"ییزې"
+],
+[
+"دوحې",
+"سیمه",
+"غونډه",
+"غوښتنه",
+"همکارۍ",
+"وشوه",
+"ییزې"
 ]
 ],
 "log": [
@@ -4709,11 +4729,36 @@
 "source": "اریانا نیوز پښتو",
 "cat": "سیاست",
 "link": "https://www.ariananews.af/ps/%d8%af%db%8c%d8%af%d8%a7%d8%b1-%d8%b3%d9%81%db%8c%d8%b1-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a8%d8%a7-%d8%b1%d8%a6%db%8c%d8%b3%d8%ac%d9%85%d9%87%d9%88%d8%b1-%d8%a7%d9%88/"
+},
+{
+"t": "2026-12-06T07:49:32.428111+00:00",
+"title": "د دوحې په غونډه کې د سیمه‌ییزې همکارۍ غوښتنه وشوه",
+"summary": "د ایران، قطر، سعودي عربستان، ترکیې، پاکستان او مصر بهرنیو چارو وزیرانو په دوحه فورم کې ټینګار کړی چې د سیمې روان کړکېچونه باید د ګډو همکاریو له لارې هوار شي. دغه غوښتنه په داسې حال کې شوې چې په هرمز تنګي کې پر پنځو تېلو وروستیو ټانکرونو د چاودنو او اورلګېدنې خبرونه ورکړل شوي دي.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/10ab/live/c8dc9f70-f147-11f1-99a1-253766e7ad8b.jpg",
+"imgs": [
+"https://ichef.bbci.co.uk/news/1200/branded_pashto/10ab/live/c8dc9f70-f147-11f1-99a1-253766e7ad8b.jpg",
+"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/10ab/live/c8dc9f70-f147-11f1-99a1-253766e7ad8b.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/7c8f/live/2538ed30-c40e-11f1-bc2e-018d645d8d21.png.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/f930/live/730502b0-ec90-11f1-99b6-a35a62fa4264.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/4584/live/cd6bc090-e6eb-11f1-838b-c7ffc4ab34eb.jpg.webp"
+],
+"source": "بي بي سي پښتو",
+"cat": "سیاست",
+"link": "https://www.bbc.com/pashto/articles/ckreg0rl82r7o?at_medium=RSS&at_campaign=rss"
 }
 ],
 "first_seen": {
 "https://www.ariananews.af/ps/%d8%b3%d8%a7%d8%b2%d9%85%d8%a7%d9%86-%d9%85%d9%84%d9%84-%d9%86%d8%b4%d8%b3%d8%aa-%d9%88%db%8c%da%98%d9%87-%d8%af%d8%b1%d8%a8%d8%a7%d8%b1%d9%87-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86/": 1796542626.8813314,
-"https://www.ariananews.af/ps/%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%b3%d9%81%db%8c%d8%b1-%d8%a7%d9%88-%d8%af-%d8%a7%d8%b2%d8%a8%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d9%88%d9%84%d8%b3%d9%85%d8%b4%d8%b1-%d8%af/": 1796542865.2614815
+"https://www.ariananews.af/ps/%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%b3%d9%81%db%8c%d8%b1-%d8%a7%d9%88-%d8%af-%d8%a7%d8%b2%d8%a8%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d9%88%d9%84%d8%b3%d9%85%d8%b4%d8%b1-%d8%af/": 1796542865.2614815,
+"https://www.bbc.com/pashto/articles/ckreg0rl82r7o?at_medium=RSS&at_campaign=rss": 1796543360.9805667
 },
-"last_post_ts": 1796542136.8468974
+"last_post_ts": 1796543372.42807,
+"fb_queue": [
+{
+"title": "د دوحې په غونډه کې د سیمه‌ییزې همکارۍ غوښتنه وشوه",
+"summary": "د ایران، قطر، سعودي عربستان، ترکیې، پاکستان او مصر بهرنیو چارو وزیرانو په دوحه فورم کې ټینګار کړی چې د سیمې روان کړکېچونه باید د ګډو همکاریو له لارې هوار شي. دغه غوښتنه په داسې حال کې شوې چې په هرمز تنګي کې پر پنځو تېلو وروستیو ټانکرونو د چاودنو او اورلګېدنې خبرونه ورکړل شوي دي.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/10ab/live/c8dc9f70-f147-11f1-99a1-253766e7ad8b.jpg",
+"source": "بي بي سي پښتو"
+}
+]
 }
