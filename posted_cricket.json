@@ -581,16 +581,13 @@
 "https://acb.af/en-US/post/maiwand-champions-defeat-pamir-legends-in-the-ninth-match",
 "https://www.crictracker.com/cricket-news/nathan-lyons-2017-relationship-controversy-left-australian-teammates-feeling-betrayed-reveals-khawaja-7742/",
 "https://www.crictracker.com/cricket-match-predictions/sa-vs-ban-3rd-odi-match-prediction-who-will-win-todays-match-between-south-africa-vs-bangladesh/",
-"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeWljdFhEUFVBLXJZZWp2QllTekJmVUVCOF9YQloyVnFPWXEtN3pwODhuUGlIam1VN3BVdUlQeXFxc0hyaWJDSWQxLThrVElyajlGSW5JMzhSanZaMmx6WEEwWllLYlZrNjBNcUd4cTJfcWRfcnE4VnlIODhfQ2Jxcm1jdUlfektkUTJWREthdjVPOC1SQmo1VkljSzNvcHNZeE44amFlcVBWa0l6V05rOGxJelpZSDZN?oc=5"
+"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeWljdFhEUFVBLXJZZWp2QllTekJmVUVCOF9YQloyVnFPWXEtN3pwODhuUGlIam1VN3BVdUlQeXFxc0hyaWJDSWQxLThrVElyajlGSW5JMzhSanZaMmx6WEEwWllLYlZrNjBNcUd4cTJfcWRfcnE4VnlIODhfQ2Jxcm1jdUlfektkUTJWREthdjVPOC1SQmo1VkljSzNvcHNZeE44amFlcVBWa0l6V05rOGxJelpZSDZN?oc=5",
+"https://www.crictracker.com/cricket-news/tristan-stubbs-surpasses-david-miller-to-create-new-south-african-odi-record-0391/"
 ],
-"first_seen": {},
-"fb_queue": [
-{
-"title": "سوریاونشي د لیسټ ای کرکټ کې د لوبډلمشرۍ لپاره چمتو دی",
-"summary": "پنځلس کلن پرانیستې توپ وهونکی ویبهو سوریاونشي به د ویجی هضارې ټورنمنټ په لړ کې د تامل ناډو او بارودا پر وړاندې د بیهار لوبډلمشري وکړي. دغه ځوان لوبغاړی په خپله پیل شوې او ځلیدونکې کرکټ ژوندۍ کې د لوبډلمشرۍ یو بل مهم پړاو ته ورسېد.",
-"img": "https://media.crictracker.com/media/attachments/1787989864251_FotoJet---2026-08-29T131752.jpeg",
-"source": "CricTracker"
+"first_seen": {
+"https://www.crictracker.com/cricket-news/tristan-stubbs-surpasses-david-miller-to-create-new-south-african-odi-record-0391/": 1796562985.3002694
 },
+"fb_queue": [
 {
 "title": "د ګمبھیر په خبرو د یوګراج سینګ غبرګون",
 "summary": "پخواني هندي کرکټ همکار یوګراج سینګ د ملي لوبډلې روزونکي ګمبھیر د هغو څرګندونو په اړه له روانو ناندریو ځان لیرې کړی، چې په کې یې د بهر مېشتو هنديانو او پخوانیو لوبغاړو په هکله خبرې کړې وې. نوموړي ویلي چې هر څوک خپل نظر لري.",
@@ -764,9 +761,15 @@
 "summary": "عثمان خواجه په خپل کتاب «صبر» کې لیکلي چې په ۲۰۱۷ کال کې د ناتن لیون شخصي اړیکو د استرالیايي لوبغاړو او د هغوی د کورنیو ترمنځ نندارې او ترینګلتیا رامنځته کړې وه، چې ځینې ملګري یې د خیانت احساس وکړ.",
 "img": "https://media.crictracker.com/media/attachments/1686647619553_Nathan-Lyon.jpeg",
 "source": "CricTracker"
+},
+{
+"title": "ټرسټن سټبز د ډېوېډ ملر ریکارډ مات کړ",
+"summary": "۲۵ کلن ټرسټن سټبز په ګکېربها کې خپله دویمه یوه ورځنۍ سلیزه ووهله او د ډېوېډ ملر پخوانی ریکارډ یې مات کړ. د نوموړي په دې ښه لوبدند سره سویلي افریقا خپله سیالي وګټله او په لړۍ کې یې برلاسی وموند.",
+"img": "https://media.crictracker.com/media/attachments/1778150930473_Untitled-design---2026-05-07T161843.jpeg",
+"source": "CricTracker"
 }
 ],
-"last_post_ts": 1796561288.3911097,
+"last_post_ts": 1796563000.0598166,
 "titles": [
 [
 "000",
@@ -2549,6 +2552,28 @@
 "ناتن",
 "ژوند",
 "کړی"
+],
+[
+"African",
+"David",
+"Miller",
+"ODI",
+"South",
+"Stubbs",
+"Tristan",
+"create",
+"new",
+"record",
+"surpasses",
+"to"
+],
+[
+"ریکارډ",
+"سټبز",
+"مات",
+"ملر",
+"ټرسټن",
+"ډېوېډ"
 ]
 ],
 "log": [
@@ -3516,9 +3541,24 @@
 "source": "CricTracker",
 "cat": "کرکټ",
 "link": "https://www.crictracker.com/cricket-news/nathan-lyons-2017-relationship-controversy-left-australian-teammates-feeling-betrayed-reveals-khawaja-7742/"
+},
+{
+"t": "2026-12-06T13:16:40.059876+00:00",
+"title": "ټرسټن سټبز د ډېوېډ ملر ریکارډ مات کړ",
+"summary": "۲۵ کلن ټرسټن سټبز په ګکېربها کې خپله دویمه یوه ورځنۍ سلیزه ووهله او د ډېوېډ ملر پخوانی ریکارډ یې مات کړ. د نوموړي په دې ښه لوبدند سره سویلي افریقا خپله سیالي وګټله او په لړۍ کې یې برلاسی وموند.",
+"img": "https://media.crictracker.com/media/attachments/1778150930473_Untitled-design---2026-05-07T161843.jpeg",
+"imgs": [
+"https://media.crictracker.com/media/attachments/1778150930473_Untitled-design---2026-05-07T161843.jpeg",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fverified_badge.d38dfdcb.png&amp;w=40&amp;q=75",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75",
+"https://media.crictracker.com/web/small/media/attachments/1796021838023_FotoJet-(13)-(1).webp"
+],
+"source": "CricTracker",
+"cat": "کرکټ",
+"link": "https://www.crictracker.com/cricket-news/tristan-stubbs-surpasses-david-miller-to-create-new-south-african-odi-record-0391/"
 }
 ],
-"last_run": "2026-12-06T13:12:20.391894+00:00",
+"last_run": "2026-12-06T13:16:40.068759+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
