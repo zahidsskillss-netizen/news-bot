@@ -297,7 +297,12 @@
 "https://www.engadget.com/2334109/the-reasons-why-you-shouldnt-set-your-video-doorbell-to-record-longer/",
 "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
 "https://www.gsmarena.com/fanfavorite_phones_of_2026_round_1_results_here_are_the_top_3_in_each_category-news-75751.php",
-"https://www.engadget.com/2334168/why-emails-go-to-spam-how-to-fix/"
+"https://www.engadget.com/2334168/why-emails-go-to-spam-how-to-fix/",
+"https://www.engadget.com/2334233/how-to-cancel-siriusxm-account/",
+"https://www.engadget.com/2334046/why-laptops-need-plugged-in-best-gaming-performance/",
+"https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
+"https://thenextweb.com/news/youtube-ai-music-subscription-royalties-voice-detection",
+"https://thenextweb.com/news/satya-nadella-two-frontiers-intelligence-ai-cost"
 ],
 "first_seen": {
 "https://thenextweb.com/news/ai-safety-auditors-deadline-trump-task-force-accord": 1796574577.934635,
@@ -368,9 +373,15 @@
 "summary": "ستاسو ځینې برېښنالیکونه ممکن بې له خبرتیا د سپام په پوښۍ کې ولویږي. دلته پوه شئ چې د فلټرونو له خوا ولې پیغامونه په نښه کېږي او څنګه یې مخنیوی کولی شئ.",
 "img": "https://www.engadget.com/img/gallery/heres-why-your-emails-might-be-going-to-spam-and-how-you-can-fix-it/l-intro-1796243698.jpg",
 "source": "Engadget"
+},
+{
+"title": "د مایکرو سافټ رییس: مصنوعي ځیرکتیا د دفتر کارونو لپاره پوره ځواکمنه ده",
+"summary": "د مایکرو سافټ مشر ستیا نادیلا په یوه تازه لیکنه کې ویلي چې اوسني د مصنوعي ځیرکتیا (AI) ماډلونه د ورځنیو دفتري چارو ترسره کولو لپاره پوره وړتیا لري. نوموړي پر لینکډین خپره شوې مقاله کې سپارښتنه کړې چې شرکتونه دې د مصنوعي ځیرکتیا کارونه د هر کار له ارزښت سره سم تنظیم کړي.",
+"img": "https://media.thenextweb.com/2026/10/satya-nadella-davos-2026-world-economic-forum.jpg",
+"source": "The Next Web"
 }
 ],
-"last_post_ts": 1796582765.3449852,
+"last_post_ts": 1796583742.924124,
 "titles": [
 [
 "AI",
@@ -579,6 +590,32 @@
 "لارې",
 "ولې",
 "ځي"
+],
+[
+"AI",
+"Nadella",
+"Satya",
+"already",
+"capable",
+"enough",
+"for",
+"is",
+"much",
+"office",
+"says",
+"work"
+],
+[
+"دفتر",
+"ده",
+"رییس",
+"سافټ",
+"مایکرو",
+"مصنوعي",
+"پوره",
+"ځواکمنه",
+"ځیرکتیا",
+"کارونو"
 ]
 ],
 "log": [
@@ -726,8 +763,21 @@
 "source": "Engadget",
 "cat": "ټکنالوژي",
 "link": "https://www.engadget.com/2334168/why-emails-go-to-spam-how-to-fix/"
+},
+{
+"t": "2026-12-06T19:02:22.924168+00:00",
+"title": "د مایکرو سافټ رییس: مصنوعي ځیرکتیا د دفتر کارونو لپاره پوره ځواکمنه ده",
+"summary": "د مایکرو سافټ مشر ستیا نادیلا په یوه تازه لیکنه کې ویلي چې اوسني د مصنوعي ځیرکتیا (AI) ماډلونه د ورځنیو دفتري چارو ترسره کولو لپاره پوره وړتیا لري. نوموړي پر لینکډین خپره شوې مقاله کې سپارښتنه کړې چې شرکتونه دې د مصنوعي ځیرکتیا کارونه د هر کار له ارزښت سره سم تنظیم کړي.",
+"img": "https://media.thenextweb.com/2026/10/satya-nadella-davos-2026-world-economic-forum.jpg",
+"imgs": [
+"https://media.thenextweb.com/2026/10/satya-nadella-davos-2026-world-economic-forum.jpg",
+"https://media.thenextweb.com/2026/10/satya-nadella-davos-2026-world-economic-forum.avif"
+],
+"source": "The Next Web",
+"cat": "ټکنالوژي",
+"link": "https://thenextweb.com/news/satya-nadella-two-frontiers-intelligence-ai-cost"
 }
 ],
-"last_run": "2026-12-06T18:57:59.507923+00:00",
+"last_run": "2026-12-06T19:02:22.925224+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
