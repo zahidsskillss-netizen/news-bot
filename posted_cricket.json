@@ -595,16 +595,13 @@
 "https://www.cricinfo.com/ci/content/story/1565893.html?ex_cid=OTC-RSS",
 "https://www.crictracker.com/cricket-news/rasikh-salams-all-round-heroics-help-baroda-lift-third-smat-title-andhras-dream-run-ends-in-final/",
 "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1lZWFvNzEwUEo0TndmQXpzQmhjcUtFekxzb0JZR3JOTGozOXBzcTdUbS16a2hJT2NyZXo5YjRsRDY0NlZUM2VsVXZxcGdEc05Z?oc=5",
-"https://news.google.com/rss/articles/CBMilgFBVV95cUxNRWpzQjhHRUNXSEFmd01lR2l0eEJlWWx6U21ERDlJUzNyb0RLMGpGcWgzTzFqSVZ3dENZVVhrM29LYjVwYUpvMFVKRTNDQnVBQ1hXOEdDX0RBeWVoN1hrZEcwbUxOdFhEVk5JS0pQaVRlRHIxbzVfcHZMZGN3TFBKQmZWcmR6Tjc3ZkNQdGtJcEhnUHR5SWc?oc=5"
+"https://news.google.com/rss/articles/CBMilgFBVV95cUxNRWpzQjhHRUNXSEFmd01lR2l0eEJlWWx6U21ERDlJUzNyb0RLMGpGcWgzTzFqSVZ3dENZVVhrM29LYjVwYUpvMFVKRTNDQnVBQ1hXOEdDX0RBeWVoN1hrZEcwbUxOdFhEVk5JS0pQaVRlRHIxbzVfcHZMZGN3TFBKQmZWcmR6Tjc3ZkNQdGtJcEhnUHR5SWc?oc=5",
+"https://www.crictracker.com/social-tracker-cricket/i-think-im-getting-there-shubman-gill-responds-to-question-on-joining-crickets-all-time-greats/"
 ],
-"first_seen": {},
-"fb_queue": [
-{
-"title": "ملایچزوک لویدیځې استرالیا ته بریا وګټله",
-"summary": "کیران ایلیوټ په دغه لومړۍ درجې لوبه کې د نهو وېکټو ترڅنګ په مهمو منډو سره خپله ټولګړې لوبه بشپړه کړه. ملایچزوک هم په خپله لومړۍ درجې ډبو کې په ښه سپن بولۍ سره لویدیځې استرالیا ته بریا ورپه برخه کړه.",
-"img": "http://p.imgci.com/db/PICTURES/CMS/426100/426140.jpg",
-"source": "ESPNcricinfo"
+"first_seen": {
+"https://www.crictracker.com/social-tracker-cricket/i-think-im-getting-there-shubman-gill-responds-to-question-on-joining-crickets-all-time-greats/": 1796573447.5894861
 },
+"fb_queue": [
 {
 "title": "ویرات کوهلي خپل مثالی یو ورځنی لوبغاړی جوړ کړ",
 "summary": "هندي ستوري ویرات کوهلي په یوه مرکه کې د یوې ورځنۍ کرکټ د تر ټولو پیاوړي او مثالي لوبغاړي د جوړولو لپاره اووه افسانوي لوبغاړي وټاکل. په دې نوملړ کې درې هندي لوبغاړي ځای شول، خو په زړه پورې دا ده چې روهیت شرما او ایم ایس دوني پکې نه وو یاد شوي.",
@@ -778,9 +775,15 @@
 "summary": "د پاکستان پخواني پټ وهونکي ظهیر عباس پر هندي کرکټ بورډ غږ کړی چې د نیوزیلینډ پر وړاندې له ټېسټ لړۍ وروسته دې له تبصره کونکو سره د سرو روزونکي ګمبھیر د چلند په اړه ورسره خبرې وکړي او لارښوونه ورته وکړي.",
 "img": "https://media.crictracker.com/media/attachments/1786618857185_Untitled-design---2026-08-13T163047.jpeg",
 "source": "CricTracker"
+},
+{
+"title": "ګېل: هڅه کوم ځان د کرکټ تر ټولو غوره لوبغاړو ته ورسوم",
+"summary": "د هند د ټېسټ او یو ورځنیو لوبډلو کپتان شبمن ګېل په ابوظبي کې د فارمولا یو سیالیو پای ته رسېدو پر مهال د خپلو راتلونکو موخو او په کرکټ کې د سترو لوبغاړو په صف کې د شاملېدو په اړه خبرې وکړې. هغه وویل چې د لا زیات پرمختګ او خپلو موخو ته د رسېدو لپاره هڅې کوي.",
+"img": "https://media.crictracker.com/media/attachments/1784812131237_Untitled-design---2026-07-23T183846.jpeg",
+"source": "CricTracker"
 }
 ],
-"last_post_ts": 1796567401.9549181,
+"last_post_ts": 1796573458.0589564,
 "titles": [
 [
 "000",
@@ -2709,6 +2712,33 @@
 "لارښوونه",
 "وکړي",
 "ګمبھیر"
+],
+[
+"Gill",
+"Shubman",
+"all",
+"cricket",
+"getting",
+"greats",
+"joining",
+"on",
+"question",
+"responds",
+"there",
+"think",
+"time",
+"to"
+],
+[
+"غوره",
+"لوبغاړو",
+"هڅه",
+"ورسوم",
+"ټولو",
+"ځان",
+"کرکټ",
+"کوم",
+"ګېل"
 ]
 ],
 "log": [
@@ -3758,9 +3788,22 @@
 "source": "CricTracker",
 "cat": "کرکټ",
 "link": "https://www.crictracker.com/cricket-news/not-the-way-you-deal-with-criticism-zaheer-abbas-urges-bcci-to-counsel-gautam-gambhir/"
+},
+{
+"t": "2026-12-06T16:10:58.059000+00:00",
+"title": "ګېل: هڅه کوم ځان د کرکټ تر ټولو غوره لوبغاړو ته ورسوم",
+"summary": "د هند د ټېسټ او یو ورځنیو لوبډلو کپتان شبمن ګېل په ابوظبي کې د فارمولا یو سیالیو پای ته رسېدو پر مهال د خپلو راتلونکو موخو او په کرکټ کې د سترو لوبغاړو په صف کې د شاملېدو په اړه خبرې وکړې. هغه وویل چې د لا زیات پرمختګ او خپلو موخو ته د رسېدو لپاره هڅې کوي.",
+"img": "https://media.crictracker.com/media/attachments/1784812131237_Untitled-design---2026-07-23T183846.jpeg",
+"imgs": [
+"https://media.crictracker.com/media/attachments/1784812131237_Untitled-design---2026-07-23T183846.jpeg",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75"
+],
+"source": "CricTracker",
+"cat": "کرکټ",
+"link": "https://www.crictracker.com/social-tracker-cricket/i-think-im-getting-there-shubman-gill-responds-to-question-on-joining-crickets-all-time-greats/"
 }
 ],
-"last_run": "2026-12-06T16:06:44.801846+00:00",
+"last_run": "2026-12-06T16:10:58.061997+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
