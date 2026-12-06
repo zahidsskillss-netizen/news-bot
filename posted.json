@@ -702,9 +702,10 @@
 "https://www.ariananews.af/ps/%d8%af-%da%a9%d8%a7%d9%81%d9%8a-%d8%a7%d9%88%d8%b1%da%9a%d8%aa%d9%88%d9%86%d9%87-%d9%be%d9%87-%d8%b5%d9%88%d8%b1%d8%aa-%da%a9%db%90-%d8%a8%d9%87-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d9%84%d9%87-%d8%ae/",
 "https://shamshadnews.com/%d9%86%d8%b5%d8%b1%d8%aa-%d9%87%db%90%d9%88%d8%a7%d8%af-%da%a9%db%90-%d8%a8%d8%b4%d9%be%da%93-%d8%a7%d9%85%d9%86%db%8c%d8%aa-%d9%bc%d9%8a%d9%86%da%ab-%d8%b4%d9%88%db%8c/",
 "https://www.ariananews.af/ps/%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d9%88-%d8%a7%d8%b2%d8%a8%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d8%b5%d8%a7%d8%af%d8%b1%d8%a7%d8%aa%d9%88-%d8%a7%d9%88-%d9%bc%d8%b1%d8%a7/",
-"https://www.ariananews.af/ps/%d8%a7%d9%85%d8%a7%d8%b1%d8%aa-%d8%a7%d8%b3%d9%84%d8%a7%d9%85%db%8c-%da%af%d8%b2%d8%a7%d8%b1%d8%b4-%d8%aa%d8%a7%d8%b2%d9%87-%d8%b3%d8%a7%d8%b2%d9%85%d8%a7%d9%86-%d9%85%d9%84%d9%84-%d8%af%d8%b1%d8%a8/"
+"https://www.ariananews.af/ps/%d8%a7%d9%85%d8%a7%d8%b1%d8%aa-%d8%a7%d8%b3%d9%84%d8%a7%d9%85%db%8c-%da%af%d8%b2%d8%a7%d8%b1%d8%b4-%d8%aa%d8%a7%d8%b2%d9%87-%d8%b3%d8%a7%d8%b2%d9%85%d8%a7%d9%86-%d9%85%d9%84%d9%84-%d8%af%d8%b1%d8%a8/",
+"https://www.ariananews.af/ps/%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d9%85%d9%86%da%81%d9%86%db%8d-%d8%a2%d8%b3%db%8c%d8%a7-%d9%86%d9%87-%d8%a8%db%90%d9%84%db%90%d8%af%d9%88%d9%86%da%a9%db%90-%d8%a8%d8%b1/"
 ],
-"last_run": "2026-12-06T11:16:19.909834+00:00",
+"last_run": "2026-12-06T11:20:21.341365+00:00",
 "titles": [
 [
 "اندېښ",
@@ -3398,6 +3399,26 @@
 "هېواد",
 "ورکړ",
 "ټینګېدو"
+],
+[
+"آسیا",
+"ازبکستان",
+"افغانستان",
+"امریکا",
+"برخه",
+"بېلېدونکې",
+"ده",
+"سفیر",
+"منځنۍ"
+],
+[
+"آسیا",
+"ازبکستان",
+"افغانستان",
+"برخه",
+"ده",
+"منځنۍ",
+"مهمه"
 ]
 ],
 "log": [
@@ -4822,8 +4843,30 @@
 "source": "شمشاد نیوز",
 "cat": "امنیت",
 "link": "https://shamshadnews.com/%d9%86%d8%b5%d8%b1%d8%aa-%d9%87%db%90%d9%88%d8%a7%d8%af-%da%a9%db%90-%d8%a8%d8%b4%d9%be%da%93-%d8%a7%d9%85%d9%86%db%8c%d8%aa-%d9%bc%d9%8a%d9%86%da%ab-%d8%b4%d9%88%db%8c/"
+},
+{
+"t": "2026-12-06T11:20:21.337648+00:00",
+"title": "افغانستان د منځنۍ آسیا مهمه برخه ده؛ ازبکستان",
+"summary": "په امریکا کې د ازبکستان سفیر ویلي چې هېواد یې له اوسني افغان حکومت سره ډیپلوماټیکې اړیکې لري، خو تر اوسه یې په رسمیت نه دی پیژندلی. نوموړي افغانستان د منځنۍ آسیا یوه نه بېلېدونکې برخه بللې ده.",
+"img": "https://www.ariananews.af/wp-content/uploads/2026/12/Furkat-Sidikov.jpg",
+"imgs": [
+"https://www.ariananews.af/wp-content/uploads/2026/12/Furkat-Sidikov.jpg"
+],
+"source": "اریانا نیوز پښتو",
+"cat": "سیاست",
+"link": "https://www.ariananews.af/ps/%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d9%85%d9%86%da%81%d9%86%db%8d-%d8%a2%d8%b3%db%8c%d8%a7-%d9%86%d9%87-%d8%a8%db%90%d9%84%db%90%d8%af%d9%88%d9%86%da%a9%db%90-%d8%a8%d8%b1/"
 }
 ],
-"first_seen": {},
-"last_post_ts": 1796553133.4444964
+"first_seen": {
+"https://www.ariananews.af/ps/%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d9%85%d9%86%da%81%d9%86%db%8d-%d8%a2%d8%b3%db%8c%d8%a7-%d9%86%d9%87-%d8%a8%db%90%d9%84%db%90%d8%af%d9%88%d9%86%da%a9%db%90-%d8%a8%d8%b1/": 1796556010.7828007
+},
+"last_post_ts": 1796556021.3376043,
+"fb_queue": [
+{
+"title": "افغانستان د منځنۍ آسیا مهمه برخه ده؛ ازبکستان",
+"summary": "په امریکا کې د ازبکستان سفیر ویلي چې هېواد یې له اوسني افغان حکومت سره ډیپلوماټیکې اړیکې لري، خو تر اوسه یې په رسمیت نه دی پیژندلی. نوموړي افغانستان د منځنۍ آسیا یوه نه بېلېدونکې برخه بللې ده.",
+"img": "https://www.ariananews.af/wp-content/uploads/2026/12/Furkat-Sidikov.jpg",
+"source": "اریانا نیوز پښتو"
+}
+]
 }
