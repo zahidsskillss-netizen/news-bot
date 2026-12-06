@@ -535,16 +535,13 @@
 "https://www.crictracker.com/cricket-news/from-ravindra-jadeja-jasprit-bumrah-to-andrew-flintoff-cricketers-born-on-december-6/",
 "https://www.crictracker.com/cricket-news/its-clear-the-team-management-is-not-happy-aakash-chopra-on-bhuvneshwar-kumar-being-dropped-from-t20i-squad-3779/",
 "https://www.crictracker.com/cricket-appeal/ipl-2027-auction-top-5-uncapped-indian-players-shortlisted/",
-"https://www.crictracker.com/cricket-news/apologise-or-resign-javed-akhtar-demands-gautam-gambhir-step-down-over-gavaskar-remarks-3856/"
+"https://www.crictracker.com/cricket-news/apologise-or-resign-javed-akhtar-demands-gautam-gambhir-step-down-over-gavaskar-remarks-3856/",
+"https://www.cricinfo.com/ci/content/story/1565785.html?ex_cid=OTC-RSS"
 ],
-"first_seen": {},
-"fb_queue": [
-{
-"title": "د پنجاب او ګجرات ترمنځ د لوبغاړو بدلېدل",
-"summary": "د آی پي ایل ۲۰۲۷ کوچني پېر ته په غبرګون کې، ګجرات ټایټنز د پنجاب کینګز څخه سوریانش شیج ترلاسه کوي. په همدې لړ کې ګورنور سنګ برار بیا د پنجاب لوبډلې ته ځي.",
-"img": "https://media.crictracker.com/media/attachments/1796467986397_FotoJet-(33)-(1).jpeg",
-"source": "CricTracker"
+"first_seen": {
+"https://www.cricinfo.com/ci/content/story/1565785.html?ex_cid=OTC-RSS": 1796540602.3845334
 },
+"fb_queue": [
 {
 "title": "جوش هېزل ووډ په هند کې د بېګ بېش سیالۍ ترسره کېدو ته خوښي وښوده",
 "summary": "د استرالیا وتلي تېز توپ اچوونکي جوش هېزل ووډ په هند کې د بېګ بېش لیګ د یوې تاریخي لوبې د ترسره کېدو هرکلی کړی دی. هغه د چېنای د ایم اې چدمبرم لوبغالی د دې سیالۍ لپاره تر ټولو غوره ځای بللی دی. ټاکل شوې چې دا لوبه د ۲۰۲۶ کال د ډسمبر پر ۱۲مه د میلبورن رینیګیډز او پېرت سکارچرز لوبډلو ترمنځ ترسره شي.",
@@ -718,9 +715,15 @@
 "summary": "نامتو هندي سندرغاړي جاوید اختر د هند د کرکټ لوبډلې پر روزونکي ګوتم ګمبھیر تور پورې کړی چې د متبصرو پر وړاندې یې ناسمې خبرې کړې دي. نوموړي له ګمبھیر څخه غوښتي چې یا دې بښنه وغواړي او یا دې هم له خپله دندې لاس پر سر شي.",
 "img": "https://media.crictracker.com/media/attachments/1796211482021_Sunil-Gavaskar-and-Gautam-Gambhir.jpeg",
 "source": "CricTracker"
+},
+{
+"title": "د نیوزیلینډ کرکټ بورډ په بی بی ایل کې د لوبډلې ګډون رد کړ",
+"summary": "د نیوزیلینډ کرکټ بورډ په استرالیا کې د بی بی ایل په سیالیو کې د خپلې لوبډلې د ګډون امکان په کلکه رد کړ. دغه بورډ ټینګار کوي چې په هېواد کې د شل اوریز کرکټ راتلونکی د دوی په کورني «اېن زیډ شل» جام پورې تړلی دی.",
+"img": "http://p.imgci.com/db/PICTURES/CMS/412700/412711.jpg",
+"source": "ESPNcricinfo"
 }
 ],
-"last_post_ts": 1796539389.7749653,
+"last_post_ts": 1796540612.0296602,
 "titles": [
 [
 "000",
@@ -2019,6 +2022,27 @@
 "غوښتنه",
 "وکړه",
 "ګمبھیر"
+],
+[
+"BBL",
+"CEO",
+"NZ",
+"NZC",
+"categorically",
+"in",
+"out",
+"rules",
+"team"
+],
+[
+"ایل",
+"بورډ",
+"بی",
+"رد",
+"لوبډلې",
+"نیوزیلینډ",
+"کرکټ",
+"ګډون"
 ]
 ],
 "log": [
@@ -2722,9 +2746,21 @@
 "source": "CricTracker",
 "cat": "کرکټ",
 "link": "https://www.crictracker.com/cricket-news/apologise-or-resign-javed-akhtar-demands-gautam-gambhir-step-down-over-gavaskar-remarks-3856/"
+},
+{
+"t": "2026-12-06T07:03:32.029699+00:00",
+"title": "د نیوزیلینډ کرکټ بورډ په بی بی ایل کې د لوبډلې ګډون رد کړ",
+"summary": "د نیوزیلینډ کرکټ بورډ په استرالیا کې د بی بی ایل په سیالیو کې د خپلې لوبډلې د ګډون امکان په کلکه رد کړ. دغه بورډ ټینګار کوي چې په هېواد کې د شل اوریز کرکټ راتلونکی د دوی په کورني «اېن زیډ شل» جام پورې تړلی دی.",
+"img": "http://p.imgci.com/db/PICTURES/CMS/412700/412711.jpg",
+"imgs": [
+"http://p.imgci.com/db/PICTURES/CMS/412700/412711.jpg"
+],
+"source": "ESPNcricinfo",
+"cat": "کرکټ",
+"link": "https://www.cricinfo.com/ci/content/story/1565785.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-06T06:59:23.128264+00:00",
+"last_run": "2026-12-06T07:03:32.032465+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
