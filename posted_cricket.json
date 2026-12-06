@@ -589,16 +589,13 @@
 "https://www.crictracker.com/cricket-news/the-ipl-is-very-long-faf-du-plessis-weighs-in-on-marco-jansens-shocking-ipl-retirement-5603/",
 "https://www.cricinfo.com/ci/content/story/1565887.html?ex_cid=OTC-RSS",
 "https://www.crictracker.com/cricket-news/batting-depth-gives-south-africa-selectors-headaches-says-batting-coach-ashwell-prince-1048/",
-"https://www.crictracker.com/cricket-news/i-feel-helpless-in-the-whole-thing-i-cant-do-anything-to-fix-it-ricky-ponting-on-sandpaper-gate/"
+"https://www.crictracker.com/cricket-news/i-feel-helpless-in-the-whole-thing-i-cant-do-anything-to-fix-it-ricky-ponting-on-sandpaper-gate/",
+"https://www.crictracker.com/cricket-news/not-the-way-you-deal-with-criticism-zaheer-abbas-urges-bcci-to-counsel-gautam-gambhir/"
 ],
-"first_seen": {},
-"fb_queue": [
-{
-"title": "افغان ابدالیانو هانګ کانګ ته ماتې ورکړه",
-"summary": "افغان ابدالیانو لوبډلې د ځوانانو اسیا جام په وروستۍ لوبه کې هانګ کانګ ته په اوو وېکټو ماتې ورکړه. افغان لوبغاړو په دې سیالیو کې په یوه غوره او هر اړخیزه بریا سره خپل سفر پای ته ورساوه.",
-"img": "https://api.acb.af/storage/posts/6b041353ce46f_1795429203.jpeg",
-"source": "د افغانستان کرکټ بورډ"
+"first_seen": {
+"https://www.crictracker.com/cricket-news/not-the-way-you-deal-with-criticism-zaheer-abbas-urges-bcci-to-counsel-gautam-gambhir/": 1796567391.5284312
 },
+"fb_queue": [
 {
 "title": "ملایچزوک لویدیځې استرالیا ته بریا وګټله",
 "summary": "کیران ایلیوټ په دغه لومړۍ درجې لوبه کې د نهو وېکټو ترڅنګ په مهمو منډو سره خپله ټولګړې لوبه بشپړه کړه. ملایچزوک هم په خپله لومړۍ درجې ډبو کې په ښه سپن بولۍ سره لویدیځې استرالیا ته بریا ورپه برخه کړه.",
@@ -772,9 +769,15 @@
 "summary": "د استرالیا پخوانի پوه لوبډلمشر ریني پونټینګ د بال څټلو یا شګو کاغذ پېښې د بیا راپورته کېدو او په لوبډله کې د ناخوالو په اړه خپله ناخوښي څرګنده کړې ده. هغه ویلي چې په دې برخه کې د هېڅ شي د سمولو واک نه لري.",
 "img": "https://media.crictracker.com/media/attachments/1752502328770_Ricky-Ponting.jpeg",
 "source": "CricTracker"
+},
+{
+"title": "ظهیر عباس: بي سي سي دې ګمبھیر ته لارښوونه وکړي",
+"summary": "د پاکستان پخواني پټ وهونکي ظهیر عباس پر هندي کرکټ بورډ غږ کړی چې د نیوزیلینډ پر وړاندې له ټېسټ لړۍ وروسته دې له تبصره کونکو سره د سرو روزونکي ګمبھیر د چلند په اړه ورسره خبرې وکړي او لارښوونه ورته وکړي.",
+"img": "https://media.crictracker.com/media/attachments/1786618857185_Untitled-design---2026-08-13T163047.jpeg",
+"source": "CricTracker"
 }
 ],
-"last_post_ts": 1796566167.259901,
+"last_post_ts": 1796567401.9549181,
 "titles": [
 [
 "000",
@@ -2677,6 +2680,32 @@
 "پېښې",
 "کاغذ",
 "کېدو"
+],
+[
+"Abbas",
+"BCCI",
+"Gambhir",
+"Gautam",
+"Not",
+"Zaheer",
+"counsel",
+"criticism",
+"deal",
+"the",
+"to",
+"urges",
+"way",
+"with",
+"you"
+],
+[
+"بي",
+"سي",
+"ظهیر",
+"عباس",
+"لارښوونه",
+"وکړي",
+"ګمبھیر"
 ]
 ],
 "log": [
@@ -3712,9 +3741,23 @@
 "source": "CricTracker",
 "cat": "کرکټ",
 "link": "https://www.crictracker.com/cricket-news/i-feel-helpless-in-the-whole-thing-i-cant-do-anything-to-fix-it-ricky-ponting-on-sandpaper-gate/"
+},
+{
+"t": "2026-12-06T14:30:01.954963+00:00",
+"title": "ظهیر عباس: بي سي سي دې ګمبھیر ته لارښوونه وکړي",
+"summary": "د پاکستان پخواني پټ وهونکي ظهیر عباس پر هندي کرکټ بورډ غږ کړی چې د نیوزیلینډ پر وړاندې له ټېسټ لړۍ وروسته دې له تبصره کونکو سره د سرو روزونکي ګمبھیر د چلند په اړه ورسره خبرې وکړي او لارښوونه ورته وکړي.",
+"img": "https://media.crictracker.com/media/attachments/1786618857185_Untitled-design---2026-08-13T163047.jpeg",
+"imgs": [
+"https://media.crictracker.com/media/attachments/1786618857185_Untitled-design---2026-08-13T163047.jpeg",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fverified_badge.d38dfdcb.png&amp;w=40&amp;q=75",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75"
+],
+"source": "CricTracker",
+"cat": "کرکټ",
+"link": "https://www.crictracker.com/cricket-news/not-the-way-you-deal-with-criticism-zaheer-abbas-urges-bcci-to-counsel-gautam-gambhir/"
 }
 ],
-"last_run": "2026-12-06T14:25:49.531221+00:00",
+"last_run": "2026-12-06T14:30:01.958349+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
