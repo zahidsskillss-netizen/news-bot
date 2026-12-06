@@ -596,9 +596,14 @@
 "https://www.crictracker.com/cricket-news/rasikh-salams-all-round-heroics-help-baroda-lift-third-smat-title-andhras-dream-run-ends-in-final/",
 "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1lZWFvNzEwUEo0TndmQXpzQmhjcUtFekxzb0JZR3JOTGozOXBzcTdUbS16a2hJT2NyZXo5YjRsRDY0NlZUM2VsVXZxcGdEc05Z?oc=5",
 "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRWpzQjhHRUNXSEFmd01lR2l0eEJlWWx6U21ERDlJUzNyb0RLMGpGcWgzTzFqSVZ3dENZVVhrM29LYjVwYUpvMFVKRTNDQnVBQ1hXOEdDX0RBeWVoN1hrZEcwbUxOdFhEVk5JS0pQaVRlRHIxbzVfcHZMZGN3TFBKQmZWcmR6Tjc3ZkNQdGtJcEhnUHR5SWc?oc=5",
-"https://www.crictracker.com/social-tracker-cricket/i-think-im-getting-there-shubman-gill-responds-to-question-on-joining-crickets-all-time-greats/"
+"https://www.crictracker.com/social-tracker-cricket/i-think-im-getting-there-shubman-gill-responds-to-question-on-joining-crickets-all-time-greats/",
+"https://news.google.com/rss/articles/CBMidEFVX3lxTE9sWTF2Ty01alpPcXB3bzV2dWthZzQ2Nk15cV9RcXRkcE0zTzhRZE5SZ3AxMDRndzRMUXhOTGJsaENZLTB2bTVFV05DV3MzdUs1bXpOZ0Qwc3NUQWtUMkFCQXNQUmp5eVljN2lBc2RjeF9RUmx4?oc=5",
+"https://news.google.com/rss/articles/CBMikAFBVV95cUxNWmZwUFdiai1uTUViLThpT0F3Q0FoZjQxSDFvS1lrZFRkNVgwRXZIRGxrMUxnMFhtbUNmck9BZ3hvVVd6dUV6Tmp3ZWx5bWZsZ3FNbmE4NTJCamlBejZpUFctMWc3dWFzME1pT3VBZElHdEppaW5KR0VUWGt5dldCNEV4WWFNQWxFSkxHNnpmazE?oc=5"
 ],
-"first_seen": {},
+"first_seen": {
+"https://news.google.com/rss/articles/CBMikAFBVV95cUxNWmZwUFdiai1uTUViLThpT0F3Q0FoZjQxSDFvS1lrZFRkNVgwRXZIRGxrMUxnMFhtbUNmck9BZ3hvVVd6dUV6Tmp3ZWx5bWZsZ3FNbmE4NTJCamlBejZpUFctMWc3dWFzME1pT3VBZElHdEppaW5KR0VUWGt5dldCNEV4WWFNQWxFSkxHNnpmazE?oc=5": 1796574418.4651449,
+"https://news.google.com/rss/articles/CBMidEFVX3lxTE9sWTF2Ty01alpPcXB3bzV2dWthZzQ2Nk15cV9RcXRkcE0zTzhRZE5SZ3AxMDRndzRMUXhOTGJsaENZLTB2bTVFV05DV3MzdUs1bXpOZ0Qwc3NUQWtUMkFCQXNQUmp5eVljN2lBc2RjeF9RUmx4?oc=5": 1796574418.4651449
+},
 "fb_queue": [
 {
 "title": "ویرات کوهلي خپل مثالی یو ورځنی لوبغاړی جوړ کړ",
@@ -3801,7 +3806,7 @@
 "link": "https://www.crictracker.com/social-tracker-cricket/i-think-im-getting-there-shubman-gill-responds-to-question-on-joining-crickets-all-time-greats/"
 }
 ],
-"last_run": "2026-12-06T16:22:58.683974+00:00",
+"last_run": "2026-12-06T16:27:08.860930+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
