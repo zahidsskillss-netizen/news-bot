@@ -564,9 +564,7 @@
 "https://www.bbc.co.uk/sport/cricket/articles/c38x0yzykgnyo?at_medium=RSS&at_campaign=rss",
 "https://www.cricinfo.com/ci/content/story/1565877.html?ex_cid=OTC-RSS"
 ],
-"first_seen": {
-"https://www.cricinfo.com/ci/content/story/1565877.html?ex_cid=OTC-RSS": 1796551855.4015048
-},
+"first_seen": {},
 "fb_queue": [
 {
 "title": "ډروب جوریل د پلار ستره هیله پوره کړه",
@@ -3255,7 +3253,7 @@
 "link": "https://www.bbc.co.uk/sport/cricket/articles/c38x0yzykgnyo?at_medium=RSS&at_campaign=rss"
 }
 ],
-"last_run": "2026-12-06T10:18:52.435596+00:00",
+"last_run": "2026-12-06T10:22:55.428629+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
