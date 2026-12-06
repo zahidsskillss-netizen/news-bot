@@ -296,7 +296,8 @@
 "https://www.engadget.com/2334029/how-to-schedule-text-on-iphone-send-later-feature/",
 "https://www.engadget.com/2334109/the-reasons-why-you-shouldnt-set-your-video-doorbell-to-record-longer/",
 "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
-"https://www.gsmarena.com/fanfavorite_phones_of_2026_round_1_results_here_are_the_top_3_in_each_category-news-75751.php"
+"https://www.gsmarena.com/fanfavorite_phones_of_2026_round_1_results_here_are_the_top_3_in_each_category-news-75751.php",
+"https://www.engadget.com/2334168/why-emails-go-to-spam-how-to-fix/"
 ],
 "first_seen": {
 "https://thenextweb.com/news/ai-safety-auditors-deadline-trump-task-force-accord": 1796574577.934635,
@@ -361,9 +362,15 @@
 "summary": "د ۲۰۲۶ کال ترټولو غوره موبایلونو لپاره په دریو برخو (फ्लैगشپ، قات‌دېدونکي او کوچني) کې لومړنۍ رایه اچونه پای ته رسېدلې ده. اوس په هره برخه کې درې پاتې غوره مډلونه د وروستي بریا لپاره په دویم پړاو رایه اچونه کې سیالي کوي.",
 "img": "https://fdn.gsmarena.com/imgroot/news/26/12/weekly-poll-results-best-phones-of-2026-user-votes/-952x498w6/gsmarena_000.jpg",
 "source": "GSMArena"
+},
+{
+"title": "ولې برېښنالیکونه سپام ته ځي او حل لارې یې",
+"summary": "ستاسو ځینې برېښنالیکونه ممکن بې له خبرتیا د سپام په پوښۍ کې ولویږي. دلته پوه شئ چې د فلټرونو له خوا ولې پیغامونه په نښه کېږي او څنګه یې مخنیوی کولی شئ.",
+"img": "https://www.engadget.com/img/gallery/heres-why-your-emails-might-be-going-to-spam-and-how-you-can-fix-it/l-intro-1796243698.jpg",
+"source": "Engadget"
 }
 ],
-"last_post_ts": 1796581819.8811228,
+"last_post_ts": 1796582765.3449852,
 "titles": [
 [
 "AI",
@@ -547,6 +554,31 @@
 "موبایلونو",
 "وروستۍ",
 "۲۰۲۶"
+],
+[
+"Here",
+"and",
+"be",
+"can",
+"emails",
+"fix",
+"going",
+"how",
+"it",
+"might",
+"spam",
+"to",
+"why",
+"you",
+"your"
+],
+[
+"برېښنالیکونه",
+"حل",
+"سپام",
+"لارې",
+"ولې",
+"ځي"
 ]
 ],
 "log": [
@@ -680,8 +712,22 @@
 "source": "GSMArena",
 "cat": "ټکنالوژي",
 "link": "https://www.gsmarena.com/fanfavorite_phones_of_2026_round_1_results_here_are_the_top_3_in_each_category-news-75751.php"
+},
+{
+"t": "2026-12-06T18:46:05.345023+00:00",
+"title": "ولې برېښنالیکونه سپام ته ځي او حل لارې یې",
+"summary": "ستاسو ځینې برېښنالیکونه ممکن بې له خبرتیا د سپام په پوښۍ کې ولویږي. دلته پوه شئ چې د فلټرونو له خوا ولې پیغامونه په نښه کېږي او څنګه یې مخنیوی کولی شئ.",
+"img": "https://www.engadget.com/img/gallery/heres-why-your-emails-might-be-going-to-spam-and-how-you-can-fix-it/l-intro-1796243698.jpg",
+"imgs": [
+"https://www.engadget.com/img/gallery/heres-why-your-emails-might-be-going-to-spam-and-how-you-can-fix-it/l-intro-1796243698.jpg",
+"https://www.engadget.com/img/gallery/heres-why-your-emails-might-be-going-to-spam-and-how-you-can-fix-it/intro-1796243698.jpg",
+"https://www.engadget.com/img/gallery/heres-why-your-emails-might-be-going-to-spam-and-how-you-can-fix-it/key-ways-to-authenticate-your-email-and-keep-it-out-of-spam-1796243700.jpg"
+],
+"source": "Engadget",
+"cat": "ټکنالوژي",
+"link": "https://www.engadget.com/2334168/why-emails-go-to-spam-how-to-fix/"
 }
 ],
-"last_run": "2026-12-06T18:42:01.935967+00:00",
+"last_run": "2026-12-06T18:46:05.345939+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
