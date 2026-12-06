@@ -704,9 +704,10 @@
 "https://www.ariananews.af/ps/%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d9%88-%d8%a7%d8%b2%d8%a8%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d8%b5%d8%a7%d8%af%d8%b1%d8%a7%d8%aa%d9%88-%d8%a7%d9%88-%d9%bc%d8%b1%d8%a7/",
 "https://www.ariananews.af/ps/%d8%a7%d9%85%d8%a7%d8%b1%d8%aa-%d8%a7%d8%b3%d9%84%d8%a7%d9%85%db%8c-%da%af%d8%b2%d8%a7%d8%b1%d8%b4-%d8%aa%d8%a7%d8%b2%d9%87-%d8%b3%d8%a7%d8%b2%d9%85%d8%a7%d9%86-%d9%85%d9%84%d9%84-%d8%af%d8%b1%d8%a8/",
 "https://www.ariananews.af/ps/%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d9%85%d9%86%da%81%d9%86%db%8d-%d8%a2%d8%b3%db%8c%d8%a7-%d9%86%d9%87-%d8%a8%db%90%d9%84%db%90%d8%af%d9%88%d9%86%da%a9%db%90-%d8%a8%d8%b1/",
-"https://www.ariananews.af/ps/%d8%a7%d8%b3%d9%84%d8%a7%d9%85%d9%8a-%d8%a7%d9%85%d8%a7%d8%b1%d8%aa-%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d9%be%d9%87-%d8%a7%da%93%d9%87-%d8%af-%d9%85%d9%84%da%ab%d8%b1%d9%88/"
+"https://www.ariananews.af/ps/%d8%a7%d8%b3%d9%84%d8%a7%d9%85%d9%8a-%d8%a7%d9%85%d8%a7%d8%b1%d8%aa-%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d9%be%d9%87-%d8%a7%da%93%d9%87-%d8%af-%d9%85%d9%84%da%ab%d8%b1%d9%88/",
+"https://www.bbc.com/pashto/articles/cknv48y5e936o?at_medium=RSS&at_campaign=rss"
 ],
-"last_run": "2026-12-06T14:10:55.677199+00:00",
+"last_run": "2026-12-06T14:15:00.310876+00:00",
 "titles": [
 [
 "اندېښ",
@@ -4858,6 +4859,8 @@
 "link": "https://www.ariananews.af/ps/%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d9%85%d9%86%da%81%d9%86%db%8d-%d8%a2%d8%b3%db%8c%d8%a7-%d9%86%d9%87-%d8%a8%db%90%d9%84%db%90%d8%af%d9%88%d9%86%da%a9%db%90-%d8%a8%d8%b1/"
 }
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.bbc.com/pashto/articles/cknv48y5e936o?at_medium=RSS&at_campaign=rss": 1796566492.8811615
+},
 "last_post_ts": 1796556021.3376043
 }
