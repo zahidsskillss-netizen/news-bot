@@ -291,7 +291,8 @@
 "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
 "https://www.engadget.com/2333877/good-uses-for-old-monitor/",
 "https://www.engadget.com/2333880/pros-cons-buying-larger-tv/",
-"https://www.engadget.com/2330842/samsung-galaxy-phone-useful-modes-routines/"
+"https://www.engadget.com/2330842/samsung-galaxy-phone-useful-modes-routines/",
+"https://www.engadget.com/2334027/which-windows-laptop-similar-to-macbook-pro/"
 ],
 "first_seen": {
 "https://thenextweb.com/news/ai-safety-auditors-deadline-trump-task-force-accord": 1796574577.934635,
@@ -331,9 +332,15 @@
 "summary": "د سامسنګ په موبایلونو کې ځینې داسې ځانګړي حالتونه او پروګرامونه (Modes and Routines) شته، چې ستاسو ډېر وخت ژغوري. د دې پرځای چې تکراري او ستړي کوونکي کارونه په خپله وکړئ، موبایل کولی شي ستاسو د کړنو په اساس خپلسري او په زړه پورې عملونه ترسره کړي.",
 "img": "https://www.engadget.com/img/gallery/10-useful-samsung-galaxy-modes-and-routines-youre-probably-not-using/l-intro-1795202508.jpg",
 "source": "Engadget"
+},
+{
+"title": "کوم وینډوز لپټاپ د مک‌بوک پرو په څېر دی؟",
+"summary": "یو نوی وینډوز لپټاپ د بیټرۍ ژوند او سکرین کیفیت له مخې د اپل له وروستي مک‌بوک پرو سره سیالي کوي. خو دغه کمپیوټر لا هم په یوه مهمه برخه کې ترې وروسته پاتې دی.",
+"img": "https://www.engadget.com/img/gallery/which-windows-laptop-is-most-similar-to-the-macbook-pro/l-intro-1796143535.jpg",
+"source": "Engadget"
 }
 ],
-"last_post_ts": 1796578000.2959871,
+"last_post_ts": 1796578958.4461927,
 "titles": [
 [
 "AI",
@@ -433,6 +440,28 @@
 "ګالکسي",
 "ګټور",
 "۱۰"
+],
+[
+"MacBook",
+"Pro",
+"Which",
+"Windows",
+"is",
+"laptop",
+"most",
+"similar",
+"the",
+"to"
+],
+[
+"بوک",
+"دی",
+"لپټاپ",
+"مک",
+"وینډوز",
+"پرو",
+"څېر",
+"کوم"
 ]
 ],
 "log": [
@@ -509,8 +538,22 @@
 "source": "Engadget",
 "cat": "ټکنالوژي",
 "link": "https://www.engadget.com/2330842/samsung-galaxy-phone-useful-modes-routines/"
+},
+{
+"t": "2026-12-06T17:42:38.446255+00:00",
+"title": "کوم وینډوز لپټاپ د مک‌بوک پرو په څېر دی؟",
+"summary": "یو نوی وینډوز لپټاپ د بیټرۍ ژوند او سکرین کیفیت له مخې د اپل له وروستي مک‌بوک پرو سره سیالي کوي. خو دغه کمپیوټر لا هم په یوه مهمه برخه کې ترې وروسته پاتې دی.",
+"img": "https://www.engadget.com/img/gallery/which-windows-laptop-is-most-similar-to-the-macbook-pro/l-intro-1796143535.jpg",
+"imgs": [
+"https://www.engadget.com/img/gallery/which-windows-laptop-is-most-similar-to-the-macbook-pro/l-intro-1796143535.jpg",
+"https://www.engadget.com/img/gallery/which-windows-laptop-is-most-similar-to-the-macbook-pro/intro-1796143535.jpg",
+"https://www.engadget.com/img/gallery/which-windows-laptop-is-most-similar-to-the-macbook-pro/the-dell-xps-14-puts-up-a-close-fight-1796143537.jpg"
+],
+"source": "Engadget",
+"cat": "ټکنالوژي",
+"link": "https://www.engadget.com/2334027/which-windows-laptop-similar-to-macbook-pro/"
 }
 ],
-"last_run": "2026-12-06T17:38:30.276973+00:00",
+"last_run": "2026-12-06T17:42:38.446905+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
