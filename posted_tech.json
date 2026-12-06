@@ -287,7 +287,9 @@
 "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
 "https://www.engadget.com/2333741/smart-home-gadget-upgrades-setup-in-one-day/",
 "https://thenextweb.com/news/blanche-nvidia-huang-no-evidence-crime-abc-this-week",
-"https://www.engadget.com/2333733/dont-throw-out-old-power-supply-do-this-instead/"
+"https://www.engadget.com/2333733/dont-throw-out-old-power-supply-do-this-instead/",
+"https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+"https://www.engadget.com/2333877/good-uses-for-old-monitor/"
 ],
 "first_seen": {
 "https://thenextweb.com/news/ai-safety-auditors-deadline-trump-task-force-accord": 1796574577.934635,
@@ -315,9 +317,15 @@
 "summary": "که تاسو له آردوینو (Arduino) بورډونو سره آشنايي لرئ، د زاړه کمپیوټر برېښنا رسوونکی یا پاور سپلای (Power Supply) په خپلو راتلونکو تخنیکي پروژو کې کارولی شئ. نو مخکې له دې چې خپل زاړه کمپیوټرونه وغورځوئ، د هغې له پرزو ګټه پورته کړئ.",
 "img": "https://www.engadget.com/img/gallery/dont-throw-out-your-old-pc-power-supply-do-this-instead/l-intro-1796163306.jpg",
 "source": "Engadget"
+},
+{
+"title": "د زړې کمپیوټر سکرین ګټوره کارونه",
+"summary": "تاسو کولی شئ پخوانی کمپیوټر مانیټر د دویمې سکرین په توګه وکاروئ. دا کار د برېښنايي کثافاتو مخنیوی کوي او ستاسو کاري وړتیا لوړوي.",
+"img": "https://www.engadget.com/img/gallery/3-ways-you-can-put-an-old-monitor-to-good-use/l-intro-1796233053.jpg",
+"source": "Engadget"
 }
 ],
-"last_post_ts": 1796576025.4762533,
+"last_post_ts": 1796577036.8704758,
 "titles": [
 [
 "AI",
@@ -377,6 +385,25 @@
 "پاور",
 "کمپیوټر",
 "کوئ"
+],
+[
+"an",
+"can",
+"good",
+"monitor",
+"old",
+"put",
+"to",
+"use",
+"ways",
+"you"
+],
+[
+"زړې",
+"سکرین",
+"کارونه",
+"کمپیوټر",
+"ګټوره"
 ]
 ],
 "log": [
@@ -421,8 +448,24 @@
 "source": "Engadget",
 "cat": "ټکنالوژي",
 "link": "https://www.engadget.com/2333733/dont-throw-out-old-power-supply-do-this-instead/"
+},
+{
+"t": "2026-12-06T17:10:36.870511+00:00",
+"title": "د زړې کمپیوټر سکرین ګټوره کارونه",
+"summary": "تاسو کولی شئ پخوانی کمپیوټر مانیټر د دویمې سکرین په توګه وکاروئ. دا کار د برېښنايي کثافاتو مخنیوی کوي او ستاسو کاري وړتیا لوړوي.",
+"img": "https://www.engadget.com/img/gallery/3-ways-you-can-put-an-old-monitor-to-good-use/l-intro-1796233053.jpg",
+"imgs": [
+"https://www.engadget.com/img/gallery/3-ways-you-can-put-an-old-monitor-to-good-use/l-intro-1796233053.jpg",
+"https://www.engadget.com/img/gallery/3-ways-you-can-put-an-old-monitor-to-good-use/intro-1796233053.jpg",
+"https://www.engadget.com/img/gallery/3-ways-you-can-put-an-old-monitor-to-good-use/use-it-as-a-secondary-display-1796233055.jpg",
+"https://www.engadget.com/img/gallery/3-ways-you-can-put-an-old-monitor-to-good-use/gift-yourself-an-extra-tv-1796233056.jpg",
+"https://www.engadget.com/img/gallery/3-ways-you-can-put-an-old-monitor-to-good-use/build-a-retro-arcade-cabinet-1796233058.jpg"
+],
+"source": "Engadget",
+"cat": "ټکنالوژي",
+"link": "https://www.engadget.com/2333877/good-uses-for-old-monitor/"
 }
 ],
-"last_run": "2026-12-06T17:05:32.685558+00:00",
+"last_run": "2026-12-06T17:10:36.871261+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
