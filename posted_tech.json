@@ -318,12 +318,16 @@
 "https://www.engadget.com/2334456/downsides-switching-from-fitbit-to-apple-watch/",
 "https://www.engadget.com/2334454/how-to-test-your-pc-power-supply/",
 "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-"https://www.gsmarena.com/deals_galaxy_z_fold8_on_sale_and_ipad_mini_2026_moto_and_google_foldables_discounted-news-75778.php"
+"https://www.gsmarena.com/deals_galaxy_z_fold8_on_sale_and_ipad_mini_2026_moto_and_google_foldables_discounted-news-75778.php",
+"https://www.engadget.com/2334619/iphone-duo-cool-apps-to-try/",
+"https://www.engadget.com/2334468/google-pixel-best-take-camera-feature/"
 ],
 "first_seen": {
 "https://www.engadget.com/2331672/broadband-speeds-how-much-faster-2021-vs-2026/": 1796592101.2413154,
 "https://www.engadget.com/2334032/how-to-clear-cache-instagram/": 1796592101.2413154,
-"https://www.engadget.com/2334573/why-tvs-use-hdmi-not-displayport/": 1796593542.1931517
+"https://www.engadget.com/2334573/why-tvs-use-hdmi-not-displayport/": 1796593542.1931517,
+"https://www.engadget.com/2334619/iphone-duo-cool-apps-to-try/": 1796595935.8083758,
+"https://www.engadget.com/2334468/google-pixel-best-take-camera-feature/": 1796595935.8083758
 },
 "fb_queue": [
 {
@@ -451,9 +455,15 @@
 "summary": "د تورې جمعې او سایبر هفتې له پای ته رسېدو وروسته، اوس مهال تخفیفونه کم شوي، خو تر لاسه کېږي. د سامسنګ ګالکسي زیډ فولد ۸ (Galaxy Z Fold8) پر ماډلونو تر ۴۵۰ ډالرو پورې تخفیف لګول شوی دی. همدارنګه د آیپډ ميني، موټورولا او ګوګل په ځینو تاشدونکو وسایلو هم تخفیفونه شتون لري.",
 "img": "https://fdn.gsmarena.com/imgroot/news/26/12/weekly-deals-4/-952x498w6/gsmarena_001.jpg",
 "source": "GSMArena"
+},
+{
+"title": "د پکسل موبایلونو نوې ځیرکه ځانګړتیا",
+"summary": "ګوګل د پکسل موبایلونو لپاره یوه نوې مصنوعي ځیرکتیا پر بنسټ جوړه شوې ځانګړتیا وړاندې کوي. دا نوښت به مرسته وکړي چې په عکسونو کې ستاسو او ستاسو د ملګرو څېرې په خورا ښه بڼه ثبت شي او د ډېرو عکسونو اخیستلو اړتیا پاتې نه شي.",
+"img": "https://www.engadget.com/img/gallery/this-pixel-camera-feature-will-make-sure-you-look-your-best-in-every-photo/l-intro-1796273255.jpg",
+"source": "Engadget"
 }
 ],
-"last_post_ts": 1796594988.78102,
+"last_post_ts": 1796595953.01094,
 "titles": [
 [
 "AI",
@@ -901,6 +911,29 @@
 "نورو",
 "وسایلو",
 "ګالکسي"
+],
+[
+"Camera",
+"Pixel",
+"This",
+"best",
+"every",
+"feature",
+"in",
+"look",
+"make",
+"photo",
+"sure",
+"will",
+"you",
+"your"
+],
+[
+"موبایلونو",
+"نوې",
+"پکسل",
+"ځانګړتیا",
+"ځیرکه"
 ]
 ],
 "log": [
@@ -1200,8 +1233,22 @@
 "source": "GSMArena",
 "cat": "ټکنالوژي",
 "link": "https://www.gsmarena.com/deals_galaxy_z_fold8_on_sale_and_ipad_mini_2026_moto_and_google_foldables_discounted-news-75778.php"
+},
+{
+"t": "2026-12-06T22:25:53.010974+00:00",
+"title": "د پکسل موبایلونو نوې ځیرکه ځانګړتیا",
+"summary": "ګوګل د پکسل موبایلونو لپاره یوه نوې مصنوعي ځیرکتیا پر بنسټ جوړه شوې ځانګړتیا وړاندې کوي. دا نوښت به مرسته وکړي چې په عکسونو کې ستاسو او ستاسو د ملګرو څېرې په خورا ښه بڼه ثبت شي او د ډېرو عکسونو اخیستلو اړتیا پاتې نه شي.",
+"img": "https://www.engadget.com/img/gallery/this-pixel-camera-feature-will-make-sure-you-look-your-best-in-every-photo/l-intro-1796273255.jpg",
+"imgs": [
+"https://www.engadget.com/img/gallery/this-pixel-camera-feature-will-make-sure-you-look-your-best-in-every-photo/l-intro-1796273255.jpg",
+"https://www.engadget.com/img/gallery/this-pixel-camera-feature-will-make-sure-you-look-your-best-in-every-photo/intro-1796273255.jpg",
+"https://www.engadget.com/img/gallery/this-pixel-camera-feature-will-make-sure-you-look-your-best-in-every-photo/best-take-but-make-it-automatic-1796273256.jpg"
+],
+"source": "Engadget",
+"cat": "ټکنالوژي",
+"link": "https://www.engadget.com/2334468/google-pixel-best-take-camera-feature/"
 }
 ],
-"last_run": "2026-12-06T22:21:38.768409+00:00",
+"last_run": "2026-12-06T22:25:53.012296+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
