@@ -524,9 +524,7 @@
 "https://news.google.com/rss/articles/CBMiigFBVV95cUxNX1ZEallvOW5SWkxQYmRrRHdJZHZVYkRYM0Q2WDdzLWxwOWRFRk1OdWFQUWNQeXREeThCQWtuaWdTdllBVGtIMVo5X2RlRXFqZDBsOFVVaUVVenkzU3FpbWx0clZiOGV1NUxBbHE3UnJ6UVBBVlgwZ3Noa0hMbVFQMnY5UG8yQ2xraEE?oc=5",
 "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU0hYSFA2SWZMZDd0RmNmZHJqT3RQMVM4X0VUaW5JUnppcGpxLVNxM25saWlBVmpPUTVJeGtmRDVqcEl4VlBYUW0wUmtsWFFZWGxqYXRFTWZUZnlOaFU4VnlEU0ZMRXpQeE4tMEE5c1BCVmtaM1pQMktSYzhhYjJSLWRyajBPOS1HYXNvSG9qR2RqQXFKc0NDMWFZQlZPWURnNjNibmE0UXROUG9odFZrcWlZQUs?oc=5"
 ],
-"first_seen": {
-"https://news.google.com/rss/articles/CBMitAFBVV95cUxOU0hYSFA2SWZMZDd0RmNmZHJqT3RQMVM4X0VUaW5JUnppcGpxLVNxM25saWlBVmpPUTVJeGtmRDVqcEl4VlBYUW0wUmtsWFFZWGxqYXRFTWZUZnlOaFU4VnlEU0ZMRXpQeE4tMEE5c1BCVmtaM1pQMktSYzhhYjJSLWRyajBPOS1HYXNvSG9qR2RqQXFKc0NDMWFZQlZPWURnNjNibmE0UXROUG9odFZrcWlZQUs?oc=5": 1796520065.287771
-},
+"first_seen": {},
 "fb_queue": [
 {
 "title": "مارک وا د سټوارټ لا د تقاعد په اړه شوې ادعاوې په کلکه رد کړې",
@@ -2518,7 +2516,7 @@
 "link": "https://acb.af/en-US/post/afghanabdalyan-defeat-hong-kong-to-end-asia-cup-campaign-on-a-winning-note"
 }
 ],
-"last_run": "2026-12-06T01:21:05.691525+00:00",
+"last_run": "2026-12-06T01:25:50.624808+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
