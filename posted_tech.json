@@ -309,9 +309,7 @@
 "first_seen": {
 "https://thenextweb.com/news/ai-safety-auditors-deadline-trump-task-force-accord": 1796574577.934635,
 "https://www.engadget.com/2337303/watch-chinas-tianwen-2-space-probe-pluck-a-sample-from-the-surface-of-an-asteroid/": 1796574816.5463848,
-"https://www.engadget.com/2334273/old-tech-habits-you-can-let-go-of/": 1796583976.084731,
-"https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store": 1796584438.858025,
-"https://www.engadget.com/2334324/fitness-tracker-alternatives-to-ditch-fitbit/": 1796584674.5969665
+"https://www.engadget.com/2334273/old-tech-habits-you-can-let-go-of/": 1796583976.084731
 },
 "fb_queue": [
 {
@@ -816,6 +814,6 @@
 "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
 }
 ],
-"last_run": "2026-12-06T19:18:17.653657+00:00",
+"last_run": "2026-12-06T19:22:12.904421+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
