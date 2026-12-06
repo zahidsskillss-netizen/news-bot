@@ -283,12 +283,13 @@
 "https://www.gsmarena.com/deals_samsung_uk_offers_up_to_350_cashback_for_select_galaxy_devices-news-75782.php",
 "https://www.gsmarena.com/heres_the_coloros_17_december_rollout_schedule_for_oppo_oneplus_and_realme-news-75777.php",
 "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-"https://www.theverge.com/entertainment/1050453/solitaire-games-2026"
+"https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
+"https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+"https://www.engadget.com/2333741/smart-home-gadget-upgrades-setup-in-one-day/"
 ],
 "first_seen": {
 "https://thenextweb.com/news/ai-safety-auditors-deadline-trump-task-force-accord": 1796574577.934635,
 "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/": 1796574816.5463848,
-"https://www.theverge.com/entertainment/1050453/solitaire-games-2026": 1796574816.5463848,
 "https://www.engadget.com/2333741/smart-home-gadget-upgrades-setup-in-one-day/": 1796574816.5463848,
 "https://www.engadget.com/2337303/watch-chinas-tianwen-2-space-probe-pluck-a-sample-from-the-surface-of-an-asteroid/": 1796574816.5463848,
 "https://thenextweb.com/news/satya-nadella-two-frontiers-intelligence-ai-cost": 1796574816.5463848
@@ -299,9 +300,15 @@
 "summary": "یوټیوب پریکړه کړې چې په خپلو خپرونو کې د مصنوعي ځیرکتیا (AI) په مرسته جوړو شویو سندرو ته نور عاید نه ورکوي. همدارنګه، دغه پلټفارم یو نوی سیسټم پیلوي ترڅو هغه جعلي غږونه او سندرغاړي په ګوته کړي چې د هنرمندانو اصلي غږونه غلا کوي.",
 "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK467_AI_Music.webp?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
 "source": "The Verge"
+},
+{
+"title": "د کور درې اسانه او ګټور سمارټ وسایل",
+"summary": "د کور لپاره ځینې ساده او چټک تخنیکي بدلونونه کولی شي ستاسو ژوند ډېر راحت او خوندي کړي. دا وسایل په یوه ورځ کې په اسانۍ سره نصبېدلی شي او په ورځني ژوند کې لوی توپیر رامنځته کوي.",
+"img": "https://www.engadget.com/img/gallery/3-easy-smart-home-gadget-upgrades-you-can-set-up-in-one-day/l-intro-1796232604.jpg",
+"source": "Engadget"
 }
 ],
-"last_post_ts": 1796574108.0032554,
+"last_post_ts": 1796575073.639459,
 "titles": [
 [
 "AI",
@@ -317,6 +324,28 @@
 "مصنوعي",
 "ځیرکتیا",
 "یوټیوب"
+],
+[
+"can",
+"day",
+"easy",
+"gadget",
+"home",
+"in",
+"one",
+"set",
+"smart",
+"up",
+"upgrades",
+"you"
+],
+[
+"اسانه",
+"درې",
+"سمارټ",
+"وسایل",
+"کور",
+"ګټور"
 ]
 ],
 "log": [
@@ -332,7 +361,24 @@
 "source": "The Verge",
 "cat": "ټکنالوژي",
 "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+},
+{
+"t": "2026-12-06T16:37:53.639492+00:00",
+"title": "د کور درې اسانه او ګټور سمارټ وسایل",
+"summary": "د کور لپاره ځینې ساده او چټک تخنیکي بدلونونه کولی شي ستاسو ژوند ډېر راحت او خوندي کړي. دا وسایل په یوه ورځ کې په اسانۍ سره نصبېدلی شي او په ورځني ژوند کې لوی توپیر رامنځته کوي.",
+"img": "https://www.engadget.com/img/gallery/3-easy-smart-home-gadget-upgrades-you-can-set-up-in-one-day/l-intro-1796232604.jpg",
+"imgs": [
+"https://www.engadget.com/img/gallery/3-easy-smart-home-gadget-upgrades-you-can-set-up-in-one-day/l-intro-1796232604.jpg",
+"https://www.engadget.com/img/gallery/3-easy-smart-home-gadget-upgrades-you-can-set-up-in-one-day/intro-1796232604.jpg",
+"https://www.engadget.com/img/gallery/3-easy-smart-home-gadget-upgrades-you-can-set-up-in-one-day/converting-lighting-to-smart-bulbs-and-lamps-1796232606.jpg",
+"https://www.engadget.com/img/gallery/3-easy-smart-home-gadget-upgrades-you-can-set-up-in-one-day/installing-a-smart-thermostat-1796232607.jpg",
+"https://www.engadget.com/img/gallery/3-easy-smart-home-gadget-upgrades-you-can-set-up-in-one-day/replacing-your-main-door-lock-1796232609.jpg"
+],
+"source": "Engadget",
+"cat": "ټکنالوژي",
+"link": "https://www.engadget.com/2333741/smart-home-gadget-upgrades-setup-in-one-day/"
 }
 ],
-"last_run": "2026-12-06T16:33:36.546493+00:00"
+"last_run": "2026-12-06T16:37:53.639938+00:00",
+"channel_photo": "17a8ea72f584@technologyzdakra"
 }
