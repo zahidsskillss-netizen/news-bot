@@ -314,11 +314,7 @@
 "https://www.engadget.com/2334412/nintendo-switch-2-docking-without-screen-protector-warning/",
 "https://thenextweb.com/news/ai-safety-auditors-deadline-trump-task-force-accord"
 ],
-"first_seen": {
-"https://thenextweb.com/news/ai-safety-auditors-deadline-trump-task-force-accord": 1796574577.934635,
-"https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/": 1796588984.6488354,
-"https://www.engadget.com/2334412/nintendo-switch-2-docking-without-screen-protector-warning/": 1796588984.6488354
-},
+"first_seen": {},
 "fb_queue": [
 {
 "title": "یوټیوب د مصنوعي ځیرکتیا سندرې بې‌درکه کوي",
@@ -1030,6 +1026,6 @@
 "link": "https://thenextweb.com/news/ai-safety-auditors-deadline-trump-task-force-accord"
 }
 ],
-"last_run": "2026-12-06T20:38:06.635326+00:00",
+"last_run": "2026-12-06T20:42:03.196183+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
