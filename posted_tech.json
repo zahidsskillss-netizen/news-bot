@@ -307,7 +307,9 @@
 "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
 "https://www.engadget.com/2334273/old-tech-habits-you-can-let-go-of/",
 "https://www.engadget.com/2334385/cloud-icons-on-mac-files-meaning/",
-"https://www.engadget.com/2334329/state-with-most-data-centers-virginia/"
+"https://www.engadget.com/2334329/state-with-most-data-centers-virginia/",
+"https://www.engadget.com/2334399/dont-throw-away-old-security-cameras-use-deter-burglars/",
+"https://www.engadget.com/2337303/watch-chinas-tianwen-2-space-probe-pluck-a-sample-from-the-surface-of-an-asteroid/"
 ],
 "first_seen": {
 "https://thenextweb.com/news/ai-safety-auditors-deadline-trump-task-force-accord": 1796574577.934635,
@@ -404,9 +406,15 @@
 "summary": "یو امریکایی ایالت د نورو ټولو په پرتله تر ټولو ډېر فعال ډیټا سنټرونه لري. راپور ښيي چې د دې مرکزونو د راجلبولو لاملونه څه وو او ځايي اوسېدونکي او قانون جوړوونکي اوس په دې اړه څه نظر لري.",
 "img": "https://www.engadget.com/img/gallery/the-state-with-the-most-operational-data-centers-probably-isnt-where-you-think/l-intro-1796249950.jpg",
 "source": "Engadget"
+},
+{
+"title": "چین د ستورو تر منځ په یوه بله بریا تورسر شو",
+"summary": "چین په بریالیتوب سره د یوه ستوري له سطحې څخه نمونې راټولې کړې او د همدې کار په ترسره کولو سره په نړۍ کې درېیم هېواد شو چې دا لویه فضايي لاسته راوړنه تر لاسه کوي.",
+"img": "https://www.engadget.com/img/gallery/watch-chinas-tianwen-2-space-probe-pluck-a-sample-from-the-surface-of-an-asteroid/l-intro-1796573932.jpg",
+"source": "Engadget"
 }
 ],
-"last_post_ts": 1796587538.0166254,
+"last_post_ts": 1796588511.4977117,
 "titles": [
 [
 "AI",
@@ -720,6 +728,30 @@
 "ټولو",
 "ډیټا",
 "ډېر"
+],
+[
+"China",
+"Tianwen",
+"Watch",
+"an",
+"asteroid",
+"from",
+"of",
+"pluck",
+"probe",
+"sample",
+"space",
+"surface",
+"the"
+],
+[
+"بریا",
+"بله",
+"تورسر",
+"ستورو",
+"منځ",
+"چین",
+"یوه"
 ]
 ],
 "log": [
@@ -936,8 +968,21 @@
 "source": "Engadget",
 "cat": "ټکنالوژي",
 "link": "https://www.engadget.com/2334329/state-with-most-data-centers-virginia/"
+},
+{
+"t": "2026-12-06T20:21:51.497747+00:00",
+"title": "چین د ستورو تر منځ په یوه بله بریا تورسر شو",
+"summary": "چین په بریالیتوب سره د یوه ستوري له سطحې څخه نمونې راټولې کړې او د همدې کار په ترسره کولو سره په نړۍ کې درېیم هېواد شو چې دا لویه فضايي لاسته راوړنه تر لاسه کوي.",
+"img": "https://www.engadget.com/img/gallery/watch-chinas-tianwen-2-space-probe-pluck-a-sample-from-the-surface-of-an-asteroid/l-intro-1796573932.jpg",
+"imgs": [
+"https://www.engadget.com/img/gallery/watch-chinas-tianwen-2-space-probe-pluck-a-sample-from-the-surface-of-an-asteroid/l-intro-1796573932.jpg",
+"https://www.engadget.com/img/gallery/watch-chinas-tianwen-2-space-probe-pluck-a-sample-from-the-surface-of-an-asteroid/intro-1796573932.jpg"
+],
+"source": "Engadget",
+"cat": "ټکنالوژي",
+"link": "https://www.engadget.com/2337303/watch-chinas-tianwen-2-space-probe-pluck-a-sample-from-the-surface-of-an-asteroid/"
 }
 ],
-"last_run": "2026-12-06T20:17:33.802979+00:00",
+"last_run": "2026-12-06T20:21:51.498811+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
