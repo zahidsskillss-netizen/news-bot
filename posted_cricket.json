@@ -543,22 +543,20 @@
 "https://www.cricinfo.com/ci/content/story/1565789.html?ex_cid=OTC-RSS",
 "https://www.cricinfo.com/ci/content/story/1565788.html?ex_cid=OTC-RSS",
 "https://www.crictracker.com/cricket-news/jake-weatherald-recalled-to-australia-squad-for-perth-test-against-new-zealand-1916/",
-"https://www.wisden.com/series/syed-mushtaq-ali-trophy-2026/cricket-news/6-top-smat-performers-who-can-fetch-big-bucks-at-ipl-2027-auction"
+"https://www.wisden.com/series/syed-mushtaq-ali-trophy-2026/cricket-news/6-top-smat-performers-who-can-fetch-big-bucks-at-ipl-2027-auction",
+"https://news.google.com/rss/articles/CBMiogFBVV95cUxQczF6eDRUNVg1ekU3LWVHeWk3U0VkaEI0Uzh3S1dfcDE5YXBCSEk1OTNKWHp4TV9RWGpaYkE0UnZ2YV96WnJ2MWdNR3lmSDhPbDdZSzFDLWpjY0owbFhEZnlwSkM5YWk2NUxIakQtNVhnRURaalhjWWZ6X1g4ZnlMUUhvYndfaFhYQUZSOU1wSWpBaVNDNndyNzZ5OGJkb1VMd1E?oc=5",
+"https://www.crictracker.com/cricket-news/i-hope-it-doesnt-happen-head-on-australia-potentially-getting-booed-in-perth-ahead-of-nz-tests-3197/",
+"https://www.crictracker.com/cricket-news/only-a-handful-of-teams-that-can-play-aakash-chopra-on-how-wtc-can-expand-and-keep-test-cricket-alive/"
 ],
 "first_seen": {
 "https://www.crictracker.com/cricket-news/sophie-devine-announces-wbbl-retirement-after-final-defeat-against-sixers-9712/": 1796543278.8564026,
 "https://www.crictracker.com/cricket-news/dear-cricket-ravindra-jadeja-sends-message-after-odi-recall-for-sri-lanka-series-6951/": 1796544504.7206295,
 "https://www.crictracker.com/cricket-news/nzc-provides-crucial-update-on-kiwi-franchise-in-big-bash-league/": 1796544749.9760199,
 "https://www.crictracker.com/cricket-news/only-a-handful-of-teams-that-can-play-aakash-chopra-on-how-wtc-can-expand-and-keep-test-cricket-alive/": 1796545000.0163403,
-"https://news.google.com/rss/articles/CBMiogFBVV95cUxQczF6eDRUNVg1ekU3LWVHeWk3U0VkaEI0Uzh3S1dfcDE5YXBCSEk1OTNKWHp4TV9RWGpaYkE0UnZ2YV96WnJ2MWdNR3lmSDhPbDdZSzFDLWpjY0owbFhEZnlwSkM5YWk2NUxIakQtNVhnRURaalhjWWZ6X1g4ZnlMUUhvYndfaFhYQUZSOU1wSWpBaVNDNndyNzZ5OGJkb1VMd1E?oc=5": 1796545785.3759058
+"https://news.google.com/rss/articles/CBMiogFBVV95cUxQczF6eDRUNVg1ekU3LWVHeWk3U0VkaEI0Uzh3S1dfcDE5YXBCSEk1OTNKWHp4TV9RWGpaYkE0UnZ2YV96WnJ2MWdNR3lmSDhPbDdZSzFDLWpjY0owbFhEZnlwSkM5YWk2NUxIakQtNVhnRURaalhjWWZ6X1g4ZnlMUUhvYndfaFhYQUZSOU1wSWpBaVNDNndyNzZ5OGJkb1VMd1E?oc=5": 1796545785.3759058,
+"https://www.crictracker.com/cricket-news/i-hope-it-doesnt-happen-head-on-australia-potentially-getting-booed-in-perth-ahead-of-nz-tests-3197/": 1796546264.4133377
 },
 "fb_queue": [
-{
-"title": "پیټ کمنز یشسوي جیسوال یو زړور لوبغاړی وباله",
-"summary": "د استرالیا لوبډلمشر پیټ کمنز د پرېت ټېسټ سیالۍ پر مهال مچل سټارک ته د یشسوي جیسوال د څرګندونو په تړاو غبرګون ښودلی دی. کمنز دغه هندي توپوهونکی د سټارک پر وړاندې د خبرو له امله یو زړور لوبغاړی یاد کړی دی. دا پېښه د بارډر-ګاوسکر لوبلړۍ په لړ کې شوې وه.",
-"img": "https://media.crictracker.com/media/attachments/1733478892226_Mitchell-Starc-and-Yashasvi-Jaiswal.jpeg",
-"source": "CricTracker"
-},
 {
 "title": "د هند په سپینو بالونو لوبډله کې ۵ پاتې شوي لوبغاړي",
 "summary": "د هند کرکټ بورډ لخوا د سریلانکا پر وړاندې د سپین بال سیالیو لپاره اعلان شوې لوبډله کې سانجو سیمسون او پرسید کرشنا په ګډون ځینې مهم لوبغاړي له پامه غورځول شوي او ځای نه دی ورته ورکړل شوی.",
@@ -732,9 +730,15 @@
 "summary": "د هند په سید مشتاق علي شل اوریزو سیالیو کې ګڼو لوبغاړو خپلو لوبډلو ته خورا ښه او اغېزمنې لوبې نندارې ته وړاندې کړې. باور دا دی چې د دې کورني جام شپږ مخکښ ځلېدلي لوبغاړي به د ۲۰۲۷ کال د آی پي ایل په داوطلبۍ کې په لوړه بیه وپلورل شي. دغو لوبغاړو په خپلو وروستیو لوبو سره د آی پي ایل د فرنچایزونو پام ځانته اړولی دی.",
 "img": "https://www.wisden.com/static-assets/waf-images/b6/92/1d/16-9/yxEF0Vp12F.jpg",
 "source": "Wisden"
+},
+{
+"title": "د ټېسټ کرکټ د ژوندي ساتلو په اړه د اکاش چوپړا څرګندونې",
+"summary": "پخواني هندي کرکټر اکاش چوپړا د ټېسټ کرکټ د نړیوالې اتلولۍ پر وړاندې شته سوداګریز او جوړښتي خنډونه په ګوته کړي دي. هغه ویلي چې یوازې څو محدودې لوبډلې د دغه فارمټ د لوبو توان لري. نوموړي د درېیو مخکښو هېوادونو او د کرکټ د نورو لوبډلو ترمنځ لوی توپیر ته هم اشاره کړې ده.",
+"img": "https://media.crictracker.com/media/attachments/1776669197765_Untitled-design---2026-04-20T124315.jpeg",
+"source": "CricTracker"
 }
 ],
-"last_post_ts": 1796545542.0869143,
+"last_post_ts": 1796546365.8205264,
 "titles": [
 [
 "000",
@@ -2198,6 +2202,35 @@
 "پي",
 "ځلېدونکي",
 "ښايي"
+],
+[
+"Aakash",
+"Chopra",
+"Only",
+"Test",
+"WTC",
+"alive",
+"and",
+"can",
+"cricket",
+"expand",
+"handful",
+"how",
+"keep",
+"of",
+"on",
+"play",
+"teams",
+"that"
+],
+[
+"اکاش",
+"ساتلو",
+"ټېسټ",
+"څرګندونې",
+"چوپړا",
+"ژوندي",
+"کرکټ"
 ]
 ],
 "log": [
@@ -2980,9 +3013,23 @@
 "source": "Wisden",
 "cat": "کرکټ",
 "link": "https://www.wisden.com/series/syed-mushtaq-ali-trophy-2026/cricket-news/6-top-smat-performers-who-can-fetch-big-bucks-at-ipl-2027-auction"
+},
+{
+"t": "2026-12-06T08:39:25.820571+00:00",
+"title": "د ټېسټ کرکټ د ژوندي ساتلو په اړه د اکاش چوپړا څرګندونې",
+"summary": "پخواني هندي کرکټر اکاش چوپړا د ټېسټ کرکټ د نړیوالې اتلولۍ پر وړاندې شته سوداګریز او جوړښتي خنډونه په ګوته کړي دي. هغه ویلي چې یوازې څو محدودې لوبډلې د دغه فارمټ د لوبو توان لري. نوموړي د درېیو مخکښو هېوادونو او د کرکټ د نورو لوبډلو ترمنځ لوی توپیر ته هم اشاره کړې ده.",
+"img": "https://media.crictracker.com/media/attachments/1776669197765_Untitled-design---2026-04-20T124315.jpeg",
+"imgs": [
+"https://media.crictracker.com/media/attachments/1776669197765_Untitled-design---2026-04-20T124315.jpeg",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fverified_badge.d38dfdcb.png&amp;w=40&amp;q=75",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75"
+],
+"source": "CricTracker",
+"cat": "کرکټ",
+"link": "https://www.crictracker.com/cricket-news/only-a-handful-of-teams-that-can-play-aakash-chopra-on-how-wtc-can-expand-and-keep-test-cricket-alive/"
 }
 ],
-"last_run": "2026-12-06T08:33:46.440478+00:00",
+"last_run": "2026-12-06T08:39:25.823191+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
