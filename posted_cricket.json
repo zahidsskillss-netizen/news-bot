@@ -586,7 +586,8 @@
 "https://www.crictracker.com/cricket-news/india-vs-sri-lanka-3-players-who-returned-to-indias-odi-squad-3550/",
 "https://www.cricinfo.com/ci/content/story/1565882.html?ex_cid=OTC-RSS",
 "https://www.crictracker.com/cricket-news/erin-burns-announces-wbbl-retirement-after-2026-final/",
-"https://www.crictracker.com/cricket-news/the-ipl-is-very-long-faf-du-plessis-weighs-in-on-marco-jansens-shocking-ipl-retirement-5603/"
+"https://www.crictracker.com/cricket-news/the-ipl-is-very-long-faf-du-plessis-weighs-in-on-marco-jansens-shocking-ipl-retirement-5603/",
+"https://www.cricinfo.com/ci/content/story/1565887.html?ex_cid=OTC-RSS"
 ],
 "first_seen": {
 "https://www.cricinfo.com/ci/content/story/1565887.html?ex_cid=OTC-RSS": 1796563238.1478336,
@@ -594,12 +595,6 @@
 "https://www.crictracker.com/cricket-news/batting-depth-gives-south-africa-selectors-headaches-says-batting-coach-ashwell-prince-1048/": 1796563478.942134
 },
 "fb_queue": [
-{
-"title": "ماهیپر ستورو د احمدشاه ابدالي فرسټ کلاس اتلولي وګټله",
-"summary": "د ماهیپر ستورو لوبډلې د هندوکش سټرایکرز په ماتولو سره د احمدشاه ابدالي فرسټ کلاس سیالیو د نهم پړاو اتلولي خپله کړه. د دې لوبې په پایلوبه کې ماهیپر ستورو سیاله لوبډله د ۲۰۳ منډو په توپیر ماته کړه.",
-"img": "https://api.acb.af/storage/posts/6acc93798bdf1_1791791993.jpeg",
-"source": "د ACB کورنۍ سیالۍ"
-},
 {
 "title": "پخوانی هندی لوبغاړی ونود کامبلي روغتون ته انتقال شو",
 "summary": "د هند پخوانی چپ‌لاسی بیټر ونود کامبلي په مغز کې د وینو د پتلې ټوټې (blood clot) موندلو وروسته د ډسمبر په ۳ مه د تانې په ژوپیټر روغتون کې بستر شو.",
@@ -773,9 +768,15 @@
 "summary": "سویلي افریقايي چټک توپ اچونکي مارکو جانسن د ۲۰۲۷ کال یو ورځني نړیوال جام ته د چمتووالي او شخصي هوساینې په موخه له انډین پریمیر لیګ (آی پي ایل) څخه د څه‌کېدو پرېکړه وکړه. فاف ډوپلیسی د هغه د دې پرېکړې په اړه ویلي چې یاد لیګ ډېر اوږد دی.",
 "img": "https://media.crictracker.com/media/attachments/1747456925442_Faf-Du-Plessis.jpeg",
 "source": "CricTracker"
+},
+{
+"title": "د بنګله‌دېش کرکټ بورډ د ۹ لوبغاړو د تګ اجازه لغوه کړه",
+"summary": "د بنګله‌دېش کرکټ بورډ مشر تمیم ویلي، چې بورډ په «سوپر ۹۰» لیګ کې د ۹ لوبغاړو د ګډون اجازه (NOC) لغوه کړې ده. نوموړي زیاته کړې چې په دغه ډول سیالیو کې د لوبغاړو لوبېدل هېڅ ګټه نه لري او په دې برخه کې به کلک چلند وشي.",
+"img": "http://p.imgci.com/db/PICTURES/CMS/378800/378852.jpg",
+"source": "ESPNcricinfo"
 }
 ],
-"last_post_ts": 1796564682.6264603,
+"last_post_ts": 1796565420.2409737,
 "titles": [
 [
 "000",
@@ -2626,6 +2627,29 @@
 "پرېښودو",
 "پي",
 "ډوپلیسی"
+],
+[
+"90",
+"BCB",
+"Bangladesh",
+"League",
+"NOCs",
+"Super",
+"cancels",
+"for",
+"nine",
+"players"
+],
+[
+"اجازه",
+"بنګله",
+"بورډ",
+"تګ",
+"دېش",
+"لغوه",
+"لوبغاړو",
+"کرکټ",
+"کړه"
 ]
 ],
 "log": [
@@ -3635,9 +3659,21 @@
 "source": "CricTracker",
 "cat": "کرکټ",
 "link": "https://www.crictracker.com/cricket-news/the-ipl-is-very-long-faf-du-plessis-weighs-in-on-marco-jansens-shocking-ipl-retirement-5603/"
+},
+{
+"t": "2026-12-06T13:57:00.241008+00:00",
+"title": "د بنګله‌دېش کرکټ بورډ د ۹ لوبغاړو د تګ اجازه لغوه کړه",
+"summary": "د بنګله‌دېش کرکټ بورډ مشر تمیم ویلي، چې بورډ په «سوپر ۹۰» لیګ کې د ۹ لوبغاړو د ګډون اجازه (NOC) لغوه کړې ده. نوموړي زیاته کړې چې په دغه ډول سیالیو کې د لوبغاړو لوبېدل هېڅ ګټه نه لري او په دې برخه کې به کلک چلند وشي.",
+"img": "http://p.imgci.com/db/PICTURES/CMS/378800/378852.jpg",
+"imgs": [
+"http://p.imgci.com/db/PICTURES/CMS/378800/378852.jpg"
+],
+"source": "ESPNcricinfo",
+"cat": "کرکټ",
+"link": "https://www.cricinfo.com/ci/content/story/1565887.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-06T13:52:48.916780+00:00",
+"last_run": "2026-12-06T13:57:00.243202+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
