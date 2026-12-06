@@ -309,7 +309,10 @@
 "https://www.engadget.com/2334385/cloud-icons-on-mac-files-meaning/",
 "https://www.engadget.com/2334329/state-with-most-data-centers-virginia/",
 "https://www.engadget.com/2334399/dont-throw-away-old-security-cameras-use-deter-burglars/",
-"https://www.engadget.com/2337303/watch-chinas-tianwen-2-space-probe-pluck-a-sample-from-the-surface-of-an-asteroid/"
+"https://www.engadget.com/2337303/watch-chinas-tianwen-2-space-probe-pluck-a-sample-from-the-surface-of-an-asteroid/",
+"https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+"https://www.engadget.com/2334412/nintendo-switch-2-docking-without-screen-protector-warning/",
+"https://thenextweb.com/news/ai-safety-auditors-deadline-trump-task-force-accord"
 ],
 "first_seen": {
 "https://thenextweb.com/news/ai-safety-auditors-deadline-trump-task-force-accord": 1796574577.934635,
@@ -412,9 +415,15 @@
 "summary": "چین په بریالیتوب سره د یوه ستوري له سطحې څخه نمونې راټولې کړې او د همدې کار په ترسره کولو سره په نړۍ کې درېیم هېواد شو چې دا لویه فضايي لاسته راوړنه تر لاسه کوي.",
 "img": "https://www.engadget.com/img/gallery/watch-chinas-tianwen-2-space-probe-pluck-a-sample-from-the-surface-of-an-asteroid/l-intro-1796573932.jpg",
 "source": "Engadget"
+},
+{
+"title": "د مصنوعي ځیرکتیا شپږ لوی شرکتونه به بهرني خوندیتوب پلټونکي وګماري",
+"summary": "د سپینې ماڼۍ د مصنوعي ځیرکتیا تړون لاسلیک کوونکو شپږو لویو شرکتونو هوکړه کړې چې تر راتلونکي ډسمبر میاشتې پورې بهرني خوندیتوب پلټونکي وګماري. په دې شرکتونو کې سپیس‌ایکس، ګوګل، میټا، انویډیا، اوپن‌ای آی او انتروپیک شامل دي، چې د خوندیتوب ډلو لپاره یې هم ځانګړي وختونه ټاکلي دي.",
+"img": "https://media.thenextweb.com/2026/10/jay-clayton-official-portrait-odni-seal-us-flag.jpg",
+"source": "The Next Web"
 }
 ],
-"last_post_ts": 1796588511.4977117,
+"last_post_ts": 1796589486.634198,
 "titles": [
 [
 "AI",
@@ -752,6 +761,31 @@
 "منځ",
 "چین",
 "یوه"
+],
+[
+"31",
+"AI",
+"December",
+"agree",
+"auditors",
+"by",
+"external",
+"hire",
+"labs",
+"safety",
+"to"
+],
+[
+"به",
+"بهرني",
+"خوندیتوب",
+"شرکتونه",
+"شپږ",
+"لوی",
+"مصنوعي",
+"وګماري",
+"پلټونکي",
+"ځیرکتیا"
 ]
 ],
 "log": [
@@ -981,8 +1015,21 @@
 "source": "Engadget",
 "cat": "ټکنالوژي",
 "link": "https://www.engadget.com/2337303/watch-chinas-tianwen-2-space-probe-pluck-a-sample-from-the-surface-of-an-asteroid/"
+},
+{
+"t": "2026-12-06T20:38:06.634256+00:00",
+"title": "د مصنوعي ځیرکتیا شپږ لوی شرکتونه به بهرني خوندیتوب پلټونکي وګماري",
+"summary": "د سپینې ماڼۍ د مصنوعي ځیرکتیا تړون لاسلیک کوونکو شپږو لویو شرکتونو هوکړه کړې چې تر راتلونکي ډسمبر میاشتې پورې بهرني خوندیتوب پلټونکي وګماري. په دې شرکتونو کې سپیس‌ایکس، ګوګل، میټا، انویډیا، اوپن‌ای آی او انتروپیک شامل دي، چې د خوندیتوب ډلو لپاره یې هم ځانګړي وختونه ټاکلي دي.",
+"img": "https://media.thenextweb.com/2026/10/jay-clayton-official-portrait-odni-seal-us-flag.jpg",
+"imgs": [
+"https://media.thenextweb.com/2026/10/jay-clayton-official-portrait-odni-seal-us-flag.jpg",
+"https://media.thenextweb.com/2026/10/jay-clayton-official-portrait-odni-seal-us-flag.avif"
+],
+"source": "The Next Web",
+"cat": "ټکنالوژي",
+"link": "https://thenextweb.com/news/ai-safety-auditors-deadline-trump-task-force-accord"
 }
 ],
-"last_run": "2026-12-06T20:33:42.731158+00:00",
+"last_run": "2026-12-06T20:38:06.635326+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
