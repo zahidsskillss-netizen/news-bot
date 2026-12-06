@@ -556,7 +556,9 @@
 "https://www.cricinfo.com/ci/content/story/1565790.html?ex_cid=OTC-RSS",
 "https://www.bbc.co.uk/sport/cricket/articles/c94gn0myxx21o?at_medium=RSS&at_campaign=rss",
 "https://news.google.com/rss/articles/CBMigwJBVV95cUxOT2hlMlhuM19hOE5WaU5ESzItZEl0UmtseDZjS2o4Y2NqTkpObjRhTXF4cUU2d0s5XzZRNUN2LWVjcktpVlJCdTBscllwTF9hVFAwQkVEcTlVODkyeWtzVml6RE9yUkVqQ292Q1cyMGJrUGN1MXIxOVdXVTJUeVdIM3JaN1Ytejc1NjZJVVp2ZkJNdy1ZUDgxSm9ya2RodG5EX0tjNDhQR0FZTlZjcG9WZkw0dEJidDBCTDc0RXByejJRbFV1UTF0UEMwdWpMa1lSd29nUjhnNW5mbEN3OXQzeXBxSkxES193QXNXQl9ST1NTdXdWb3pHcVlGTnJDdUxsazRr0gGIAkFVX3lxTFB0U2lmX29LRVVQYnYxcXRRQUp5cmJ3VFBqcm94WnFzRkREb3pNYkJDT1hJUXZCdlc3Wkgtb3NJT0dQa0U0UXRuX3NMbUVGZEpJY2RKQklDMkhkZzMyeFhIU0ItNlg3aDNFcWVOdS0xX2NIZF93MkQtcWJ1RjhiQktFSDM5dzB5Q2NyRUU2UmM4N2IzS0tQMjhDTjJESW1yRUFSWGc2TURRS1FVWS1DeUhJWHpWYWpzSkxDdmZzZjFYZmxMTm51QjZmX1RzZWNJcFlVa3JzWFBtNUc0NE5KTTA0LWx3TWtUNjNhNGJHV2N3eW13MnEyX2lNWjVUa3NDN3pkQm55cDJvOQ?oc=5",
-"https://www.crictracker.com/cricket-news/it-is-far-from-perfect-aakash-chopra-on-what-icc-could-do-to-improve-wtc-format/"
+"https://www.crictracker.com/cricket-news/it-is-far-from-perfect-aakash-chopra-on-what-icc-could-do-to-improve-wtc-format/",
+"https://www.crictracker.com/cricket-appeal/3-players-who-could-struggle-for-game-time-in-indias-sri-lanka-series-3102/",
+"https://www.cricinfo.com/ci/content/story/1565875.html?ex_cid=OTC-RSS"
 ],
 "first_seen": {
 "https://www.wisden.com/series/australia-vs-new-zealand-m-202627/cricket-news/afl-hopeful-baggy-green-jack-claytons-road-australia-debut": 1796548284.964148,
@@ -564,12 +566,6 @@
 "https://www.crictracker.com/cricket-appeal/3-players-who-could-struggle-for-game-time-in-indias-sri-lanka-series-3102/": 1796550175.628974
 },
 "fb_queue": [
-{
-"title": "بدري‌نات د ګمبھیر د تګلارې ملاتړ وکړ",
-"summary": "د هند پخواني تېز لوبغاړي سوبرامانیام بدري‌نات د روزونکي ګوتم ګمبھیر له هغه دریځه ننګه کړې چې له مشرو ټېسټ لوبغاړو سره یې ننګوي. خو نوموړي په ورته وخت کې د بهرنیو نیوکو پر وړاندې د ګمبھیر پر توندو غبرګونونو ځینې پوښتنې راپورته کړې دي.",
-"img": "https://media.crictracker.com/media/attachments/1780655930911_FotoJet-(2).jpeg",
-"source": "CricTracker"
-},
 {
 "title": "جاناتن ټراټ د بنګله‌دېش روزونکی شو",
 "summary": "د بنګله‌دېش کرکټ بورډ پرېکړه کړې چې جاناتن ټراټ د ۲۰۲۷ کال د جنوري له لومړۍ نېټې راهیسې د دغه هېواد د ملي لوبډلې د نوي سر روزونکي په توګه وټاکي. هغه به په دې دنده کې د فیل سیمنز ځای ناستی شي.",
@@ -743,9 +739,15 @@
 "summary": "اکاش چوپړا د کرکټ نړیوالې شورا ته وړاندیز کړی چې د ټېسټ اتلولۍ بڼه دې نور هم ښه کړي. نوموړي په دې برخه کې د پرمختګ او سقوط لرونکي پړاوونو سیستم یاد کړی دی.",
 "img": "https://media.crictracker.com/media/attachments/1768808831827_FotoJet---2026-01-19T131615.jpeg",
 "source": "CricTracker"
+},
+{
+"title": "د پرت پچ؛ د سختې ګرمۍ او توپوهونکو لپاره چمتووالی",
+"summary": "د پرت په لوبغالي کې تر دې دمه هېڅ یوه ټېست لوبه مساوي شوې نه ده. ددې لوبغالي پچ د سختې ګرمۍ تر اغېز لاندې دی او تمه کېږي چې د توپوهونکو لپاره به خورا مرستندویه وي.",
+"img": "http://p.imgci.com/db/PICTURES/CMS/426100/426106.jpg",
+"source": "ESPNcricinfo"
 }
 ],
-"last_post_ts": 1796549689.5494435,
+"last_post_ts": 1796550485.6188295,
 "titles": [
 [
 "000",
@@ -2334,6 +2336,27 @@
 "ټېسټ",
 "ښه",
 "کېدو"
+],
+[
+"Perth",
+"as",
+"braces",
+"curator",
+"different",
+"extreme",
+"for",
+"heat",
+"look",
+"pitch",
+"set"
+],
+[
+"توپوهونکو",
+"سختې",
+"پرت",
+"پچ",
+"چمتووالی",
+"ګرمۍ"
 ]
 ],
 "log": [
@@ -3183,9 +3206,21 @@
 "source": "CricTracker",
 "cat": "کرکټ",
 "link": "https://www.crictracker.com/cricket-news/it-is-far-from-perfect-aakash-chopra-on-what-icc-could-do-to-improve-wtc-format/"
+},
+{
+"t": "2026-12-06T09:48:05.618867+00:00",
+"title": "د پرت پچ؛ د سختې ګرمۍ او توپوهونکو لپاره چمتووالی",
+"summary": "د پرت په لوبغالي کې تر دې دمه هېڅ یوه ټېست لوبه مساوي شوې نه ده. ددې لوبغالي پچ د سختې ګرمۍ تر اغېز لاندې دی او تمه کېږي چې د توپوهونکو لپاره به خورا مرستندویه وي.",
+"img": "http://p.imgci.com/db/PICTURES/CMS/426100/426106.jpg",
+"imgs": [
+"http://p.imgci.com/db/PICTURES/CMS/426100/426106.jpg"
+],
+"source": "ESPNcricinfo",
+"cat": "کرکټ",
+"link": "https://www.cricinfo.com/ci/content/story/1565875.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-06T09:42:55.629122+00:00",
+"last_run": "2026-12-06T09:48:05.620818+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
