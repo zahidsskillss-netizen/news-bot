@@ -305,12 +305,14 @@
 "https://thenextweb.com/news/satya-nadella-two-frontiers-intelligence-ai-cost",
 "https://www.engadget.com/2334324/fitness-tracker-alternatives-to-ditch-fitbit/",
 "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-"https://www.engadget.com/2334273/old-tech-habits-you-can-let-go-of/"
+"https://www.engadget.com/2334273/old-tech-habits-you-can-let-go-of/",
+"https://www.engadget.com/2334385/cloud-icons-on-mac-files-meaning/"
 ],
 "first_seen": {
 "https://thenextweb.com/news/ai-safety-auditors-deadline-trump-task-force-accord": 1796574577.934635,
 "https://www.engadget.com/2337303/watch-chinas-tianwen-2-space-probe-pluck-a-sample-from-the-surface-of-an-asteroid/": 1796574816.5463848,
-"https://www.engadget.com/2334329/state-with-most-data-centers-virginia/": 1796585874.7376056
+"https://www.engadget.com/2334329/state-with-most-data-centers-virginia/": 1796585874.7376056,
+"https://www.engadget.com/2334385/cloud-icons-on-mac-files-meaning/": 1796586576.251255
 },
 "fb_queue": [
 {
@@ -390,9 +392,15 @@
 "summary": "ځینې پخواني او عام عادتونه د دې لامل کېږي چې ستاسو ډیجیټل وسایل په سمه توګه کار ونه‌کړي. د دغو عادتونو په پریښودو سره کولای شئ د خپلو وسیلو فعالیت چټک او اسانه کړئ.",
 "img": "https://www.engadget.com/img/gallery/6-old-tech-habits-you-can-finally-let-go-of/l-intro-1796247240.jpg",
 "source": "Engadget"
+},
+{
+"title": "په مک کمپیوټر کې د کلاوډ نښو معنی",
+"summary": "اپل په خپل فایډر (Finder) کې د کلاوډ بېلابېلو نښو په اړه پوره معلومات نه ورکوي، خو دا نښې ستاسو د فایلونو آنلاین حالت په ګوته کوي.",
+"img": "https://www.engadget.com/img/gallery/what-the-different-cloud-icons-mean-on-your-mac-files/l-intro-1796254150.jpg",
+"source": "Engadget"
 }
 ],
-"last_post_ts": 1796585639.691111,
+"last_post_ts": 1796586585.478826,
 "titles": [
 [
 "AI",
@@ -665,6 +673,25 @@
 "شي",
 "عادتونه",
 "پرېښودل"
+],
+[
+"Mac",
+"What",
+"cloud",
+"different",
+"files",
+"icons",
+"mean",
+"on",
+"the",
+"your"
+],
+[
+"معنی",
+"مک",
+"نښو",
+"کلاوډ",
+"کمپیوټر"
 ]
 ],
 "log": [
@@ -854,8 +881,20 @@
 "source": "Engadget",
 "cat": "ټکنالوژي",
 "link": "https://www.engadget.com/2334273/old-tech-habits-you-can-let-go-of/"
+},
+{
+"t": "2026-12-06T19:49:45.478895+00:00",
+"title": "په مک کمپیوټر کې د کلاوډ نښو معنی",
+"summary": "اپل په خپل فایډر (Finder) کې د کلاوډ بېلابېلو نښو په اړه پوره معلومات نه ورکوي، خو دا نښې ستاسو د فایلونو آنلاین حالت په ګوته کوي.",
+"img": "https://www.engadget.com/img/gallery/what-the-different-cloud-icons-mean-on-your-mac-files/l-intro-1796254150.jpg",
+"imgs": [
+"https://www.engadget.com/img/gallery/what-the-different-cloud-icons-mean-on-your-mac-files/l-intro-1796254150.jpg"
+],
+"source": "Engadget",
+"cat": "ټکنالوژي",
+"link": "https://www.engadget.com/2334385/cloud-icons-on-mac-files-meaning/"
 }
 ],
-"last_run": "2026-12-06T19:45:38.164962+00:00",
+"last_run": "2026-12-06T19:49:45.479677+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
