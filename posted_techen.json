@@ -285,7 +285,8 @@
 "https://www.gsmarena.com/xiaomi_18_to_debut_on_december_10_new_color_option_revealed-news-75794.php",
 "https://thenextweb.com/news/designverse-mac-app-product-teams-pull-requests-engineers",
 "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
-"https://www.gsmarena.com/heres_your_first_look_at_the_upcoming_vivo_s70_lineup-news-75795.php"
+"https://www.gsmarena.com/heres_your_first_look_at_the_upcoming_vivo_s70_lineup-news-75795.php",
+"https://thenextweb.com/news/diraq-uk-quantum-proqure-14m"
 ],
 "first_seen": {
 "https://thenextweb.com/news/australia-social-media-ban-meta-1-5-million-accounts": 1796633125.2219465,
@@ -312,9 +313,15 @@
 "summary": "Vivo has officially revealed the first look and details of its upcoming S70 smartphone lineup ahead of the official launch event in China on December 14.\n▫️ Vivo published promotional videos and images showing the phone's design, which features a large horizontal camera island on the back holding three cameras and an LED flash.\n▫️ The new phones will come in three color choices: a patterned white, light blue, and gray.\n▫️ Customers in China can already pre-order the devices through the official online store.\n▫️ Leaks and official teasers also reveal a special portrait accessory that includes an external light for better photos.\n▫️ The standard vivo S70 will run on the Dimensity 8450 processor chip, while the higher-end S70 Flagship edition will use the Snapdragon 8s Gen 4 processor chip.\n▫️ The Flagship model is rumored to feature a large 6.59-inch LTPS screen, a massive 7,000mAh battery for long-lasting power, and a 64-megapixel periscope telephoto camera for zoomed-in photography.\nThis new series brings several hardware upgrades and design improvements compared to previous models.",
 "img": "https://fdn.gsmarena.com/imgroot/news/26/12/vivo-s70-flagship-edition-design/-952x498w6/gsmarena_00.jpg",
 "source": "GSMArena"
+},
+{
+"title": "Diraq Secures £14 Million UK Contract to Build Two Quantum Computers",
+"summary": "Quantum computing company Diraq has received a £14 million contract from the British government to build and launch two advanced quantum computers in the UK. \n▫️ Diraq is opening its first UK laboratory at the University of Cambridge’s Cavendish Laboratory.\n▫️ The agreement is part of the government's ProQure program, which tests different quantum technologies for future public purchase.\n▫️ The two new machines will serve as testing systems for independent experts, researchers, and local businesses.\n▫️ The project specifically focuses on spin qubits and quantum error correction to prevent data mistakes as systems grow larger.\n▫️ Diraq is partnering with Quantum Machines and Riverlane to develop these systems.\n▫️ The company uses standard silicon chip manufacturing methods, making it easier to build processors with millions of units.\nSuccessful companies from this initial phase may later compete for contracts worth up to £75 million each. This initiative helps shape long-term government plans for large-scale quantum technology investments expected after the year 2030.",
+"img": "https://media.thenextweb.com/2026/12/diraq-quantum-computer-render-between-server-racks.jpg",
+"source": "The Next Web"
 }
 ],
-"last_post_ts": 1796635023.572583,
+"last_post_ts": 1796638112.0706804,
 "titles": [
 [
 "10",
@@ -380,6 +387,29 @@
 "Specifications",
 "Upcoming",
 "Vivo"
+],
+[
+"14M",
+"Diraq",
+"UK",
+"build",
+"computers",
+"contract",
+"quantum",
+"two",
+"wins"
+],
+[
+"14",
+"Build",
+"Computers",
+"Contract",
+"Diraq",
+"Million",
+"Quantum",
+"Secures",
+"Two",
+"UK"
 ]
 ],
 "log": [
@@ -427,7 +457,20 @@
 "source": "GSMArena",
 "cat": "Mobile",
 "link": "https://www.gsmarena.com/heres_your_first_look_at_the_upcoming_vivo_s70_lineup-news-75795.php"
+},
+{
+"t": "2026-12-07T10:08:32.070715+00:00",
+"title": "Diraq Secures £14 Million UK Contract to Build Two Quantum Computers",
+"summary": "Quantum computing company Diraq has received a £14 million contract from the British government to build and launch two advanced quantum computers in the UK. \n▫️ Diraq is opening its first UK laboratory at the University of Cambridge’s Cavendish Laboratory.\n▫️ The agreement is part of the government's ProQure program, which tests different quantum technologies for future public purchase.\n▫️ The two new machines will serve as testing systems for independent experts, researchers, and local businesses.\n▫️ The project specifically focuses on spin qubits and quantum error correction to prevent data mistakes as systems grow larger.\n▫️ Diraq is partnering with Quantum Machines and Riverlane to develop these systems.\n▫️ The company uses standard silicon chip manufacturing methods, making it easier to build processors with millions of units.\nSuccessful companies from this initial phase may later compete for contracts worth up to £75 million each. This initiative helps shape long-term government plans for large-scale quantum technology investments expected after the year 2030.",
+"img": "https://media.thenextweb.com/2026/12/diraq-quantum-computer-render-between-server-racks.jpg",
+"imgs": [
+"https://media.thenextweb.com/2026/12/diraq-quantum-computer-render-between-server-racks.jpg",
+"https://media.thenextweb.com/2026/12/diraq-quantum-computer-render-between-server-racks.avif"
+],
+"source": "The Next Web",
+"cat": "Science",
+"link": "https://thenextweb.com/news/diraq-uk-quantum-proqure-14m"
 }
 ],
-"last_run": "2026-12-07T10:04:22.200514+00:00"
+"last_run": "2026-12-07T10:08:32.071441+00:00"
 }
