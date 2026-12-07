@@ -612,18 +612,13 @@
 "https://acb.af/en-US/post/afghanistan-u19-defeat-sri-lanka-to-reach-acc-mens-u19-asia-cup-semi-finals",
 "https://news.google.com/rss/articles/CBMifEFVX3lxTE5heUVPdzhBdUd3dHp1V2U0ZV9jWlFCa2ppaGlrYThIUlRQQTV5eDdqb2c4Mm5NVGR4UEp2NG01T2VreEY1NEVtaG5QOUFwZ1EyaWJVb25WOEQ1MVFTb0hTSWhoVUZQSzZhM1ltdlJPRUktM0p1OEhIRHNhZzA?oc=5",
 "https://www.cricinfo.com/ci/content/story/1565906.html?ex_cid=OTC-RSS",
-"https://www.crictracker.com/cricket-news/prema-rawat-called-into-indias-odi-squad-for-south-africa-tour-as-vaishnavi-sharma-ruled-out/"
+"https://www.crictracker.com/cricket-news/prema-rawat-called-into-indias-odi-squad-for-south-africa-tour-as-vaishnavi-sharma-ruled-out/",
+"https://www.crictracker.com/cricket-news/aakash-chopra-questions-gautam-gambhirs-stance-on-vice-captaincy-removals-5365/"
 ],
 "first_seen": {
-"https://www.crictracker.com/cricket-news/prema-rawat-called-into-indias-odi-squad-for-south-africa-tour-as-vaishnavi-sharma-ruled-out/": 1796619359.457807
+"https://www.crictracker.com/cricket-news/aakash-chopra-questions-gautam-gambhirs-stance-on-vice-captaincy-removals-5365/": 1796619611.0640519
 },
 "fb_queue": [
-{
-"title": "د نیوزیلینډ کرکټ بورډ په بی بی ایل کې د لوبډلې ګډون رد کړ",
-"summary": "د نیوزیلینډ کرکټ بورډ په استرالیا کې د بی بی ایل په سیالیو کې د خپلې لوبډلې د ګډون امکان په کلکه رد کړ. دغه بورډ ټینګار کوي چې په هېواد کې د شل اوریز کرکټ راتلونکی د دوی په کورني «اېن زیډ شل» جام پورې تړلی دی.",
-"img": "http://p.imgci.com/db/PICTURES/CMS/412700/412711.jpg",
-"source": "ESPNcricinfo"
-},
 {
 "title": "ټرویس هېډ د ۲۰۲۳ کال نړیوال جام پایلوبه کې خپله سلیزه د مسلک غوره شېبه وبلله",
 "summary": "د استرالیا پیلیز توپوهونکي ټرویس هېډ ویلي چې د هند پر وړاندې د ۲۰۲۳ کال د پنځوس اوریز نړیوال جام په پایلوبه کې ۱۳۷ منډې جوړول د ده د ټول کرکټي ژوند تر ټولو غوره خاطره ده. نوموړي دا څرګندونې د احمداباد په نرېندرا مودي لوبغالي کې د خپلې تاریخي لوبې په یادولو سره کړې دي. د هغه په وینا، د دغه جام د پایلوبې له احساس سره د کرکټ هېڅ بله شېبه نه شي پرتله کېدای.",
@@ -797,9 +792,15 @@
 "summary": "د هند «الف» او انګلستان «الف» ترمنځ د لومړۍ شعورورځنۍ لوبې پر مهال، کیڼ لاسی سپینر ویشنوي شروما په ښي لاس کې د هډوکي د ماتېدو له ستونزې سره مخ شوه. د هغې پر ځای راوت د سویلي افریقا پر وړاندې یو ورځنیو سیالیو ته په لوبډله کې شامله شوې ده.",
 "img": "http://p.imgci.com/db/PICTURES/CMS/418700/418747.jpg",
 "source": "ESPNcricinfo"
+},
+{
+"title": "د ګمبھیر پر تګلارې د اکاش چوپړا نیوکه",
+"summary": "پخواني هندي لوبغاړي اکاش چوپړا د سریلانکا پر وړاندې د یو ورځنۍ لړۍ لپاره د مرستیال کپتان په توګه د کلو راهول پر ټاکل کېدو او د شرییاس ایر پر لرې کولو د سر روزونکي ګوتم ګمبھیر په پرېکړه نیوکه کړې او هغه یې له پخوانیوریښتینو خبرو سره په ټکر کې بللی دی.",
+"img": "https://media.crictracker.com/media/attachments/1786618857185_Untitled-design---2026-08-13T163047.jpeg",
+"source": "CricTracker"
 }
 ],
-"last_post_ts": 1796616690.1297095,
+"last_post_ts": 1796619621.4851866,
 "titles": [
 [
 "000",
@@ -2858,6 +2859,25 @@
 "ماتېدو",
 "ویشنوي",
 "پاتې"
+],
+[
+"Aakash",
+"Chopra",
+"Gambhir",
+"Gautam",
+"captaincy",
+"on",
+"questions",
+"removals",
+"stance",
+"vice"
+],
+[
+"اکاش",
+"تګلارې",
+"نیوکه",
+"چوپړا",
+"ګمبھیر"
 ]
 ],
 "log": [
@@ -3977,9 +3997,24 @@
 "source": "ESPNcricinfo",
 "cat": "کرکټ",
 "link": "https://www.cricinfo.com/ci/content/story/1565906.html?ex_cid=OTC-RSS"
+},
+{
+"t": "2026-12-07T05:00:21.485222+00:00",
+"title": "د ګمبھیر پر تګلارې د اکاش چوپړا نیوکه",
+"summary": "پخواني هندي لوبغاړي اکاش چوپړا د سریلانکا پر وړاندې د یو ورځنۍ لړۍ لپاره د مرستیال کپتان په توګه د کلو راهول پر ټاکل کېدو او د شرییاس ایر پر لرې کولو د سر روزونکي ګوتم ګمبھیر په پرېکړه نیوکه کړې او هغه یې له پخوانیوریښتینو خبرو سره په ټکر کې بللی دی.",
+"img": "https://media.crictracker.com/media/attachments/1786618857185_Untitled-design---2026-08-13T163047.jpeg",
+"imgs": [
+"https://media.crictracker.com/media/attachments/1786618857185_Untitled-design---2026-08-13T163047.jpeg",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fverified_badge.d38dfdcb.png&amp;w=40&amp;q=75",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75",
+"https://media.crictracker.com/web/small/media/attachments/1784812131237_Untitled-design---2026-07-23T183846.webp"
+],
+"source": "CricTracker",
+"cat": "کرکټ",
+"link": "https://www.crictracker.com/cricket-news/aakash-chopra-questions-gautam-gambhirs-stance-on-vice-captaincy-removals-5365/"
 }
 ],
-"last_run": "2026-12-07T04:55:59.458228+00:00",
+"last_run": "2026-12-07T05:00:21.487512+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
