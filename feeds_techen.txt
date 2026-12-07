@@ -1,0 +1,11 @@
+# Technology Zdakra (English) sources — each line: name | RSS
+TechCrunch | https://techcrunch.com/feed/
+The Verge | https://www.theverge.com/rss/index.xml
+Engadget | https://www.engadget.com/rss.xml
+BBC Technology | https://feeds.bbci.co.uk/news/technology/rss.xml
+GSMArena | https://www.gsmarena.com/rss-news-reviews.php3
+9to5Google | https://9to5google.com/feed/
+Ars Technica | https://feeds.arstechnica.com/arstechnica/index
+MIT Technology Review | https://www.technologyreview.com/feed/
+The Next Web | https://thenextweb.com/feed
+ScienceDaily | https://www.sciencedaily.com/rss/computers_math.xml

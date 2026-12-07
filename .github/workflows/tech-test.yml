@@ -17,4 +17,4 @@ jobs:
           PROFILE: tech
           DRY_RUN: "1"
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: N=3 python tools/test_full.py
+        run: N=3 python tools/test_full.py && PROFILE=techen N=3 python tools/test_full.py

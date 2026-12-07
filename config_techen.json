@@ -1,0 +1,16 @@
+{
+  "LANG": "en",
+  "SIGNATURE_EMOJI": "💡",
+  "CARD_STYLE": "12",
+  "CARD_HEADER": "Latest|Tech|News",
+  "CARD_LOGO": "170",
+  "BRAND": "Technology Zdakra",
+  "BOT_NAME": "Technology Zdakra",
+  "FULL_ARTICLE": "1",
+  "MIN_ARTICLE_CHARS": "700",
+  "MIN_GAP_MIN": "50",
+  "MIN_SCORE": "6",
+  "MAX_AGE_H": "24",
+  "REQUIRE_PHOTO": "1",
+  "AI_FOCUS": "This is a technology learning channel: only technology, science, internet, mobile phones, computers, AI, apps, space and innovation stories count as «news»; politics, war, sports and entertainment are TYPE «no». New devices, AI progress and innovations useful for people's lives and learning are valuable."
+}

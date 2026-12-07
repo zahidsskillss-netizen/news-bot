@@ -424,4 +424,81 @@ def style11(title, summary, handle, photo, source):
     return img.convert("RGB")
 
 
-DESIGNS = {6: style6, 7: style7, 8: style8, 9: style9, 10: style10, 11: style11}
+def _ltr_fit(d, text, fname, sizes, max_w, max_lines):
+    """انګلیسي (کیڼ→ښي) متن په کرښو ویشل."""
+    for size in sizes:
+        f = font(fname, size)
+        lines, cur = [], ""
+        for wd in text.split():
+            t = (cur + " " + wd).strip()
+            if d.textlength(t, font=f) <= max_w or not cur:
+                cur = t
+            else:
+                lines.append(cur)
+                cur = wd
+        if cur:
+            lines.append(cur)
+        if len(lines) <= max_lines:
+            return f, lines
+    return f, lines[:max_lines - 1] + [lines[max_lines - 1] + " …"]
+
+
+def style12(title, summary, handle, photo, source):
+    """د ۱۱ ډیزاین انګلیسي بڼه: لوګو ښي، سرلیک کیڼ."""
+    from datetime import datetime, timedelta, timezone
+    img = (cover(photo, W, H) if photo else placeholder(W, H)).convert("RGBA")
+    if not photo:
+        big = logo(560)
+        img.alpha_composite(big, ((W - big.width) // 2, 250))
+    import numpy as np
+    yy = np.linspace(0, 1, H)[:, None]
+    top = np.clip((0.36 - yy) / 0.36, 0, 1) * 170
+    bot = np.clip((yy - 0.42) / 0.30, 0, 1) ** 1.3 * 250
+    sh = np.zeros((H, W, 4), "uint8")
+    sh[..., 3] = np.repeat(np.maximum(top, bot).astype("uint8"), W, axis=1)
+    img.alpha_composite(Image.fromarray(sh, "RGBA"))
+    d = ImageDraw.Draw(img)
+    RED_ = (232, 30, 44)
+    BOLD, XB = "Vazirmatn-Bold.ttf", "Vazirmatn-ExtraBold.ttf"
+    ls = int(os.environ.get("CARD_LOGO") or 250)
+    lg = logo(ls)
+    if lg.width > lg.height * 2:
+        lg = logo(int(ls * 1.28))
+    img.alpha_composite(lg, (W - 36 - lg.width, 26))
+    # سرلیکي نښه: «Latest Tech News» — منځنی ټکی سور
+    fh = font(XB, 62)
+    hdr = (os.environ.get("CARD_HEADER") or "Latest|Tech|News").split("|")
+    x = 56
+    for i, wd in enumerate(hdr):
+        d.text((x, 40), wd, font=fh, fill=RED_ if i == 1 else WHITE)
+        x += d.textlength(wd, font=fh) + 18
+    now = datetime.now(timezone.utc) + timedelta(hours=4, minutes=30)
+    dt = now.strftime("%B ") + str(now.day) + now.strftime(", %Y")
+    fp = font(BOLD, 30)
+    pw = d.textlength(dt, font=fp) + 50
+    d.rounded_rectangle((56, 132, 56 + pw, 186), 10, fill=(240, 80, 80, 235))
+    d.text((56 + pw / 2, 159), dt, font=fp, fill=WHITE, anchor="mm")
+    f, lines = _ltr_fit(d, title, XB, [70, 62, 56, 50], W - 120, 3)
+    lh = int(f.size * 1.28)
+    y = 880 - lh * len(lines)
+    for i, ln in enumerate(lines):
+        d.text((60, y), ln, font=f, fill=RED_ if i == 1 else WHITE)
+        y += lh
+    if source:
+        d.text((W - 60, 905), f"Source: {source}", font=font(BOLD, 24), fill=(220, 220, 220), anchor="ra")
+    name = handle.split("/")[-1].lstrip("@") if handle else ""
+    items = [("fb", name), ("tg", name), ("yt", name)]
+    for fsz, gap in ((30, 46), (27, 30), (24, 22), (21, 16)):     # اوږد نوم: کوچنی فونټ
+        fl = font(LATIN, fsz)
+        widths = [44 + 14 + d.textbbox((0, 0), v, font=fl)[2] for _, v in items]
+        if sum(widths) + gap * 2 <= W - 50:
+            break
+    x = (W - (sum(widths) + gap * (len(items) - 1))) // 2
+    for (k, v), wdt in zip(items, widths):
+        img.alpha_composite(_icon(k, 44), (int(x), 990))
+        d.text((x + 58, 1012), v, font=fl, fill=WHITE, anchor="lm")
+        x += wdt + gap
+    return img.convert("RGB")
+
+
+DESIGNS = {6: style6, 7: style7, 8: style8, 9: style9, 10: style10, 11: style11, 12: style12}

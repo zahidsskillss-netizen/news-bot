@@ -44,11 +44,15 @@ CARD_STYLE = setting("CARD_STYLE") or "1"   # 1-5، یا "auto" چې هر ځل �
 FB_PAGE_NAME = setting("FB_PAGE_NAME")         # که څو پاڼې لرئ، د پاڼې نوم
 if PROFILE and not CHANNEL:                       # چینل د /connect په وخت پخپله موندل شوی
     CHANNEL = (_tok or {}).get("channel", "")
+if not SIGNATURE and setting("SIGNATURE_EMOJI") and CHANNEL.startswith("@"):
+    SIGNATURE = f"{setting('SIGNATURE_EMOJI')} {CHANNEL}"
 HANDLE = setting("CARD_HANDLE") or ("t.me/" + CHANNEL.lstrip("@") if CHANNEL else "")  # پر کارت لیکل کېږي
 if setting("CARD_HEADER"):
     os.environ["CARD_HEADER"] = setting("CARD_HEADER")
 if setting("CARD_LOGO"):
     os.environ["CARD_LOGO"] = setting("CARD_LOGO")
+if setting("LANG"):
+    os.environ["CARD_LANG"] = setting("LANG")
 MAX_PER_RUN = 1                                                  # په هر ځل یو خبر
 MIN_GAP_MIN = int(setting("MIN_GAP_MIN") or 20)                   # د دوو خبرونو ترمنځ لږ تر لږه دقیقې
 MIN_SCORE = int(setting("MIN_SCORE") or 4)                        # له دې ټیټ ارزښت خبرونه نه خپرېږي
@@ -365,7 +369,9 @@ def is_cricket(entry):
 
 
 STOP = set("د په کې ته له او چې دې یې هم دا هغه یو پر سره څخه نه شو شوی شوې شوي کړ کړي کوي وايي ویل وویل "
-             "یا تر باندې لپاره اړه کال ورځ نن".split())
+             "یا تر باندې لپاره اړه کال ورځ نن".split()) | set(
+    "the a an of to in on for and or is are was were be been with at by from as its it this that new "
+    "how why what your you can will has have now after over into about more".split())
 
 
 def title_words(t):
@@ -463,20 +469,53 @@ PROMPT = (
 )
 
 
+LANG = (setting("LANG") or "ps").lower()
+if LANG == "en":
+    PROMPT = (
+        f"You are the writer for the «{BRAND}» technology channel. Rewrite the article below completely in your own "
+        "words in clear, simple, natural English that an ordinary reader (including non-native speakers) understands "
+        "immediately. Do not copy sentences from the original. Never change facts, names or numbers, add nothing, "
+        "give no personal opinion, and do not name the news agency or website. Never mention that text is missing.\n"
+        + (("- " + AI_FOCUS + "\n") if AI_FOCUS else "") +
+        "Also decide:\n"
+        "- TYPE: «news» for real news, a useful how-to guide, a fix for a common problem or an educational tech "
+        "report; «no» for ads, deals/discount lists, podcasts, promos, or a short teaser that cannot become a complete "
+        "useful report.\n"
+        "- ISLAMIC: «unsuitable» if the story is mainly about alcohol, gambling, pornography, dating apps, dancing, "
+        "concerts, music, songs, singers, films, series, video games/gaming or the entertainment industry (even if "
+        "AI/tech related); anything mocking or attacking Islam; church, Pope, Vatican, Christmas or other religions' "
+        "affairs; or anything against the Islamic Emirate of Afghanistan. Otherwise «suitable». If unsure: «unsuitable».\n"
+        "- SCORE: 1–10, how important and interesting this is for a global tech audience (new devices, AI progress, "
+        "useful guides high; stock prices, lawsuits, small business news low).\n"
+        "- DUPLICATE: «yes» if it is the same event/topic as any of the «already published» items below (even from "
+        "another source, a follow-up or a reaction); «no» only for a completely new story. If unsure: «yes».\n"
+        "- CATEGORY: one word (AI, Mobile, Computers, Internet, Science, Space, Security, Apps, Other).\n"
+        "Reply ONLY in this format (plain text, no markdown):\n"
+        "TYPE: news/no\nISLAMIC: suitable/unsuitable\nSCORE: (number)\nDUPLICATE: yes/no\nCATEGORY: ...\n"
+        "TITLE: (clear, simple headline, max 14 words)\n"
+        "BODY: a complete, useful report — one short intro sentence, then all the important information, causes, "
+        "steps and tips from the article in order (put each step or point on its own line starting with ▫️ or "
+        "1. 2. 3.), and one short closing sentence. 120–320 words (shorter if the source is short; never invent). "
+        "No ads, store deals, author/site mentions or «read more» links. Use simple everyday words; briefly explain "
+        "any technical term.\n\n"
+    )
+
+
 def _parse(out):
-    t = re.search(r"سرلیک\s*[:：]\s*(.+)", out)
-    s = re.search(r"لنډیز\s*[:：]\s*(.+)", out, re.S)
-    k = re.search(r"ډول\s*[:：]\s*(\S+)", out)
-    i = re.search(r"اسلامي\s*[:：]\s*(\S+)", out)
-    c = re.search(r"برخه\s*[:：]\s*(\S+)", out)
-    d = re.search(r"تکرار\s*[:：]\s*(\S+)", out)
-    v = re.search(r"ارزښت\s*[:：]\s*([\d۰-۹]+)", out)
+    out = re.sub(r"(?m)^\s*\*\*([^*:：]+)\*\*", r"\1", out)          # **TITLE**: → TITLE:
+    t = re.search(r"(?:سرلیک|TITLE)\s*[:：]\s*(.+)", out)
+    s = re.search(r"(?:لنډیز|BODY)\s*[:：]\s*(.+)", out, re.S)
+    k = re.search(r"(?:ډول|TYPE)\s*[:：]\s*(\S+)", out)
+    i = re.search(r"(?:اسلامي|ISLAMIC)\s*[:：]\s*(\S+)", out)
+    c = re.search(r"(?:برخه|CATEGORY)\s*[:：]\s*(\S+)", out)
+    d = re.search(r"(?:تکرار|DUPLICATE)\s*[:：]\s*(\S+)", out)
+    v = re.search(r"(?:ارزښت|SCORE)\s*[:：]\s*([\d۰-۹]+)", out)
     if t and s:
-        if k and "نه" in k.group(1):
+        if k and ("نه" in k.group(1) or k.group(1).strip("*").lower() == "no"):
             return "SKIP:خبر نه دی"
-        if i and "نامناسب" in i.group(1):
+        if i and ("نامناسب" in i.group(1) or "unsuitable" in i.group(1).lower()):
             return "SKIP:اسلامي اصول"
-        if d and "هو" in d.group(1):
+        if d and ("هو" in d.group(1) or d.group(1).strip("*").lower() == "yes"):
             return "SKIP:تکراري خبر (بلې سرچینې خپور کړی و)"
         cat = c.group(1).strip("*") if c else ""
         if v and "کرکټ" not in cat:
@@ -530,7 +569,10 @@ def _gemini(prompt):
 def ai_rewrite(title, summary, recent=()):
     """خبر په نویو ټکو بیا لیکي. که ناکام شي، None ورکوي."""
     prev = "\n".join(f"- {t}" for t in recent) or "- (هېڅ)"
-    prompt = PROMPT + f"خپاره شوي خبرونه (وروستۍ ورځ):\n{prev}\n\nنوی خبر:\nسرلیک: {title}\nمتن: {summary}"
+    if LANG == "en":
+        prompt = PROMPT + f"Already published (last 2 days):\n{prev}\n\nNew article:\nTitle: {title}\nText: {summary}"
+    else:
+        prompt = PROMPT + f"خپاره شوي خبرونه (وروستۍ ورځ):\n{prev}\n\nنوی خبر:\nسرلیک: {title}\nمتن: {summary}"
     for name, fn, ok in (("Gemini", _gemini, GEMINI_KEY),):
         if not ok:
             continue
@@ -570,7 +612,7 @@ def fb_caption(title, summary, source=None):
         parts.append(summary)
     if source:
         parts.append(f"سرچینه: {source}")
-    parts.append(f"📢 ټلګرام: {HANDLE}")
+    parts.append(("📢 Telegram: " if setting("LANG") == "en" else "📢 ټلګرام: ") + HANDLE)
     if setting("FB_TAGS"):
         parts.append(setting("FB_TAGS"))
     return "\n\n".join(parts)

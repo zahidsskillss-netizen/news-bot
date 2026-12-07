@@ -4,7 +4,8 @@ os.environ.setdefault("PROFILE", "tech")
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import bot
 
-log = json.load(open(bot.STATE_FILE, encoding="utf-8"))["log"]
+_sf = bot.STATE_FILE if os.path.exists(bot.STATE_FILE) else os.path.join(bot.HERE, "posted_tech.json")
+log = json.load(open(_sf, encoding="utf-8"))["log"]
 for x in log[-int(os.environ.get("N", "3")):]:
     print("=" * 60, "\n", x["link"])
     full = bot.article_text(x["link"])

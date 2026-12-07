@@ -1,0 +1,56 @@
+name: Tech Bot (English)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency: techen-bot
+
+jobs:
+  post-tech:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install -r requirements.txt
+
+      - name: Run tech bot
+        env:
+          PROFILE: techen
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          [ -f techen_token.enc ] || { echo "د ټکنالوژۍ روباټ Token لا نه دی ورکړل شوی (/connect techen)"; exit 0; }
+          python bot.py
+
+      - name: Save posted list
+        run: |
+          git config user.name "techen-bot"
+          git config user.email "news-bot@users.noreply.github.com"
+          for f in posted_techen.json fb_page_techen.enc; do [ -f "$f" ] && git add "$f"; done
+          git diff --cached --quiet && exit 0
+          git commit -m "techen posted update"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X theirs origin main && git push && exit 0
+            sleep $((i * 3))
+          done
+          exit 1
+
+      - name: Schedule next run
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          sleep 210
+          for i in 1 2 3 4 5 6; do
+            timeout 60 gh workflow run techen.yml --ref main -R "${{ github.repository }}" && exit 0
+            echo "retry $i"; sleep 20
+          done
+          exit 1
