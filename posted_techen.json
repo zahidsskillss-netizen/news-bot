@@ -293,7 +293,9 @@
 "https://thenextweb.com/news/sam-altman-eve-of-singularity-shared-ai-limits",
 "https://thenextweb.com/news/new-york-times-shuts-apis-unauthorised-use",
 "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
-"https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/"
+"https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/",
+"https://www.theverge.com/gadgets/1051213/apple-airpods-pro-3-sony-wf1000xm6-pixelsnap-deal-sale",
+"https://9to5google.com/2026/12/07/android-auto-redesign-release-date-nears-preview/"
 ],
 "first_seen": {
 "https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero": 1796639530.46176,
@@ -393,9 +395,15 @@
 "summary": "LG Energy Solution, a major battery manufacturer, has started working again at nearly half of its factories after a cyberattack caused a total shutdown over the weekend. \n▫️ The company noticed a cyberattack on Sunday morning and quickly turned off its computer networks to protect its systems.\n▫️ This emergency shutdown temporarily stopped production at all 15 of its manufacturing plants around the world.\n▫️ By Monday afternoon, seven factories located in the United States—specifically in Michigan, Arizona, Tennessee, Ohio, and Georgia—were back in operation.\n▫️ The remaining eight plants in the U.S., Canada, Poland, Indonesia, China, and South Korea are still waiting to restart.\n▫️ The affected factories represent about $5.8 billion, which is nearly one-third of the company's total annual revenue, and supply major automakers like Tesla and General Motors.\n▫️ The cyberattack also impacted LG CNS, the company's cloud computing and IT division, which noticed suspicious network activity and blocked employee access to cloud desktops as a precaution.\n▫️ LG CNS reported no leaks of personal or customer data, restored several systems, and informed the Korea Internet and Security Agency while investigating the breach.\nThe company is working carefully to restart its remaining international facilities safely as soon as possible.",
 "img": "https://techcrunch.com/wp-content/uploads/2026/07/JVFacilityOverhead2_29.jpg?resize=1200,668",
 "source": "TechCrunch"
+},
+{
+"title": "Google Prepares Major Android Auto Redesign With Widgets and Light Theme",
+"summary": "Google is getting closer to releasing a major visual redesign for Android Auto, bringing helpful new features and interface updates to car dashboard displays. Although Google has not yet announced an official release date, recent app updates reveal that development is nearly complete.\n▫️ Support for up to six fixed widgets on the dashboard, including default clock and weather widgets.\n▫️ Size limits apply to certain widgets, meaning oversized options like the At a Glance tool may not fit.\n▫️ A new minimized media player appears on the screen when users view widgets alongside maps.\n▫️ A long-awaited light theme for both the system interface and supported apps is finally included.\n▫️ A new quick settings menu provides a manual toggle for switching between light and dark display modes.\nWhile these features are currently hidden inside the latest software versions and are not yet active for regular users, the high level of polish indicates a public rollout could happen soon. Keep your apps updated to enjoy these new vehicle dashboard enhancements once they officially launch.",
+"img": "https://9to5google.com/wp-content/uploads/sites/4/2026/05/Widget-dashboard-on-Android-Auto.jpg?quality=82&strip=all&resize=1200,628",
+"source": "9to5Google"
 }
 ],
-"last_post_ts": 1796653991.7696989,
+"last_post_ts": 1796657116.1380434,
 "titles": [
 [
 "10",
@@ -601,6 +609,32 @@
 "Restarts",
 "Solution",
 "Some"
+],
+[
+"Android",
+"Auto",
+"Gallery",
+"nears",
+"quick",
+"redesign",
+"release",
+"settings",
+"six",
+"supports",
+"up",
+"widgets"
+],
+[
+"Android",
+"Auto",
+"Google",
+"Light",
+"Major",
+"Prepares",
+"Redesign",
+"Theme",
+"Widgets",
+"With"
 ]
 ],
 "log": [
@@ -728,7 +762,20 @@
 "source": "TechCrunch",
 "cat": "Security",
 "link": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/"
+},
+{
+"t": "2026-12-07T15:25:16.138086+00:00",
+"title": "Google Prepares Major Android Auto Redesign With Widgets and Light Theme",
+"summary": "Google is getting closer to releasing a major visual redesign for Android Auto, bringing helpful new features and interface updates to car dashboard displays. Although Google has not yet announced an official release date, recent app updates reveal that development is nearly complete.\n▫️ Support for up to six fixed widgets on the dashboard, including default clock and weather widgets.\n▫️ Size limits apply to certain widgets, meaning oversized options like the At a Glance tool may not fit.\n▫️ A new minimized media player appears on the screen when users view widgets alongside maps.\n▫️ A long-awaited light theme for both the system interface and supported apps is finally included.\n▫️ A new quick settings menu provides a manual toggle for switching between light and dark display modes.\nWhile these features are currently hidden inside the latest software versions and are not yet active for regular users, the high level of polish indicates a public rollout could happen soon. Keep your apps updated to enjoy these new vehicle dashboard enhancements once they officially launch.",
+"img": "https://9to5google.com/wp-content/uploads/sites/4/2026/05/Widget-dashboard-on-Android-Auto.jpg?quality=82&strip=all&resize=1200,628",
+"imgs": [
+"https://9to5google.com/wp-content/uploads/sites/4/2026/05/Widget-dashboard-on-Android-Auto.jpg?quality=82&strip=all&resize=1200,628",
+"https://9to5google.com/wp-content/uploads/sites/4/2026/05/Widget-dashboard-on-Android-Auto.jpg?quality=82&#038;strip=all&#038;w=1600"
+],
+"source": "9to5Google",
+"cat": "Mobile",
+"link": "https://9to5google.com/2026/12/07/android-auto-redesign-release-date-nears-preview/"
 }
 ],
-"last_run": "2026-12-07T15:20:58.345703+00:00"
+"last_run": "2026-12-07T15:25:16.139227+00:00"
 }
