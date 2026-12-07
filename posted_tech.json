@@ -347,11 +347,12 @@
 "https://www.gsmarena.com/this_is_when_the_oneplus_pad_go_2r_is_launching_in_india-news-75796.php",
 "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
 "https://www.theverge.com/entertainment/1037525/gta-6-details-hand-holding-coffee",
-"https://thenextweb.com/news/taiwan-us-ai-servers-china-transshipment"
+"https://thenextweb.com/news/taiwan-us-ai-servers-china-transshipment",
+"https://thenextweb.com/news/tesla-spacex-merger-talks-end-valuation",
+"https://thenextweb.com/news/amodei-global-ai-pause-only-if-china-joins"
 ],
 "first_seen": {
 "https://thenextweb.com/news/meta-uk-teens-ofcom-connection-lists-grooming": 1796639288.1399624,
-"https://thenextweb.com/news/mohamed-alabbar-emaar-ai-agents-gitex-2026": 1796639288.1399624,
 "https://thenextweb.com/news/alibaba-cloud-emaar-full-stack-ai-feifei-li": 1796639772.3142314,
 "https://thenextweb.com/news/ferrari-f1-gpus-ibm-fan-app-giorgetti-gitex": 1796640259.1535854,
 "https://thenextweb.com/news/clover-security-frontier-ai-models-security-flaws-cost": 1796643379.371558,
@@ -364,15 +365,10 @@
 "https://thenextweb.com/news/sam-altman-eve-of-singularity-shared-ai-limits": 1796646994.466302,
 "https://thenextweb.com/news/nsa-ai-cryptography-security-clearances-reuters": 1796646994.466302,
 "https://www.engadget.com/2336133/pirelli-cyber-tire-first-drive/": 1796647467.9603047,
-"https://thenextweb.com/news/amodei-global-ai-pause-only-if-china-joins": 1796647702.9781039
+"https://thenextweb.com/news/amodei-global-ai-pause-only-if-china-joins": 1796647702.9781039,
+"https://thenextweb.com/news/tesla-spacex-merger-talks-end-valuation": 1796648171.6951902
 },
 "fb_queue": [
-{
-"title": "اپل د مصنوعي ځیرکتیا لپاره جلا پلورنځی جوړوي",
-"summary": "راپورونه وایي چې اپل شرکت هڅه کوي ترڅو د خپلو مصنوعي ځیرکتیا استازو (AI agents) لپاره یو ځانګړی اپلیکېشن پلورنځی جوړ کړي. دغه شرکت غواړي په سیري (Siri) کې د پرمختګ ترڅو د بهرنیو خدماتو سره د یوځای کولو ترڅنګ، نوې او پراخې اسانتیاوې خپلو کاروونکو ته وړاندې کړي.",
-"img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0%2C10.727837220746%2C100%2C78.544325558509&w=1200",
-"source": "The Verge"
-},
 {
 "title": "هغه زاړه تخنیکي عادتونه چې باید پرېښودل شي",
 "summary": "ځینې پخواني او عام عادتونه د دې لامل کېږي چې ستاسو ډیجیټل وسایل په سمه توګه کار ونه‌کړي. د دغو عادتونو په پریښودو سره کولای شئ د خپلو وسیلو فعالیت چټک او اسانه کړئ.",
@@ -546,9 +542,15 @@
 "summary": "تایوان اعلان کړی چې د امریکا له چارواکو سره په ګډه کار کوي ترڅو د هغو پرمختللو مصنوعي ځیرکتیا سرورونو مخه ونیسي چې ښايي په قاچاقي توګه چین ته استول شوي وي. \n\n▫️ د تایوان د اقتصاد وزارت ویلي چې دوی په دې برخه کې له څارنوالانو سره مرسته کوي او د قضیو په اړه یې پلټنې روانې دي.\n▫️ دغه وزارت د پرمختللو چپونو او لوړ ټکنالوژۍ توکو په صادراتو د لا کلکو بندیزونو په اړه هم غور کوي.\n▫️ تر دې وړاندې په رسنیو کې راپورونه خپاره شوي وو چې انېوېډیا (Nvidia) په تایوان کې ځینې صادرات ارزوي ترڅو د امریکا له قوانینو سره سمون ولري.\n▫️ د تایوان څارنوالانو مخکې یو شمېر کسان تورن کړي وو چې په جعلي اسنادو یې د پرمختللو چپونو سرورونه نورو هیوادونو ته لکه جاپان او انډونیزیا ته استولي وو ترڅو وروسته چین ته ورسیږي.\n▫️ د امریکا حکومت د ځینو پرمختللو چپونو لپاره د صادراتو ځانګړي جوازونه پلي کړي دي.\n\nپه پای کې، د تایوان او امریکا چارواکي هڅه کوي چې د ټکنالوژۍ د غیرقانوني قاچاق مخه ونیسي او د صادراتو نړیوال قوانین په کلکه تطبیق کړي.",
 "img": "https://media.thenextweb.com/2026/12/taiwan-ministry-of-economic-affairs-building-entrance-taipei.jpg",
 "source": "The Next Web"
+},
+{
+"title": "د انتروپیک مشر: د مصنوعي ځیرکتیا نړیوال ځنډ ته چمتو یو",
+"summary": "د انتروپیک (Anthropic) شرکت مشر داریو اموډي ویلي، که چېرى د مصنوعي ځیرکتیا په برخه کې یو داسې نړیوال او د ډاډ وړ ځنډ رامنځته شي چې چین هم پکې شامل وي، نو دوی به یې ملاتړ وکړي. نوموړي په خپلو تازه څرګندونو کې روښانه کړې چې په یوازې سر د کار درول په کار نه دي، خو که نړیواله اجماع وشي، هغوی ورته چمتو دي.\n\n▫️ نوموړی په دې باور دی چې د بشپړ او اوږد مهاله ځنډ امکان ډېر کم دی، خو باید هڅه ورته وشي.\n▫️ د هغه په خبره، په ډموکراتیکو هېوادونو کې د کلکو قوانینو له لارې د مصنوعي ځیرکتیا چټکتیا کنترولېدای شي.\n▫️ د پروسسرونو پر صادراتو بندیزونه او د څېړنیزو لابراتوارونو امنيتي پیاوړتیا کولی شي د چین پرمختګ تر یو برده ورو کړي.\n▫️ د چین حکومت هم ممکن د ځینو سیاسي او امنيتي اندېښنو له امله په خپله دا پروسه ورو کړي.\n▫️ د دغو تدابیرو په پلي کولو سره به د مصنوعي ځیرکتیا د خوندیتوب او سمون لپاره لږ تر لږه یو یا دوه کاله اضافي وخت په لاس راشي.\n\nپه پای کې، که څه هم د مصنوعي ځیرکتیا په برخه کې بشپړ او سمدستي درول ستونزمن دي، خو د ګډو هڅو او ځینو محدودیتونو له لارې ترې د احتمالي خطرونو مخنیوی کېدای شي.",
+"img": "https://media.thenextweb.com/2026/10/dario-amodei-world-economic-forum-davos-2025.jpg",
+"source": "The Next Web"
 }
 ],
-"last_post_ts": 1796645096.481418,
+"last_post_ts": 1796648199.9855802,
 "titles": [
 [
 "AI",
@@ -1430,6 +1432,29 @@
 "نیسي",
 "ځیرکتیا",
 "چین"
+],
+[
+"AI",
+"Amodei",
+"Anthropic",
+"China",
+"Dario",
+"backs",
+"but",
+"global",
+"if",
+"joins",
+"only",
+"pause"
+],
+[
+"انتروپیک",
+"مشر",
+"مصنوعي",
+"نړیوال",
+"ځنډ",
+"ځیرکتیا",
+"چمتو"
 ]
 ],
 "log": [
@@ -2021,8 +2046,21 @@
 "source": "The Next Web",
 "cat": "ټکنالوژي",
 "link": "https://thenextweb.com/news/taiwan-us-ai-servers-china-transshipment"
+},
+{
+"t": "2026-12-07T12:56:39.985622+00:00",
+"title": "د انتروپیک مشر: د مصنوعي ځیرکتیا نړیوال ځنډ ته چمتو یو",
+"summary": "د انتروپیک (Anthropic) شرکت مشر داریو اموډي ویلي، که چېرى د مصنوعي ځیرکتیا په برخه کې یو داسې نړیوال او د ډاډ وړ ځنډ رامنځته شي چې چین هم پکې شامل وي، نو دوی به یې ملاتړ وکړي. نوموړي په خپلو تازه څرګندونو کې روښانه کړې چې په یوازې سر د کار درول په کار نه دي، خو که نړیواله اجماع وشي، هغوی ورته چمتو دي.\n\n▫️ نوموړی په دې باور دی چې د بشپړ او اوږد مهاله ځنډ امکان ډېر کم دی، خو باید هڅه ورته وشي.\n▫️ د هغه په خبره، په ډموکراتیکو هېوادونو کې د کلکو قوانینو له لارې د مصنوعي ځیرکتیا چټکتیا کنترولېدای شي.\n▫️ د پروسسرونو پر صادراتو بندیزونه او د څېړنیزو لابراتوارونو امنيتي پیاوړتیا کولی شي د چین پرمختګ تر یو برده ورو کړي.\n▫️ د چین حکومت هم ممکن د ځینو سیاسي او امنيتي اندېښنو له امله په خپله دا پروسه ورو کړي.\n▫️ د دغو تدابیرو په پلي کولو سره به د مصنوعي ځیرکتیا د خوندیتوب او سمون لپاره لږ تر لږه یو یا دوه کاله اضافي وخت په لاس راشي.\n\nپه پای کې، که څه هم د مصنوعي ځیرکتیا په برخه کې بشپړ او سمدستي درول ستونزمن دي، خو د ګډو هڅو او ځینو محدودیتونو له لارې ترې د احتمالي خطرونو مخنیوی کېدای شي.",
+"img": "https://media.thenextweb.com/2026/10/dario-amodei-world-economic-forum-davos-2025.jpg",
+"imgs": [
+"https://media.thenextweb.com/2026/10/dario-amodei-world-economic-forum-davos-2025.jpg",
+"https://media.thenextweb.com/2026/10/dario-amodei-world-economic-forum-davos-2025.avif"
+],
+"source": "The Next Web",
+"cat": "ټکنالوژي",
+"link": "https://thenextweb.com/news/amodei-global-ai-pause-only-if-china-joins"
 }
 ],
-"last_run": "2026-12-07T12:52:17.085031+00:00",
+"last_run": "2026-12-07T12:56:39.987926+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
