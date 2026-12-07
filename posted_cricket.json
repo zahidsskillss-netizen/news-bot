@@ -625,16 +625,13 @@
 "https://www.crictracker.com/cricket-appeal/top-3-performers-from-smat-who-might-start-a-bidding-war-at-ipl-2027-auction-2768/",
 "https://www.crictracker.com/cricket-news/bcb-takes-strict-action-against-nine-bangladesh-cricketers-after-super-90-league-matches-6940/",
 "https://www.crictracker.com/cricket-appeal/top-3-bowlers-who-picked-the-most-wickets-in-smat-2026/",
-"https://www.crictracker.com/cricket-news/sri-lanka-name-15-member-squad-for-australia-odis-harshitha-samarawickrama-takes-charge-as-captain/"
+"https://www.crictracker.com/cricket-news/sri-lanka-name-15-member-squad-for-australia-odis-harshitha-samarawickrama-takes-charge-as-captain/",
+"https://www.crictracker.com/cricket-news/its-a-lot-of-responsibility-smriti-mandhana-on-leading-india-in-inaugural-womens-champions-trophy-1228/"
 ],
-"first_seen": {},
-"fb_queue": [
-{
-"title": "رویندرا جدیجا د سریلانکا پر وړاندې د هند یو ورځنۍ لوبډلې ته راستون شو",
-"summary": "تجربه کار آل راونډر رویندرا جدیجا د سریلانکا پر وړاندې د راتلونکې یو ورځنۍ لړۍ لپاره د هند ۱۵ کسیزې لوبډلې ته بېرته راستون شوی دی. دغه درې اړخیزه لړۍ د ډسمبر په ۱۳مه پیلېږي، چې پکې اکشر پټېل له لوبډلې بهر پاتې شوی دی. جدیجا په دې مناسبت کرکټ ته د مینې او بېرته راګرځېدو پیغام خپور کړی دی.",
-"img": "https://media.crictracker.com/media/attachments/1727098991165_Ravindra-Jadeja.jpeg",
-"source": "CricTracker"
+"first_seen": {
+"https://www.crictracker.com/cricket-news/its-a-lot-of-responsibility-smriti-mandhana-on-leading-india-in-inaugural-womens-champions-trophy-1228/": 1796627559.7763278
 },
+"fb_queue": [
 {
 "title": "سوفي ډېوین د ډبلیو بي بي ایل سیالیو پرېښودو اعلان وکړ",
 "summary": "د نیوزیلینډ ۳۷ کلنې لوبغاړې سوفي ډېوین د سیکسرز پر وړاندې له پایلوب وروسته د ښځینه وو په بېګ بېش لیګ (WBBL) کې د خپلو لوبو پای ته رسولو اعلان وکړ. هغې د ډسمبر په ۵مه په نارت سډني اوول کې خپلو همکارو لوبغاړو ته په احساساتي خبرو کې خپله پرېکړه شریکه کړه.",
@@ -808,9 +805,15 @@
 "summary": "سریلانکا د استرالیا پر وړاندې د دریو یو ورځنیو لوبو لپاره خپله ۱۵ کسیزه لوبډله اعلان کړه، چې مشري به یې حریثتا سماراویکراما کوي. د دواړو لوبډلو ترمنځ لومړۍ لوبه د ډسمبر په ۱۵مه په دامبولا کې ترسره کیږي.",
 "img": "https://media.crictracker.com/media/attachments/1771932278939_FotoJet---2026-02-24T165413.jpeg",
 "source": "CricTracker"
+},
+{
+"title": "سمرېتي مندهانا؛ مشري لوی مسؤلیت دی",
+"summary": "هندي کرکټ ستورې سمرېتي مندهانا ویلي چې د ۲۰۲۷ کال د ښځینه چمپینز ټرافۍ لپاره د ملي لوبډل مشرۍ پر غاړه اخیستل یو لوی مسؤلیت دی. د یادونې وړ ده چې دا لومړنۍ سیالۍ به د راتلونکي کال د فبروري په ۱۴مه نېټه په ممبی او وډودرا کې پيل شي.",
+"img": "https://media.crictracker.com/media/attachments/1761241813988_Smriti-Mandhana.jpeg",
+"source": "CricTracker"
 }
 ],
-"last_post_ts": 1796626828.6523573,
+"last_post_ts": 1796627569.5600915,
 "titles": [
 [
 "000",
@@ -3040,6 +3043,27 @@
 "ورځنۍ",
 "وړاندې",
 "کړه"
+],
+[
+"Champions",
+"India",
+"It",
+"Mandhana",
+"Smriti",
+"Trophy",
+"Women",
+"inaugural",
+"leading",
+"lot",
+"responsibility"
+],
+[
+"دی",
+"سمرېتي",
+"لوی",
+"مسؤلیت",
+"مشري",
+"مندهانا"
 ]
 ],
 "log": [
@@ -4262,9 +4286,25 @@
 "source": "CricTracker",
 "cat": "کرکټ",
 "link": "https://www.crictracker.com/cricket-news/sri-lanka-name-15-member-squad-for-australia-odis-harshitha-samarawickrama-takes-charge-as-captain/"
+},
+{
+"t": "2026-12-07T07:12:49.560130+00:00",
+"title": "سمرېتي مندهانا؛ مشري لوی مسؤلیت دی",
+"summary": "هندي کرکټ ستورې سمرېتي مندهانا ویلي چې د ۲۰۲۷ کال د ښځینه چمپینز ټرافۍ لپاره د ملي لوبډل مشرۍ پر غاړه اخیستل یو لوی مسؤلیت دی. د یادونې وړ ده چې دا لومړنۍ سیالۍ به د راتلونکي کال د فبروري په ۱۴مه نېټه په ممبی او وډودرا کې پيل شي.",
+"img": "https://media.crictracker.com/media/attachments/1761241813988_Smriti-Mandhana.jpeg",
+"imgs": [
+"https://media.crictracker.com/media/attachments/1761241813988_Smriti-Mandhana.jpeg",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fverified_badge.d38dfdcb.png&amp;w=40&amp;q=75",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75",
+"https://media.crictracker.com/web/small/media/attachments/1787648898531_Untitled-design---2026-08-25T141804.webp",
+"https://media.crictracker.com/web/small/media/featureimage/2022/03/Yash-Dhull.webp"
+],
+"source": "CricTracker",
+"cat": "کرکټ",
+"link": "https://www.crictracker.com/cricket-news/its-a-lot-of-responsibility-smriti-mandhana-on-leading-india-in-inaugural-womens-champions-trophy-1228/"
 }
 ],
-"last_run": "2026-12-07T07:08:37.436286+00:00",
+"last_run": "2026-12-07T07:12:49.563253+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
