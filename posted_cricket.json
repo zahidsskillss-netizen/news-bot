@@ -630,18 +630,15 @@
 "https://www.cricinfo.com/ci/content/story/1565921.html?ex_cid=OTC-RSS",
 "https://www.crictracker.com/cricket-news/open-for-kerala-and-score-a-century-sreesanth-urges-sanju-samson-not-to-despair-over-india-axe-4302/",
 "https://www.cricinfo.com/ci/content/story/1565923.html?ex_cid=OTC-RSS",
-"https://www.wisden.com/series/australia-vs-new-zealand-m-202627/cricket-news/new-zealand-end-41-year-wait-test-series-win-australia"
+"https://www.wisden.com/series/australia-vs-new-zealand-m-202627/cricket-news/new-zealand-end-41-year-wait-test-series-win-australia",
+"https://www.crictracker.com/cricket-news/playing-pretty-fearless-cricket-josh-hazlewood-on-indias-aggressive-test-approach-0888/",
+"https://www.crictracker.com/cricket-news/sanju-samsons-absence-signals-4-5-months-out-of-india-cricket-warns-aakash-chopra-after-t20i-snub/"
 ],
 "first_seen": {
-"https://www.wisden.com/series/australia-vs-new-zealand-m-202627/cricket-news/new-zealand-end-41-year-wait-test-series-win-australia": 1796631279.89706
+"https://www.crictracker.com/cricket-news/playing-pretty-fearless-cricket-josh-hazlewood-on-indias-aggressive-test-approach-0888/": 1796632042.1223044,
+"https://www.crictracker.com/cricket-news/sanju-samsons-absence-signals-4-5-months-out-of-india-cricket-warns-aakash-chopra-after-t20i-snub/": 1796632042.1223044
 },
 "fb_queue": [
-{
-"title": "د ټېسټ اتلولۍ د ښه کېدو لارې",
-"summary": "اکاش چوپړا د کرکټ نړیوالې شورا ته وړاندیز کړی چې د ټېسټ اتلولۍ بڼه دې نور هم ښه کړي. نوموړي په دې برخه کې د پرمختګ او سقوط لرونکي پړاوونو سیستم یاد کړی دی.",
-"img": "https://media.crictracker.com/media/attachments/1768808831827_FotoJet---2026-01-19T131615.jpeg",
-"source": "CricTracker"
-},
 {
 "title": "د پرت پچ؛ د سختې ګرمۍ او توپوهونکو لپاره چمتووالی",
 "summary": "د پرت په لوبغالي کې تر دې دمه هېڅ یوه ټېست لوبه مساوي شوې نه ده. ددې لوبغالي پچ د سختې ګرمۍ تر اغېز لاندې دی او تمه کېږي چې د توپوهونکو لپاره به خورا مرستندویه وي.",
@@ -815,9 +812,15 @@
 "summary": "استرالیایی اوتوبوهونکی کیمرون ګرین له پرله پسې او ځوروونکو ټپونو وروسته اوس په بشپړ ډول روغ شوی دی. نوموړی چمتو دی چې په راتلونکو سیالیو کې له کوم ځانګړي بندیز او محدودیت پرته توپ اچونه وکړي. د راپورونو له مخې، استرالیايي لوبډله به په راتلونکو پړاوونو کې د خپلو اساسي چټکو توپ اچونکو د ستړیا او بار د کمولو په موخه د ګرین له زیاتې توپ اچونې ګټه پورته کړي. ګرین په دې باور دی چې د لوبډلې په بریا کې د یوې بشپړې همکارۍ لپاره د پخوا په پرتله ډېر تیاری لري. د یادونې وړ ده چې د تېر کال په اوږدو کې د نوموړي ورزشي سفر د ګڼو روغتیايي ستونزو او ټپونو له امله له خنډونو سره مخ شوی و.",
 "img": "http://p.imgci.com/db/PICTURES/CMS/420900/420937.jpg",
 "source": "ESPNcricinfo"
+},
+{
+"title": "د سنجو سامسن لرې کېدل",
+"summary": "پخواني هندي کرکټ پوه اکاش چوپړا خبرداری ورکړی چې د سریلانکا پر وړاندې د شل اوریزو لوبو لپاره په نوملړ کې د سنجو سامسن نه شتون ښايي د دې مانا ولري چې نوموړی به د څلورو څخه تر پنځو میاشتو پورې له نړیوال کرکټ څخه لیرې وي. د هغه په وینا، د سامسن اوسنی وضعیت ښيي چې په راتلونکو نړیوالو سیالیو کې د هغه د پاتې کېدو او بېرته راګرځېدو لپاره به د آی پي ایل نندارې ته د پام وړ پام وشي. چوپړا زیاته کړې چې د دغه لوبغاړي راتلونکی اوس په بشپړه توګه په کورنیو او د آی پي ایل په سیالیو کې پر ښه او دوامداره ځلېدو پورې تړلی دی. که هغه په یادو سیالیو کې په خپله وړتیا ونه ځلېږي، نو ښايي د هندي لوبډلې لپاره د نوموړي لار نوره هم سخته شي. د کرکت مینه وال او کارپوهان هم په دې باور دي چې سنجو سامسن اوس مهال له یو سخت او ننګونکي پړاو سره مخ دی.",
+"img": "https://media.crictracker.com/media/attachments/1769235004566_Aakash-Chopra-and-Sanju-Samson.jpeg",
+"source": "CricTracker"
 }
 ],
-"last_post_ts": 1796631035.581575,
+"last_post_ts": 1796632118.504676,
 "titles": [
 [
 "000",
@@ -3110,6 +3113,27 @@
 "چمتو",
 "کیمرون",
 "ګرین"
+],
+[
+"Aakash",
+"Chopra",
+"India",
+"Samson",
+"Sanju",
+"T20I",
+"absence",
+"cricket",
+"months",
+"out",
+"signals",
+"snub",
+"warns"
+],
+[
+"سامسن",
+"سنجو",
+"لرې",
+"کېدل"
 ]
 ],
 "log": [
@@ -4376,9 +4400,23 @@
 "source": "ESPNcricinfo",
 "cat": "کرکټ",
 "link": "https://www.cricinfo.com/ci/content/story/1565923.html?ex_cid=OTC-RSS"
+},
+{
+"t": "2026-12-07T08:28:38.504711+00:00",
+"title": "د سنجو سامسن لرې کېدل",
+"summary": "پخواني هندي کرکټ پوه اکاش چوپړا خبرداری ورکړی چې د سریلانکا پر وړاندې د شل اوریزو لوبو لپاره په نوملړ کې د سنجو سامسن نه شتون ښايي د دې مانا ولري چې نوموړی به د څلورو څخه تر پنځو میاشتو پورې له نړیوال کرکټ څخه لیرې وي. د هغه په وینا، د سامسن اوسنی وضعیت ښيي چې په راتلونکو نړیوالو سیالیو کې د هغه د پاتې کېدو او بېرته راګرځېدو لپاره به د آی پي ایل نندارې ته د پام وړ پام وشي. چوپړا زیاته کړې چې د دغه لوبغاړي راتلونکی اوس په بشپړه توګه په کورنیو او د آی پي ایل په سیالیو کې پر ښه او دوامداره ځلېدو پورې تړلی دی. که هغه په یادو سیالیو کې په خپله وړتیا ونه ځلېږي، نو ښايي د هندي لوبډلې لپاره د نوموړي لار نوره هم سخته شي. د کرکت مینه وال او کارپوهان هم په دې باور دي چې سنجو سامسن اوس مهال له یو سخت او ننګونکي پړاو سره مخ دی.",
+"img": "https://media.crictracker.com/media/attachments/1769235004566_Aakash-Chopra-and-Sanju-Samson.jpeg",
+"imgs": [
+"https://media.crictracker.com/media/attachments/1769235004566_Aakash-Chopra-and-Sanju-Samson.jpeg",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fverified_badge.d38dfdcb.png&amp;w=40&amp;q=75",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75"
+],
+"source": "CricTracker",
+"cat": "کرکټ",
+"link": "https://www.crictracker.com/cricket-news/sanju-samsons-absence-signals-4-5-months-out-of-india-cricket-warns-aakash-chopra-after-t20i-snub/"
 }
 ],
-"last_run": "2026-12-07T08:23:11.288528+00:00",
+"last_run": "2026-12-07T08:28:38.507193+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
