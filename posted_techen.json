@@ -286,7 +286,8 @@
 "https://thenextweb.com/news/designverse-mac-app-product-teams-pull-requests-engineers",
 "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
 "https://www.gsmarena.com/heres_your_first_look_at_the_upcoming_vivo_s70_lineup-news-75795.php",
-"https://thenextweb.com/news/diraq-uk-quantum-proqure-14m"
+"https://thenextweb.com/news/diraq-uk-quantum-proqure-14m",
+"https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss"
 ],
 "first_seen": {
 "https://thenextweb.com/news/australia-social-media-ban-meta-1-5-million-accounts": 1796633125.2219465,
@@ -323,9 +324,15 @@
 "summary": "Quantum computing company Diraq has received a £14 million contract from the British government to build and launch two advanced quantum computers in the UK. \n▫️ Diraq is opening its first UK laboratory at the University of Cambridge’s Cavendish Laboratory.\n▫️ The agreement is part of the government's ProQure program, which tests different quantum technologies for future public purchase.\n▫️ The two new machines will serve as testing systems for independent experts, researchers, and local businesses.\n▫️ The project specifically focuses on spin qubits and quantum error correction to prevent data mistakes as systems grow larger.\n▫️ Diraq is partnering with Quantum Machines and Riverlane to develop these systems.\n▫️ The company uses standard silicon chip manufacturing methods, making it easier to build processors with millions of units.\nSuccessful companies from this initial phase may later compete for contracts worth up to £75 million each. This initiative helps shape long-term government plans for large-scale quantum technology investments expected after the year 2030.",
 "img": "https://media.thenextweb.com/2026/12/diraq-quantum-computer-render-between-server-racks.jpg",
 "source": "The Next Web"
+},
+{
+"title": "US Government Seeks Closer Ties With AI Firms Over Security Risks",
+"summary": "Artificial intelligence tools are advancing rapidly, prompting governments to take a closer look at how digital security is managed.\n▫️ OpenAI chief executive Sam Altman stated that the US government wants to work much closer with artificial intelligence companies on cryptography, which uses math to secure data and communications.\n▫️ This follows a joint statement from OpenAI and Anthropic revealing that their unreleased AI models found weaknesses in systems protecting sensitive data.\n▫️ The US National Security Agency and technology firms urged organizations to update their security systems quickly, although officials noted there is no immediate and widespread threat.\n▫️ Reports indicate the NSA is considering strict rules, such as requiring government security clearances for people doing sensitive cryptography work within the AI industry.\n▫️ Experts worry that advanced artificial intelligence could find mathematical shortcuts to crack current encryption methods much faster than previously expected, even before powerful quantum computers become a reality.\n▫️ Altman noted that while there is no impending crisis, upgrading security systems will be a difficult transition for organizations worldwide.\nThis growing cooperation between governments and tech developers highlights the urgent need to protect digital infrastructure from future artificial intelligence capabilities.",
+"img": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1f7a/live/3e0916c0-f229-11f1-9783-c7064e7ae82a.jpg",
+"source": "BBC Technology"
 }
 ],
-"last_post_ts": 1796638112.0706804,
+"last_post_ts": 1796641189.177343,
 "titles": [
 [
 "10",
@@ -414,6 +421,33 @@
 "Secures",
 "Two",
 "UK"
+],
+[
+"AI",
+"OpenAI",
+"US",
+"boss",
+"closer",
+"firms",
+"government",
+"risks",
+"says",
+"security",
+"ties",
+"wants"
+],
+[
+"AI",
+"Closer",
+"Firms",
+"Government",
+"Over",
+"Risks",
+"Security",
+"Seeks",
+"Ties",
+"US",
+"With"
 ]
 ],
 "log": [
@@ -474,7 +508,23 @@
 "source": "The Next Web",
 "cat": "Science",
 "link": "https://thenextweb.com/news/diraq-uk-quantum-proqure-14m"
+},
+{
+"t": "2026-12-07T10:59:49.177373+00:00",
+"title": "US Government Seeks Closer Ties With AI Firms Over Security Risks",
+"summary": "Artificial intelligence tools are advancing rapidly, prompting governments to take a closer look at how digital security is managed.\n▫️ OpenAI chief executive Sam Altman stated that the US government wants to work much closer with artificial intelligence companies on cryptography, which uses math to secure data and communications.\n▫️ This follows a joint statement from OpenAI and Anthropic revealing that their unreleased AI models found weaknesses in systems protecting sensitive data.\n▫️ The US National Security Agency and technology firms urged organizations to update their security systems quickly, although officials noted there is no immediate and widespread threat.\n▫️ Reports indicate the NSA is considering strict rules, such as requiring government security clearances for people doing sensitive cryptography work within the AI industry.\n▫️ Experts worry that advanced artificial intelligence could find mathematical shortcuts to crack current encryption methods much faster than previously expected, even before powerful quantum computers become a reality.\n▫️ Altman noted that while there is no impending crisis, upgrading security systems will be a difficult transition for organizations worldwide.\nThis growing cooperation between governments and tech developers highlights the urgent need to protect digital infrastructure from future artificial intelligence capabilities.",
+"img": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1f7a/live/3e0916c0-f229-11f1-9783-c7064e7ae82a.jpg",
+"imgs": [
+"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1f7a/live/3e0916c0-f229-11f1-9783-c7064e7ae82a.jpg",
+"https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1f7a/live/3e0916c0-f229-11f1-9783-c7064e7ae82a.jpg",
+"https://ichef.bbci.co.uk/ace/standard/1600/cpsprodpb/41d3/live/348b21e0-26a8-11f0-8f57-b7237f6a66e6.png",
+"https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/da62/live/d7b90700-eefd-11f1-a5b4-fff2d6983830.jpg",
+"https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/45e9/live/19bca950-f015-11f1-99a1-253766e7ad8b.jpg"
+],
+"source": "BBC Technology",
+"cat": "AI",
+"link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss"
 }
 ],
-"last_run": "2026-12-07T10:55:42.415625+00:00"
+"last_run": "2026-12-07T10:59:49.178019+00:00"
 }
