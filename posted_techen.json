@@ -290,7 +290,8 @@
 "first_seen": {
 "https://thenextweb.com/news/australia-social-media-ban-meta-1-5-million-accounts": 1796633125.2219465,
 "https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero": 1796634059.0240247,
-"https://thenextweb.com/news/lg-energy-solution-cyberattack-plants-restart": 1796635488.9775395
+"https://thenextweb.com/news/lg-energy-solution-cyberattack-plants-restart": 1796635488.9775395,
+"https://thenextweb.com/news/arondite-series-a-30m-hv-defence-ai": 1796636201.9702106
 },
 "fb_queue": [
 {
@@ -427,5 +428,5 @@
 "link": "https://www.gsmarena.com/heres_your_first_look_at_the_upcoming_vivo_s70_lineup-news-75795.php"
 }
 ],
-"last_run": "2026-12-07T09:32:47.646678+00:00"
+"last_run": "2026-12-07T09:36:41.970369+00:00"
 }
