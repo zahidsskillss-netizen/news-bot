@@ -343,11 +343,7 @@
 "https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero",
 "https://thenextweb.com/news/australia-social-media-ban-meta-1-5-million-accounts"
 ],
-"first_seen": {
-"https://thenextweb.com/news/australia-social-media-ban-meta-1-5-million-accounts": 1796633270.2555497,
-"https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero": 1796634213.3018606,
-"https://www.gsmarena.com/heres_your_first_look_at_the_upcoming_vivo_s70_lineup-news-75795.php": 1796634685.5105128
-},
+"first_seen": {},
 "fb_queue": [
 {
 "title": "ولې د ویډیو زنګ زېرمه کچه لنډه وساتئ؟",
@@ -1865,6 +1861,6 @@
 "link": "https://thenextweb.com/news/designverse-mac-app-product-teams-pull-requests-engineers"
 }
 ],
-"last_run": "2026-12-07T09:20:02.414942+00:00",
+"last_run": "2026-12-07T09:23:58.313468+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
