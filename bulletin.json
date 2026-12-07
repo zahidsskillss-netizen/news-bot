@@ -2,73 +2,85 @@
  "offset": 68976451,
  "owner": 440243088,
  "current": {
-  "id": "20261206-1806",
+  "id": "20261207-1802",
   "slot": "evening",
   "label": "ماښامني",
-  "created": 1796564168.2705495,
+  "created": 1796650355.6690207,
   "segs": [
    {
-    "title": "افغانستان د منځنۍ آسیا مهمه برخه ده؛ ازبکستان",
-    "summary": "په امریکا کې د ازبکستان سفیر ویلي چې هېواد یې له اوسني افغان حکومت سره ډیپلوماټیکې اړیکې لري، خو تر اوسه یې په رسمیت نه دی پیژندلی. نوموړي افغانستان د منځنۍ آسیا یوه نه بېلېدونکې برخه بللې ده.",
-    "script": "السلام علیکم! د بصرام ټي وي ماښامني خبرونو ته ښه راغلاست. نن ۶ دسمبر ۲۰۲۶ ده. لومړی خبر: په امریکا کې د ازبکستان سفیر وایي، هېواد یې له اوسني افغان حکومت سره ډیپلوماټیکې اړیکې لري، خو تر اوسه یې په رسمیت نه دی پیژندلی. نوموړي افغانستان د منځنۍ آسیا یوه نه بېلېدونکې برخه بللې ده.",
-    "img": "https://www.ariananews.af/wp-content/uploads/2026/12/Furkat-Sidikov.jpg",
+    "title": "افغانانو کې د امنیت احساس زیات شوی",
+    "summary": "د ګالوپ مؤسسې د تازه نظرپوښتنې له مخې، د افغانانو اکثریت په هېواد کې د خپلو استوګنځیو ترڅنګ د شپې لخوا هم د پلي تګ پر مهال د بشپړ خوندیتوب احساس کوي. د دې سروې پایلې ښيي چې په ټولنه کې د امنیت ترڅنګ پر قضايي بنسټونو باور هم لوړ شوی دی.",
+    "script": "السلام علیکم! د بصرام ټي وي ماښامني خبرونو ته ښه راغلاست. نن ۷ دسمبر ۲۰۲۶ ده. لومړی خبر: د ګالوپ مؤسسې د تازه نظرپوښتنې له مخې، افغانانو په هېواد کې د خپلو استوګنځیو ترڅنګ د شپې لخوا هم د پلي تګ پر مهال د بشپړ خوندیتوب احساس کړی دی. د دې سروې پایلې ښيي چې په ټولنه کې د امنیت تر څنګ، پر قضايي بنسټونو هم باور لوړ شوی دی.",
+    "img": "https://www.ariananews.af/wp-content/uploads/2026/12/Afghans.jpg",
     "imgs": [
-     "https://www.ariananews.af/wp-content/uploads/2026/12/Furkat-Sidikov.jpg"
+     "https://www.ariananews.af/wp-content/uploads/2026/12/Afghans.jpg"
     ],
-    "link": "https://www.ariananews.af/ps/%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d9%85%d9%86%da%81%d9%86%db%8d-%d8%a2%d8%b3%db%8c%d8%a7-%d9%86%d9%87-%d8%a8%db%90%d9%84%db%90%d8%af%d9%88%d9%86%da%a9%db%90-%d8%a8%d8%b1/",
+    "link": "https://www.ariananews.af/ps/%d9%be%d9%87-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%da%a9%db%90-%d8%af-%d8%a7%d9%85%d9%86%db%8c%d8%aa-%d8%a7%d8%ad%d8%b3%d8%a7%d8%b3-%d8%a7%d9%88-%d9%be%d8%b1-%d9%82%d8%b6%d8%a7%d9%8a/",
     "source": "اریانا نیوز پښتو",
-    "cat": "سیاست"
-   },
-   {
-    "title": "په هېواد کې د بشپړ امنیت ټینګېدو خبر ورکړ شو",
-    "summary": "د هېواد په کچه د بشپړ امنیت د ټینګښت خبر ورکړل شو. مسؤلینو په دې اړه تازه څرګندونې کړې دي.",
-    "script": "مسؤلینو په هېواد کې د بشپړ امنیت د ټینګېدو خبر ورکړی دی. دوی په دې اړه تازه څرګندونې کړې او زیاته کړې یې ده، چې اوس مهال په ټولو ولایتونو کې امنيتي وضعیت بشپړ ډاډمن دی او هېوادوال په آرام فضا کې ژوند کوي.",
-    "img": "https://shamshadnews.com/wp-content/uploads/2026/12/صدیق-نصرت.png",
-    "imgs": [
-     "https://shamshadnews.com/wp-content/uploads/2026/12/صدیق-نصرت.png"
-    ],
-    "link": "https://shamshadnews.com/%d9%86%d8%b5%d8%b1%d8%aa-%d9%87%db%90%d9%88%d8%a7%d8%af-%da%a9%db%90-%d8%a8%d8%b4%d9%be%da%93-%d8%a7%d9%85%d9%86%db%8c%d8%aa-%d9%bc%d9%8a%d9%86%da%ab-%d8%b4%d9%88%db%8c/",
-    "source": "شمشاد نیوز",
     "cat": "امنیت"
    },
    {
-    "title": "متقي: د اوبو د کمښت لامل وچکالي ده",
-    "summary": "د افغانستان د بهرنیو چارو سرپرست وزیر په تهران کې د سوداګریزې ناستې پر مهال وویل، چې هېواد یې د ایران د حقابې پر وړاندې خنډ نه دی جوړ کړی. مولوي امیر خان متقي زیاته کړه چې د وروستیو کلونو وچکالۍ دواړه هېوادونه ځپلي او د کافي اورښتونو په صورت کې به ایران ته د اوبو برخه ورکړل شي.",
-    "script": "د افغانستان د بهرنیو چارو سرپرست وزیر مولوي امیر خان متقي په تهران کې وویل، هېواد یې د ایران د حقابې پر وړاندې خنډ نه دی جوړ کړی. نوموړي زیاته کړه چې د اوبو د کمښت اصلي لامل وروستۍ وچکالي ده او د کافي اورښتونو په صورت کې به ایران ته د اوبو برخه ورکړل شي.",
-    "img": "https://www.ariananews.af/wp-content/uploads/2026/12/Muttaqi-Iran.jpg",
+    "title": "د هرات - خواف پټلۍ له لارې لومړی سوداګریز اورګاډی ده‌سرخ سټیشن ته ورسید",
+    "summary": "د خواف - هرات د پټلۍ له لارې د لومړي ځل لپاره یو سوداګریز اورګاډی د هرات ولایت زنده‌جان ولسوالۍ ده‌سرخ سټیشن ته ورسید. تر دې مخکې سوداګریز بارونه یوازې د غوریان ولسوالۍ تر روزنک سټیشن پورې راوړل کېدل. دا پرمختګ په سیمه کې د سوداګرۍ او اورګاډي پټلۍ ترانسپورټ د پراختیا په برخه کې یو مهم ګام بلل کېږي.",
+    "script": "د هرات - خواف پټلۍ له لارې لومړی سوداګریز اورګاډی د هرات د زنده‌جان ولسوالۍ ده‌سرخ سټیشن ته ورسېد. تر دې مخکې بارونه یوازې د غوریان ولسوالۍ تر روزنک سټیشن پورې راوړل کېدل. مسؤلین وايي، دا پرمختګ په سیمه کې د سوداګرۍ او اورګاډي پټلۍ ترانسپورټ د پراختیا په برخه کې یو مهم ګام دی.",
+    "img": "https://www.ariananews.af/wp-content/uploads/2026/12/Railway.jpg",
     "imgs": [
-     "https://www.ariananews.af/wp-content/uploads/2026/12/Muttaqi-Iran.jpg"
+     "https://www.ariananews.af/wp-content/uploads/2026/12/Railway.jpg"
     ],
-    "link": "https://www.ariananews.af/ps/%d9%85%d8%aa%d9%82%db%8c-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d9%85%d8%a7%d9%86%d8%b9-%d8%ad%d9%82%d8%a2%d8%a8%d9%87-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d9%86%d8%b4%d8%af/",
+    "link": "https://www.ariananews.af/ps/%d8%b1%db%8c%d9%84-%d8%aa%d8%ac%d8%a7%d8%b1%db%8c-%d8%ae%d8%b7%d8%a2%d9%87%d9%86-%d9%87%d8%b1%d8%a7%d8%aa-%d8%ae%d9%88%d8%a7%d9%81-%d8%a8%d8%b1%d8%a7%db%8c-%d9%86%d8%ae%d8%b3%d8%aa/",
+    "source": "اریانا نیوز پښتو",
+    "cat": "اقتصاد"
+   },
+   {
+    "title": "د ریکو ډیک برید؛ کابل او نوي ډیلي د پاکستان تورونه رد کړل",
+    "summary": "د افغانستان او هند حکومتونو د پاکستاني چارواکو هغه ادعاوې په کلکه رد کړې چې ګواکې په بلوچستان کې د ریکو ډیک کان پر برید تورن کسان په افغانستان کې شتون لري. د طالبانو د بهرنیو چارو وزارت ویاند دا تورونه بې‌بټسې بللي دي.",
+    "script": "کابل او نوي ډیلي د پاکستان هغه ادعاوې په کلکه رد کړې، چې ګواکې په بلوچستان کې د ریکو ډیک کان پر برید تورن کسان په افغانستان کې دي. د طالبانو د بهرنیو چارو وزارت دا تورونه بې‌بټسې بللي دي.",
+    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/3896/live/18d65480-f224-11f1-99b6-a35a62fa4264.jpg",
+    "imgs": [
+     "https://ichef.bbci.co.uk/news/1200/branded_pashto/3896/live/18d65480-f224-11f1-99b6-a35a62fa4264.jpg",
+     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/3896/live/18d65480-f224-11f1-99b6-a35a62fa4264.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6571/live/aadb1bf0-efa3-11f1-a094-5fdc692f3e33.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/605b/live/163d7280-f166-11f1-8477-69f8b8f099c0.jpg.webp"
+    ],
+    "link": "https://www.bbc.com/pashto/articles/cq4gnv395dj3o?at_medium=RSS&at_campaign=rss",
+    "source": "بي بي سي پښتو",
+    "cat": "سیاست"
+   },
+   {
+    "title": "قطر د افغانستان د ثبات لپاره پر دوامداره هلو ځلو ټینګار وکړ",
+    "summary": "د قطر هېواد چارواکو د افغانستان د سولې او ثبات د ټینګښت لپاره د خپلو مرستو او هلو ځلو پر دوام ټینګار کړی دی. همدارنګه، نوموړي د امنیت، پرمختګ او بشري حقونو په ځانګړې توګه د ښځو د حقونو په برخو کې د نړیوالې اجماع پر پیاوړتیا غږ کړی دی.",
+    "script": "د قطر هېواد چارواکو د افغانستان د سولې او ثبات لپاره د خپلو مرستو او هلو ځلو پر دوام ټینګار کړی دی. نوموړي د امنیت، پرمختګ او بشري حقونو، په ځانګړې توګه د ښځو حقونو په برخو کې د نړیوالې اجماع پر پیاوړتیا هم غږ کړی دی.",
+    "img": "https://www.ariananews.af/wp-content/uploads/2026/12/Qatar-Doha.jpg",
+    "imgs": [
+     "https://www.ariananews.af/wp-content/uploads/2026/12/Qatar-Doha.jpg"
+    ],
+    "link": "https://www.ariananews.af/ps/%d9%82%d8%b7%d8%b1-%d8%a8%d8%b1-%d8%a7%d8%af%d8%a7%d9%85%d9%87-%d8%aa%d9%84%d8%a7%d8%b4%d9%87%d8%a7-%d8%a8%d8%b1%d8%a7%db%8c-%d8%aa%d8%a3%d9%85%db%8c%d9%86-%d8%b5%d9%84%d8%ad-%d9%88-%d8%ab/",
     "source": "اریانا نیوز پښتو",
     "cat": "سیاست"
    },
    {
-    "title": "د دوحې په غونډه کې د سیمه‌ییزې همکارۍ غوښتنه وشوه",
-    "summary": "د ایران، قطر، سعودي عربستان، ترکیې، پاکستان او مصر بهرنیو چارو وزیرانو په دوحه فورم کې ټینګار کړی چې د سیمې روان کړکېچونه باید د ګډو همکاریو له لارې هوار شي. دغه غوښتنه په داسې حال کې شوې چې په هرمز تنګي کې پر پنځو تېلو وروستیو ټانکرونو د چاودنو او اورلګېدنې خبرونه ورکړل شوي دي.",
-    "script": "د دوحې په غونډه کې د ایران، قطر، سعودي عربستان، ترکیې، پاکستان او مصر بهرنیو چارو وزیرانو غوښتنه کړې، چې د سیمې روان کړکېچونه دې د ګډو همکاریو له لارې هوار شي. دغه غوښتنه په داسې حال کې شوې، چې په هرمز تنګي کې پر پنځو تېلو وروستیو ټانکرونو د چاودنو او اورلګېدنې خبرونه ورکړل شوي دي. دا وو د نن خبرونه. له موږ سره د ملګرتیا مننه، د الله په امان.",
-    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/10ab/live/c8dc9f70-f147-11f1-99a1-253766e7ad8b.jpg",
+    "title": "ایزنکوټ په اسرائیل کې د حکومت جوړولو غوښتنه وکړه",
+    "summary": "د اسرائیل د پوځ پخواني لوی درستیز او د یاشار ګوند مشر ګادي ایزنکوټ ویلي، چې د حکومت جوړولو ته چمتو دی. نوموړي زیاته کړې چې د بحران د پای ته رسولو لپاره د بیړني حکومت جوړول اړین دي، کوم چې کولای شي د بنیامین نتنیاهو پر ځای د لومړي وزیر څوکۍ ته ورسوي.",
+    "script": "د اسرائیل د پوځ پخواني لوی درستیز او د یاشار ګوند مشر ګادي ایزنکوټ غوښتنه کړې، چې د روان بحران د پای ته رسولو لپاره دې ژر تر ژره یو بېړنی حکومت جوړ شي. نوموړي ویلي، چې پخپله چمتو دی د لومړي وزیر په توګه د بنیامین نتنیاهو ځای ناستی شي. دا وو د نن خبرونه. له موږ سره د ملګرتیا مننه، د الله په امان.",
+    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg",
     "imgs": [
-     "https://ichef.bbci.co.uk/news/1200/branded_pashto/10ab/live/c8dc9f70-f147-11f1-99a1-253766e7ad8b.jpg",
-     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/10ab/live/c8dc9f70-f147-11f1-99a1-253766e7ad8b.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/7c8f/live/2538ed30-c40e-11f1-bc2e-018d645d8d21.png.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/f930/live/730502b0-ec90-11f1-99b6-a35a62fa4264.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/4584/live/cd6bc090-e6eb-11f1-838b-c7ffc4ab34eb.jpg.webp"
+     "https://ichef.bbci.co.uk/news/1200/branded_pashto/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg",
+     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/3269/live/f6026040-f212-11f1-99a1-253766e7ad8b.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/605b/live/163d7280-f166-11f1-8477-69f8b8f099c0.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6571/live/aadb1bf0-efa3-11f1-a094-5fdc692f3e33.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/ea5f/live/75c91a80-7167-11f1-b1db-af71d47507d6.jpg.webp"
     ],
-    "link": "https://www.bbc.com/pashto/articles/ckreg0rl82r7o?at_medium=RSS&at_campaign=rss",
+    "link": "https://www.bbc.com/pashto/articles/cqvg20npy4dro?at_medium=RSS&at_campaign=rss",
     "source": "بي بي سي پښتو",
     "cat": "سیاست"
    }
   ],
   "voices": {},
-  "status": "done",
-  "redo": null,
-  "auto": true,
-  "render_started": 1796566734.6730173,
-  "video": "https://youtu.be/obPfvCcoZAQ"
+  "status": "waiting",
+  "redo": null
  },
  "done": [
-  "2026-12-01-morning",
   "2026-12-01-noon",
   "2026-12-01-evening",
   "2026-12-02-morning",
@@ -87,7 +99,8 @@
   "2026-12-06-noon",
   "2026-12-06-evening",
   "2026-12-07-morning",
-  "2026-12-07-noon"
+  "2026-12-07-noon",
+  "2026-12-07-evening"
  ],
  "yt_device": null,
  "yt_channel": "Bisram Tv",
@@ -166,6 +179,11 @@
   "https://www.ariananews.af/ps/%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d9%85%d9%86%da%81%d9%86%db%8d-%d8%a2%d8%b3%db%8c%d8%a7-%d9%86%d9%87-%d8%a8%db%90%d9%84%db%90%d8%af%d9%88%d9%86%da%a9%db%90-%d8%a8%d8%b1/",
   "https://shamshadnews.com/%d9%86%d8%b5%d8%b1%d8%aa-%d9%87%db%90%d9%88%d8%a7%d8%af-%da%a9%db%90-%d8%a8%d8%b4%d9%be%da%93-%d8%a7%d9%85%d9%86%db%8c%d8%aa-%d9%bc%d9%8a%d9%86%da%ab-%d8%b4%d9%88%db%8c/",
   "https://www.ariananews.af/ps/%d9%85%d8%aa%d9%82%db%8c-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d9%85%d8%a7%d9%86%d8%b9-%d8%ad%d9%82%d8%a2%d8%a8%d9%87-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d9%86%d8%b4%d8%af/",
-  "https://www.bbc.com/pashto/articles/ckreg0rl82r7o?at_medium=RSS&at_campaign=rss"
+  "https://www.bbc.com/pashto/articles/ckreg0rl82r7o?at_medium=RSS&at_campaign=rss",
+  "https://www.ariananews.af/ps/%d9%be%d9%87-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%da%a9%db%90-%d8%af-%d8%a7%d9%85%d9%86%db%8c%d8%aa-%d8%a7%d8%ad%d8%b3%d8%a7%d8%b3-%d8%a7%d9%88-%d9%be%d8%b1-%d9%82%d8%b6%d8%a7%d9%8a/",
+  "https://www.ariananews.af/ps/%d8%b1%db%8c%d9%84-%d8%aa%d8%ac%d8%a7%d8%b1%db%8c-%d8%ae%d8%b7%d8%a2%d9%87%d9%86-%d9%87%d8%b1%d8%a7%d8%aa-%d8%ae%d9%88%d8%a7%d9%81-%d8%a8%d8%b1%d8%a7%db%8c-%d9%86%d8%ae%d8%b3%d8%aa/",
+  "https://www.bbc.com/pashto/articles/cq4gnv395dj3o?at_medium=RSS&at_campaign=rss",
+  "https://www.ariananews.af/ps/%d9%82%d8%b7%d8%b1-%d8%a8%d8%b1-%d8%a7%d8%af%d8%a7%d9%85%d9%87-%d8%aa%d9%84%d8%a7%d8%b4%d9%87%d8%a7-%d8%a8%d8%b1%d8%a7%db%8c-%d8%aa%d8%a3%d9%85%db%8c%d9%86-%d8%b5%d9%84%d8%ad-%d9%88-%d8%ab/",
+  "https://www.bbc.com/pashto/articles/cqvg20npy4dro?at_medium=RSS&at_campaign=rss"
  ]
 }
