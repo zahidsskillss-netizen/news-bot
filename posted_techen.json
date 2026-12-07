@@ -300,8 +300,6 @@
 "https://www.theverge.com/entertainment/1037525/gta-6-details-hand-holding-coffee": 1796644985.0948477,
 "https://www.gsmarena.com/motorola_razr_flex_27_leaks_in_new_set_of_images_-news-75797.php": 1796645224.9895768,
 "https://arstechnica.com/culture/2026/12/its-been-a-long-wait-but-heres-the-beyond-the-spider-verse-trailer/": 1796646178.2751517,
-"https://thenextweb.com/news/europe-quantum-talent-eqtc-lifestyle-safety-scale": 1796646411.7840714,
-"https://thenextweb.com/news/nsa-ai-cryptography-security-clearances-reuters": 1796646881.9644537,
 "https://www.theverge.com/transportation/1051133/tesla-and-spacex-give-up-on-their-mega-merger": 1796647349.6631894,
 "https://www.engadget.com/2336133/pirelli-cyber-tire-first-drive/": 1796647603.4460633,
 "https://thenextweb.com/news/amodei-global-ai-pause-only-if-china-joins": 1796647603.4460633,
@@ -319,7 +317,11 @@
 "https://thenextweb.com/news/apple-app-store-ai-agents-bloomberg": 1796651143.985294,
 "https://www.engadget.com/2335134/add-carplay-screen-motorcycle-easiest-way/": 1796651380.9846625,
 "https://thenextweb.com/news/blue-origin-10bn-first-outside-round-140bn": 1796651845.9044323,
-"https://9to5google.com/2026/12/07/google-photos-recap-2026/": 1796652089.3614872
+"https://9to5google.com/2026/12/07/google-photos-recap-2026/": 1796652089.3614872,
+"https://9to5google.com/2026/12/07/discount-drops-the-nest-cam-outdoor-to-pre-price-hike-levels/": 1796652334.6217928,
+"https://thenextweb.com/news/pluto-security-report-employees-ai-agents-visibility": 1796652334.6217928,
+"https://thenextweb.com/news/php2shell-exposure-enterprise-suppliers-panorays": 1796652334.6217928,
+"https://thenextweb.com/news/jonathan-reynolds-uk-ai-law-frontier-models": 1796652334.6217928
 },
 "fb_queue": [
 {
@@ -675,5 +677,5 @@
 "link": "https://thenextweb.com/news/new-york-times-shuts-apis-unauthorised-use"
 }
 ],
-"last_run": "2026-12-07T14:01:29.362364+00:00"
+"last_run": "2026-12-07T14:05:34.622240+00:00"
 }
