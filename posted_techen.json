@@ -288,7 +288,9 @@
 "https://www.gsmarena.com/heres_your_first_look_at_the_upcoming_vivo_s70_lineup-news-75795.php",
 "https://thenextweb.com/news/diraq-uk-quantum-proqure-14m",
 "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
-"https://thenextweb.com/news/clover-security-frontier-ai-models-security-flaws-cost"
+"https://thenextweb.com/news/clover-security-frontier-ai-models-security-flaws-cost",
+"https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+"https://thenextweb.com/news/sam-altman-eve-of-singularity-shared-ai-limits"
 ],
 "first_seen": {
 "https://thenextweb.com/news/meta-uk-teens-ofcom-connection-lists-grooming": 1796639056.799411,
@@ -303,9 +305,10 @@
 "https://www.gsmarena.com/motorola_razr_flex_27_leaks_in_new_set_of_images_-news-75797.php": 1796645224.9895768,
 "https://arstechnica.com/culture/2026/12/its-been-a-long-wait-but-heres-the-beyond-the-spider-verse-trailer/": 1796646178.2751517,
 "https://thenextweb.com/news/europe-quantum-talent-eqtc-lifestyle-safety-scale": 1796646411.7840714,
-"https://www.engadget.com/2336133/pirelli-cyber-tire-first-drive/": 1796646881.9644537,
 "https://thenextweb.com/news/sam-altman-eve-of-singularity-shared-ai-limits": 1796646881.9644537,
-"https://thenextweb.com/news/nsa-ai-cryptography-security-clearances-reuters": 1796646881.9644537
+"https://thenextweb.com/news/nsa-ai-cryptography-security-clearances-reuters": 1796646881.9644537,
+"https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia": 1796647349.6631894,
+"https://www.theverge.com/transportation/1051133/tesla-and-spacex-give-up-on-their-mega-merger": 1796647349.6631894
 },
 "fb_queue": [
 {
@@ -343,9 +346,15 @@
 "summary": "A recent study by Clover Security reveals that expensive artificial intelligence models fail to find many software security flaws unless they receive proper background information.\n▫️ Researchers tested six AI models across small, mid-tier, and frontier categories to see how well they reviewed code for business-logic errors.\n▫️ Without extra context, the most advanced models missed nearly 40 percent of hidden security flaws while costing 15 times more than smaller models.\n▫️ Providing the original feature specifications alone did not improve results and sometimes lowered detection rates.\n▫️ Giving the AI models specific security context, such as potential threats and countermeasures, helped them catch significantly more vulnerabilities.\n▫️ With the right context, smaller models reduced their missed flaws from 36 percent down to 18 percent.\n▫️ Companies could save millions of dollars annually by using smaller, well-informed AI models instead of costly frontier systems for code reviews.\nEngineering teams should focus on giving AI tools clear security requirements rather than simply paying for larger models.",
 "img": "https://media.thenextweb.com/2026/12/clover-security-co-founders-or-chen-alon-kollmann-office.jpg",
 "source": "The Next Web"
+},
+{
+"title": "OpenAI Chief Sam Altman Says AI Singularity Is Approaching Fast",
+"summary": "OpenAI chief executive Sam Altman recently stated that humanity is nearing the technological singularity, a point where artificial intelligence advances faster than humans can keep up. Speaking on a podcast, he explained how future AI models could soon make discoveries and inventions that were previously impossible.\n▫️ Altman believes upcoming AI models will invent everything from small items like video games to major innovations such as computer chips, space elevators, and nanobots.\n▫️ He noted that powerful new models combined with massive computing power and data loops will drive this rapid scientific progress.\n▫️ Despite being a strong supporter of technological growth, Altman admitted that he now believes the industry needs shared safety limits on how fast AI can improve itself.\n▫️ OpenAI is currently discussing these proposed restrictions and industry-wide limits with other artificial intelligence laboratories.\n▫️ Altman also mentioned that advanced AI models could soon discover serious security flaws in current data encryption methods, requiring closer partnerships between technology companies and governments.\nAs rapid technological advancements continue, predicting the long-term future has become much more difficult than it was in the past.",
+"img": "https://media.thenextweb.com/2026/12/sam-altman-openai-devday-2026-keynote-stage.jpg",
+"source": "The Next Web"
 }
 ],
-"last_post_ts": 1796644271.033313,
+"last_post_ts": 1796647370.3141348,
 "titles": [
 [
 "10",
@@ -486,6 +495,30 @@
 "Shows",
 "Smaller",
 "Study"
+],
+[
+"AI",
+"Altman",
+"Sam",
+"labs",
+"limits",
+"near",
+"need",
+"says",
+"shared",
+"singularity"
+],
+[
+"AI",
+"Altman",
+"Approaching",
+"Chief",
+"Fast",
+"Is",
+"OpenAI",
+"Sam",
+"Says",
+"Singularity"
 ]
 ],
 "log": [
@@ -575,7 +608,20 @@
 "source": "The Next Web",
 "cat": "Security",
 "link": "https://thenextweb.com/news/clover-security-frontier-ai-models-security-flaws-cost"
+},
+{
+"t": "2026-12-07T12:42:50.314173+00:00",
+"title": "OpenAI Chief Sam Altman Says AI Singularity Is Approaching Fast",
+"summary": "OpenAI chief executive Sam Altman recently stated that humanity is nearing the technological singularity, a point where artificial intelligence advances faster than humans can keep up. Speaking on a podcast, he explained how future AI models could soon make discoveries and inventions that were previously impossible.\n▫️ Altman believes upcoming AI models will invent everything from small items like video games to major innovations such as computer chips, space elevators, and nanobots.\n▫️ He noted that powerful new models combined with massive computing power and data loops will drive this rapid scientific progress.\n▫️ Despite being a strong supporter of technological growth, Altman admitted that he now believes the industry needs shared safety limits on how fast AI can improve itself.\n▫️ OpenAI is currently discussing these proposed restrictions and industry-wide limits with other artificial intelligence laboratories.\n▫️ Altman also mentioned that advanced AI models could soon discover serious security flaws in current data encryption methods, requiring closer partnerships between technology companies and governments.\nAs rapid technological advancements continue, predicting the long-term future has become much more difficult than it was in the past.",
+"img": "https://media.thenextweb.com/2026/12/sam-altman-openai-devday-2026-keynote-stage.jpg",
+"imgs": [
+"https://media.thenextweb.com/2026/12/sam-altman-openai-devday-2026-keynote-stage.jpg",
+"https://media.thenextweb.com/2026/10/sam-altman-openai-devday-podcast-set-armchair-microphone.avif"
+],
+"source": "The Next Web",
+"cat": "AI",
+"link": "https://thenextweb.com/news/sam-altman-eve-of-singularity-shared-ai-limits"
 }
 ],
-"last_run": "2026-12-07T12:38:36.439300+00:00"
+"last_run": "2026-12-07T12:42:50.315195+00:00"
 }
