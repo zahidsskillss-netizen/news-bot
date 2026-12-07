@@ -352,7 +352,6 @@
 "https://thenextweb.com/news/amodei-global-ai-pause-only-if-china-joins"
 ],
 "first_seen": {
-"https://thenextweb.com/news/alibaba-cloud-emaar-full-stack-ai-feifei-li": 1796639772.3142314,
 "https://thenextweb.com/news/ferrari-f1-gpus-ibm-fan-app-giorgetti-gitex": 1796640259.1535854,
 "https://thenextweb.com/news/clover-security-frontier-ai-models-security-flaws-cost": 1796643379.371558,
 "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/": 1796644097.5324829,
@@ -360,14 +359,15 @@
 "https://www.theverge.com/transportation/1051133/tesla-and-spacex-give-up-on-their-mega-merger": 1796646047.7970212,
 "https://arstechnica.com/culture/2026/12/its-been-a-long-wait-but-heres-the-beyond-the-spider-verse-trailer/": 1796646282.2675352,
 "https://thenextweb.com/news/europe-quantum-talent-eqtc-lifestyle-safety-scale": 1796646282.2675352,
-"https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia": 1796646758.358334,
 "https://thenextweb.com/news/sam-altman-eve-of-singularity-shared-ai-limits": 1796646994.466302,
 "https://thenextweb.com/news/nsa-ai-cryptography-security-clearances-reuters": 1796646994.466302,
 "https://www.engadget.com/2336133/pirelli-cyber-tire-first-drive/": 1796647467.9603047,
 "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/": 1796648434.9714746,
 "https://thenextweb.com/news/hoid-ai-compiler-7-8m-seed-inovo": 1796648675.791459,
 "https://www.gsmarena.com/the_name_of_oppos_next_flagship_lineup_might_surprise_you-news-75798.php": 1796648911.9492173,
-"https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/": 1796649387.9033096
+"https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/": 1796649387.9033096,
+"https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/": 1796650095.06539,
+"https://thenextweb.com/news/new-york-times-shuts-apis-unauthorised-use": 1796650095.06539
 },
 "fb_queue": [
 {
@@ -2062,6 +2062,6 @@
 "link": "https://thenextweb.com/news/amodei-global-ai-pause-only-if-china-joins"
 }
 ],
-"last_run": "2026-12-07T13:24:16.983554+00:00",
+"last_run": "2026-12-07T13:28:15.065785+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
