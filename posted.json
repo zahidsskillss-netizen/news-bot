@@ -719,7 +719,7 @@
 "https://www.bbc.com/pashto/articles/cqvg20npy4dro?at_medium=RSS&at_campaign=rss",
 "https://www.ariananews.af/ps/%d9%82%d8%b7%d8%b1-%d8%a8%d8%b1-%d8%a7%d8%af%d8%a7%d9%85%d9%87-%d8%aa%d9%84%d8%a7%d8%b4%d9%87%d8%a7-%d8%a8%d8%b1%d8%a7%db%8c-%d8%aa%d8%a3%d9%85%db%8c%d9%86-%d8%b5%d9%84%d8%ad-%d9%88-%d8%ab/"
 ],
-"last_run": "2026-12-07T08:20:37.708177+00:00",
+"last_run": "2026-12-07T08:24:42.969291+00:00",
 "titles": [
 [
 "اندېښ",
@@ -4941,15 +4941,7 @@
 }
 ],
 "first_seen": {
-"https://www.ariananews.af/ps/%d9%82%d8%b7%d8%b1-%d8%a8%d8%b1-%d8%a7%d8%af%d8%a7%d9%85%d9%87-%d8%aa%d9%84%d8%a7%d8%b4%d9%87%d8%a7-%d8%a8%d8%b1%d8%a7%db%8c-%d8%aa%d8%a3%d9%85%db%8c%d9%86-%d8%b5%d9%84%d8%ad-%d9%88-%d8%ab/": 1796630430.5353336
+"https://www.ariananews.af/ps/%d9%82%d8%b7%d8%b1-%d9%be%d9%87-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%da%a9%db%90-%d8%af-%d8%b3%d9%88%d9%84%db%90-%d8%a7%d9%88-%d8%ab%d8%a8%d8%a7%d8%aa-%d8%af-%d9%bc%db%8c%d9%86/": 1796631882.9691083
 },
-"last_post_ts": 1796631637.7054758,
-"fb_queue": [
-{
-"title": "قطر د افغانستان د ثبات لپاره پر دوامداره هلو ځلو ټینګار وکړ",
-"summary": "د قطر هېواد چارواکو د افغانستان د سولې او ثبات د ټینګښت لپاره د خپلو مرستو او هلو ځلو پر دوام ټینګار کړی دی. همدارنګه، نوموړي د امنیت، پرمختګ او بشري حقونو په ځانګړې توګه د ښځو د حقونو په برخو کې د نړیوالې اجماع پر پیاوړتیا غږ کړی دی.",
-"img": "https://www.ariananews.af/wp-content/uploads/2026/12/Qatar-Doha.jpg",
-"source": "اریانا نیوز پښتو"
-}
-]
+"last_post_ts": 1796631637.7054758
 }
