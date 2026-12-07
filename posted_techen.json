@@ -295,7 +295,9 @@
 "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
 "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/",
 "https://www.theverge.com/gadgets/1051213/apple-airpods-pro-3-sony-wf1000xm6-pixelsnap-deal-sale",
-"https://9to5google.com/2026/12/07/android-auto-redesign-release-date-nears-preview/"
+"https://9to5google.com/2026/12/07/android-auto-redesign-release-date-nears-preview/",
+"https://thenextweb.com/news/alice-huang-doj-foreign-agent-probe-cbs",
+"https://www.theverge.com/tech/1051256/light-phone-app-store-tool-library"
 ],
 "first_seen": {
 "https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero": 1796639530.46176,
@@ -308,7 +310,6 @@
 "https://www.engadget.com/2336133/pirelli-cyber-tire-first-drive/": 1796647603.4460633,
 "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/": 1796648539.6573443,
 "https://www.theverge.com/tech/1043295/foldable-phones-changed-iphone-duo-passport-2026": 1796648774.088313,
-"https://thenextweb.com/news/hoid-ai-compiler-7-8m-seed-inovo": 1796648774.088313,
 "https://www.gsmarena.com/the_name_of_oppos_next_flagship_lineup_might_surprise_you-news-75798.php": 1796649008.3171403,
 "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/": 1796649476.9156642,
 "https://www.engadget.com/2335104/cool-ways-customize-iphone-lock-screen-ios-27/": 1796650178.2437608,
@@ -344,7 +345,8 @@
 "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/": 1796658528.7688024,
 "https://9to5google.com/2026/12/07/walmart-onn-4k-pro-with-google-tv-has-been-widely-restocked-in-store-and-online/": 1796658768.424831,
 "https://www.engadget.com/2335171/ring-vs-blink-security-cameras-differences/": 1796659244.946933,
-"https://www.theverge.com/tech/1051256/light-phone-app-store-tool-library": 1796659480.2075849
+"https://www.theverge.com/tech/1051256/light-phone-app-store-tool-library": 1796659480.2075849,
+"https://thenextweb.com/news/alice-huang-doj-foreign-agent-probe-cbs": 1796660196.6000237
 },
 "fb_queue": [
 {
@@ -406,9 +408,15 @@
 "summary": "Google is getting closer to releasing a major visual redesign for Android Auto, bringing helpful new features and interface updates to car dashboard displays. Although Google has not yet announced an official release date, recent app updates reveal that development is nearly complete.\n▫️ Support for up to six fixed widgets on the dashboard, including default clock and weather widgets.\n▫️ Size limits apply to certain widgets, meaning oversized options like the At a Glance tool may not fit.\n▫️ A new minimized media player appears on the screen when users view widgets alongside maps.\n▫️ A long-awaited light theme for both the system interface and supported apps is finally included.\n▫️ A new quick settings menu provides a manual toggle for switching between light and dark display modes.\nWhile these features are currently hidden inside the latest software versions and are not yet active for regular users, the high level of polish indicates a public rollout could happen soon. Keep your apps updated to enjoy these new vehicle dashboard enhancements once they officially launch.",
 "img": "https://9to5google.com/wp-content/uploads/sites/4/2026/05/Widget-dashboard-on-Android-Auto.jpg?quality=82&strip=all&resize=1200,628",
 "source": "9to5Google"
+},
+{
+"title": "Light Phone Launches Free Tool Library for Minimalist Devices",
+"summary": "The company behind the minimalist Light Phone is launching a new app hub called the Tool Library to give users free extra features without adding distractions.\n▫️ The hub provides over 40 open-source tools built on LightOS, which is the device operating system.\n▫️ Available features include internet radio streaming, to-do lists, tip calculators, audiobooks, brain games, white noise machines, flight trackers, sketchpads, instruments, guitar tuners, digital tickets, and e-books.\n▫️ The feature is designed for the Light Phone III and the Light Flip, which begins shipping in early 2027.\n▫️ Independent developers can create custom features using LightSDK, a software development kit that helps build applications for the black-and-white screen interface.\n▫️ Every submitted tool undergoes a review process to verify that it has a clear purpose, protects user privacy, and contains no advertisements or infinite scroll feeds.\n▫️ A new Toolbox section helps users organize their added features and group them into folders on the Light Phone III and Light Flip.\nThis update helps users customize their minimalist phones while maintaining the goal of reducing excessive screen time.",
+"img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Radio.jpg?quality=90&strip=all&crop=0%2C14.46652892664%2C100%2C71.06694214672&w=1200",
+"source": "The Verge"
 }
 ],
-"last_post_ts": 1796657116.1380434,
+"last_post_ts": 1796660224.940647,
 "titles": [
 [
 "10",
@@ -640,6 +648,26 @@
 "Theme",
 "Widgets",
 "With"
+],
+[
+"Light",
+"Phone",
+"The",
+"app",
+"getting",
+"kind",
+"own",
+"store"
+],
+[
+"Devices",
+"Free",
+"Launches",
+"Library",
+"Light",
+"Minimalist",
+"Phone",
+"Tool"
 ]
 ],
 "log": [
@@ -780,7 +808,20 @@
 "source": "9to5Google",
 "cat": "Mobile",
 "link": "https://9to5google.com/2026/12/07/android-auto-redesign-release-date-nears-preview/"
+},
+{
+"t": "2026-12-07T16:17:04.940682+00:00",
+"title": "Light Phone Launches Free Tool Library for Minimalist Devices",
+"summary": "The company behind the minimalist Light Phone is launching a new app hub called the Tool Library to give users free extra features without adding distractions.\n▫️ The hub provides over 40 open-source tools built on LightOS, which is the device operating system.\n▫️ Available features include internet radio streaming, to-do lists, tip calculators, audiobooks, brain games, white noise machines, flight trackers, sketchpads, instruments, guitar tuners, digital tickets, and e-books.\n▫️ The feature is designed for the Light Phone III and the Light Flip, which begins shipping in early 2027.\n▫️ Independent developers can create custom features using LightSDK, a software development kit that helps build applications for the black-and-white screen interface.\n▫️ Every submitted tool undergoes a review process to verify that it has a clear purpose, protects user privacy, and contains no advertisements or infinite scroll feeds.\n▫️ A new Toolbox section helps users organize their added features and group them into folders on the Light Phone III and Light Flip.\nThis update helps users customize their minimalist phones while maintaining the goal of reducing excessive screen time.",
+"img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Radio.jpg?quality=90&strip=all&crop=0%2C14.46652892664%2C100%2C71.06694214672&w=1200",
+"imgs": [
+"https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Radio.jpg?quality=90&strip=all&crop=0%2C14.46652892664%2C100%2C71.06694214672&w=1200",
+"https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Radio.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+],
+"source": "The Verge",
+"cat": "Mobile",
+"link": "https://www.theverge.com/tech/1051256/light-phone-app-store-tool-library"
 }
 ],
-"last_run": "2026-12-07T16:12:35.958252+00:00"
+"last_run": "2026-12-07T16:17:04.942506+00:00"
 }
