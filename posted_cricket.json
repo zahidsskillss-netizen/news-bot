@@ -617,18 +617,15 @@
 "https://www.crictracker.com/cricket-news/reports-jasprit-bumrah-set-to-miss-some-tests-in-2027-border-gavaskar-trophy-as-india-plan-spin-tracks-3148/",
 "https://www.crictracker.com/cricket-news/arfan-holds-nerve-in-final-over-as-dubai-capitals-clinch-thriller-against-desert-vipers-0414/",
 "https://www.crictracker.com/cricket-news/india-test-captain-shubman-gill-meets-neymar-jr-at-abu-dhabi-grand-prix-5282/",
-"https://www.crictracker.com/cricket-news/youre-allowed-to-dream-rachin-ravindra-eyes-historic-test-series-win-in-australia-after-41-year-wait/"
+"https://www.crictracker.com/cricket-news/youre-allowed-to-dream-rachin-ravindra-eyes-historic-test-series-win-in-australia-after-41-year-wait/",
+"https://www.crictracker.com/cricket-news/yuvraj-yadav-ritvij-raj-among-six-bihar-u19-cricketers-suspended-over-alleged-age-fraud-3536/"
 ],
 "first_seen": {
-"https://www.crictracker.com/cricket-appeal/top-3-performers-from-smat-who-might-start-a-bidding-war-at-ipl-2027-auction-2768/": 1796623594.878716
+"https://www.crictracker.com/cricket-appeal/top-3-performers-from-smat-who-might-start-a-bidding-war-at-ipl-2027-auction-2768/": 1796623594.878716,
+"https://www.crictracker.com/cricket-news/yuvraj-yadav-ritvij-raj-among-six-bihar-u19-cricketers-suspended-over-alleged-age-fraud-3536/": 1796624089.2582169,
+"https://www.crictracker.com/cricket-news/krunal-pandya-joins-rohit-sharma-suresh-raina-and-ms-dhoni-in-elite-t20-final-victories-list-after-barodas-smat-triumph-0460/": 1796624089.2582169
 },
 "fb_queue": [
-{
-"title": "د سید مشتاق علي جام ځلېدونکي لوبغاړي ښايي آی پي ایل کې په لوړه بیه وپېرل شي",
-"summary": "د هند په سید مشتاق علي شل اوریزو سیالیو کې ګڼو لوبغاړو خپلو لوبډلو ته خورا ښه او اغېزمنې لوبې نندارې ته وړاندې کړې. باور دا دی چې د دې کورني جام شپږ مخکښ ځلېدلي لوبغاړي به د ۲۰۲۷ کال د آی پي ایل په داوطلبۍ کې په لوړه بیه وپلورل شي. دغو لوبغاړو په خپلو وروستیو لوبو سره د آی پي ایل د فرنچایزونو پام ځانته اړولی دی.",
-"img": "https://www.wisden.com/static-assets/waf-images/b6/92/1d/16-9/yxEF0Vp12F.jpg",
-"source": "Wisden"
-},
 {
 "title": "د ټېسټ کرکټ د ژوندي ساتلو په اړه د اکاش چوپړا څرګندونې",
 "summary": "پخواني هندي کرکټر اکاش چوپړا د ټېسټ کرکټ د نړیوالې اتلولۍ پر وړاندې شته سوداګریز او جوړښتي خنډونه په ګوته کړي دي. هغه ویلي چې یوازې څو محدودې لوبډلې د دغه فارمټ د لوبو توان لري. نوموړي د درېیو مخکښو هېوادونو او د کرکټ د نورو لوبډلو ترمنځ لوی توپیر ته هم اشاره کړې ده.",
@@ -802,9 +799,15 @@
 "summary": "نیوزیلنډي لوبغاړي راچین راویندرا ویلي چې لوبډله یې په استرالیا کې د ۴۱ کلونو وروسته د لومړي ټېسټ لړۍ ګټلو په لټه کې ده. د تورې خولۍ لرونکو لوبډله په پهرت ښار کې د چهارشنبې په ورځ د کرکټ نړیوال ټېسټ اتلولۍ څلورم پړاو سیالۍ پیلوي.",
 "img": "https://media.crictracker.com/media/attachments/1759224737967_Untitled-2rach.jpeg",
 "source": "CricTracker"
+},
+{
+"title": "د بیهار شپږ ځوان کرکټران وځنډول شول",
+"summary": "د بیهار کرکټ بورډ د عمر د جعلکارۍ او په نوملړ کې د سرغړونو په تور د تحقیقاتو تر بشپړېدو پورې، د یووراج یادو او ریتویج راج په ګډون شپږ تر ۱۹ کلونو کم عمره لوبغاړي له لوبو منعه کړل. دا پرېکړه د کرکټ په ډګر کې د روڼتیا او د عمر د ناسمتون د مخنیوي په موخه شوې ده.",
+"img": "https://media.crictracker.com/media/attachments/1762850778333_FotoJet---2025-11-11T141521.jpeg",
+"source": "CricTracker"
 }
 ],
-"last_post_ts": 1796623344.816736,
+"last_post_ts": 1796624099.8704586,
 "titles": [
 [
 "000",
@@ -2986,6 +2989,30 @@
 "راچین",
 "لري",
 "هیله"
+],
+[
+"Bihar",
+"Raj",
+"Ritvij",
+"U19",
+"Yadav",
+"Yuvraj",
+"age",
+"alleged",
+"among",
+"cricketers",
+"fraud",
+"over",
+"six",
+"suspended"
+],
+[
+"بیهار",
+"شول",
+"شپږ",
+"وځنډول",
+"ځوان",
+"کرکټران"
 ]
 ],
 "log": [
@@ -4179,9 +4206,24 @@
 "source": "CricTracker",
 "cat": "کرکټ",
 "link": "https://www.crictracker.com/cricket-news/youre-allowed-to-dream-rachin-ravindra-eyes-historic-test-series-win-in-australia-after-41-year-wait/"
+},
+{
+"t": "2026-12-07T06:14:59.870495+00:00",
+"title": "د بیهار شپږ ځوان کرکټران وځنډول شول",
+"summary": "د بیهار کرکټ بورډ د عمر د جعلکارۍ او په نوملړ کې د سرغړونو په تور د تحقیقاتو تر بشپړېدو پورې، د یووراج یادو او ریتویج راج په ګډون شپږ تر ۱۹ کلونو کم عمره لوبغاړي له لوبو منعه کړل. دا پرېکړه د کرکټ په ډګر کې د روڼتیا او د عمر د ناسمتون د مخنیوي په موخه شوې ده.",
+"img": "https://media.crictracker.com/media/attachments/1762850778333_FotoJet---2025-11-11T141521.jpeg",
+"imgs": [
+"https://media.crictracker.com/media/attachments/1762850778333_FotoJet---2025-11-11T141521.jpeg",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fverified_badge.d38dfdcb.png&amp;w=40&amp;q=75",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75",
+"https://media.crictracker.com/web/small/media/attachments/1779868858301_Untitled-design---2026-05-27T133038.webp"
+],
+"source": "CricTracker",
+"cat": "کرکټ",
+"link": "https://www.crictracker.com/cricket-news/yuvraj-yadav-ritvij-raj-among-six-bihar-u19-cricketers-suspended-over-alleged-age-fraud-3536/"
 }
 ],
-"last_run": "2026-12-07T06:10:41.057675+00:00",
+"last_run": "2026-12-07T06:14:59.872913+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
