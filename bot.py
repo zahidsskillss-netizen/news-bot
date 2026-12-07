@@ -53,6 +53,10 @@ MIN_SCORE = int(setting("MIN_SCORE") or 4)                        # له دې ټ
 MAX_AGE_H = int(setting("MAX_AGE_H") or 8)                         # له دې زاړه خبرونه پرېښودل کېږي
 REQUIRE_PHOTO = (setting("REQUIRE_PHOTO") or "").lower() in ("1", "true", "yes")
 PRIORITY_WORDS = [w.strip().lower() for w in setting("PRIORITY_WORDS").split(",") if w.strip()]
+# FULL_ARTICLE: لنډ خبر نه، بلکې د مقالې بشپړ متن (ټولې لارښوونې/ګامونه) په پښتو کې
+FULL_ARTICLE = (setting("FULL_ARTICLE") or "").lower() in ("1", "true", "yes")
+MIN_ARTICLE_CHARS = int(setting("MIN_ARTICLE_CHARS") or 700)     # له دې لنډ متن «نیمګړی» ګڼل کېږي
+BOT_NAME = setting("BOT_NAME")                                    # د روباټ ښکاره نوم (په چینل کې د لاسلیک په توګه)
 
 
 def _html(r):
@@ -297,6 +301,33 @@ def page_info(url):
     return desc, imgs
 
 
+def article_text(url, entry=None, limit=7000):
+    """د مقالې بشپړ متن: لومړی د RSS بشپړ content، که نه د پاڼې له پراګرافونو."""
+    best = ""
+    for c in (entry.get("content", []) or []) if entry else []:
+        t = clean_text(re.sub(r"</p>|<br\s*/?>|</li>|</h\d>", "\n", c.get("value", "")), 10 ** 6)
+        if len(t) > len(best):
+            best = t
+    if len(best) >= 1500 or not url:
+        return best[:limit]
+    try:
+        page = _html(requests.get(url, headers=UA, timeout=25))
+        try:
+            import trafilatura
+            t = trafilatura.extract(page, include_comments=False, include_tables=True, favor_recall=True) or ""
+        except Exception:
+            t = ""
+        if len(t) < 400:   # بدیل: د <p> او <li> متنونه
+            page = re.sub(r"<(script|style|nav|footer|aside|header)[^>]*>.*?</\1>", " ", page, flags=re.S | re.I)
+            paras = [clean_text(x, 2000) for x in re.findall(r"<(?:p|li|h2|h3)[^>]*>(.*?)</(?:p|li|h2|h3)>", page, re.S | re.I)]
+            t = "\n".join(x for x in paras if len(x) > 30)
+        if len(t) > len(best):
+            best = t
+    except Exception as ex:
+        print(f"  ⚠️ د مقالې متن رانغی: {str(ex)[:80]}")
+    return best[:limit]
+
+
 def download_image(urls, referer=None):
     """له لیست څخه لومړی سم انځور راښکته کوي؛ که ونه شو، None."""
     from io import BytesIO
@@ -409,7 +440,15 @@ PROMPT = (
     "تکرار: هو/نه\n"
     "برخه: ...\n"
     "سرلیک: (تر ۱۴ ټکو لنډ)\n"
-    "لنډیز: (۲ یا ۳ لنډې جملې)\n\n"
+    + ("لنډیز: (بشپړ راپور — لاندې ګوره)\n\n" if FULL_ARTICLE else "لنډیز: (۲ یا ۳ لنډې جملې)\n\n")
+    + ("د «لنډیز» برخه دلته لنډه نه، بلکې **بشپړ او ګټور راپور** وي: د اصلي مقالې ټول مهم معلومات، لاملونه، "
+       "ګامونه او لارښوونې په ترتیب سره راوړه، چې لوستونکی یې بې له اصلي سرچینې پوه او عمل پرې وکړای شي. "
+       "که مقاله لارښود وي، هر ګام یا لار په جلا کرښه د ▫️ یا ۱. ۲. ۳. په نښه ولیکه. "
+       "لومړی یوه لنډه سریزه جمله، بیا اصلي برخې، او په پای کې یوه لنډه پایله. "
+       "اوږدوالی: ۱۲۰ تر ۳۲۰ ټکي (که اصلي متن لنډ وي، لنډ یې ولیکه، خو هېڅ شی مه جوړوه). "
+       "اعلانونه، د پلورنځیو تخفیفونه، د لیکوال/سایت یادونې او «نور ولولئ» لینکونه مه راوړه. "
+       "که اصلي متن یوازې یو لنډ خبر یا اعلان وي چې بشپړ ګټور راپور ترې نه جوړېږي، «ډول: نه» ولیکه.\n\n"
+       if FULL_ARTICLE else "")
 )
 
 
@@ -537,10 +576,38 @@ def build_message(title, summary, source=None, link=None):
     return "\n\n".join(parts)
 
 
-def publish(text, card_path=None, image_url=None):
+def split_long(title, summary):
+    """اوږد راپور: (د انځور لاندې لنډ متن، پاتې بشپړ متن) — د ټلګرام د ۱۰۲۴ توري حد لپاره."""
+    paras = [p.strip() for p in summary.split("\n") if p.strip()]
+    head, rest = [], list(paras)
+    budget = 1024 - len(title) - len(SIGNATURE or "") - 60
+    while rest and len("\n".join(head + rest[:1])) <= budget:
+        head.append(rest.pop(0))
+    if not head and rest:                        # لومړی پراګراف هم ډېر اوږد دی
+        cut = rest[0][:budget].rsplit(" ", 1)[0]
+        head, rest[0] = [cut + "…"], "…" + rest[0][len(cut):].strip()
+    return "\n".join(head), "\n".join(rest)
+
+
+def publish(text, card_path=None, image_url=None, title=None, summary=None):
     if DRY_RUN:
         print("---- (DRY RUN) ----\n" + text + f"\n[کارت: {card_path}]\n")
         return True
+    if card_path and len(text) > 1024 and title and summary:
+        # بشپړ راپور: انځور + سرلیک + لومړۍ برخه، بیا سمدستي پاتې راپور (د انځور ځواب په توګه)
+        head, rest = split_long(title, summary)
+        cap = f"<b>{html.escape(title)}</b>\n\n{html.escape(head)}" + ("\n\n👇" if rest else "")
+        with open(card_path, "rb") as f:
+            res = requests.post(f"https://api.telegram.org/bot{TOKEN}/sendPhoto", timeout=60, files={"photo": f},
+                                data={"chat_id": CHANNEL, "caption": cap, "parse_mode": "HTML"}).json()
+        if res.get("ok"):
+            if not rest:
+                return True
+            body = html.escape(rest) + (f"\n\n{html.escape(SIGNATURE)}" if SIGNATURE else "")
+            return tg("sendMessage", {"chat_id": CHANNEL, "text": body[:4096], "parse_mode": "HTML",
+                                      "disable_web_page_preview": "true",
+                                      "reply_to_message_id": res["result"]["message_id"]})
+        print(f"  ❌ ټلګرام تېروتنه (sendPhoto): {res.get('description')}")
     if card_path and len(text) <= 1024:
         with open(card_path, "rb") as f:
             if tg("sendPhoto", {"chat_id": CHANNEL, "caption": text, "parse_mode": "HTML"},
@@ -565,7 +632,11 @@ def main():
         me = requests.get(f"https://api.telegram.org/bot{TOKEN}/getMe", timeout=20).json()
         if not me.get("ok"):
             sys.exit(f"❌ د روباټ Token سم نه دی: {me.get('description')}")
-        print(f"🤖 روباټ: @{me['result']['username']} | AI: {'هو' if GEMINI_KEY else 'نه'}")
+        print(f"🤖 روباټ: @{me['result']['username']} ({me['result'].get('first_name')}) | AI: {'هو' if GEMINI_KEY else 'نه'}")
+        if BOT_NAME and me["result"].get("first_name") != BOT_NAME:
+            # په چینل کې د پوسټ لاسلیک د روباټ نوم دی — که بل نوم (لکه «سپین غر رباټ») وي، سمول
+            r = requests.post(f"https://api.telegram.org/bot{TOKEN}/setMyName", data={"name": BOT_NAME}, timeout=20).json()
+            print("  🏷️ د روباټ نوم:", "بدل شو → " + BOT_NAME if r.get("ok") else r.get("description"))
 
     global FB
     if PROFILE:   # د دې چینل خپله فیسبوک پاڼه (د /facebook په وخت جوړېږي)
@@ -647,7 +718,7 @@ def main():
         for _, _, _, link in items[1:]:
             state["posted"].append(link)
         items = items[:1]
-    if wait > 0:
+    if wait > 0 and not DRY_RUN:
         items = []
 
     recent = [x["title"] for x in state.get("log", [])
@@ -678,6 +749,13 @@ def main():
             continue
         if len(summary) < 40:
             summary = page_desc or summary
+        if FULL_ARTICLE:
+            full = article_text(real, e)
+            if len(full) < MIN_ARTICLE_CHARS:
+                print(f"  ⏭️ بشپړ متن نه لري ({len(full)} توري)، پرېښودل شو: {title[:50]}")
+                state["posted"].append(link)
+                continue
+            summary = full
         if not summary:
             print(f"  ⏭️ متن نه لري، پرېښودل شو: {title[:50]}")
             state["posted"].append(link)
@@ -698,6 +776,8 @@ def main():
             continue
         orig_title = title
         title, summary, category = rewritten
+        if FULL_ARTICLE:                         # د AI markdown نښې (**، ##) په ټلګرام کې نه ښکارېږي
+            summary = re.sub(r"\*\*|__|^#+\s*", "", summary, flags=re.M).strip()
         if blocked(title, summary):
             print(f"  ⏭️ پرېښودل شو (کلیسا/پاپ/نامناسب): {title[:50]}")
             state["posted"].append(link)
@@ -715,8 +795,9 @@ def main():
         style = (n % 5) + 1 if CARD_STYLE == "auto" else CARD_STYLE
         card_path = os.path.join("/tmp", f"card_{n}.jpg")
         # په متن کې سرچینه نشته؛ یوازې په انځور کې ډېر کوچنی نوم
-        card = make_card(title, summary, HANDLE, card_path, style, photo=photo, source=name)
-        ok = publish(build_message(title, summary), card_path=card)
+        card_sum = summary.split("\n")[0][:220] if FULL_ARTICLE else summary   # کارت ته یوازې سریزه
+        card = make_card(title, card_sum, HANDLE, card_path, style, photo=photo, source=name)
+        ok = publish(build_message(title, summary), card_path=card, title=title, summary=summary)
         fb_text = fb_caption(title, summary)
         if ok and not DRY_RUN:
             if FB and fb.post_photo(FB[0], FB[1], card, fb_text):

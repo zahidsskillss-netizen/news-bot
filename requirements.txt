@@ -3,3 +3,4 @@ requests==2.32.3
 Pillow>=11
 cryptography>=42
 numpy
+trafilatura>=1.12
