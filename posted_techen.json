@@ -300,10 +300,8 @@
 "https://www.theverge.com/tech/1051256/light-phone-app-store-tool-library"
 ],
 "first_seen": {
-"https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero": 1796639530.46176,
 "https://www.gsmarena.com/this_is_when_the_oneplus_pad_go_2r_is_launching_in_india-news-75796.php": 1796641660.9980602,
 "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/": 1796644259.6515763,
-"https://www.theverge.com/entertainment/1037525/gta-6-details-hand-holding-coffee": 1796644985.0948477,
 "https://www.gsmarena.com/motorola_razr_flex_27_leaks_in_new_set_of_images_-news-75797.php": 1796645224.9895768,
 "https://arstechnica.com/culture/2026/12/its-been-a-long-wait-but-heres-the-beyond-the-spider-verse-trailer/": 1796646178.2751517,
 "https://www.theverge.com/transportation/1051133/tesla-and-spacex-give-up-on-their-mega-merger": 1796647349.6631894,
@@ -352,7 +350,12 @@
 "https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/": 1796662127.7769468,
 "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss": 1796662127.7769468,
 "https://www.engadget.com/2335205/what-brown-box-icons-means-on-windows/": 1796662602.743373,
-"https://thenextweb.com/news/jakub-pachocki-stopping-point-mit-technology-review": 1796662602.743373
+"https://thenextweb.com/news/jakub-pachocki-stopping-point-mit-technology-review": 1796662602.743373,
+"https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/": 1796662842.1521177,
+"https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/": 1796662842.1521177,
+"https://www.theverge.com/tech/1050910/reddit-age-prediction-teen-safeguards": 1796662842.1521177,
+"https://www.theverge.com/tech/1051315/reddit-age-prediction-teen-restrictions": 1796662842.1521177,
+"https://9to5google.com/2026/12/07/pixel-tag-review/": 1796662842.1521177
 },
 "fb_queue": [
 {
@@ -829,5 +832,5 @@
 "link": "https://www.theverge.com/tech/1051256/light-phone-app-store-tool-library"
 }
 ],
-"last_run": "2026-12-07T16:56:42.744136+00:00"
+"last_run": "2026-12-07T17:00:42.153176+00:00"
 }
