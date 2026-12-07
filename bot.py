@@ -781,7 +781,7 @@ def main():
         if FULL_ARTICLE:                         # د AI markdown نښې (**، ##) په ټلګرام کې نه ښکارېږي
             summary = re.sub(r"\*\*|__|^#+\s*", "", summary, flags=re.M).strip()
             # د AI ګډوډي: کوریايي/چینايي/جاپاني توري
-            title, summary = (re.sub(r"[\u1100-\u11ff\u3040-\u30ff\u3130-\u318f\u4e00-\u9fff\uac00-\ud7af]+", "", x)
+            title, summary = (re.sub(r"[\u0530-\u058f\u0590-\u05ff\u0900-\u0dff\u0e00-\u0e7f\u10a0-\u10ff\u1100-\u11ff\u3040-\u30ff\u3130-\u318f\u4e00-\u9fff\uac00-\ud7af]+", "", x)
                               for x in (title, summary))
         if blocked(title, summary):
             print(f"  ⏭️ پرېښودل شو (کلیسا/پاپ/نامناسب): {title[:50]}")
