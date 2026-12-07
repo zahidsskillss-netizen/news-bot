@@ -632,16 +632,13 @@
 "https://www.cricinfo.com/ci/content/story/1565923.html?ex_cid=OTC-RSS",
 "https://www.wisden.com/series/australia-vs-new-zealand-m-202627/cricket-news/new-zealand-end-41-year-wait-test-series-win-australia",
 "https://www.crictracker.com/cricket-news/playing-pretty-fearless-cricket-josh-hazlewood-on-indias-aggressive-test-approach-0888/",
-"https://www.crictracker.com/cricket-news/sanju-samsons-absence-signals-4-5-months-out-of-india-cricket-warns-aakash-chopra-after-t20i-snub/"
+"https://www.crictracker.com/cricket-news/sanju-samsons-absence-signals-4-5-months-out-of-india-cricket-warns-aakash-chopra-after-t20i-snub/",
+"https://www.crictracker.com/cricket-news/sri-lanka-cricket-bill-passed-in-parliament-bringing-major-governance-changes-1570/"
 ],
-"first_seen": {},
-"fb_queue": [
-{
-"title": "د پرت پچ؛ د سختې ګرمۍ او توپوهونکو لپاره چمتووالی",
-"summary": "د پرت په لوبغالي کې تر دې دمه هېڅ یوه ټېست لوبه مساوي شوې نه ده. ددې لوبغالي پچ د سختې ګرمۍ تر اغېز لاندې دی او تمه کېږي چې د توپوهونکو لپاره به خورا مرستندویه وي.",
-"img": "http://p.imgci.com/db/PICTURES/CMS/426100/426106.jpg",
-"source": "ESPNcricinfo"
+"first_seen": {
+"https://www.crictracker.com/cricket-news/sri-lanka-cricket-bill-passed-in-parliament-bringing-major-governance-changes-1570/": 1796633101.7677455
 },
+"fb_queue": [
 {
 "title": "جوش ټنګ د سویلي افریقا له سفر پاتې شو",
 "summary": "د انګلستان چټک توپ اچوونکی جوش ټنګ د پښې د ګوتې د پخوانۍ پېښې له امله ونه توانېده چې روغ شي. د همدې ستونزې له کبله هغه په سویلي افریقا کې د ټېسټ او یو ورځنیو لوبو له لړۍ به پاتې شو.",
@@ -815,9 +812,15 @@
 "summary": "پخواني هندي کرکټ پوه اکاش چوپړا خبرداری ورکړی چې د سریلانکا پر وړاندې د شل اوریزو لوبو لپاره په نوملړ کې د سنجو سامسن نه شتون ښايي د دې مانا ولري چې نوموړی به د څلورو څخه تر پنځو میاشتو پورې له نړیوال کرکټ څخه لیرې وي. د هغه په وینا، د سامسن اوسنی وضعیت ښيي چې په راتلونکو نړیوالو سیالیو کې د هغه د پاتې کېدو او بېرته راګرځېدو لپاره به د آی پي ایل نندارې ته د پام وړ پام وشي. چوپړا زیاته کړې چې د دغه لوبغاړي راتلونکی اوس په بشپړه توګه په کورنیو او د آی پي ایل په سیالیو کې پر ښه او دوامداره ځلېدو پورې تړلی دی. که هغه په یادو سیالیو کې په خپله وړتیا ونه ځلېږي، نو ښايي د هندي لوبډلې لپاره د نوموړي لار نوره هم سخته شي. د کرکت مینه وال او کارپوهان هم په دې باور دي چې سنجو سامسن اوس مهال له یو سخت او ننګونکي پړاو سره مخ دی.",
 "img": "https://media.crictracker.com/media/attachments/1769235004566_Aakash-Chopra-and-Sanju-Samson.jpeg",
 "source": "CricTracker"
+},
+{
+"title": "د سریلانکا د کرکټ نوی قانون منظور شو",
+"summary": "د سریلانکا پارلمان د ۲۰۲۶ کال د ډسمبر په پنځمه نېټه د دغه هېواد د کرکټ نوی قانون له کوم بدلون پرته په تصویب کړ. د یاد قانون په پلي کېدو سره به د کرکټ بورډ په جوړښت، د رایې ورکولو په حقونو او پر ورزش باندې د دولتي څارنې په برخو کې بنسټیز بدلونونه رامنځته شي. دغه پرېکړه د سریلانکا په کرکټ کې د اداري او حکومتي چارو د ښه والي په موخه شوې ده. نوی قانون به د کرکټ بورډ پر راتلونکو پرېکړو او اداري تګلارو ژوره اغېزه وکړي. د دې قانون موخه په ورزشي ادارو کې د روڼتیا رامنځته کول او د کرکټ چارې لا منظمې کول دي. په دې توګه به د سریلانکا د کرکټ بورډ ټولې چارې د نوي جوړښت له مخې مخکې ځي.",
+"img": "https://media.crictracker.com/media/attachments/1787551671174_Untitled-design---2026-08-24T113747.jpeg",
+"source": "CricTracker"
 }
 ],
-"last_post_ts": 1796632118.504676,
+"last_post_ts": 1796633184.9852452,
 "titles": [
 [
 "000",
@@ -3131,6 +3134,25 @@
 "سنجو",
 "لرې",
 "کېدل"
+],
+[
+"Bill",
+"Cricket",
+"Lanka",
+"Parliament",
+"Sri",
+"bringing",
+"changes",
+"governance",
+"major",
+"passed"
+],
+[
+"سریلانکا",
+"قانون",
+"منظور",
+"نوی",
+"کرکټ"
 ]
 ],
 "log": [
@@ -4411,9 +4433,25 @@
 "source": "CricTracker",
 "cat": "کرکټ",
 "link": "https://www.crictracker.com/cricket-news/sanju-samsons-absence-signals-4-5-months-out-of-india-cricket-warns-aakash-chopra-after-t20i-snub/"
+},
+{
+"t": "2026-12-07T08:46:24.985278+00:00",
+"title": "د سریلانکا د کرکټ نوی قانون منظور شو",
+"summary": "د سریلانکا پارلمان د ۲۰۲۶ کال د ډسمبر په پنځمه نېټه د دغه هېواد د کرکټ نوی قانون له کوم بدلون پرته په تصویب کړ. د یاد قانون په پلي کېدو سره به د کرکټ بورډ په جوړښت، د رایې ورکولو په حقونو او پر ورزش باندې د دولتي څارنې په برخو کې بنسټیز بدلونونه رامنځته شي. دغه پرېکړه د سریلانکا په کرکټ کې د اداري او حکومتي چارو د ښه والي په موخه شوې ده. نوی قانون به د کرکټ بورډ پر راتلونکو پرېکړو او اداري تګلارو ژوره اغېزه وکړي. د دې قانون موخه په ورزشي ادارو کې د روڼتیا رامنځته کول او د کرکټ چارې لا منظمې کول دي. په دې توګه به د سریلانکا د کرکټ بورډ ټولې چارې د نوي جوړښت له مخې مخکې ځي.",
+"img": "https://media.crictracker.com/media/attachments/1787551671174_Untitled-design---2026-08-24T113747.jpeg",
+"imgs": [
+"https://media.crictracker.com/media/attachments/1787551671174_Untitled-design---2026-08-24T113747.jpeg",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fverified_badge.d38dfdcb.png&amp;w=40&amp;q=75",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75",
+"https://media.crictracker.com/web/small/media/attachments/1782970351404_Untitled-design---2026-07-02T110200.webp",
+"https://media.crictracker.com/web/small/media/attachments/1745588255093_Tamim-Iqbal.webp"
+],
+"source": "CricTracker",
+"cat": "کرکټ",
+"link": "https://www.crictracker.com/cricket-news/sri-lanka-cricket-bill-passed-in-parliament-bringing-major-governance-changes-1570/"
 }
 ],
-"last_run": "2026-12-07T08:40:57.470981+00:00",
+"last_run": "2026-12-07T08:46:24.988381+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
