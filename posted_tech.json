@@ -334,18 +334,13 @@
 "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
 "https://www.engadget.com/2330846/coolest-meta-quest-apps-change-how-use-headset/",
 "https://www.engadget.com/2334032/how-to-clear-cache-instagram/",
-"https://www.engadget.com/2335099/why-its-important-to-change-pc-thermal-paste/"
+"https://www.engadget.com/2335099/why-its-important-to-change-pc-thermal-paste/",
+"https://www.engadget.com/2335037/what-is-screen-discoloration-fixes/"
 ],
 "first_seen": {
 "https://www.engadget.com/2335037/what-is-screen-discoloration-fixes/": 1796607402.9929547
 },
 "fb_queue": [
-{
-"title": "د زړې کمپیوټر سکرین ګټوره کارونه",
-"summary": "تاسو کولی شئ پخوانی کمپیوټر مانیټر د دویمې سکرین په توګه وکاروئ. دا کار د برېښنايي کثافاتو مخنیوی کوي او ستاسو کاري وړتیا لوړوي.",
-"img": "https://www.engadget.com/img/gallery/3-ways-you-can-put-an-old-monitor-to-good-use/l-intro-1796233053.jpg",
-"source": "Engadget"
-},
 {
 "title": "د سامسنګ ګالکسي ۱۰ ګټور حالتونه",
 "summary": "د سامسنګ په موبایلونو کې ځینې داسې ځانګړي حالتونه او پروګرامونه (Modes and Routines) شته، چې ستاسو ډېر وخت ژغوري. د دې پرځای چې تکراري او ستړي کوونکي کارونه په خپله وکړئ، موبایل کولی شي ستاسو د کړنو په اساس خپلسري او په زړه پورې عملونه ترسره کړي.",
@@ -519,9 +514,15 @@
 "summary": "د کمپیوټر د تودوخې پېسټ (Thermal Paste) بدلول یو له هغو مهمو او هېر شویو کارونو څخه دی چې که پام ورته ونه شي، لوی زیانونه او ګران بیه ترمیمونه رامنځته کولای شي. د دې پېسټ په پر وخت بدلولو سره د کمپیوټر د ستونزو مخنیوی کېږي.",
 "img": "https://www.engadget.com/img/gallery/why-its-important-to-change-your-pcs-thermal-paste-and-how-to-know-its-time/l-intro-1796320030.jpg",
 "source": "Engadget"
+},
+{
+"title": "د سکرین رنګ بدلېدل؛ لاملونه او حل لارې",
+"summary": "که ستاسو د سکرین رنګ ژیړ یا ګلابي شوی وي، دا د ډیسپلي یا سیسټم د تنظیماتو ستونزه ده. د چک کولو او تشخیص له لارې کولای شئ دغه ستونزه وڅېړئ او حل یې ومومئ.",
+"img": "https://www.engadget.com/img/gallery/what-is-screen-discoloration-and-can-it-be-fixed/l-intro-1796153179.jpg",
+"source": "Engadget"
 }
 ],
-"last_post_ts": 1796607412.424905,
+"last_post_ts": 1796608351.9846737,
 "titles": [
 [
 "AI",
@@ -1232,6 +1233,25 @@
 "ولې",
 "پېسټ",
 "کمپیوټر"
+],
+[
+"What",
+"and",
+"be",
+"can",
+"discoloration",
+"fixed",
+"is",
+"it",
+"screen"
+],
+[
+"بدلېدل",
+"حل",
+"رنګ",
+"سکرین",
+"لارې",
+"لاملونه"
 ]
 ],
 "log": [
@@ -1713,8 +1733,21 @@
 "source": "Engadget",
 "cat": "ټکنالوژي",
 "link": "https://www.engadget.com/2335099/why-its-important-to-change-pc-thermal-paste/"
+},
+{
+"t": "2026-12-07T01:52:31.984708+00:00",
+"title": "د سکرین رنګ بدلېدل؛ لاملونه او حل لارې",
+"summary": "که ستاسو د سکرین رنګ ژیړ یا ګلابي شوی وي، دا د ډیسپلي یا سیسټم د تنظیماتو ستونزه ده. د چک کولو او تشخیص له لارې کولای شئ دغه ستونزه وڅېړئ او حل یې ومومئ.",
+"img": "https://www.engadget.com/img/gallery/what-is-screen-discoloration-and-can-it-be-fixed/l-intro-1796153179.jpg",
+"imgs": [
+"https://www.engadget.com/img/gallery/what-is-screen-discoloration-and-can-it-be-fixed/l-intro-1796153179.jpg",
+"https://www.engadget.com/img/gallery/what-is-screen-discoloration-and-can-it-be-fixed/intro-1796153179.jpg"
+],
+"source": "Engadget",
+"cat": "ټکنالوژي",
+"link": "https://www.engadget.com/2335037/what-is-screen-discoloration-fixes/"
 }
 ],
-"last_run": "2026-12-07T01:48:32.028748+00:00",
+"last_run": "2026-12-07T01:52:31.986411+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
