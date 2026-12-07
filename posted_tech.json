@@ -377,7 +377,6 @@
 "https://www.gsmarena.com/the_name_of_oppos_next_flagship_lineup_might_surprise_you-news-75798.php": 1796648911.9492173,
 "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/": 1796649387.9033096,
 "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/": 1796650095.06539,
-"https://thenextweb.com/news/new-york-times-shuts-apis-unauthorised-use": 1796650095.06539,
 "https://www.theverge.com/tech/1043295/foldable-phones-changed-iphone-duo-passport-2026": 1796650334.8826702,
 "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia": 1796650334.8826702,
 "https://www.engadget.com/2335104/cool-ways-customize-iphone-lock-screen-ios-27/": 1796650334.8826702,
@@ -403,7 +402,8 @@
 "https://www.engadget.com/2335171/ring-vs-blink-security-cameras-differences/": 1796659215.901004,
 "https://www.theverge.com/tech/1051256/light-phone-app-store-tool-library": 1796659453.875002,
 "https://thenextweb.com/news/alice-huang-doj-foreign-agent-probe-cbs": 1796660170.6633248,
-"https://www.engadget.com/2335172/apple-watch-not-pairing-to-iphone-fixes/": 1796661124.8973277
+"https://www.engadget.com/2337993/dyson-camerajet-toothbrush-review/": 1796661381.2606866,
+"https://thenextweb.com/news/chatgpt-ads-3bn-run-rate-cyber-monday-friar": 1796661381.2606866
 },
 "fb_queue": [
 {
@@ -2237,6 +2237,6 @@
 "link": "https://www.engadget.com/2335172/apple-watch-not-pairing-to-iphone-fixes/"
 }
 ],
-"last_run": "2026-12-07T16:32:25.576762+00:00",
+"last_run": "2026-12-07T16:36:21.261261+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
