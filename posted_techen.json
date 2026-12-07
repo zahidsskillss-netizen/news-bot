@@ -284,7 +284,8 @@
 "https://www.gsmarena.com/deals_samsung_uk_offers_up_to_350_cashback_for_select_galaxy_devices-news-75782.php",
 "https://www.gsmarena.com/xiaomi_18_to_debut_on_december_10_new_color_option_revealed-news-75794.php",
 "https://thenextweb.com/news/designverse-mac-app-product-teams-pull-requests-engineers",
-"https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview"
+"https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
+"https://www.gsmarena.com/heres_your_first_look_at_the_upcoming_vivo_s70_lineup-news-75795.php"
 ],
 "first_seen": {
 "https://thenextweb.com/news/australia-social-media-ban-meta-1-5-million-accounts": 1796633125.2219465,
@@ -303,9 +304,15 @@
 "summary": "DesignVerse has released a new Mac application and a Visual Studio Code extension that allow product managers to create working software on their company codebases and submit it to engineers as a pull request.\n▫️ The software runs on an Engineering Context Layer that informs artificial intelligence tools about company architecture, libraries, and standards before code is written.\n▫️ Submitted code goes through the same standard human review, testing, and CI pipeline processes as work done by regular engineers.\n▫️ The platform keeps a versioned record of all prompts linked to the person who created them for transparency.\n▫️ It includes a shared knowledge base to help document conventions and system architecture for new employees.\n▫️ The native Mac app is designed for secure corporate networks in regulated industries like aviation, defense, and finance.\n▫️ Organizations can run models on cloud services or locally on-premises, including air-gapped setups where no data leaves the local environment.\n▫️ There is no public pricing or self-service download, as the company sets up deployments directly with enterprise clients.\nThis tool helps bridge the gap between AI-generated code productivity and human oversight in large organizations.",
 "img": "https://media.thenextweb.com/2026/12/andrei-manolache-designverse-ceo-glasses-profile-bokeh.jpg",
 "source": "The Next Web"
+},
+{
+"title": "Vivo Reveals First Official Look and Specifications for the Upcoming S70 Series",
+"summary": "Vivo has officially revealed the first look and details of its upcoming S70 smartphone lineup ahead of the official launch event in China on December 14.\n▫️ Vivo published promotional videos and images showing the phone's design, which features a large horizontal camera island on the back holding three cameras and an LED flash.\n▫️ The new phones will come in three color choices: a patterned white, light blue, and gray.\n▫️ Customers in China can already pre-order the devices through the official online store.\n▫️ Leaks and official teasers also reveal a special portrait accessory that includes an external light for better photos.\n▫️ The standard vivo S70 will run on the Dimensity 8450 processor chip, while the higher-end S70 Flagship edition will use the Snapdragon 8s Gen 4 processor chip.\n▫️ The Flagship model is rumored to feature a large 6.59-inch LTPS screen, a massive 7,000mAh battery for long-lasting power, and a 64-megapixel periscope telephoto camera for zoomed-in photography.\nThis new series brings several hardware upgrades and design improvements compared to previous models.",
+"img": "https://fdn.gsmarena.com/imgroot/news/26/12/vivo-s70-flagship-edition-design/-952x498w6/gsmarena_00.jpg",
+"source": "GSMArena"
 }
 ],
-"last_post_ts": 1796631954.7679036,
+"last_post_ts": 1796635023.572583,
 "titles": [
 [
 "10",
@@ -351,6 +358,26 @@
 "Product",
 "Teams",
 "Write"
+],
+[
+"Here",
+"S70",
+"first",
+"lineup",
+"look",
+"upcoming",
+"vivo"
+],
+[
+"First",
+"Look",
+"Official",
+"Reveals",
+"S70",
+"Series",
+"Specifications",
+"Upcoming",
+"Vivo"
 ]
 ],
 "log": [
@@ -382,7 +409,23 @@
 "source": "The Next Web",
 "cat": "AI",
 "link": "https://thenextweb.com/news/designverse-mac-app-product-teams-pull-requests-engineers"
+},
+{
+"t": "2026-12-07T09:17:03.572615+00:00",
+"title": "Vivo Reveals First Official Look and Specifications for the Upcoming S70 Series",
+"summary": "Vivo has officially revealed the first look and details of its upcoming S70 smartphone lineup ahead of the official launch event in China on December 14.\n▫️ Vivo published promotional videos and images showing the phone's design, which features a large horizontal camera island on the back holding three cameras and an LED flash.\n▫️ The new phones will come in three color choices: a patterned white, light blue, and gray.\n▫️ Customers in China can already pre-order the devices through the official online store.\n▫️ Leaks and official teasers also reveal a special portrait accessory that includes an external light for better photos.\n▫️ The standard vivo S70 will run on the Dimensity 8450 processor chip, while the higher-end S70 Flagship edition will use the Snapdragon 8s Gen 4 processor chip.\n▫️ The Flagship model is rumored to feature a large 6.59-inch LTPS screen, a massive 7,000mAh battery for long-lasting power, and a 64-megapixel periscope telephoto camera for zoomed-in photography.\nThis new series brings several hardware upgrades and design improvements compared to previous models.",
+"img": "https://fdn.gsmarena.com/imgroot/news/26/12/vivo-s70-flagship-edition-design/-952x498w6/gsmarena_00.jpg",
+"imgs": [
+"https://fdn.gsmarena.com/imgroot/news/26/12/vivo-s70-flagship-edition-design/-952x498w6/gsmarena_00.jpg",
+"https://fdn.gsmarena.com/imgroot/news/26/12/vivo-s70-flagship-edition-design/-728x314/gsmarena_00.jpg",
+"https://fdn.gsmarena.com/imgroot/news/26/12/vivo-s70-flagship-edition-design/-184x111/gsmarena_00.jpg",
+"https://fdn.gsmarena.com/imgroot/news/26/12/vivo-s70-flagship-edition-design/inline/-1200/gsmarena_001.jpg",
+"https://fdn.gsmarena.com/imgroot/news/26/12/vivo-s70-flagship-edition-design/inline/-1200/gsmarena_002.jpg"
+],
+"source": "GSMArena",
+"cat": "Mobile",
+"link": "https://www.gsmarena.com/heres_your_first_look_at_the_upcoming_vivo_s70_lineup-news-75795.php"
 }
 ],
-"last_run": "2026-12-07T09:12:42.948553+00:00"
+"last_run": "2026-12-07T09:17:03.573368+00:00"
 }
