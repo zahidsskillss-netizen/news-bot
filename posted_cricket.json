@@ -616,16 +616,13 @@
 "https://www.crictracker.com/cricket-news/aakash-chopra-questions-gautam-gambhirs-stance-on-vice-captaincy-removals-5365/",
 "https://www.crictracker.com/cricket-news/reports-jasprit-bumrah-set-to-miss-some-tests-in-2027-border-gavaskar-trophy-as-india-plan-spin-tracks-3148/",
 "https://www.crictracker.com/cricket-news/arfan-holds-nerve-in-final-over-as-dubai-capitals-clinch-thriller-against-desert-vipers-0414/",
-"https://www.crictracker.com/cricket-news/india-test-captain-shubman-gill-meets-neymar-jr-at-abu-dhabi-grand-prix-5282/"
+"https://www.crictracker.com/cricket-news/india-test-captain-shubman-gill-meets-neymar-jr-at-abu-dhabi-grand-prix-5282/",
+"https://www.crictracker.com/cricket-news/youre-allowed-to-dream-rachin-ravindra-eyes-historic-test-series-win-in-australia-after-41-year-wait/"
 ],
-"first_seen": {},
-"fb_queue": [
-{
-"title": "ټرویس هېډ په پرت ښار کې د مینه والو د غبرګون په اړه هیله څرګنده کړه",
-"summary": "د استرالیا کرکټ ملي لوبډلې لوبغاړي ټرویس هېډ تمه ښودلې چې په پرت ښار کې به نندارچیان د خپل هېواد لوبډله ونه غندي. دا اندېښنه وروسته له هغې راپورته شوه چې ښايي ځايي مینه وال د خپل سيمه‌یيز لوبغاړي کیمرون بنکرافټ د ننګه کولو په موخه دا کار وکړي. نوموړي هیله څرګنده کړې چې خلک به یوازې د کرکټ له لوبې خوند اخیستو لپاره لوبغالي ته راشي.",
-"img": "http://p.imgci.com/db/PICTURES/CMS/373100/373145.jpg",
-"source": "ESPNcricinfo"
+"first_seen": {
+"https://www.crictracker.com/cricket-news/youre-allowed-to-dream-rachin-ravindra-eyes-historic-test-series-win-in-australia-after-41-year-wait/": 1796623335.478605
 },
+"fb_queue": [
 {
 "title": "د سید مشتاق علي جام ځلېدونکي لوبغاړي ښايي آی پي ایل کې په لوړه بیه وپېرل شي",
 "summary": "د هند په سید مشتاق علي شل اوریزو سیالیو کې ګڼو لوبغاړو خپلو لوبډلو ته خورا ښه او اغېزمنې لوبې نندارې ته وړاندې کړې. باور دا دی چې د دې کورني جام شپږ مخکښ ځلېدلي لوبغاړي به د ۲۰۲۷ کال د آی پي ایل په داوطلبۍ کې په لوړه بیه وپلورل شي. دغو لوبغاړو په خپلو وروستیو لوبو سره د آی پي ایل د فرنچایزونو پام ځانته اړولی دی.",
@@ -799,9 +796,15 @@
 "summary": "د هندوستان ټېسټ لوبډلې مشر شوبمن ګېل د ډسمبر په ۶مه په ابوظبي کې د فارمولا ۱ د وروستۍ سیالۍ پر مهال له برازیلي فوټبال ستوري نیمار جونیور سره لیدلي دي.",
 "img": "https://media.crictracker.com/media/attachments/1789467953890_FotoJet-(1).jpeg",
 "source": "CricTracker"
+},
+{
+"title": "راچین راویندرا په استرالیا کې د تاریخي بریا هیله لري",
+"summary": "نیوزیلنډي لوبغاړي راچین راویندرا ویلي چې لوبډله یې په استرالیا کې د ۴۱ کلونو وروسته د لومړي ټېسټ لړۍ ګټلو په لټه کې ده. د تورې خولۍ لرونکو لوبډله په پهرت ښار کې د چهارشنبې په ورځ د کرکټ نړیوال ټېسټ اتلولۍ څلورم پړاو سیالۍ پیلوي.",
+"img": "https://media.crictracker.com/media/attachments/1759224737967_Untitled-2rach.jpeg",
+"source": "CricTracker"
 }
 ],
-"last_post_ts": 1796621857.022101,
+"last_post_ts": 1796623344.816736,
 "titles": [
 [
 "000",
@@ -2954,6 +2957,35 @@
 "نیمار",
 "ولیدل",
 "ګېل"
+],
+[
+"41",
+"Australia",
+"Rachin",
+"Ravindra",
+"Test",
+"You",
+"after",
+"allowed",
+"dream",
+"eyes",
+"historic",
+"in",
+"re",
+"series",
+"to",
+"wait",
+"win",
+"year"
+],
+[
+"استرالیا",
+"بریا",
+"تاریخي",
+"راویندرا",
+"راچین",
+"لري",
+"هیله"
 ]
 ],
 "log": [
@@ -4133,9 +4165,23 @@
 "source": "CricTracker",
 "cat": "کرکټ",
 "link": "https://www.crictracker.com/cricket-news/india-test-captain-shubman-gill-meets-neymar-jr-at-abu-dhabi-grand-prix-5282/"
+},
+{
+"t": "2026-12-07T06:02:24.816779+00:00",
+"title": "راچین راویندرا په استرالیا کې د تاریخي بریا هیله لري",
+"summary": "نیوزیلنډي لوبغاړي راچین راویندرا ویلي چې لوبډله یې په استرالیا کې د ۴۱ کلونو وروسته د لومړي ټېسټ لړۍ ګټلو په لټه کې ده. د تورې خولۍ لرونکو لوبډله په پهرت ښار کې د چهارشنبې په ورځ د کرکټ نړیوال ټېسټ اتلولۍ څلورم پړاو سیالۍ پیلوي.",
+"img": "https://media.crictracker.com/media/attachments/1759224737967_Untitled-2rach.jpeg",
+"imgs": [
+"https://media.crictracker.com/media/attachments/1759224737967_Untitled-2rach.jpeg",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fverified_badge.d38dfdcb.png&amp;w=40&amp;q=75",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75"
+],
+"source": "CricTracker",
+"cat": "کرکټ",
+"link": "https://www.crictracker.com/cricket-news/youre-allowed-to-dream-rachin-ravindra-eyes-historic-test-series-win-in-australia-after-41-year-wait/"
 }
 ],
-"last_run": "2026-12-07T05:58:11.071526+00:00",
+"last_run": "2026-12-07T06:02:24.820296+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
