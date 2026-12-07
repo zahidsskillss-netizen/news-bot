@@ -335,16 +335,13 @@
 "https://www.engadget.com/2330846/coolest-meta-quest-apps-change-how-use-headset/",
 "https://www.engadget.com/2334032/how-to-clear-cache-instagram/",
 "https://www.engadget.com/2335099/why-its-important-to-change-pc-thermal-paste/",
-"https://www.engadget.com/2335037/what-is-screen-discoloration-fixes/"
+"https://www.engadget.com/2335037/what-is-screen-discoloration-fixes/",
+"https://www.gsmarena.com/xiaomi_18_to_debut_on_december_10_new_color_option_revealed-news-75794.php"
 ],
-"first_seen": {},
-"fb_queue": [
-{
-"title": "د سامسنګ ګالکسي ۱۰ ګټور حالتونه",
-"summary": "د سامسنګ په موبایلونو کې ځینې داسې ځانګړي حالتونه او پروګرامونه (Modes and Routines) شته، چې ستاسو ډېر وخت ژغوري. د دې پرځای چې تکراري او ستړي کوونکي کارونه په خپله وکړئ، موبایل کولی شي ستاسو د کړنو په اساس خپلسري او په زړه پورې عملونه ترسره کړي.",
-"img": "https://www.engadget.com/img/gallery/10-useful-samsung-galaxy-modes-and-routines-youre-probably-not-using/l-intro-1795202508.jpg",
-"source": "Engadget"
+"first_seen": {
+"https://www.gsmarena.com/xiaomi_18_to_debut_on_december_10_new_color_option_revealed-news-75794.php": 1796619043.8226318
 },
+"fb_queue": [
 {
 "title": "کوم وینډوز لپټاپ د مک‌بوک پرو په څېر دی؟",
 "summary": "یو نوی وینډوز لپټاپ د بیټرۍ ژوند او سکرین کیفیت له مخې د اپل له وروستي مک‌بوک پرو سره سیالي کوي. خو دغه کمپیوټر لا هم په یوه مهمه برخه کې ترې وروسته پاتې دی.",
@@ -518,9 +515,15 @@
 "summary": "که ستاسو د سکرین رنګ ژیړ یا ګلابي شوی وي، دا د ډیسپلي یا سیسټم د تنظیماتو ستونزه ده. د چک کولو او تشخیص له لارې کولای شئ دغه ستونزه وڅېړئ او حل یې ومومئ.",
 "img": "https://www.engadget.com/img/gallery/what-is-screen-discoloration-and-can-it-be-fixed/l-intro-1796153179.jpg",
 "source": "Engadget"
+},
+{
+"title": "د شیائومي ۱۸ سمارټ‌فون د لل لړۍ نېټه اعلان شوه",
+"summary": "شیائومي شرکت په خپله یوه وروستۍ خبرتیا کې تایید کړې چې د دوی نوی سمارټ‌فون «شیائومي ۱۸» به د ډسمبر په لل نېټه په چین کې بازار ته وړاندې شي. همدارنګه، د دې راتلونکي موبایل یو نوی رنګ هم د خلکو مخې ته ایښودل شوی دی.",
+"img": "https://fdn.gsmarena.com/imgroot/news/26/12/xiaomi-18-launch-date/-952x498w6/gsmarena_00.jpg",
+"source": "GSMArena"
 }
 ],
-"last_post_ts": 1796608351.9846737,
+"last_post_ts": 1796619055.2036572,
 "titles": [
 [
 "AI",
@@ -1250,6 +1253,30 @@
 "سکرین",
 "لارې",
 "لاملونه"
+],
+[
+"10",
+"18",
+"December",
+"Xiaomi",
+"color",
+"debut",
+"new",
+"on",
+"option",
+"revealed",
+"to"
+],
+[
+"اعلان",
+"سمارټ",
+"شوه",
+"شیائومي",
+"فون",
+"لل",
+"لړۍ",
+"نېټه",
+"۱۸"
 ]
 ],
 "log": [
@@ -1744,8 +1771,24 @@
 "source": "Engadget",
 "cat": "ټکنالوژي",
 "link": "https://www.engadget.com/2335037/what-is-screen-discoloration-fixes/"
+},
+{
+"t": "2026-12-07T04:50:55.203693+00:00",
+"title": "د شیائومي ۱۸ سمارټ‌فون د لل لړۍ نېټه اعلان شوه",
+"summary": "شیائومي شرکت په خپله یوه وروستۍ خبرتیا کې تایید کړې چې د دوی نوی سمارټ‌فون «شیائومي ۱۸» به د ډسمبر په لل نېټه په چین کې بازار ته وړاندې شي. همدارنګه، د دې راتلونکي موبایل یو نوی رنګ هم د خلکو مخې ته ایښودل شوی دی.",
+"img": "https://fdn.gsmarena.com/imgroot/news/26/12/xiaomi-18-launch-date/-952x498w6/gsmarena_00.jpg",
+"imgs": [
+"https://fdn.gsmarena.com/imgroot/news/26/12/xiaomi-18-launch-date/-952x498w6/gsmarena_00.jpg",
+"https://fdn.gsmarena.com/imgroot/news/26/12/xiaomi-18-launch-date/-728x314/gsmarena_00.jpg",
+"https://fdn.gsmarena.com/imgroot/news/26/12/xiaomi-18-launch-date/-184x111/gsmarena_00.jpg",
+"https://fdn.gsmarena.com/imgroot/news/26/12/xiaomi-18-launch-date/inline/-1200/gsmarena_001.jpg",
+"https://fdn.gsmarena.com/imgroot/news/26/12/xiaomi-18-launch-date/popup/-215/gsmarena_002.jpg"
+],
+"source": "GSMArena",
+"cat": "ټکنالوژي",
+"link": "https://www.gsmarena.com/xiaomi_18_to_debut_on_december_10_new_color_option_revealed-news-75794.php"
 }
 ],
-"last_run": "2026-12-07T04:46:48.076774+00:00",
+"last_run": "2026-12-07T04:50:55.204898+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
