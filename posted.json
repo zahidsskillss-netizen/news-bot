@@ -718,7 +718,7 @@
 "https://shamshadnews.com/%d9%be%d9%87-%d8%af%d9%88%d8%ad%d9%87-%da%a9%db%90-%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d9%be%d9%87-%d8%a7%da%93%d9%87-%d8%af-%d9%87%db%90%d9%88%d8%a7%d8%af%d9%88%d9%86%d9%88/",
 "https://www.bbc.com/pashto/articles/cqvg20npy4dro?at_medium=RSS&at_campaign=rss"
 ],
-"last_run": "2026-12-07T07:56:27.723596+00:00",
+"last_run": "2026-12-07T08:00:30.535633+00:00",
 "titles": [
 [
 "اندېښ",
@@ -4903,15 +4903,7 @@
 }
 ],
 "first_seen": {
-"https://www.bbc.com/pashto/articles/cqvg20npy4dro?at_medium=RSS&at_campaign=rss": 1796630177.6737356
+"https://www.ariananews.af/ps/%d9%82%d8%b7%d8%b1-%d8%a8%d8%b1-%d8%a7%d8%af%d8%a7%d9%85%d9%87-%d8%aa%d9%84%d8%a7%d8%b4%d9%87%d8%a7-%d8%a8%d8%b1%d8%a7%db%8c-%d8%aa%d8%a3%d9%85%db%8c%d9%86-%d8%b5%d9%84%d8%ad-%d9%88-%d8%ab/": 1796630430.5353336
 },
-"last_post_ts": 1796630187.7199445,
-"fb_queue": [
-{
-"title": "ایزنکوټ په اسرائیل کې د حکومت جوړولو غوښتنه وکړه",
-"summary": "د اسرائیل د پوځ پخواني لوی درستیز او د یاشار ګوند مشر ګادي ایزنکوټ ویلي، چې د حکومت جوړولو ته چمتو دی. نوموړي زیاته کړې چې د بحران د پای ته رسولو لپاره د بیړني حکومت جوړول اړین دي، کوم چې کولای شي د بنیامین نتنیاهو پر ځای د لومړي وزیر څوکۍ ته ورسوي.",
-"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg",
-"source": "بي بي سي پښتو"
-}
-]
+"last_post_ts": 1796630187.7199445
 }
