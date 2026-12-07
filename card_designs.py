@@ -375,9 +375,10 @@ def style11(title, summary, handle, photo, source):
     d = ImageDraw.Draw(img)
     RED_ = (232, 30, 44)
     # لوګو (پورته کیڼ)
-    lg = logo(250)
+    ls = int(os.environ.get("CARD_LOGO") or 250)   # د لوګو اندازه (د هر چینل config کې CARD_LOGO)
+    lg = logo(ls)
     if lg.width > lg.height * 2:                   # پلن لوګو لږ لوی
-        lg = logo(320)
+        lg = logo(int(ls * 1.28))
     img.alpha_composite(lg, (36, 26))
     # سرلیکي نښه: «د کرکټ تازه خبرونه» — «تازه» سور
     fh = font(HEAD, 86)

@@ -13,5 +13,6 @@
   "CHANNEL_PHOTO": "assets/tech/channel_photo.jpg",
   "FULL_ARTICLE": "1",
   "MIN_ARTICLE_CHARS": "700",
-  "BOT_NAME": "Technology Zdakra"
+  "BOT_NAME": "Technology Zdakra",
+  "CARD_LOGO": "170"
 }
