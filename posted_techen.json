@@ -287,7 +287,8 @@
 "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
 "https://www.gsmarena.com/heres_your_first_look_at_the_upcoming_vivo_s70_lineup-news-75795.php",
 "https://thenextweb.com/news/diraq-uk-quantum-proqure-14m",
-"https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss"
+"https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+"https://thenextweb.com/news/clover-security-frontier-ai-models-security-flaws-cost"
 ],
 "first_seen": {
 "https://thenextweb.com/news/australia-social-media-ban-meta-1-5-million-accounts": 1796633125.2219465,
@@ -299,7 +300,8 @@
 "https://thenextweb.com/news/alibaba-cloud-emaar-full-stack-ai-feifei-li": 1796639766.788886,
 "https://thenextweb.com/news/ferrari-f1-gpus-ibm-fan-app-giorgetti-gitex": 1796640478.4975607,
 "https://www.gsmarena.com/this_is_when_the_oneplus_pad_go_2r_is_launching_in_india-news-75796.php": 1796641660.9980602,
-"https://thenextweb.com/news/clover-security-frontier-ai-models-security-flaws-cost": 1796643309.070439
+"https://thenextweb.com/news/clover-security-frontier-ai-models-security-flaws-cost": 1796643309.070439,
+"https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/": 1796644259.6515763
 },
 "fb_queue": [
 {
@@ -331,9 +333,15 @@
 "summary": "Artificial intelligence tools are advancing rapidly, prompting governments to take a closer look at how digital security is managed.\n▫️ OpenAI chief executive Sam Altman stated that the US government wants to work much closer with artificial intelligence companies on cryptography, which uses math to secure data and communications.\n▫️ This follows a joint statement from OpenAI and Anthropic revealing that their unreleased AI models found weaknesses in systems protecting sensitive data.\n▫️ The US National Security Agency and technology firms urged organizations to update their security systems quickly, although officials noted there is no immediate and widespread threat.\n▫️ Reports indicate the NSA is considering strict rules, such as requiring government security clearances for people doing sensitive cryptography work within the AI industry.\n▫️ Experts worry that advanced artificial intelligence could find mathematical shortcuts to crack current encryption methods much faster than previously expected, even before powerful quantum computers become a reality.\n▫️ Altman noted that while there is no impending crisis, upgrading security systems will be a difficult transition for organizations worldwide.\nThis growing cooperation between governments and tech developers highlights the urgent need to protect digital infrastructure from future artificial intelligence capabilities.",
 "img": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1f7a/live/3e0916c0-f229-11f1-9783-c7064e7ae82a.jpg",
 "source": "BBC Technology"
+},
+{
+"title": "Study Shows Smaller AI Models Outperform Costly Ones in Code Security",
+"summary": "A recent study by Clover Security reveals that expensive artificial intelligence models fail to find many software security flaws unless they receive proper background information.\n▫️ Researchers tested six AI models across small, mid-tier, and frontier categories to see how well they reviewed code for business-logic errors.\n▫️ Without extra context, the most advanced models missed nearly 40 percent of hidden security flaws while costing 15 times more than smaller models.\n▫️ Providing the original feature specifications alone did not improve results and sometimes lowered detection rates.\n▫️ Giving the AI models specific security context, such as potential threats and countermeasures, helped them catch significantly more vulnerabilities.\n▫️ With the right context, smaller models reduced their missed flaws from 36 percent down to 18 percent.\n▫️ Companies could save millions of dollars annually by using smaller, well-informed AI models instead of costly frontier systems for code reviews.\nEngineering teams should focus on giving AI tools clear security requirements rather than simply paying for larger models.",
+"img": "https://media.thenextweb.com/2026/12/clover-security-co-founders-or-chen-alon-kollmann-office.jpg",
+"source": "The Next Web"
 }
 ],
-"last_post_ts": 1796641189.177343,
+"last_post_ts": 1796644271.033313,
 "titles": [
 [
 "10",
@@ -449,6 +457,31 @@
 "Ties",
 "US",
 "With"
+],
+[
+"10",
+"AI",
+"Clover",
+"Security",
+"finds",
+"flaws",
+"frontier",
+"miss",
+"models",
+"nearly",
+"security"
+],
+[
+"AI",
+"Code",
+"Costly",
+"Models",
+"Ones",
+"Outperform",
+"Security",
+"Shows",
+"Smaller",
+"Study"
 ]
 ],
 "log": [
@@ -525,7 +558,20 @@
 "source": "BBC Technology",
 "cat": "AI",
 "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss"
+},
+{
+"t": "2026-12-07T11:51:11.033351+00:00",
+"title": "Study Shows Smaller AI Models Outperform Costly Ones in Code Security",
+"summary": "A recent study by Clover Security reveals that expensive artificial intelligence models fail to find many software security flaws unless they receive proper background information.\n▫️ Researchers tested six AI models across small, mid-tier, and frontier categories to see how well they reviewed code for business-logic errors.\n▫️ Without extra context, the most advanced models missed nearly 40 percent of hidden security flaws while costing 15 times more than smaller models.\n▫️ Providing the original feature specifications alone did not improve results and sometimes lowered detection rates.\n▫️ Giving the AI models specific security context, such as potential threats and countermeasures, helped them catch significantly more vulnerabilities.\n▫️ With the right context, smaller models reduced their missed flaws from 36 percent down to 18 percent.\n▫️ Companies could save millions of dollars annually by using smaller, well-informed AI models instead of costly frontier systems for code reviews.\nEngineering teams should focus on giving AI tools clear security requirements rather than simply paying for larger models.",
+"img": "https://media.thenextweb.com/2026/12/clover-security-co-founders-or-chen-alon-kollmann-office.jpg",
+"imgs": [
+"https://media.thenextweb.com/2026/12/clover-security-co-founders-or-chen-alon-kollmann-office.jpg",
+"https://media.thenextweb.com/2026/12/clover-security-co-founders-or-chen-alon-kollmann-office.avif"
+],
+"source": "The Next Web",
+"cat": "Security",
+"link": "https://thenextweb.com/news/clover-security-frontier-ai-models-security-flaws-cost"
 }
 ],
-"last_run": "2026-12-07T11:47:03.903659+00:00"
+"last_run": "2026-12-07T11:51:11.034217+00:00"
 }
