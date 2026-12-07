@@ -613,16 +613,13 @@
 "https://news.google.com/rss/articles/CBMifEFVX3lxTE5heUVPdzhBdUd3dHp1V2U0ZV9jWlFCa2ppaGlrYThIUlRQQTV5eDdqb2c4Mm5NVGR4UEp2NG01T2VreEY1NEVtaG5QOUFwZ1EyaWJVb25WOEQ1MVFTb0hTSWhoVUZQSzZhM1ltdlJPRUktM0p1OEhIRHNhZzA?oc=5",
 "https://www.cricinfo.com/ci/content/story/1565906.html?ex_cid=OTC-RSS",
 "https://www.crictracker.com/cricket-news/prema-rawat-called-into-indias-odi-squad-for-south-africa-tour-as-vaishnavi-sharma-ruled-out/",
-"https://www.crictracker.com/cricket-news/aakash-chopra-questions-gautam-gambhirs-stance-on-vice-captaincy-removals-5365/"
+"https://www.crictracker.com/cricket-news/aakash-chopra-questions-gautam-gambhirs-stance-on-vice-captaincy-removals-5365/",
+"https://www.crictracker.com/cricket-news/reports-jasprit-bumrah-set-to-miss-some-tests-in-2027-border-gavaskar-trophy-as-india-plan-spin-tracks-3148/"
 ],
-"first_seen": {},
-"fb_queue": [
-{
-"title": "ټرویس هېډ د ۲۰۲۳ کال نړیوال جام پایلوبه کې خپله سلیزه د مسلک غوره شېبه وبلله",
-"summary": "د استرالیا پیلیز توپوهونکي ټرویس هېډ ویلي چې د هند پر وړاندې د ۲۰۲۳ کال د پنځوس اوریز نړیوال جام په پایلوبه کې ۱۳۷ منډې جوړول د ده د ټول کرکټي ژوند تر ټولو غوره خاطره ده. نوموړي دا څرګندونې د احمداباد په نرېندرا مودي لوبغالي کې د خپلې تاریخي لوبې په یادولو سره کړې دي. د هغه په وینا، د دغه جام د پایلوبې له احساس سره د کرکټ هېڅ بله شېبه نه شي پرتله کېدای.",
-"img": "https://media.crictracker.com/media/attachments/1731992888969_Travis-Head-and-Marnus-Labuschagne.jpeg",
-"source": "CricTracker"
+"first_seen": {
+"https://www.crictracker.com/cricket-news/reports-jasprit-bumrah-set-to-miss-some-tests-in-2027-border-gavaskar-trophy-as-india-plan-spin-tracks-3148/": 1796620362.1138875
 },
+"fb_queue": [
 {
 "title": "د روهیت شرما لارښوونه هرمنپریت کور ته",
 "summary": "د هند د کرکټ پخواني لوبمشر روهیت شرما د ښځینه وو نویو اتلانو ټرافي سیالیو په درشل کې له هرمنپریت کور سره خپله تجربه شریکه کړه. هغه ورته مشوره ورکړه چې د لوبډلمشرۍ پر ځای دې پام یوازې پر خپله توپ وهنه او نورو کنټرولېدونکو چارو راټول کړي.",
@@ -796,9 +793,15 @@
 "summary": "پخواني هندي لوبغاړي اکاش چوپړا د سریلانکا پر وړاندې د یو ورځنۍ لړۍ لپاره د مرستیال کپتان په توګه د کلو راهول پر ټاکل کېدو او د شرییاس ایر پر لرې کولو د سر روزونکي ګوتم ګمبھیر په پرېکړه نیوکه کړې او هغه یې له پخوانیوریښتینو خبرو سره په ټکر کې بللی دی.",
 "img": "https://media.crictracker.com/media/attachments/1786618857185_Untitled-design---2026-08-13T163047.jpeg",
 "source": "CricTracker"
+},
+{
+"title": "بومرا به په ۲۰۲۷ کې د بارډر ګواسکر ځینې ټېسټونه له لاسه ورکړي",
+"summary": "راپورونه وایي چې هندي لوبډله غواړي په ۲۰۲۷ کال د بارډر ګواسکر سیالیو لپاره پر سپینو پچونو تمرکز وکړي. د دې پلان له مخې به د هند د چټک توپ‌اچونکي جسپریت بومرا پر کاري بار ځانګړی پام وشي او ښايي په ځینو ټېسټ لوبو کې برخه وانخلي.",
+"img": "https://media.crictracker.com/media/attachments/1783676155040_Untitled-design-(42).jpeg",
+"source": "CricTracker"
 }
 ],
-"last_post_ts": 1796619621.4851866,
+"last_post_ts": 1796620374.9603398,
 "titles": [
 [
 "000",
@@ -2876,6 +2879,37 @@
 "نیوکه",
 "چوپړا",
 "ګمبھیر"
+],
+[
+"2027",
+"Border",
+"Bumrah",
+"Gavaskar",
+"India",
+"Jasprit",
+"Reports",
+"Tests",
+"Trophy",
+"as",
+"in",
+"miss",
+"plan",
+"set",
+"some",
+"spin",
+"to",
+"tracks"
+],
+[
+"بارډر",
+"به",
+"بومرا",
+"لاسه",
+"ورکړي",
+"ټېسټونه",
+"ځینې",
+"ګواسکر",
+"۲۰۲۷"
 ]
 ],
 "log": [
@@ -4010,9 +4044,24 @@
 "source": "CricTracker",
 "cat": "کرکټ",
 "link": "https://www.crictracker.com/cricket-news/aakash-chopra-questions-gautam-gambhirs-stance-on-vice-captaincy-removals-5365/"
+},
+{
+"t": "2026-12-07T05:12:54.960384+00:00",
+"title": "بومرا به په ۲۰۲۷ کې د بارډر ګواسکر ځینې ټېسټونه له لاسه ورکړي",
+"summary": "راپورونه وایي چې هندي لوبډله غواړي په ۲۰۲۷ کال د بارډر ګواسکر سیالیو لپاره پر سپینو پچونو تمرکز وکړي. د دې پلان له مخې به د هند د چټک توپ‌اچونکي جسپریت بومرا پر کاري بار ځانګړی پام وشي او ښايي په ځینو ټېسټ لوبو کې برخه وانخلي.",
+"img": "https://media.crictracker.com/media/attachments/1783676155040_Untitled-design-(42).jpeg",
+"imgs": [
+"https://media.crictracker.com/media/attachments/1783676155040_Untitled-design-(42).jpeg",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fverified_badge.d38dfdcb.png&amp;w=40&amp;q=75",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75",
+"https://media.crictracker.com/web/small/media/attachments/1786618857185_Untitled-design---2026-08-13T163047.webp"
+],
+"source": "CricTracker",
+"cat": "کرکټ",
+"link": "https://www.crictracker.com/cricket-news/reports-jasprit-bumrah-set-to-miss-some-tests-in-2027-border-gavaskar-trophy-as-india-plan-spin-tracks-3148/"
 }
 ],
-"last_run": "2026-12-07T05:08:40.461691+00:00",
+"last_run": "2026-12-07T05:12:54.963512+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
