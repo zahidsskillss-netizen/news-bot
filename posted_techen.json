@@ -285,7 +285,9 @@
 "https://www.gsmarena.com/xiaomi_18_to_debut_on_december_10_new_color_option_revealed-news-75794.php",
 "https://thenextweb.com/news/designverse-mac-app-product-teams-pull-requests-engineers"
 ],
-"first_seen": {},
+"first_seen": {
+"https://thenextweb.com/news/australia-social-media-ban-meta-1-5-million-accounts": 1796633125.2219465
+},
 "fb_queue": [
 {
 "title": "Xiaomi 18 Launch Date Confirmed Alongside New Color and Specs",
@@ -379,5 +381,5 @@
 "link": "https://thenextweb.com/news/designverse-mac-app-product-teams-pull-requests-engineers"
 }
 ],
-"last_run": "2026-12-07T08:41:27.270147+00:00"
+"last_run": "2026-12-07T08:45:25.222027+00:00"
 }
