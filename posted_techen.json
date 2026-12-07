@@ -282,18 +282,27 @@
 "https://www.gsmarena.com/instagram_finally_stops_recommending_unlabeled_ai_slop_samsung_faces_a_sales_ban_in_the_us_week_49_i-news-75786.php",
 "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
 "https://www.gsmarena.com/deals_samsung_uk_offers_up_to_350_cashback_for_select_galaxy_devices-news-75782.php",
-"https://www.gsmarena.com/xiaomi_18_to_debut_on_december_10_new_color_option_revealed-news-75794.php"
+"https://www.gsmarena.com/xiaomi_18_to_debut_on_december_10_new_color_option_revealed-news-75794.php",
+"https://thenextweb.com/news/designverse-mac-app-product-teams-pull-requests-engineers"
 ],
-"first_seen": {},
+"first_seen": {
+"https://thenextweb.com/news/designverse-mac-app-product-teams-pull-requests-engineers": 1796631902.750347
+},
 "fb_queue": [
 {
 "title": "Xiaomi 18 Launch Date Confirmed Alongside New Color and Specs",
 "summary": "Xiaomi has officially announced that its upcoming smartphone will arrive soon.\n▫️ The Xiaomi 18 will officially launch in China on December 10.\n▫️ It joins the Xiaomi 18 Pro and 18 Pro Max models that were released earlier in September.\n▫️ The device features a 6.4-inch flat screen with very thin borders measuring 0.99mm.\n▫️ It has a flat frame design with edges that curve slightly in all four directions.\n▫️ Xiaomi revealed a new Crushed Ice Purple color option, following the white version shown previously.\n▫️ The phone includes a triple camera system on the back containing two 200-megapixel sensors for high-resolution photos.\n▫️ Benchmark testing tests show it runs on a Snapdragon 8 Elite Gen 6 processor chip.\n▫️ It is rumored to include a large 7,200mAh battery that supports fast 100-watt wired charging.\n▫️ Customers in China can already place pre-orders for the new device.\nThis upcoming release expands the company's latest smartphone lineup for buyers.",
 "img": "https://fdn.gsmarena.com/imgroot/news/26/12/xiaomi-18-launch-date/-952x498w6/gsmarena_00.jpg",
 "source": "GSMArena"
+},
+{
+"title": "DesignVerse Launches New Mac App to Help Product Teams Write Code",
+"summary": "DesignVerse has released a new Mac application and a Visual Studio Code extension that allow product managers to create working software on their company codebases and submit it to engineers as a pull request.\n▫️ The software runs on an Engineering Context Layer that informs artificial intelligence tools about company architecture, libraries, and standards before code is written.\n▫️ Submitted code goes through the same standard human review, testing, and CI pipeline processes as work done by regular engineers.\n▫️ The platform keeps a versioned record of all prompts linked to the person who created them for transparency.\n▫️ It includes a shared knowledge base to help document conventions and system architecture for new employees.\n▫️ The native Mac app is designed for secure corporate networks in regulated industries like aviation, defense, and finance.\n▫️ Organizations can run models on cloud services or locally on-premises, including air-gapped setups where no data leaves the local environment.\n▫️ There is no public pricing or self-service download, as the company sets up deployments directly with enterprise clients.\nThis tool helps bridge the gap between AI-generated code productivity and human oversight in large organizations.",
+"img": "https://media.thenextweb.com/2026/12/andrei-manolache-designverse-ceo-glasses-profile-bokeh.jpg",
+"source": "The Next Web"
 }
 ],
-"last_post_ts": 1796627412.7971008,
+"last_post_ts": 1796631954.7679036,
 "titles": [
 [
 "10",
@@ -315,6 +324,30 @@
 "New",
 "Specs",
 "Xiaomi"
+],
+[
+"DesignVerse",
+"Mac",
+"app",
+"engineers",
+"lets",
+"product",
+"pull",
+"requests",
+"send",
+"teams"
+],
+[
+"App",
+"Code",
+"DesignVerse",
+"Help",
+"Launches",
+"Mac",
+"New",
+"Product",
+"Teams",
+"Write"
 ]
 ],
 "log": [
@@ -333,7 +366,20 @@
 "source": "GSMArena",
 "cat": "Mobile",
 "link": "https://www.gsmarena.com/xiaomi_18_to_debut_on_december_10_new_color_option_revealed-news-75794.php"
+},
+{
+"t": "2026-12-07T08:25:54.767938+00:00",
+"title": "DesignVerse Launches New Mac App to Help Product Teams Write Code",
+"summary": "DesignVerse has released a new Mac application and a Visual Studio Code extension that allow product managers to create working software on their company codebases and submit it to engineers as a pull request.\n▫️ The software runs on an Engineering Context Layer that informs artificial intelligence tools about company architecture, libraries, and standards before code is written.\n▫️ Submitted code goes through the same standard human review, testing, and CI pipeline processes as work done by regular engineers.\n▫️ The platform keeps a versioned record of all prompts linked to the person who created them for transparency.\n▫️ It includes a shared knowledge base to help document conventions and system architecture for new employees.\n▫️ The native Mac app is designed for secure corporate networks in regulated industries like aviation, defense, and finance.\n▫️ Organizations can run models on cloud services or locally on-premises, including air-gapped setups where no data leaves the local environment.\n▫️ There is no public pricing or self-service download, as the company sets up deployments directly with enterprise clients.\nThis tool helps bridge the gap between AI-generated code productivity and human oversight in large organizations.",
+"img": "https://media.thenextweb.com/2026/12/andrei-manolache-designverse-ceo-glasses-profile-bokeh.jpg",
+"imgs": [
+"https://media.thenextweb.com/2026/12/andrei-manolache-designverse-ceo-glasses-profile-bokeh.jpg",
+"https://media.thenextweb.com/2026/12/andrei-manolache-designverse-ceo-glasses-profile-bokeh.avif"
+],
+"source": "The Next Web",
+"cat": "AI",
+"link": "https://thenextweb.com/news/designverse-mac-app-product-teams-pull-requests-engineers"
 }
 ],
-"last_run": "2026-12-07T08:21:05.770669+00:00"
+"last_run": "2026-12-07T08:25:54.770091+00:00"
 }
