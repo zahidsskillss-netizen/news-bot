@@ -724,9 +724,10 @@
 "https://www.ariananews.af/ps/%d9%87%d9%86%d8%af%d9%8a-%d9%be%d8%a7%d9%86%da%ab%d9%88%d8%a7%d9%84-%d8%af%db%90-%d9%be%d9%87-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%da%a9%db%90-%d8%b3%d9%88%d8%af%d8%a7%da%ab%d8%b1/",
 "https://www.ariananews.af/ps/%d9%87%d9%86%d8%af-%d8%a7%d8%aa%d9%87%d8%a7%d9%85%d8%a7%d8%aa-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d8%af%d8%b1%d8%a8%d8%a7%d8%b1%d9%87-%d8%ad%d9%85%d9%84%d9%87-%d8%a8%d9%87-%d9%85%d8%b9%d8%af/",
 "https://www.ariananews.af/ps/%d9%87%d9%86%d8%af-%d8%af-%d8%a8%d9%84%d9%88%da%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d8%b1%db%8c%da%a9%d9%88%da%89%db%8c%da%a9-%da%a9%d8%a7%d9%86-%d9%be%d9%87-%d8%a8%d8%b1%db%8c%d9%80%d8%af-%da%a9%db%90/",
-"https://www.ariananews.af/ps/%d8%b1%db%8c%d9%84-%d8%aa%d8%ac%d8%a7%d8%b1%db%8c-%d8%ae%d8%b7%d8%a2%d9%87%d9%86-%d9%87%d8%b1%d8%a7%d8%aa-%d8%ae%d9%88%d8%a7%d9%81-%d8%a8%d8%b1%d8%a7%db%8c-%d9%86%d8%ae%d8%b3%d8%aa/"
+"https://www.ariananews.af/ps/%d8%b1%db%8c%d9%84-%d8%aa%d8%ac%d8%a7%d8%b1%db%8c-%d8%ae%d8%b7%d8%a2%d9%87%d9%86-%d9%87%d8%b1%d8%a7%d8%aa-%d8%ae%d9%88%d8%a7%d9%81-%d8%a8%d8%b1%d8%a7%db%8c-%d9%86%d8%ae%d8%b3%d8%aa/",
+"https://www.ariananews.af/ps/%d9%be%d9%87-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%da%a9%db%90-%d8%af-%d8%a7%d9%85%d9%86%db%8c%d8%aa-%d8%a7%d8%ad%d8%b3%d8%a7%d8%b3-%d8%a7%d9%88-%d9%be%d8%b1-%d9%82%d8%b6%d8%a7%d9%8a/"
 ],
-"last_run": "2026-12-07T12:16:07.479659+00:00",
+"last_run": "2026-12-07T12:24:34.055981+00:00",
 "titles": [
 [
 "اندېښ",
@@ -3535,6 +3536,22 @@
 "هرات",
 "ورسید",
 "پټلۍ"
+],
+[
+"احساس",
+"افغانستان",
+"امنیت",
+"باور",
+"زیات",
+"قضايي",
+"نظام",
+"ګالوپ"
+],
+[
+"احساس",
+"افغانانو",
+"امنیت",
+"زیات"
 ]
 ],
 "log": [
@@ -5027,10 +5044,31 @@
 "source": "اریانا نیوز پښتو",
 "cat": "اقتصاد",
 "link": "https://www.ariananews.af/ps/%d8%b1%db%8c%d9%84-%d8%aa%d8%ac%d8%a7%d8%b1%db%8c-%d8%ae%d8%b7%d8%a2%d9%87%d9%86-%d9%87%d8%b1%d8%a7%d8%aa-%d8%ae%d9%88%d8%a7%d9%81-%d8%a8%d8%b1%d8%a7%db%8c-%d9%86%d8%ae%d8%b3%d8%aa/"
+},
+{
+"t": "2026-12-07T12:24:34.052244+00:00",
+"title": "افغانانو کې د امنیت احساس زیات شوی",
+"summary": "د ګالوپ مؤسسې د تازه نظرپوښتنې له مخې، د افغانانو اکثریت په هېواد کې د خپلو استوګنځیو ترڅنګ د شپې لخوا هم د پلي تګ پر مهال د بشپړ خوندیتوب احساس کوي. د دې سروې پایلې ښيي چې په ټولنه کې د امنیت ترڅنګ پر قضايي بنسټونو باور هم لوړ شوی دی.",
+"img": "https://www.ariananews.af/wp-content/uploads/2026/12/Afghans.jpg",
+"imgs": [
+"https://www.ariananews.af/wp-content/uploads/2026/12/Afghans.jpg"
+],
+"source": "اریانا نیوز پښتو",
+"cat": "امنیت",
+"link": "https://www.ariananews.af/ps/%d9%be%d9%87-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%da%a9%db%90-%d8%af-%d8%a7%d9%85%d9%86%db%8c%d8%aa-%d8%a7%d8%ad%d8%b3%d8%a7%d8%b3-%d8%a7%d9%88-%d9%be%d8%b1-%d9%82%d8%b6%d8%a7%d9%8a/"
 }
 ],
 "first_seen": {
-"https://www.ariananews.af/ps/%d8%af-%d8%ae%d9%88%d8%a7%d9%81-%d9%87%d8%b1%d8%a7%d8%aa-%d8%af-%d8%a7%d9%88%d8%b3%d9%be%d9%86%db%90%d9%be%d9%bc%d9%84%db%8d-%d8%b1%db%8c%d9%84-%d9%84%d9%87-%d8%b3%d9%88%d8%af%d8%a7/": 1796645053.050365
+"https://www.ariananews.af/ps/%d8%af-%d8%ae%d9%88%d8%a7%d9%81-%d9%87%d8%b1%d8%a7%d8%aa-%d8%af-%d8%a7%d9%88%d8%b3%d9%be%d9%86%db%90%d9%be%d9%bc%d9%84%db%8d-%d8%b1%db%8c%d9%84-%d9%84%d9%87-%d8%b3%d9%88%d8%af%d8%a7/": 1796645053.050365,
+"https://www.ariananews.af/ps/%d9%be%d9%87-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%da%a9%db%90-%d8%af-%d8%a7%d9%85%d9%86%db%8c%d8%aa-%d8%a7%d8%ad%d8%b3%d8%a7%d8%b3-%d8%a7%d9%88-%d9%be%d8%b1-%d9%82%d8%b6%d8%a7%d9%8a/": 1796646262.5681832
 },
-"last_post_ts": 1796644806.1038036
+"last_post_ts": 1796646274.052197,
+"fb_queue": [
+{
+"title": "افغانانو کې د امنیت احساس زیات شوی",
+"summary": "د ګالوپ مؤسسې د تازه نظرپوښتنې له مخې، د افغانانو اکثریت په هېواد کې د خپلو استوګنځیو ترڅنګ د شپې لخوا هم د پلي تګ پر مهال د بشپړ خوندیتوب احساس کوي. د دې سروې پایلې ښيي چې په ټولنه کې د امنیت ترڅنګ پر قضايي بنسټونو باور هم لوړ شوی دی.",
+"img": "https://www.ariananews.af/wp-content/uploads/2026/12/Afghans.jpg",
+"source": "اریانا نیوز پښتو"
+}
+]
 }
