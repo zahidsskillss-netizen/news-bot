@@ -349,11 +349,10 @@
 "https://www.theverge.com/entertainment/1037525/gta-6-details-hand-holding-coffee",
 "https://thenextweb.com/news/taiwan-us-ai-servers-china-transshipment",
 "https://thenextweb.com/news/tesla-spacex-merger-talks-end-valuation",
-"https://thenextweb.com/news/amodei-global-ai-pause-only-if-china-joins"
+"https://thenextweb.com/news/amodei-global-ai-pause-only-if-china-joins",
+"https://thenextweb.com/news/openai-smooth-4d-poincare-conjecture-disproof"
 ],
 "first_seen": {
-"https://thenextweb.com/news/ferrari-f1-gpus-ibm-fan-app-giorgetti-gitex": 1796640259.1535854,
-"https://thenextweb.com/news/clover-security-frontier-ai-models-security-flaws-cost": 1796643379.371558,
 "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/": 1796644097.5324829,
 "https://www.gsmarena.com/motorola_razr_flex_27_leaks_in_new_set_of_images_-news-75797.php": 1796645337.4009783,
 "https://www.theverge.com/transportation/1051133/tesla-and-spacex-give-up-on-their-mega-merger": 1796646047.7970212,
@@ -370,15 +369,13 @@
 "https://thenextweb.com/news/new-york-times-shuts-apis-unauthorised-use": 1796650095.06539,
 "https://www.theverge.com/tech/1043295/foldable-phones-changed-iphone-duo-passport-2026": 1796650334.8826702,
 "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia": 1796650334.8826702,
-"https://www.engadget.com/2335104/cool-ways-customize-iphone-lock-screen-ios-27/": 1796650334.8826702
+"https://www.engadget.com/2335104/cool-ways-customize-iphone-lock-screen-ios-27/": 1796650334.8826702,
+"https://www.theverge.com/entertainment/1051175/new-york-times-letterboxd-acquisition": 1796651297.921969,
+"https://www.theverge.com/tech/1051170/wing-doordash-drone-delivery-expansion-2027-cities": 1796651297.921969,
+"https://thenextweb.com/news/openai-smooth-4d-poincare-conjecture-disproof": 1796651297.921969,
+"https://thenextweb.com/news/apple-app-store-ai-agents-bloomberg": 1796651297.921969
 },
 "fb_queue": [
-{
-"title": "هغه زاړه تخنیکي عادتونه چې باید پرېښودل شي",
-"summary": "ځینې پخواني او عام عادتونه د دې لامل کېږي چې ستاسو ډیجیټل وسایل په سمه توګه کار ونه‌کړي. د دغو عادتونو په پریښودو سره کولای شئ د خپلو وسیلو فعالیت چټک او اسانه کړئ.",
-"img": "https://www.engadget.com/img/gallery/6-old-tech-habits-you-can-finally-let-go-of/l-intro-1796247240.jpg",
-"source": "Engadget"
-},
 {
 "title": "په مک کمپیوټر کې د کلاوډ نښو معنی",
 "summary": "اپل په خپل فایډر (Finder) کې د کلاوډ بېلابېلو نښو په اړه پوره معلومات نه ورکوي، خو دا نښې ستاسو د فایلونو آنلاین حالت په ګوته کوي.",
@@ -552,9 +549,15 @@
 "summary": "د انتروپیک (Anthropic) شرکت مشر داریو اموډي ویلي، که چېرى د مصنوعي ځیرکتیا په برخه کې یو داسې نړیوال او د ډاډ وړ ځنډ رامنځته شي چې چین هم پکې شامل وي، نو دوی به یې ملاتړ وکړي. نوموړي په خپلو تازه څرګندونو کې روښانه کړې چې په یوازې سر د کار درول په کار نه دي، خو که نړیواله اجماع وشي، هغوی ورته چمتو دي.\n\n▫️ نوموړی په دې باور دی چې د بشپړ او اوږد مهاله ځنډ امکان ډېر کم دی، خو باید هڅه ورته وشي.\n▫️ د هغه په خبره، په ډموکراتیکو هېوادونو کې د کلکو قوانینو له لارې د مصنوعي ځیرکتیا چټکتیا کنترولېدای شي.\n▫️ د پروسسرونو پر صادراتو بندیزونه او د څېړنیزو لابراتوارونو امنيتي پیاوړتیا کولی شي د چین پرمختګ تر یو برده ورو کړي.\n▫️ د چین حکومت هم ممکن د ځینو سیاسي او امنيتي اندېښنو له امله په خپله دا پروسه ورو کړي.\n▫️ د دغو تدابیرو په پلي کولو سره به د مصنوعي ځیرکتیا د خوندیتوب او سمون لپاره لږ تر لږه یو یا دوه کاله اضافي وخت په لاس راشي.\n\nپه پای کې، که څه هم د مصنوعي ځیرکتیا په برخه کې بشپړ او سمدستي درول ستونزمن دي، خو د ګډو هڅو او ځینو محدودیتونو له لارې ترې د احتمالي خطرونو مخنیوی کېدای شي.",
 "img": "https://media.thenextweb.com/2026/10/dario-amodei-world-economic-forum-davos-2025.jpg",
 "source": "The Next Web"
+},
+{
+"title": "د اوپن‌ای آي مصنوعي ځیرکتیا یوه لویه ریاضيکي معما حل کړه",
+"summary": "د اوپن‌ای شرکت (OpenAI) په وینا، د دوی دننه مصنوعي ځیرکتیا ماډل یو مهم او پخوانی ریاضيکي نظر (۴ اړخیزه پوانکارې معما) ناسم ثابت کړی دی. دا په جیوومیټري یا ټوپولوژي کې تر ټولو مشهورو نه حل شویو ستونزو څخه وه چې د لومړي ځل لپاره په ۱۹۰۴ کال کې مطرح شوې وه. \n\n▫️ د اوپن‌ای څېړونکو د ډسمبر په څلورمه نېټه ۶ مسودې او یو فارمل شوی سند د ریاضیاتو په عامه زېرمه کې خپاره کړل.\n▫️ د دې څېړنې اصلي برخه ښيي چې د عادي کرې په څیر په ځانګړو ۴ اړخیزو فضاګانو کې بې‌شمېره نوي شکلونه شته چې د عادي کرې په څیر نه بدلېږي.\n▫️ د ریاضیاتو پوهان وايي چې دوی اوس پیل کړی ترڅو دا ادعا په پوره توګه وڅېړي او د هغې جزئیات وویني.\n▫️ د «لین» په نوم یوې سافټویري وسیلې د دې مسودې یوه برخه چې د یادې معما ناسموالی ثابتوي، په بریالیتوب سره چک کړې ده.\n▫️ د ګوګل ډیپ‌ماینډ یو شمېر سیستمونو هم دا ستونزه د حل شویو په لړۍ کې زیاته کړې ده، که څه هم د شرکت په وینا دا مسودې لا تر اوسه د بشپړو اکاډمیکو مقالو پر ځای د خامو څېړنیزو مالوماتو په څیر دي.\n\nپه پای کې، دا لومړی ځل نه دی چې مصنوعي ځیرکتیا په ریاضي کې برخه اخلي، بلکې په دې وروستیو کې AI د ریاضیاتو په ګڼو پرمختللو ستونزو او معماوو په حل کولو کې مهم ګامونه پورته کړي دي.",
+"img": "https://media.thenextweb.com/2026/10/openai-logo-silhouette-hand-smartphone.jpg",
+"source": "The Next Web"
 }
 ],
-"last_post_ts": 1796648199.9855802,
+"last_post_ts": 1796651312.3975449,
 "titles": [
 [
 "AI",
@@ -1459,6 +1462,29 @@
 "ځنډ",
 "ځیرکتیا",
 "چمتو"
+],
+[
+"4D",
+"AI",
+"OpenAI",
+"Poincaré",
+"conjecture",
+"disproved",
+"says",
+"smooth"
+],
+[
+"آي",
+"اوپن",
+"ای",
+"حل",
+"ریاضيکي",
+"لویه",
+"مصنوعي",
+"معما",
+"ځیرکتیا",
+"کړه",
+"یوه"
 ]
 ],
 "log": [
@@ -2063,8 +2089,21 @@
 "source": "The Next Web",
 "cat": "ټکنالوژي",
 "link": "https://thenextweb.com/news/amodei-global-ai-pause-only-if-china-joins"
+},
+{
+"t": "2026-12-07T13:48:32.397583+00:00",
+"title": "د اوپن‌ای آي مصنوعي ځیرکتیا یوه لویه ریاضيکي معما حل کړه",
+"summary": "د اوپن‌ای شرکت (OpenAI) په وینا، د دوی دننه مصنوعي ځیرکتیا ماډل یو مهم او پخوانی ریاضيکي نظر (۴ اړخیزه پوانکارې معما) ناسم ثابت کړی دی. دا په جیوومیټري یا ټوپولوژي کې تر ټولو مشهورو نه حل شویو ستونزو څخه وه چې د لومړي ځل لپاره په ۱۹۰۴ کال کې مطرح شوې وه. \n\n▫️ د اوپن‌ای څېړونکو د ډسمبر په څلورمه نېټه ۶ مسودې او یو فارمل شوی سند د ریاضیاتو په عامه زېرمه کې خپاره کړل.\n▫️ د دې څېړنې اصلي برخه ښيي چې د عادي کرې په څیر په ځانګړو ۴ اړخیزو فضاګانو کې بې‌شمېره نوي شکلونه شته چې د عادي کرې په څیر نه بدلېږي.\n▫️ د ریاضیاتو پوهان وايي چې دوی اوس پیل کړی ترڅو دا ادعا په پوره توګه وڅېړي او د هغې جزئیات وویني.\n▫️ د «لین» په نوم یوې سافټویري وسیلې د دې مسودې یوه برخه چې د یادې معما ناسموالی ثابتوي، په بریالیتوب سره چک کړې ده.\n▫️ د ګوګل ډیپ‌ماینډ یو شمېر سیستمونو هم دا ستونزه د حل شویو په لړۍ کې زیاته کړې ده، که څه هم د شرکت په وینا دا مسودې لا تر اوسه د بشپړو اکاډمیکو مقالو پر ځای د خامو څېړنیزو مالوماتو په څیر دي.\n\nپه پای کې، دا لومړی ځل نه دی چې مصنوعي ځیرکتیا په ریاضي کې برخه اخلي، بلکې په دې وروستیو کې AI د ریاضیاتو په ګڼو پرمختللو ستونزو او معماوو په حل کولو کې مهم ګامونه پورته کړي دي.",
+"img": "https://media.thenextweb.com/2026/10/openai-logo-silhouette-hand-smartphone.jpg",
+"imgs": [
+"https://media.thenextweb.com/2026/10/openai-logo-silhouette-hand-smartphone.jpg",
+"https://media.thenextweb.com/2026/10/openai-logo-silhouette-hand-smartphone.avif"
+],
+"source": "The Next Web",
+"cat": "ټکنالوژي",
+"link": "https://thenextweb.com/news/openai-smooth-4d-poincare-conjecture-disproof"
 }
 ],
-"last_run": "2026-12-07T13:44:13.497976+00:00",
+"last_run": "2026-12-07T13:48:32.399445+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
