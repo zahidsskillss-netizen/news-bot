@@ -328,20 +328,16 @@
 "https://www.engadget.com/2335031/ios-vs-android-security-differences/",
 "https://www.engadget.com/2334657/under-the-radar-samsung-galaxy-watch-features-you-should-be-using/",
 "https://www.engadget.com/2334455/nvidia-dlss-open-source-alternative-apex-compute/",
-"https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss"
+"https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+"https://www.engadget.com/2334902/never-buy-used-refurbished-psu-pc-part/"
 ],
 "first_seen": {
 "https://www.engadget.com/2334032/how-to-clear-cache-instagram/": 1796592101.2413154,
 "https://www.engadget.com/2330846/coolest-meta-quest-apps-change-how-use-headset/": 1796603355.198259,
-"https://www.engadget.com/2334722/google-pixel-tag-vs-galaxy-smarttag-differences/": 1796604310.3202405
+"https://www.engadget.com/2334722/google-pixel-tag-vs-galaxy-smarttag-differences/": 1796604310.3202405,
+"https://www.engadget.com/2334902/never-buy-used-refurbished-psu-pc-part/": 1796604545.6700637
 },
 "fb_queue": [
-{
-"title": "یوټیوب د مصنوعي ځیرکتیا سندرې بې‌درکه کوي",
-"summary": "یوټیوب پریکړه کړې چې په خپلو خپرونو کې د مصنوعي ځیرکتیا (AI) په مرسته جوړو شویو سندرو ته نور عاید نه ورکوي. همدارنګه، دغه پلټفارم یو نوی سیسټم پیلوي ترڅو هغه جعلي غږونه او سندرغاړي په ګوته کړي چې د هنرمندانو اصلي غږونه غلا کوي.",
-"img": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK467_AI_Music.webp?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-"source": "The Verge"
-},
 {
 "title": "د کور درې اسانه او ګټور سمارټ وسایل",
 "summary": "د کور لپاره ځینې ساده او چټک تخنیکي بدلونونه کولی شي ستاسو ژوند ډېر راحت او خوندي کړي. دا وسایل په یوه ورځ کې په اسانۍ سره نصبېدلی شي او په ورځني ژوند کې لوی توپیر رامنځته کوي.",
@@ -515,9 +511,15 @@
 "summary": "هند د حکومت په ملاتړ د سیمی کنډکټر یا چپ جوړولو په برخه کې د پرمختګ په حال کې دی. خو متخصصین وایي چې له تایوان او جنوبي کوریا سره سیالي او ورته رسول اوږد وخت غواړي او اصلي ننګونې لا مخکې دي.",
 "img": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d4f3/live/9cb14f40-ef3f-11f1-8877-c55f6d31b950.jpg",
 "source": "BBC Technology"
+},
+{
+"title": "هغه کمپیوټر برخه چې هېڅکله یې باید په دوم‌لاس ونه پیرئ",
+"summary": "د کمپیوټر ځینې برخې د دوم‌لاس یا روفربش (Refurbished) په توגה پېرل خطرناک دي او کېدای شي ستاسو دستګاه ته اوږدمهاله زیان ورسوي. د دې برخې په پېرلو کې لږه سپما د لویو ستونزو لامل کېږي.",
+"img": "https://www.engadget.com/img/gallery/the-one-pc-part-you-should-never-buy-used-or-refurbished/l-intro-1796154185.jpg",
+"source": "Engadget"
 }
 ],
-"last_post_ts": 1796603602.543137,
+"last_post_ts": 1796604555.1647217,
 "titles": [
 [
 "AI",
@@ -1160,6 +1162,29 @@
 "هند",
 "پرمختګ",
 "پروسسر"
+],
+[
+"PC",
+"The",
+"buy",
+"never",
+"one",
+"or",
+"part",
+"refurbished",
+"should",
+"used",
+"you"
+],
+[
+"باید",
+"برخه",
+"دوم",
+"لاس",
+"هېڅکله",
+"ونه",
+"پیرئ",
+"کمپیوټر"
 ]
 ],
 "log": [
@@ -1595,8 +1620,23 @@
 "source": "BBC Technology",
 "cat": "ټکنالوژي",
 "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss"
+},
+{
+"t": "2026-12-07T00:49:15.164767+00:00",
+"title": "هغه کمپیوټر برخه چې هېڅکله یې باید په دوم‌لاس ونه پیرئ",
+"summary": "د کمپیوټر ځینې برخې د دوم‌لاس یا روفربش (Refurbished) په توגה پېرل خطرناک دي او کېدای شي ستاسو دستګاه ته اوږدمهاله زیان ورسوي. د دې برخې په پېرلو کې لږه سپما د لویو ستونزو لامل کېږي.",
+"img": "https://www.engadget.com/img/gallery/the-one-pc-part-you-should-never-buy-used-or-refurbished/l-intro-1796154185.jpg",
+"imgs": [
+"https://www.engadget.com/img/gallery/the-one-pc-part-you-should-never-buy-used-or-refurbished/l-intro-1796154185.jpg",
+"https://www.engadget.com/img/gallery/the-one-pc-part-you-should-never-buy-used-or-refurbished/intro-1796154185.jpg",
+"https://www.engadget.com/img/gallery/the-one-pc-part-you-should-never-buy-used-or-refurbished/why-are-used-psus-dangerous-1796154187.jpg",
+"https://www.engadget.com/img/gallery/the-one-pc-part-you-should-never-buy-used-or-refurbished/is-it-ok-to-purchase-a-refurbished-psu-1796154189.jpg"
+],
+"source": "Engadget",
+"cat": "ټکنالوژي",
+"link": "https://www.engadget.com/2334902/never-buy-used-refurbished-psu-pc-part/"
 }
 ],
-"last_run": "2026-12-07T00:45:10.320354+00:00",
+"last_run": "2026-12-07T00:49:15.166278+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
