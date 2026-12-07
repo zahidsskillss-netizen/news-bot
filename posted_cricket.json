@@ -624,18 +624,13 @@
 "https://www.crictracker.com/cricket-news/krunal-pandya-joins-rohit-sharma-suresh-raina-and-ms-dhoni-in-elite-t20-final-victories-list-after-barodas-smat-triumph-0460/",
 "https://www.crictracker.com/cricket-appeal/top-3-performers-from-smat-who-might-start-a-bidding-war-at-ipl-2027-auction-2768/",
 "https://www.crictracker.com/cricket-news/bcb-takes-strict-action-against-nine-bangladesh-cricketers-after-super-90-league-matches-6940/",
-"https://www.crictracker.com/cricket-appeal/top-3-bowlers-who-picked-the-most-wickets-in-smat-2026/"
+"https://www.crictracker.com/cricket-appeal/top-3-bowlers-who-picked-the-most-wickets-in-smat-2026/",
+"https://www.crictracker.com/cricket-news/sri-lanka-name-15-member-squad-for-australia-odis-harshitha-samarawickrama-takes-charge-as-captain/"
 ],
 "first_seen": {
-"https://www.crictracker.com/cricket-appeal/top-3-bowlers-who-picked-the-most-wickets-in-smat-2026/": 1796626565.1792784
+"https://www.crictracker.com/cricket-news/sri-lanka-name-15-member-squad-for-australia-odis-harshitha-samarawickrama-takes-charge-as-captain/": 1796626817.7686338
 },
 "fb_queue": [
-{
-"title": "د ټېسټ کرکټ د ژوندي ساتلو په اړه د اکاش چوپړا څرګندونې",
-"summary": "پخواني هندي کرکټر اکاش چوپړا د ټېسټ کرکټ د نړیوالې اتلولۍ پر وړاندې شته سوداګریز او جوړښتي خنډونه په ګوته کړي دي. هغه ویلي چې یوازې څو محدودې لوبډلې د دغه فارمټ د لوبو توان لري. نوموړي د درېیو مخکښو هېوادونو او د کرکټ د نورو لوبډلو ترمنځ لوی توپیر ته هم اشاره کړې ده.",
-"img": "https://media.crictracker.com/media/attachments/1776669197765_Untitled-design---2026-04-20T124315.jpeg",
-"source": "CricTracker"
-},
 {
 "title": "رویندرا جدیجا د سریلانکا پر وړاندې د هند یو ورځنۍ لوبډلې ته راستون شو",
 "summary": "تجربه کار آل راونډر رویندرا جدیجا د سریلانکا پر وړاندې د راتلونکې یو ورځنۍ لړۍ لپاره د هند ۱۵ کسیزې لوبډلې ته بېرته راستون شوی دی. دغه درې اړخیزه لړۍ د ډسمبر په ۱۳مه پیلېږي، چې پکې اکشر پټېل له لوبډلې بهر پاتې شوی دی. جدیجا په دې مناسبت کرکټ ته د مینې او بېرته راګرځېدو پیغام خپور کړی دی.",
@@ -809,9 +804,15 @@
 "summary": "د بیهار کرکټ بورډ د عمر د جعلکارۍ او په نوملړ کې د سرغړونو په تور د تحقیقاتو تر بشپړېدو پورې، د یووراج یادو او ریتویج راج په ګډون شپږ تر ۱۹ کلونو کم عمره لوبغاړي له لوبو منعه کړل. دا پرېکړه د کرکټ په ډګر کې د روڼتیا او د عمر د ناسمتون د مخنیوي په موخه شوې ده.",
 "img": "https://media.crictracker.com/media/attachments/1762850778333_FotoJet---2025-11-11T141521.jpeg",
 "source": "CricTracker"
+},
+{
+"title": "سریلانکا د استرالیا پر وړاندې یو ورځنۍ لوبډله اعلان کړه",
+"summary": "سریلانکا د استرالیا پر وړاندې د دریو یو ورځنیو لوبو لپاره خپله ۱۵ کسیزه لوبډله اعلان کړه، چې مشري به یې حریثتا سماراویکراما کوي. د دواړو لوبډلو ترمنځ لومړۍ لوبه د ډسمبر په ۱۵مه په دامبولا کې ترسره کیږي.",
+"img": "https://media.crictracker.com/media/attachments/1771932278939_FotoJet---2026-02-24T165413.jpeg",
+"source": "CricTracker"
 }
 ],
-"last_post_ts": 1796624099.8704586,
+"last_post_ts": 1796626828.6523573,
 "titles": [
 [
 "000",
@@ -3017,6 +3018,30 @@
 "وځنډول",
 "ځوان",
 "کرکټران"
+],
+[
+"15",
+"Australia",
+"Harshitha",
+"Lanka",
+"ODIs",
+"Samarawickrama",
+"Sri",
+"captain",
+"charge",
+"member",
+"name",
+"squad",
+"takes"
+],
+[
+"استرالیا",
+"اعلان",
+"سریلانکا",
+"لوبډله",
+"ورځنۍ",
+"وړاندې",
+"کړه"
 ]
 ],
 "log": [
@@ -4225,9 +4250,23 @@
 "source": "CricTracker",
 "cat": "کرکټ",
 "link": "https://www.crictracker.com/cricket-news/yuvraj-yadav-ritvij-raj-among-six-bihar-u19-cricketers-suspended-over-alleged-age-fraud-3536/"
+},
+{
+"t": "2026-12-07T07:00:28.652398+00:00",
+"title": "سریلانکا د استرالیا پر وړاندې یو ورځنۍ لوبډله اعلان کړه",
+"summary": "سریلانکا د استرالیا پر وړاندې د دریو یو ورځنیو لوبو لپاره خپله ۱۵ کسیزه لوبډله اعلان کړه، چې مشري به یې حریثتا سماراویکراما کوي. د دواړو لوبډلو ترمنځ لومړۍ لوبه د ډسمبر په ۱۵مه په دامبولا کې ترسره کیږي.",
+"img": "https://media.crictracker.com/media/attachments/1771932278939_FotoJet---2026-02-24T165413.jpeg",
+"imgs": [
+"https://media.crictracker.com/media/attachments/1771932278939_FotoJet---2026-02-24T165413.jpeg",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fverified_badge.d38dfdcb.png&amp;w=40&amp;q=75",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75"
+],
+"source": "CricTracker",
+"cat": "کرکټ",
+"link": "https://www.crictracker.com/cricket-news/sri-lanka-name-15-member-squad-for-australia-odis-harshitha-samarawickrama-takes-charge-as-captain/"
 }
 ],
-"last_run": "2026-12-07T06:56:12.545776+00:00",
+"last_run": "2026-12-07T07:00:28.655764+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
