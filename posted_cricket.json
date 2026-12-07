@@ -665,7 +665,9 @@
 "https://news.google.com/rss/articles/CBMieEFVX3lxTE0wc01mX2tUMkItTFdqUGFFX1NMNU1WLVd6VURFNnFWd3kySV91NmtyN0FUeExkMlpHdzZLcngzbXlpMGRkVkZRZjRRMHo5d2Y2dEUzbzUtMmt6U1JJMnZFM0thSF9rSFg3YkVWR2ZCdEpvMEp3ZnI4Sg?oc=5",
 "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1WTZiNllReWNKMWJna3dEZWV1c005UlpGZTVFY3luR29nbVpIbE03QW90MkU0UzNlMnBVQUFhbzZkRnVnZW1sbHB5dl9jdEZMYUVQSWJ0aEI?oc=5"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.crictracker.com/cricket-news/should-he-go-and-fall-at-someones-feet-kris-srikkanth-on-krunal-pandyas-t20i-snub/": 1796647246.629845
+},
 "fb_queue": [
 {
 "title": "ګېل: هڅه کوم ځان د کرکټ تر ټولو غوره لوبغاړو ته ورسوم",
@@ -4937,7 +4939,7 @@
 "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1WTZiNllReWNKMWJna3dEZWV1c005UlpGZTVFY3luR29nbVpIbE03QW90MkU0UzNlMnBVQUFhbzZkRnVnZW1sbHB5dl9jdEZMYUVQSWJ0aEI?oc=5"
 }
 ],
-"last_run": "2026-12-07T12:36:35.341783+00:00",
+"last_run": "2026-12-07T12:40:46.630030+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
