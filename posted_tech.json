@@ -364,7 +364,8 @@
 "https://9to5google.com/2026/12/07/the-pixel-11-pro-xl-deal-puts-it-at-just-849-right-now/",
 "https://9to5google.com/2026/12/07/google-store-pixel-11-holiday/",
 "https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/",
-"https://thenextweb.com/news/ziad-asghar-qualcomm-technologies-smart-glasses-tnw-podcast"
+"https://thenextweb.com/news/ziad-asghar-qualcomm-technologies-smart-glasses-tnw-podcast",
+"https://www.engadget.com/2335172/apple-watch-not-pairing-to-iphone-fixes/"
 ],
 "first_seen": {
 "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/": 1796644097.5324829,
@@ -401,15 +402,10 @@
 "https://9to5google.com/2026/12/07/walmart-onn-4k-pro-with-google-tv-has-been-widely-restocked-in-store-and-online/": 1796658743.5042691,
 "https://www.engadget.com/2335171/ring-vs-blink-security-cameras-differences/": 1796659215.901004,
 "https://www.theverge.com/tech/1051256/light-phone-app-store-tool-library": 1796659453.875002,
-"https://thenextweb.com/news/alice-huang-doj-foreign-agent-probe-cbs": 1796660170.6633248
+"https://thenextweb.com/news/alice-huang-doj-foreign-agent-probe-cbs": 1796660170.6633248,
+"https://www.engadget.com/2335172/apple-watch-not-pairing-to-iphone-fixes/": 1796661124.8973277
 },
 "fb_queue": [
-{
-"title": "چین د ستورو تر منځ په یوه بله بریا تورسر شو",
-"summary": "چین په بریالیتوب سره د یوه ستوري له سطحې څخه نمونې راټولې کړې او د همدې کار په ترسره کولو سره په نړۍ کې درېیم هېواد شو چې دا لویه فضايي لاسته راوړنه تر لاسه کوي.",
-"img": "https://www.engadget.com/img/gallery/watch-chinas-tianwen-2-space-probe-pluck-a-sample-from-the-surface-of-an-asteroid/l-intro-1796573932.jpg",
-"source": "Engadget"
-},
 {
 "title": "د مصنوعي ځیرکتیا شپږ لوی شرکتونه به بهرني خوندیتوب پلټونکي وګماري",
 "summary": "د سپینې ماڼۍ د مصنوعي ځیرکتیا تړون لاسلیک کوونکو شپږو لویو شرکتونو هوکړه کړې چې تر راتلونکي ډسمبر میاشتې پورې بهرني خوندیتوب پلټونکي وګماري. په دې شرکتونو کې سپیس‌ایکس، ګوګل، میټا، انویډیا، اوپن‌ای آی او انتروپیک شامل دي، چې د خوندیتوب ډلو لپاره یې هم ځانګړي وختونه ټاکلي دي.",
@@ -583,9 +579,15 @@
 "summary": "د کوالکام (Qualcomm) کمپنۍ یو لوړ پوړي چارواکي زیاد اصغر په یوه تازه مرکه کې ویلي چې سمارټ عینکې به د موبایلونو وروسته د ټکنالوژۍ نړۍ بله تر ټولو لویه بریا وي. د نوموړي په خبره، دا ټکنالوژي په چټکۍ سره پرمختګ کوي او په امریکا کې د لیدنې بیمې هم د دې عینکو لګښت ورکوي. د یادولو وړ ده چې کوالکام پخپله عینکې نه جوړوي، بلکې د میټا (Meta) په ګډون له نورو لویو شرکتونو سره په ګډه کار کوي څو د عینکو تر څنګ د AI پینډنټونه او نور اغوستل کېدونکي وسایل بازار ته وړاندې کړي.\n\n▫️ ژباړل شوې او ځیرکې عینکې: دا عینکې کولی شي په مختلفو ژبو خبرې په ژوندۍ بڼه وژباړي او د هغو کسانو لپاره چې د اوریدو ځواک نه لري، ډېرې ګټورې تمامېږي.\n▫️ د ډاکټرانو او ناروغانو مرسته: ډاکټران کولی شي د دې عینکو په مرسته په خپله د ناروغانو د معایناتو او خبرو اترو نوټونه په اتومات ډول ثبت کړي.\n▫️ روغتیايي او خوندیتوب ګټې: عینکې د هغو کسانو لپاره چې د لید کمزورتیا لري، د سړک په سر د خطرونو خبرداری ورکوي او د زړو خلکو د لوېدو مخنیوي کې مرسته کوي.\n▫️ د بیټرۍ او محرمیت حل لارې: کوالکام داسې نوې ټکنالوژۍ جوړوي چې د عینکو د بیټرۍ عمر اوږد کړي، او د محرمیت ساتلو لپاره یې په عینکو کې داسې کیمرې کارولې چې یوازې شاوخوا چاپېریال ويني او مخونه نه ثبتوي.\n\nپایله کې، د مصنوعي ځیرکتیا او ځیرکو ایجنټانو پرمختګ د دې لامل شوی چې د اغوستل کېدونکو وسایلو او سمارټ عینکو بازار ته پاملرنه څو برابره زیاته شي او خلک وکولی شي د لاسونو له کارولو پرته خپلې چارې پر مخ یوسي.",
 "img": "https://media.thenextweb.com/2026/11/ziad-asghar-cristian-dina-web-summit-lisbon.jpg",
 "source": "The Next Web"
+},
+{
+"title": "د آیفون او اپل واچ د نښلونې ستونزې حل لارې",
+"summary": "که ستاسو اپل واچ له آیفون سره نه نښلي، نو ځینې اسانه لارې شته چې مخکې له دې چې د ملاتړ ټیم سره اړیکه ونیسئ، پخپله یې هڅه کولی شئ. د آیفون او ساعت ترمنځ اړیکه د بلوتوث او وای‌فای له لارې کیږي، نو لومړی ډاډ ترلاسه کړئ چې دا دواړه فعال دي او وسایل یو بل ته نږدې دي. \n\n▫️ دواړه وسایل یو ځل بند او بيا یې په همدې ترتیب (لومړی آیفون او بیا ساعت) روشن کړئ.\n▫️ د آیفون د شبکې تنظیمات (Network Settings) له سره عیار کړئ؛ د ترتیباتو (Settings) له لارې جنرال ته لاړ شئ، د ریسیټ په برخه کې د شبکې تنظیمات پاک کړئ.\n▫️ که ساعت له بل آیفون سره پاتې وي، باید له پخواني آیفون څخه د اپل واچ اپلیکېشن له لارې بې‌نښله (Unpair) شي، یا یې په خپله د ساعت له ترتیباتو څخه ټول معلومات پاک کړئ.\n▫️ که سکرین په سپین اپل لوگو ولاړ وي، ډیجیټل تاج (Digital Crown) او غاړې تڼۍ یوځای ونیوئ تر څو ساعت له سره پیل شي.\n▫️ د زړو ساعتونو لپاره د سافټویر اپډېټ تازه کړئ او ساعت په چارج کې وساتئ.\n\nپه پای کې، که پورته ټولې لارې ناکامې شي، ښايي ساعت بند وي یا تخنیکي ستونزه ولري چې بیا باید د اپل ملاتړ ټیم سره خبرې وشي.",
+"img": "https://www.engadget.com/img/gallery/apple-watch-not-pairing-with-your-iphone-try-these-fixes-first/l-intro-1796322668.jpg",
+"source": "Engadget"
 }
 ],
-"last_post_ts": 1796658025.6984358,
+"last_post_ts": 1796661145.5742464,
 "titles": [
 [
 "AI",
@@ -1552,6 +1554,26 @@
 "لوی",
 "موبایل",
 "وروسته"
+],
+[
+"Apple",
+"Try",
+"Watch",
+"first",
+"fixes",
+"iPhone",
+"not",
+"pairing",
+"these"
+],
+[
+"آیفون",
+"اپل",
+"حل",
+"ستونزې",
+"لارې",
+"نښلونې",
+"واچ"
 ]
 ],
 "log": [
@@ -2198,8 +2220,23 @@
 "source": "The Next Web",
 "cat": "ټکنالوژي",
 "link": "https://thenextweb.com/news/ziad-asghar-qualcomm-technologies-smart-glasses-tnw-podcast"
+},
+{
+"t": "2026-12-07T16:32:25.574287+00:00",
+"title": "د آیفون او اپل واچ د نښلونې ستونزې حل لارې",
+"summary": "که ستاسو اپل واچ له آیفون سره نه نښلي، نو ځینې اسانه لارې شته چې مخکې له دې چې د ملاتړ ټیم سره اړیکه ونیسئ، پخپله یې هڅه کولی شئ. د آیفون او ساعت ترمنځ اړیکه د بلوتوث او وای‌فای له لارې کیږي، نو لومړی ډاډ ترلاسه کړئ چې دا دواړه فعال دي او وسایل یو بل ته نږدې دي. \n\n▫️ دواړه وسایل یو ځل بند او بيا یې په همدې ترتیب (لومړی آیفون او بیا ساعت) روشن کړئ.\n▫️ د آیفون د شبکې تنظیمات (Network Settings) له سره عیار کړئ؛ د ترتیباتو (Settings) له لارې جنرال ته لاړ شئ، د ریسیټ په برخه کې د شبکې تنظیمات پاک کړئ.\n▫️ که ساعت له بل آیفون سره پاتې وي، باید له پخواني آیفون څخه د اپل واچ اپلیکېشن له لارې بې‌نښله (Unpair) شي، یا یې په خپله د ساعت له ترتیباتو څخه ټول معلومات پاک کړئ.\n▫️ که سکرین په سپین اپل لوگو ولاړ وي، ډیجیټل تاج (Digital Crown) او غاړې تڼۍ یوځای ونیوئ تر څو ساعت له سره پیل شي.\n▫️ د زړو ساعتونو لپاره د سافټویر اپډېټ تازه کړئ او ساعت په چارج کې وساتئ.\n\nپه پای کې، که پورته ټولې لارې ناکامې شي، ښايي ساعت بند وي یا تخنیکي ستونزه ولري چې بیا باید د اپل ملاتړ ټیم سره خبرې وشي.",
+"img": "https://www.engadget.com/img/gallery/apple-watch-not-pairing-with-your-iphone-try-these-fixes-first/l-intro-1796322668.jpg",
+"imgs": [
+"https://www.engadget.com/img/gallery/apple-watch-not-pairing-with-your-iphone-try-these-fixes-first/l-intro-1796322668.jpg",
+"https://www.engadget.com/img/gallery/apple-watch-not-pairing-with-your-iphone-try-these-fixes-first/intro-1796322668.jpg",
+"https://www.engadget.com/img/gallery/apple-watch-not-pairing-with-your-iphone-try-these-fixes-first/what-if-the-apple-watch-is-paired-to-another-iphone-1796322670.jpg",
+"https://www.engadget.com/img/gallery/apple-watch-not-pairing-with-your-iphone-try-these-fixes-first/if-pairing-did-not-complete-1796322671.jpg"
+],
+"source": "Engadget",
+"cat": "ټکنالوژي",
+"link": "https://www.engadget.com/2335172/apple-watch-not-pairing-to-iphone-fixes/"
 }
 ],
-"last_run": "2026-12-07T16:28:06.278738+00:00",
+"last_run": "2026-12-07T16:32:25.576762+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
