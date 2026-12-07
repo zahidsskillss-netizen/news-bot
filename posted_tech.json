@@ -345,7 +345,8 @@
 "https://thenextweb.com/news/lg-energy-solution-cyberattack-plants-restart"
 ],
 "first_seen": {
-"https://thenextweb.com/news/arondite-series-a-30m-hv-defence-ai": 1796636156.2231426
+"https://thenextweb.com/news/arondite-series-a-30m-hv-defence-ai": 1796636156.2231426,
+"https://thenextweb.com/news/diraq-uk-quantum-proqure-14m": 1796637341.6678178
 },
 "fb_queue": [
 {
@@ -1897,6 +1898,6 @@
 "link": "https://thenextweb.com/news/lg-energy-solution-cyberattack-plants-restart"
 }
 ],
-"last_run": "2026-12-07T09:51:46.895226+00:00",
+"last_run": "2026-12-07T09:55:41.667968+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
