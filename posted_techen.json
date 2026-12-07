@@ -290,7 +290,8 @@
 "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
 "https://thenextweb.com/news/clover-security-frontier-ai-models-security-flaws-cost",
 "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
-"https://thenextweb.com/news/sam-altman-eve-of-singularity-shared-ai-limits"
+"https://thenextweb.com/news/sam-altman-eve-of-singularity-shared-ai-limits",
+"https://thenextweb.com/news/new-york-times-shuts-apis-unauthorised-use"
 ],
 "first_seen": {
 "https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero": 1796639530.46176,
@@ -358,9 +359,15 @@
 "summary": "OpenAI chief executive Sam Altman recently stated that humanity is nearing the technological singularity, a point where artificial intelligence advances faster than humans can keep up. Speaking on a podcast, he explained how future AI models could soon make discoveries and inventions that were previously impossible.\n▫️ Altman believes upcoming AI models will invent everything from small items like video games to major innovations such as computer chips, space elevators, and nanobots.\n▫️ He noted that powerful new models combined with massive computing power and data loops will drive this rapid scientific progress.\n▫️ Despite being a strong supporter of technological growth, Altman admitted that he now believes the industry needs shared safety limits on how fast AI can improve itself.\n▫️ OpenAI is currently discussing these proposed restrictions and industry-wide limits with other artificial intelligence laboratories.\n▫️ Altman also mentioned that advanced AI models could soon discover serious security flaws in current data encryption methods, requiring closer partnerships between technology companies and governments.\nAs rapid technological advancements continue, predicting the long-term future has become much more difficult than it was in the past.",
 "img": "https://media.thenextweb.com/2026/12/sam-altman-openai-devday-2026-keynote-stage.jpg",
 "source": "The Next Web"
+},
+{
+"title": "The New York Times is closing its public APIs to protect content",
+"summary": "The New York Times is permanently closing its public application programming interfaces, which are tools that let external software automatically gather its headlines and article data.\n▫️ The company explained in an email to developers that this move aims to protect its intellectual property from unauthorized use.\n▫️ New developer registrations have already been disabled.\n▫️ Existing accounts and access keys will be permanently deleted starting January 4, after which they will no longer function.\n▫️ Developers and commercial businesses needing access must now contact the company directly to request official permission.\nAn application programming interface acts like an open digital pipe that allows software programs to easily pull clean, organized information from a website instead of loading regular web pages. The publication provided these tools for free since the late 2000s to support research projects, automation tools, and news applications. Once these tools shut down, external software will no longer be able to automatically gather structured data easily. This decision comes as publishers increasingly try to prevent artificial intelligence companies from using their published articles to train software models without authorization. Regular readers will not experience any changes when visiting the main website or mobile applications. This change marks another step by the media organization to strictly control how its digital content is collected and used.",
+"img": "https://media.thenextweb.com/2026/12/new-york-times-building-entrance-sign.jpg",
+"source": "The Next Web"
 }
 ],
-"last_post_ts": 1796647370.3141348,
+"last_post_ts": 1796650424.6526318,
 "titles": [
 [
 "10",
@@ -525,6 +532,28 @@
 "Sam",
 "Says",
 "Singularity"
+],
+[
+"APIs",
+"New",
+"The",
+"Times",
+"York",
+"content",
+"shutting",
+"unauthorised",
+"use"
+],
+[
+"APIs",
+"New",
+"The",
+"Times",
+"York",
+"closing",
+"content",
+"protect",
+"public"
 ]
 ],
 "log": [
@@ -627,7 +656,20 @@
 "source": "The Next Web",
 "cat": "AI",
 "link": "https://thenextweb.com/news/sam-altman-eve-of-singularity-shared-ai-limits"
+},
+{
+"t": "2026-12-07T13:33:44.652668+00:00",
+"title": "The New York Times is closing its public APIs to protect content",
+"summary": "The New York Times is permanently closing its public application programming interfaces, which are tools that let external software automatically gather its headlines and article data.\n▫️ The company explained in an email to developers that this move aims to protect its intellectual property from unauthorized use.\n▫️ New developer registrations have already been disabled.\n▫️ Existing accounts and access keys will be permanently deleted starting January 4, after which they will no longer function.\n▫️ Developers and commercial businesses needing access must now contact the company directly to request official permission.\nAn application programming interface acts like an open digital pipe that allows software programs to easily pull clean, organized information from a website instead of loading regular web pages. The publication provided these tools for free since the late 2000s to support research projects, automation tools, and news applications. Once these tools shut down, external software will no longer be able to automatically gather structured data easily. This decision comes as publishers increasingly try to prevent artificial intelligence companies from using their published articles to train software models without authorization. Regular readers will not experience any changes when visiting the main website or mobile applications. This change marks another step by the media organization to strictly control how its digital content is collected and used.",
+"img": "https://media.thenextweb.com/2026/12/new-york-times-building-entrance-sign.jpg",
+"imgs": [
+"https://media.thenextweb.com/2026/12/new-york-times-building-entrance-sign.jpg",
+"https://media.thenextweb.com/2026/12/new-york-times-building-entrance-sign.avif"
+],
+"source": "The Next Web",
+"cat": "Internet",
+"link": "https://thenextweb.com/news/new-york-times-shuts-apis-unauthorised-use"
 }
 ],
-"last_run": "2026-12-07T13:29:38.244061+00:00"
+"last_run": "2026-12-07T13:33:44.653796+00:00"
 }
