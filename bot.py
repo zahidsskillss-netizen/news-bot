@@ -383,9 +383,24 @@ BLOCK = re.compile(r"پاپ\b|پاپ |واتیکان|واتيکان|کلیسا|�
                    r"کرسمس|کریسمس|انجیل|پادری|پادري|کشیش|\bpope\b|vatican|church|christian|christmas", re.I)
 
 
+_EXTRA = [w.strip() for w in (setting("BLOCK_WORDS") or "").split(",") if w.strip()]
+EXTRA_BLOCK = re.compile("|".join(re.escape(w) for w in _EXTRA), re.I) if _EXTRA else None
+
+
 def blocked(*texts):
-    """د کلیسا/پاپ او ورته موضوعاتو خبرونه (له AI مخکې او وروسته کتل کېږي)."""
-    return any(BLOCK.search(t or "") for t in texts)
+    """د کلیسا/پاپ او ورته موضوعاتو خبرونه، او د چینل خپلې منع شوې کلمې (BLOCK_WORDS)."""
+    return any(BLOCK.search(t or "") or (EXTRA_BLOCK and EXTRA_BLOCK.search(t or "")) for t in texts)
+
+
+def fit_caption(title, summary):
+    """راپور دومره لنډوي چې له سرلیک او لاسلیک سره د یوه انځور لاندې (۱۰۲۴ توري) ځای شي — په بشپړه جمله پرې کېږي."""
+    room = 1024 - len(build_message(title, ""))
+    s = summary.strip()
+    if len(s) <= room:
+        return s
+    cut = s[:room]
+    end = max(cut.rfind(x) for x in ("۔", ".", "؟", "!", "\n"))
+    return (cut[:end + 1] if end > room * 0.5 else cut.rsplit(" ", 1)[0] + "…").strip()
 
 
 def is_duplicate(title, state):
@@ -448,7 +463,8 @@ PROMPT = (
     "تکرار: هو/نه\n"
     "برخه: ...\n"
     "سرلیک: (تر ۱۴ ټکو لنډ)\n"
-    + ("لنډیز: (بشپړ راپور — لاندې ګوره)\n\n" if FULL_ARTICLE else "لنډیز: (۲ یا ۳ لنډې جملې)\n\n")
+    + ("لنډیز: (بشپړ راپور — لاندې ګوره)\n\n" if FULL_ARTICLE
+       else f"لنډیز: {setting('SUMMARY_HINT') or '(۲ یا ۳ لنډې جملې)'}\n\n")
     + ("د «لنډیز» برخه دلته لنډه نه، بلکې **بشپړ او ګټور راپور** وي: د اصلي مقالې ټول مهم معلومات، لاملونه، "
        "ګامونه او لارښوونې په ترتیب سره راوړه، چې لوستونکی یې بې له اصلي سرچینې پوه او عمل پرې وکړای شي. "
        "که مقاله لارښود وي، هر ګام یا لار په جلا کرښه د ▫️ یا ۱. ۲. ۳. په نښه ولیکه. "
@@ -853,6 +869,8 @@ def main():
         # په متن کې سرچینه نشته؛ یوازې په انځور کې ډېر کوچنی نوم
         card_sum = summary.split("\n")[0][:220] if FULL_ARTICLE else summary   # کارت ته یوازې سریزه
         card = make_card(title, card_sum, HANDLE, card_path, style, photo=photo, source=name)
+        if (setting("FIT_CAPTION") or "") == "1":
+            summary = fit_caption(title, summary)
         ok = publish(build_message(title, summary), card_path=card, title=title, summary=summary)
         fb_text = fb_caption(title, summary)
         if ok and not DRY_RUN:
