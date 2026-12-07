@@ -660,18 +660,13 @@
 "https://www.bbc.co.uk/sport/cricket/scorecard/e-237004?at_medium=RSS&at_campaign=rss",
 "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPREEwUW5nWUc1VUdqSDJuUHdFYUJCeUE5d3pBajNqQWxXdTNydUQ5NFV3RzlLTEIxT202bHF2RGd5bXZyMlh2ZnVxRGFjUVpxRU8wVXp4VGE3MWdzTkF5cHpxS2RINzRBVmx6UlhFTkQzMmF6cWRqaFBuVnFLVS1SNVRWX2lPcHY0ZnhCMmw2eHdyNnpJNjFtNzNKcUNQa1J0UVRUWm9rblJWTjVLbWtMT0lubUpxZ3VuMHNMdmJ1dzY?oc=5",
 "https://www.crictracker.com/cricket-news/virat-kohli-one-century-away-from-breaking-sachin-tendulkars-major-international-record-9714/",
-"https://www.bbc.co.uk/iplayer/episode/m002nnqt?at_mid=XXidf9X1FT&at_campaign=Christmas_Hits_The_Videos_That_Sleighed&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m002nnqt&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Christmas_Hits_The_Videos_That_Sleighed&at_bbc_team=BBC"
+"https://www.bbc.co.uk/iplayer/episode/m002nnqt?at_mid=XXidf9X1FT&at_campaign=Christmas_Hits_The_Videos_That_Sleighed&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m002nnqt&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Christmas_Hits_The_Videos_That_Sleighed&at_bbc_team=BBC",
+"https://www.crictracker.com/cricket-news/melbourne-renegades-name-14-player-squad-for-historic-bbl-opener-at-chepauk/"
 ],
 "first_seen": {
-"https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1WTZiNllReWNKMWJna3dEZWV1c005UlpGZTVFY3luR29nbVpIbE03QW90MkU0UzNlMnBVQUFhbzZkRnVnZW1sbHB5dl9jdEZMYUVQSWJ0aEI?oc=5": 1796645509.6347718
+"https://www.crictracker.com/cricket-news/melbourne-renegades-name-14-player-squad-for-historic-bbl-opener-at-chepauk/": 1796646004.2661514
 },
 "fb_queue": [
-{
-"title": "د پونټینګ خفګان د شګو کاغذ پېښې پر بیا تازه کېدو",
-"summary": "د استرالیا پخوانի پوه لوبډلمشر ریني پونټینګ د بال څټلو یا شګو کاغذ پېښې د بیا راپورته کېدو او په لوبډله کې د ناخوالو په اړه خپله ناخوښي څرګنده کړې ده. هغه ویلي چې په دې برخه کې د هېڅ شي د سمولو واک نه لري.",
-"img": "https://media.crictracker.com/media/attachments/1752502328770_Ricky-Ponting.jpeg",
-"source": "CricTracker"
-},
 {
 "title": "ظهیر عباس: بي سي سي دې ګمبھیر ته لارښوونه وکړي",
 "summary": "د پاکستان پخواني پټ وهونکي ظهیر عباس پر هندي کرکټ بورډ غږ کړی چې د نیوزیلینډ پر وړاندې له ټېسټ لړۍ وروسته دې له تبصره کونکو سره د سرو روزونکي ګمبھیر د چلند په اړه ورسره خبرې وکړي او لارښوونه ورته وکړي.",
@@ -845,9 +840,15 @@
 "summary": "نامتو هندي لوبغاړي ویرات کوهلي په کور دننه د بین المللي سلیزو په برخه کې د سچېن ټنډولکر ریکارډ سره برابر کړی دی. نوموړی اوس مهال په هندوستان کې د ترسره شویو سیالیو پرمهال د ۴۲ سلیزو لرلو له امله د سچېن تر څنګ ولاړ دی. که کوهلي په راتلونکې یو ورځنۍ لړۍ کې یوه بله سلیزه هم تر لاسه کړي، نو یو نوی تاریخ به جوړ کړي. د سریلانکا پر وړاندې په پاتې لوبو کې دغه هند ته د یوې نوې بریا او فردي لاسته راوړنې چانس ورکوي. د کرکټ مینه وال په ډېرې لیوالتیا سره د نوموړي د دې نوي تاریخي پړاو په تمه دي.",
 "img": "https://media.crictracker.com/media/attachments/1788772176336_FotoJet---2026-09-07T143918.jpeg",
 "source": "CricTracker"
+},
+{
+"title": "رینیګیدز په هند کې د تاریخي لوبې لپاره لوبډله اعلان کړه",
+"summary": "د ملبورن رینیګیدز کرکټ لوبډلې د ویل سدرلند په مشرۍ د څوارلسو لوبغاړو نوملړ خپور کړ. دا لوبډله به د ډسمبر پر دولسمه نېټه د هند په چنای ښار کې د ایم ای چیدمبرم په لوبغالي کې د پرت سکارچرز پر وړاندې میدان ته ووځي. دا به په هند کې د بی بی ایل تاریخ لومړنۍ سیالي وي چې ترسره کېږي. دواړه لوبډلې د دې مهمې او تاریخي لوبې لپاره په بشپړ چمتووالي بوختې دي. د دې نندارې په ترڅ کې به د اسټرالیا د کورنۍ شل اوریزې لومړۍ درجې سیالۍ په لومړي ځل د هند په کوربتوب ترسره شي. کرکټ مینه وال د دې په زړه پورې او بې ساري سیالۍ په کلکه انتظار کوي.",
+"img": "https://media.crictracker.com/media/attachments/1702274517757_Melbourne-Renegades.jpeg",
+"source": "CricTracker"
 }
 ],
-"last_post_ts": 1796645014.4512722,
+"last_post_ts": 1796646014.9547803,
 "titles": [
 [
 "000",
@@ -3421,6 +3422,27 @@
 "ماتولو",
 "نږدې",
 "کوهلي"
+],
+[
+"14",
+"BBL",
+"Chepauk",
+"Melbourne",
+"Renegades",
+"historic",
+"name",
+"opener",
+"player",
+"squad"
+],
+[
+"اعلان",
+"تاریخي",
+"رینیګیدز",
+"لوبډله",
+"لوبې",
+"هند",
+"کړه"
 ]
 ],
 "log": [
@@ -4871,9 +4893,23 @@
 "source": "CricTracker",
 "cat": "کرکټ",
 "link": "https://www.crictracker.com/cricket-news/virat-kohli-one-century-away-from-breaking-sachin-tendulkars-major-international-record-9714/"
+},
+{
+"t": "2026-12-07T12:20:14.954819+00:00",
+"title": "رینیګیدز په هند کې د تاریخي لوبې لپاره لوبډله اعلان کړه",
+"summary": "د ملبورن رینیګیدز کرکټ لوبډلې د ویل سدرلند په مشرۍ د څوارلسو لوبغاړو نوملړ خپور کړ. دا لوبډله به د ډسمبر پر دولسمه نېټه د هند په چنای ښار کې د ایم ای چیدمبرم په لوبغالي کې د پرت سکارچرز پر وړاندې میدان ته ووځي. دا به په هند کې د بی بی ایل تاریخ لومړنۍ سیالي وي چې ترسره کېږي. دواړه لوبډلې د دې مهمې او تاریخي لوبې لپاره په بشپړ چمتووالي بوختې دي. د دې نندارې په ترڅ کې به د اسټرالیا د کورنۍ شل اوریزې لومړۍ درجې سیالۍ په لومړي ځل د هند په کوربتوب ترسره شي. کرکټ مینه وال د دې په زړه پورې او بې ساري سیالۍ په کلکه انتظار کوي.",
+"img": "https://media.crictracker.com/media/attachments/1702274517757_Melbourne-Renegades.jpeg",
+"imgs": [
+"https://media.crictracker.com/media/attachments/1702274517757_Melbourne-Renegades.jpeg",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fverified_badge.d38dfdcb.png&amp;w=40&amp;q=75",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75"
+],
+"source": "CricTracker",
+"cat": "کرکټ",
+"link": "https://www.crictracker.com/cricket-news/melbourne-renegades-name-14-player-squad-for-historic-bbl-opener-at-chepauk/"
 }
 ],
-"last_run": "2026-12-07T12:11:49.634999+00:00",
+"last_run": "2026-12-07T12:20:14.958565+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
