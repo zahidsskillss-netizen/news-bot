@@ -652,8 +652,7 @@
 "https://www.cricinfo.com/ci/content/story/1565940.html?ex_cid=OTC-RSS"
 ],
 "first_seen": {
-"https://www.bbc.co.uk/sport/cricket/articles/ckzd97jglry2o?at_medium=RSS&at_campaign=rss": 1796639908.8181636,
-"https://www.cricinfo.com/ci/content/story/1565940.html?ex_cid=OTC-RSS": 1796640414.9271522
+"https://www.bbc.co.uk/sport/cricket/articles/ckzd97jglry2o?at_medium=RSS&at_campaign=rss": 1796639908.8181636
 },
 "fb_queue": [
 {
@@ -4728,7 +4727,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1565940.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-07T10:51:41.928468+00:00",
+"last_run": "2026-12-07T10:55:43.593807+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
