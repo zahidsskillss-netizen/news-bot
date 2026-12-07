@@ -726,9 +726,10 @@
 "https://www.ariananews.af/ps/%d9%87%d9%86%d8%af-%d8%af-%d8%a8%d9%84%d9%88%da%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d8%b1%db%8c%da%a9%d9%88%da%89%db%8c%da%a9-%da%a9%d8%a7%d9%86-%d9%be%d9%87-%d8%a8%d8%b1%db%8c%d9%80%d8%af-%da%a9%db%90/",
 "https://www.ariananews.af/ps/%d8%b1%db%8c%d9%84-%d8%aa%d8%ac%d8%a7%d8%b1%db%8c-%d8%ae%d8%b7%d8%a2%d9%87%d9%86-%d9%87%d8%b1%d8%a7%d8%aa-%d8%ae%d9%88%d8%a7%d9%81-%d8%a8%d8%b1%d8%a7%db%8c-%d9%86%d8%ae%d8%b3%d8%aa/",
 "https://www.ariananews.af/ps/%d9%be%d9%87-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%da%a9%db%90-%d8%af-%d8%a7%d9%85%d9%86%db%8c%d8%aa-%d8%a7%d8%ad%d8%b3%d8%a7%d8%b3-%d8%a7%d9%88-%d9%be%d8%b1-%d9%82%d8%b6%d8%a7%d9%8a/",
-"https://www.ariananews.af/ps/%d8%af-%d8%ae%d9%88%d8%a7%d9%81-%d9%87%d8%b1%d8%a7%d8%aa-%d8%af-%d8%a7%d9%88%d8%b3%d9%be%d9%86%db%90%d9%be%d9%bc%d9%84%db%8d-%d8%b1%db%8c%d9%84-%d9%84%d9%87-%d8%b3%d9%88%d8%af%d8%a7/"
+"https://www.ariananews.af/ps/%d8%af-%d8%ae%d9%88%d8%a7%d9%81-%d9%87%d8%b1%d8%a7%d8%aa-%d8%af-%d8%a7%d9%88%d8%b3%d9%be%d9%86%db%90%d9%be%d9%bc%d9%84%db%8d-%d8%b1%db%8c%d9%84-%d9%84%d9%87-%d8%b3%d9%88%d8%af%d8%a7/",
+"https://www.bbc.com/pashto/articles/cmqx5llqen7jo?at_medium=RSS&at_campaign=rss"
 ],
-"last_run": "2026-12-07T17:31:57.358036+00:00",
+"last_run": "2026-12-07T17:37:27.406594+00:00",
 "titles": [
 [
 "اندېښ",
@@ -3553,6 +3554,24 @@
 "افغانانو",
 "امنیت",
 "زیات"
+],
+[
+"افغانستان",
+"دوحې",
+"غونډه",
+"موضوعاتو",
+"ورسېده",
+"وکړ",
+"ټینګار",
+"پایته",
+"کومو",
+"ګډونوالو"
+],
+[
+"دوحې",
+"ناسته",
+"ورسېده",
+"پای"
 ]
 ],
 "log": [
@@ -5057,8 +5076,34 @@
 "source": "اریانا نیوز پښتو",
 "cat": "امنیت",
 "link": "https://www.ariananews.af/ps/%d9%be%d9%87-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%da%a9%db%90-%d8%af-%d8%a7%d9%85%d9%86%db%8c%d8%aa-%d8%a7%d8%ad%d8%b3%d8%a7%d8%b3-%d8%a7%d9%88-%d9%be%d8%b1-%d9%82%d8%b6%d8%a7%d9%8a/"
+},
+{
+"t": "2026-12-07T17:37:27.403798+00:00",
+"title": "د دوحې ناسته پای ته ورسېده",
+"summary": "د ملګرو ملتونو په کوربتوب په دوحه کې د افغانستان په اړه جوړه شوې دوه ورځنۍ ناسته پای ته ورسېده. په دې غونډه کې د ۲۸ هېوادونو او نړیوالو بنسټونو ځانګړو استازو ګډون کړی و او د افغانستان او سیمې پرمختګونه یې ارزولي دي.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/e80f/live/a34e84d0-f255-11f1-a094-5fdc692f3e33.jpg",
+"imgs": [
+"https://ichef.bbci.co.uk/news/1200/branded_pashto/e80f/live/a34e84d0-f255-11f1-a094-5fdc692f3e33.jpg",
+"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/e80f/live/a34e84d0-f255-11f1-a094-5fdc692f3e33.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/3896/live/18d65480-f224-11f1-99b6-a35a62fa4264.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/d3fa/live/5e2769d0-89a0-11f1-a7ab-8b30adf0800a.jpg.webp"
+],
+"source": "بي بي سي پښتو",
+"cat": "سیاست",
+"link": "https://www.bbc.com/pashto/articles/cmqx5llqen7jo?at_medium=RSS&at_campaign=rss"
 }
 ],
-"first_seen": {},
-"last_post_ts": 1796646274.052197
+"first_seen": {
+"https://www.bbc.com/pashto/articles/cmqx5llqen7jo?at_medium=RSS&at_campaign=rss": 1796664960.9310892
+},
+"last_post_ts": 1796665047.4037576,
+"fb_queue": [
+{
+"title": "د دوحې ناسته پای ته ورسېده",
+"summary": "د ملګرو ملتونو په کوربتوب په دوحه کې د افغانستان په اړه جوړه شوې دوه ورځنۍ ناسته پای ته ورسېده. په دې غونډه کې د ۲۸ هېوادونو او نړیوالو بنسټونو ځانګړو استازو ګډون کړی و او د افغانستان او سیمې پرمختګونه یې ارزولي دي.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/e80f/live/a34e84d0-f255-11f1-a094-5fdc692f3e33.jpg",
+"source": "بي بي سي پښتو"
+}
+]
 }
