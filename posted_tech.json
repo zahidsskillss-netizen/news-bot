@@ -367,7 +367,8 @@
 "https://thenextweb.com/news/ziad-asghar-qualcomm-technologies-smart-glasses-tnw-podcast",
 "https://www.engadget.com/2335172/apple-watch-not-pairing-to-iphone-fixes/",
 "https://arstechnica.com/cars/2026/12/f1-in-abu-dhabi-an-unexpectedly-good-race-even-if-the-stakes-were-low/",
-"https://www.engadget.com/2335284/fire-tv-stick-wifi-disconnecting-5ghz-fixes/"
+"https://www.engadget.com/2335284/fire-tv-stick-wifi-disconnecting-5ghz-fixes/",
+"https://9to5google.com/2026/12/07/galaxy-s27-prices-might-increase-less-than-expected/"
 ],
 "first_seen": {
 "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/": 1796644097.5324829,
@@ -429,12 +430,6 @@
 "https://9to5google.com/2026/12/07/galaxy-s27-prices-might-increase-less-than-expected/": 1796667268.0468802
 },
 "fb_queue": [
-{
-"title": "ګوګل مپس څنګه د ترافیکو اټکل کوي؟",
-"summary": "ګوګل مپس د مصنوعي ځیرکتیا په مرسته د ترافیکو حالت مخکې تر مخکې اټکل کوي او د لارې پر مهال بدیلې لارې په ګوته کوي. دا سیستم د معلوماتو په چټک تحلیل سره خلکو ته تر ټولو چټک او اسانه تګلوری ټاکي.",
-"img": "https://www.engadget.com/img/gallery/how-google-maps-uses-ai-to-forecast-traffic/l-intro-1796280491.jpg",
-"source": "Engadget"
-},
 {
 "title": "د فټ‌بیټ پر ځای د اپل واچ کارولو نیمګړتیاوې",
 "summary": "که څه هم اپل واچ یو پرمختللی او څو کاره سمارټ ساعت دی چې د روغتیا او فټنس څارلو ځانګړتیاوې لري، خو کېدای شي د فټ‌بیټ بشپړ او اسانه ځای ناستی نشي. لوستونکي باید د بدلولو پر مهال د دې وسایلو توپیرونو ته پام وکړي.",
@@ -608,9 +603,15 @@
 "summary": "د امازون فایر ټي وي سټیک (Fire TV Stick) کارول د تلویزیون د سمارټ کولو لپاره ډېر اسانه دي، خو کله ناکله د انټرنېټ د قطع کېدو له امله ستونزې جوړوي. که ستاسو وسیله له وای فای سره نه نښلي یا انټرنېټ یې پرله‌پسې پرې کېږي، ځینې اسانه لارې شته چې دا ستونزه هواره کړي.\n▫️ لومړی خپله انټرنېټي شبکه وپلټئ؛ وګورئ چې ایا ستاسو په موبایل او لپټاپ کې هم انټرنېټ خراب دی که نه. خپل ماډم او راوټر څو دقیقې بند او بیا یې ولګوئ، او که راوټر لرې وي، نږدې ورته ورسوئ.\n▫️ د فایر ټي وي سټیک د بیا پیلولو لپاره یې د ۱۰ ثانیو لپاره له برېښنا وباسئ او بيا یې ولګوئ، یا د سټیک په ترتیباتو (Settings) کې وای فای یو ځل بند او بل کړئ.\n▫️ د شبکې نوم هېر (Forget) کړئ او بیا یې په پټ نوم (Password) سره نوی وصل کړئ.\n▫️ د سټیک او تلویزیون ترمنځ د HDMI اېکستنډر کیبل وکاروئ تر څو د تلویزیون مداخلې کمې شي، او د سټیک لپاره د تلویزیون د USB پر ځای د برېښنا اډاپټر وکاروئ.\n▫️ د راوټر د ۲.۴ او ۵ ګیګاهرتز بانډونه بدل کړئ او وګورئ چې کوم یو یې ډېر ثابت کار کوي.\n▫️ د کار د نه کېدو په صورت کې وسیله فابریکې حالت ته ری سیټ (Reset) کړئ، یا د ایترنېټ (Ethernet) کیبل په واسطه یې په مستقیم ډول راوټر سره ونلوئ.\nپه پای کې، د دې لارښوونو په پلي کولو سره کولی شئ خپل فایر ټي وي سټیک ته بېرته باثباته انټرنېټ برابر کړئ.",
 "img": "https://www.engadget.com/img/gallery/why-your-fire-tv-stick-keeps-losing-its-wi-fi-connection/l-intro-1796325776.jpg",
 "source": "Engadget"
+},
+{
+"title": "د ګلکسي ۲۷ موبایلونو د بیو په اړه نوي معلومات",
+"summary": "د سامسنګ شرکت د راتلونکو ګلکسي ۲۷ لړۍ موبایلونو د بیو په اړه نوي اوازې او مالومات خپاره شوي دي، چې د ځینو ماډلونو بیې به لږې لوړې شي. \n▫️ د راپورونو له مخې، سامسنګ پلان لري چې د ګلکسي ۲۷ پرو او الټرا ماډلونو بیې په کوریا او احتمالا په نړیواله کچه لږې زیاتې کړي.\n▫️ د دې برعکس، د همدې لړۍ عادي ماډلونه به په پخوانیو بیو (لکه ۹۹۹ او ۱۱۹۹ ډالرو) پاتې شي او په بیو کې به یې هېڅ بدلون ونه شي.\n▫️ د الټرا او پرو ماډلونو د بیو زیاتوالی ممکن د ۱۰۰ ډالرو په شاوخوا کې وي، خو شرکت هڅه کوي چې دا اضافه بیه تر ټولو کچې کمه وساتي.\n▫️ تمه کېږي چې دا ټول څلور نوي موبایلونه د راتلونکي کال په پیل کې په رسمي توګه بازار ته وړاندې شي.\nپه پای کې، که دا راپورونه رښتیا شي، عام کاروونکي به وک کولای شي عادي ماډلونه په پخوانیو بیو واخلي، خو د لوړو او پرمختللو ماډلونو لپاره به لږه زیاته اندازه پیسې ورکړي.",
+"img": "https://9to5google.com/wp-content/uploads/sites/4/2026/08/galaxy-s27-pro-leak-size-comparison-onl-1.webp?resize=1200,628",
+"source": "9to5Google"
 }
 ],
-"last_post_ts": 1796664344.3972642,
+"last_post_ts": 1796667516.6240788,
 "titles": [
 [
 "AI",
@@ -1618,6 +1619,28 @@
 "وای",
 "وي",
 "ټي"
+],
+[
+"Galaxy",
+"S27",
+"Ultra",
+"base",
+"bump",
+"leak",
+"leaving",
+"models",
+"price",
+"softer",
+"suggests",
+"untouched"
+],
+[
+"بیو",
+"معلومات",
+"موبایلونو",
+"نوي",
+"ګلکسي",
+"۲۷"
 ]
 ],
 "log": [
@@ -2294,8 +2317,23 @@
 "source": "Engadget",
 "cat": "ټکنالوژي",
 "link": "https://www.engadget.com/2335284/fire-tv-stick-wifi-disconnecting-5ghz-fixes/"
+},
+{
+"t": "2026-12-07T18:18:36.624116+00:00",
+"title": "د ګلکسي ۲۷ موبایلونو د بیو په اړه نوي معلومات",
+"summary": "د سامسنګ شرکت د راتلونکو ګلکسي ۲۷ لړۍ موبایلونو د بیو په اړه نوي اوازې او مالومات خپاره شوي دي، چې د ځینو ماډلونو بیې به لږې لوړې شي. \n▫️ د راپورونو له مخې، سامسنګ پلان لري چې د ګلکسي ۲۷ پرو او الټرا ماډلونو بیې په کوریا او احتمالا په نړیواله کچه لږې زیاتې کړي.\n▫️ د دې برعکس، د همدې لړۍ عادي ماډلونه به په پخوانیو بیو (لکه ۹۹۹ او ۱۱۹۹ ډالرو) پاتې شي او په بیو کې به یې هېڅ بدلون ونه شي.\n▫️ د الټرا او پرو ماډلونو د بیو زیاتوالی ممکن د ۱۰۰ ډالرو په شاوخوا کې وي، خو شرکت هڅه کوي چې دا اضافه بیه تر ټولو کچې کمه وساتي.\n▫️ تمه کېږي چې دا ټول څلور نوي موبایلونه د راتلونکي کال په پیل کې په رسمي توګه بازار ته وړاندې شي.\nپه پای کې، که دا راپورونه رښتیا شي، عام کاروونکي به وک کولای شي عادي ماډلونه په پخوانیو بیو واخلي، خو د لوړو او پرمختللو ماډلونو لپاره به لږه زیاته اندازه پیسې ورکړي.",
+"img": "https://9to5google.com/wp-content/uploads/sites/4/2026/08/galaxy-s27-pro-leak-size-comparison-onl-1.webp?resize=1200,628",
+"imgs": [
+"https://9to5google.com/wp-content/uploads/sites/4/2026/08/galaxy-s27-pro-leak-size-comparison-onl-1.webp?resize=1200,628",
+"https://9to5google.com/wp-content/themes/ninetofive/dist/images/google-preferred-source-badge-dark.png",
+"https://9to5google.com/wp-content/themes/ninetofive/dist/images/google-preferred-source-badge-light.png",
+"https://9to5google.com/wp-content/uploads/sites/4/2026/08/galaxy-s27-pro-leak-size-comparison-onl-1.webp?w=1600"
+],
+"source": "9to5Google",
+"cat": "ټکنالوژي",
+"link": "https://9to5google.com/2026/12/07/galaxy-s27-prices-might-increase-less-than-expected/"
 }
 ],
-"last_run": "2026-12-07T18:14:28.047688+00:00",
+"last_run": "2026-12-07T18:18:36.672530+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
