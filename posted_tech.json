@@ -382,7 +382,6 @@
 "https://www.engadget.com/2335104/cool-ways-customize-iphone-lock-screen-ios-27/": 1796650334.8826702,
 "https://www.theverge.com/entertainment/1051175/new-york-times-letterboxd-acquisition": 1796651297.921969,
 "https://www.theverge.com/tech/1051170/wing-doordash-drone-delivery-expansion-2027-cities": 1796651297.921969,
-"https://thenextweb.com/news/apple-app-store-ai-agents-bloomberg": 1796651297.921969,
 "https://thenextweb.com/news/blue-origin-10bn-first-outside-round-140bn": 1796651783.7216716,
 "https://www.engadget.com/2335134/add-carplay-screen-motorcycle-easiest-way/": 1796652026.0986195,
 "https://9to5google.com/2026/12/07/google-photos-recap-2026/": 1796652026.0986195,
@@ -407,7 +406,8 @@
 "https://www.gsmarena.com/apple_is_exploring_a_leatherlike_replacement_for_techwoven_cases-news-75803.php": 1796661861.8799214,
 "https://9to5google.com/2026/12/07/deals-pixel-11-pro-echo-time-anker-charger/": 1796661861.8799214,
 "https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/": 1796662109.9035306,
-"https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss": 1796662109.9035306
+"https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss": 1796662109.9035306,
+"https://thenextweb.com/news/jakub-pachocki-stopping-point-mit-technology-review": 1796662593.3448446
 },
 "fb_queue": [
 {
@@ -2241,6 +2241,6 @@
 "link": "https://www.engadget.com/2335172/apple-watch-not-pairing-to-iphone-fixes/"
 }
 ],
-"last_run": "2026-12-07T16:52:28.031725+00:00",
+"last_run": "2026-12-07T16:56:33.345727+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
