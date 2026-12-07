@@ -51,8 +51,8 @@ if setting("CARD_HEADER"):
     os.environ["CARD_HEADER"] = setting("CARD_HEADER")
 if setting("CARD_LOGO"):
     os.environ["CARD_LOGO"] = setting("CARD_LOGO")
-if setting("LANG"):
-    os.environ["CARD_LANG"] = setting("LANG")
+if setting("OUTPUT_LANG"):
+    os.environ["CARD_LANG"] = setting("OUTPUT_LANG")
 MAX_PER_RUN = 1                                                  # په هر ځل یو خبر
 MIN_GAP_MIN = int(setting("MIN_GAP_MIN") or 20)                   # د دوو خبرونو ترمنځ لږ تر لږه دقیقې
 MIN_SCORE = int(setting("MIN_SCORE") or 4)                        # له دې ټیټ ارزښت خبرونه نه خپرېږي
@@ -469,7 +469,7 @@ PROMPT = (
 )
 
 
-LANG = (setting("LANG") or "ps").lower()
+LANG = (setting("OUTPUT_LANG") or "ps").lower()
 if LANG == "en":
     PROMPT = (
         f"You are the writer for the «{BRAND}» technology channel. Rewrite the article below completely in your own "
@@ -612,7 +612,7 @@ def fb_caption(title, summary, source=None):
         parts.append(summary)
     if source:
         parts.append(f"سرچینه: {source}")
-    parts.append(("📢 Telegram: " if setting("LANG") == "en" else "📢 ټلګرام: ") + HANDLE)
+    parts.append(("📢 Telegram: " if setting("OUTPUT_LANG") == "en" else "📢 ټلګرام: ") + HANDLE)
     if setting("FB_TAGS"):
         parts.append(setting("FB_TAGS"))
     return "\n\n".join(parts)
