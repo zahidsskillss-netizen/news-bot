@@ -293,7 +293,6 @@
 "https://thenextweb.com/news/sam-altman-eve-of-singularity-shared-ai-limits"
 ],
 "first_seen": {
-"https://thenextweb.com/news/meta-uk-teens-ofcom-connection-lists-grooming": 1796639056.799411,
 "https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero": 1796639530.46176,
 "https://thenextweb.com/news/alibaba-cloud-emaar-full-stack-ai-feifei-li": 1796639766.788886,
 "https://thenextweb.com/news/ferrari-f1-gpus-ibm-fan-app-giorgetti-gitex": 1796640478.4975607,
@@ -309,7 +308,9 @@
 "https://www.engadget.com/2336133/pirelli-cyber-tire-first-drive/": 1796647603.4460633,
 "https://thenextweb.com/news/amodei-global-ai-pause-only-if-china-joins": 1796647603.4460633,
 "https://thenextweb.com/news/tesla-spacex-merger-talks-end-valuation": 1796648069.5779169,
-"https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/": 1796648539.6573443
+"https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/": 1796648539.6573443,
+"https://www.theverge.com/tech/1043295/foldable-phones-changed-iphone-duo-passport-2026": 1796648774.088313,
+"https://thenextweb.com/news/hoid-ai-compiler-7-8m-seed-inovo": 1796648774.088313
 },
 "fb_queue": [
 {
@@ -624,5 +625,5 @@
 "link": "https://thenextweb.com/news/sam-altman-eve-of-singularity-shared-ai-limits"
 }
 ],
-"last_run": "2026-12-07T13:02:19.657782+00:00"
+"last_run": "2026-12-07T13:06:14.088657+00:00"
 }
