@@ -361,7 +361,10 @@
 "https://9to5google.com/2026/12/07/android-auto-redesign-release-date-nears-preview/",
 "https://arstechnica.com/cars/2026/12/2027-lucid-gravity-gt-s-first-drive-another-1000-hp-electric-suv/",
 "https://www.gsmarena.com/honor_magic9_pro_max_is_getting_a_striking_new_color-news-75799.php",
-"https://9to5google.com/2026/12/07/the-pixel-11-pro-xl-deal-puts-it-at-just-849-right-now/"
+"https://9to5google.com/2026/12/07/the-pixel-11-pro-xl-deal-puts-it-at-just-849-right-now/",
+"https://9to5google.com/2026/12/07/google-store-pixel-11-holiday/",
+"https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/",
+"https://thenextweb.com/news/ziad-asghar-qualcomm-technologies-smart-glasses-tnw-podcast"
 ],
 "first_seen": {
 "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/": 1796644097.5324829,
@@ -395,21 +398,9 @@
 "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/": 1796654182.2906733,
 "https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/": 1796654718.1193712,
 "https://www.engadget.com/2335151/is-it-safe-use-cheap-chargers-iphones/": 1796655690.4272768,
-"https://9to5google.com/2026/12/07/google-store-pixel-11-holiday/": 1796655690.4272768,
-"https://9to5google.com/2026/12/07/the-pixel-11-pro-xl-deal-puts-it-at-just-849-right-now/": 1796655932.676909,
-"https://www.gsmarena.com/honor_magic9_pro_max_is_getting_a_striking_new_color-news-75799.php": 1796656877.8512602,
-"https://arstechnica.com/cars/2026/12/2027-lucid-gravity-gt-s-first-drive-another-1000-hp-electric-suv/": 1796656877.8512602,
-"https://www.theverge.com/gadgets/1051213/apple-airpods-pro-3-sony-wf1000xm6-pixelsnap-deal-sale": 1796657113.0087717,
-"https://9to5google.com/2026/12/07/sony-walkman-mdr-3r-usb-c-headphones-hands-on/": 1796657356.0069118,
-"https://9to5google.com/2026/12/07/android-auto-redesign-release-date-nears-preview/": 1796657356.0069118
+"https://9to5google.com/2026/12/07/google-store-pixel-11-holiday/": 1796655690.4272768
 },
 "fb_queue": [
-{
-"title": "په امریکا کې تر ټولو ډېر ډیټا سنټرونه",
-"summary": "یو امریکایی ایالت د نورو ټولو په پرتله تر ټولو ډېر فعال ډیټا سنټرونه لري. راپور ښيي چې د دې مرکزونو د راجلبولو لاملونه څه وو او ځايي اوسېدونکي او قانون جوړوونکي اوس په دې اړه څه نظر لري.",
-"img": "https://www.engadget.com/img/gallery/the-state-with-the-most-operational-data-centers-probably-isnt-where-you-think/l-intro-1796249950.jpg",
-"source": "Engadget"
-},
 {
 "title": "چین د ستورو تر منځ په یوه بله بریا تورسر شو",
 "summary": "چین په بریالیتوب سره د یوه ستوري له سطحې څخه نمونې راټولې کړې او د همدې کار په ترسره کولو سره په نړۍ کې درېیم هېواد شو چې دا لویه فضايي لاسته راوړنه تر لاسه کوي.",
@@ -583,9 +574,15 @@
 "summary": "د وینډوز اپډېټونو ځندول یا نه لګولای شي ستاسو کمپیوټر له جدي امنیتي خطرونو او د سافټویر له ستونزو سره مخ کړي. که څه هم د ځینو ستونزو له ډېرېدو د وېرې له امله د اپډېټونو لنډمهاله ځندول تر یو حده د منلو دي، خو بشپړ لغوه کول یې زیانونه لري. دلته د اپډېټونو د ځندولو زیانونه او د هغو د حل لارې دي:\n▫️ د امنیتي خغونو رامنځته کېدل: میاشتني اپډېټونه مهم امنیتي کوچني او لوی درزونه بندوي، او که دوی ونه لګوئ، هیکران کولی شي ستاسو له شخصي معلوماتو ناوړه ګټه پورته کړي.\n▫️ د اپلیکېشنونو او ډرایورانو ستونزې: زاړه اپډېټونه د سافټویرونو او هاردویرونو ترمنځ د همغږۍ نشتوالي لامل کېږي چې د ویډیو زنګونو ځنډېدو او د پروګرامونو د کرارۍ سبب ګرځي.\n▫️ د نویو ځانګړتیاوو له لاسه ورکول: د اپډېټونو په نه لګولو سره تاسو د وینډوز له نویو ګټورو وړتیاوو او چټکتیا څخه بې‌برخې کېږئ.\n▫️ د اپډېټ د ځندولو لپاره تر ټولو ښه لاره دا ده چې که شک لرئ، اپډېټونه یوازې تر یوې اونۍ پورې وځنډوئ تر څو احتمالي ستونزې یې حل شي، خو هېڅکله یې په بشپړه توګه مه بندوئ. د هر لوی اپډېټ له لګولو مخکې خپله ډېټا بیک‌اپ (خوندي) کړئ.",
 "img": "https://www.engadget.com/img/gallery/why-you-shouldnt-delay-your-windows-updates-and-what-can-happen-if-you-do/l-intro-1796319621.jpg",
 "source": "Engadget"
+},
+{
+"title": "سمارټ عینکې؛ د موبایل وروسته راتلونکی لوی انقلاب",
+"summary": "د کوالکام (Qualcomm) کمپنۍ یو لوړ پوړي چارواکي زیاد اصغر په یوه تازه مرکه کې ویلي چې سمارټ عینکې به د موبایلونو وروسته د ټکنالوژۍ نړۍ بله تر ټولو لویه بریا وي. د نوموړي په خبره، دا ټکنالوژي په چټکۍ سره پرمختګ کوي او په امریکا کې د لیدنې بیمې هم د دې عینکو لګښت ورکوي. د یادولو وړ ده چې کوالکام پخپله عینکې نه جوړوي، بلکې د میټا (Meta) په ګډون له نورو لویو شرکتونو سره په ګډه کار کوي څو د عینکو تر څنګ د AI پینډنټونه او نور اغوستل کېدونکي وسایل بازار ته وړاندې کړي.\n\n▫️ ژباړل شوې او ځیرکې عینکې: دا عینکې کولی شي په مختلفو ژبو خبرې په ژوندۍ بڼه وژباړي او د هغو کسانو لپاره چې د اوریدو ځواک نه لري، ډېرې ګټورې تمامېږي.\n▫️ د ډاکټرانو او ناروغانو مرسته: ډاکټران کولی شي د دې عینکو په مرسته په خپله د ناروغانو د معایناتو او خبرو اترو نوټونه په اتومات ډول ثبت کړي.\n▫️ روغتیايي او خوندیتوب ګټې: عینکې د هغو کسانو لپاره چې د لید کمزورتیا لري، د سړک په سر د خطرونو خبرداری ورکوي او د زړو خلکو د لوېدو مخنیوي کې مرسته کوي.\n▫️ د بیټرۍ او محرمیت حل لارې: کوالکام داسې نوې ټکنالوژۍ جوړوي چې د عینکو د بیټرۍ عمر اوږد کړي، او د محرمیت ساتلو لپاره یې په عینکو کې داسې کیمرې کارولې چې یوازې شاوخوا چاپېریال ويني او مخونه نه ثبتوي.\n\nپایله کې، د مصنوعي ځیرکتیا او ځیرکو ایجنټانو پرمختګ د دې لامل شوی چې د اغوستل کېدونکو وسایلو او سمارټ عینکو بازار ته پاملرنه څو برابره زیاته شي او خلک وکولی شي د لاسونو له کارولو پرته خپلې چارې پر مخ یوسي.",
+"img": "https://media.thenextweb.com/2026/11/ziad-asghar-cristian-dina-web-summit-lisbon.jpg",
+"source": "The Next Web"
 }
 ],
-"last_post_ts": 1796654473.9872563,
+"last_post_ts": 1796658025.6984358,
 "titles": [
 [
 "AI",
@@ -1531,6 +1528,27 @@
 "ونه",
 "وینډوز",
 "ځنډوو"
+],
+[
+"Asghar",
+"Qualcomm",
+"Technologies",
+"Ziad",
+"big",
+"glasses",
+"hit",
+"next",
+"says",
+"smart"
+],
+[
+"انقلاب",
+"راتلونکی",
+"سمارټ",
+"عینکې",
+"لوی",
+"موبایل",
+"وروسته"
 ]
 ],
 "log": [
@@ -2164,8 +2182,21 @@
 "source": "Engadget",
 "cat": "ټکنالوژي",
 "link": "https://www.engadget.com/2335143/why-shouldnt-delay-windows-updates/"
+},
+{
+"t": "2026-12-07T15:40:25.698473+00:00",
+"title": "سمارټ عینکې؛ د موبایل وروسته راتلونکی لوی انقلاب",
+"summary": "د کوالکام (Qualcomm) کمپنۍ یو لوړ پوړي چارواکي زیاد اصغر په یوه تازه مرکه کې ویلي چې سمارټ عینکې به د موبایلونو وروسته د ټکنالوژۍ نړۍ بله تر ټولو لویه بریا وي. د نوموړي په خبره، دا ټکنالوژي په چټکۍ سره پرمختګ کوي او په امریکا کې د لیدنې بیمې هم د دې عینکو لګښت ورکوي. د یادولو وړ ده چې کوالکام پخپله عینکې نه جوړوي، بلکې د میټا (Meta) په ګډون له نورو لویو شرکتونو سره په ګډه کار کوي څو د عینکو تر څنګ د AI پینډنټونه او نور اغوستل کېدونکي وسایل بازار ته وړاندې کړي.\n\n▫️ ژباړل شوې او ځیرکې عینکې: دا عینکې کولی شي په مختلفو ژبو خبرې په ژوندۍ بڼه وژباړي او د هغو کسانو لپاره چې د اوریدو ځواک نه لري، ډېرې ګټورې تمامېږي.\n▫️ د ډاکټرانو او ناروغانو مرسته: ډاکټران کولی شي د دې عینکو په مرسته په خپله د ناروغانو د معایناتو او خبرو اترو نوټونه په اتومات ډول ثبت کړي.\n▫️ روغتیايي او خوندیتوب ګټې: عینکې د هغو کسانو لپاره چې د لید کمزورتیا لري، د سړک په سر د خطرونو خبرداری ورکوي او د زړو خلکو د لوېدو مخنیوي کې مرسته کوي.\n▫️ د بیټرۍ او محرمیت حل لارې: کوالکام داسې نوې ټکنالوژۍ جوړوي چې د عینکو د بیټرۍ عمر اوږد کړي، او د محرمیت ساتلو لپاره یې په عینکو کې داسې کیمرې کارولې چې یوازې شاوخوا چاپېریال ويني او مخونه نه ثبتوي.\n\nپایله کې، د مصنوعي ځیرکتیا او ځیرکو ایجنټانو پرمختګ د دې لامل شوی چې د اغوستل کېدونکو وسایلو او سمارټ عینکو بازار ته پاملرنه څو برابره زیاته شي او خلک وکولی شي د لاسونو له کارولو پرته خپلې چارې پر مخ یوسي.",
+"img": "https://media.thenextweb.com/2026/11/ziad-asghar-cristian-dina-web-summit-lisbon.jpg",
+"imgs": [
+"https://media.thenextweb.com/2026/11/ziad-asghar-cristian-dina-web-summit-lisbon.jpg",
+"https://media.thenextweb.com/2026/11/ziad-asghar-cristian-dina-web-summit-lisbon.avif"
+],
+"source": "The Next Web",
+"cat": "ټکنالوژي",
+"link": "https://thenextweb.com/news/ziad-asghar-qualcomm-technologies-smart-glasses-tnw-podcast"
 }
 ],
-"last_run": "2026-12-07T15:34:56.685270+00:00",
+"last_run": "2026-12-07T15:40:25.700148+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
