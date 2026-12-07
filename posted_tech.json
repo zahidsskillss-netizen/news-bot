@@ -352,7 +352,6 @@
 "https://thenextweb.com/news/amodei-global-ai-pause-only-if-china-joins"
 ],
 "first_seen": {
-"https://thenextweb.com/news/meta-uk-teens-ofcom-connection-lists-grooming": 1796639288.1399624,
 "https://thenextweb.com/news/alibaba-cloud-emaar-full-stack-ai-feifei-li": 1796639772.3142314,
 "https://thenextweb.com/news/ferrari-f1-gpus-ibm-fan-app-giorgetti-gitex": 1796640259.1535854,
 "https://thenextweb.com/news/clover-security-frontier-ai-models-security-flaws-cost": 1796643379.371558,
@@ -366,7 +365,8 @@
 "https://thenextweb.com/news/nsa-ai-cryptography-security-clearances-reuters": 1796646994.466302,
 "https://www.engadget.com/2336133/pirelli-cyber-tire-first-drive/": 1796647467.9603047,
 "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/": 1796648434.9714746,
-"https://www.theverge.com/tech/1043295/foldable-phones-changed-iphone-duo-passport-2026": 1796648434.9714746
+"https://www.theverge.com/tech/1043295/foldable-phones-changed-iphone-duo-passport-2026": 1796648434.9714746,
+"https://thenextweb.com/news/hoid-ai-compiler-7-8m-seed-inovo": 1796648675.791459
 },
 "fb_queue": [
 {
@@ -2061,6 +2061,6 @@
 "link": "https://thenextweb.com/news/amodei-global-ai-pause-only-if-china-joins"
 }
 ],
-"last_run": "2026-12-07T13:00:34.971874+00:00",
+"last_run": "2026-12-07T13:04:35.791808+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
