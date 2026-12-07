@@ -297,7 +297,9 @@
 "https://www.theverge.com/gadgets/1051213/apple-airpods-pro-3-sony-wf1000xm6-pixelsnap-deal-sale",
 "https://9to5google.com/2026/12/07/android-auto-redesign-release-date-nears-preview/",
 "https://thenextweb.com/news/alice-huang-doj-foreign-agent-probe-cbs",
-"https://www.theverge.com/tech/1051256/light-phone-app-store-tool-library"
+"https://www.theverge.com/tech/1051256/light-phone-app-store-tool-library",
+"https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
+"https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/"
 ],
 "first_seen": {
 "https://www.gsmarena.com/this_is_when_the_oneplus_pad_go_2r_is_launching_in_india-news-75796.php": 1796641660.9980602,
@@ -314,9 +316,7 @@
 "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/": 1796650178.2437608,
 "https://www.theverge.com/tech/1051170/wing-doordash-drone-delivery-expansion-2027-cities": 1796650670.73679,
 "https://www.theverge.com/entertainment/1051175/new-york-times-letterboxd-acquisition": 1796651143.985294,
-"https://thenextweb.com/news/openai-smooth-4d-poincare-conjecture-disproof": 1796651143.985294,
 "https://www.engadget.com/2335134/add-carplay-screen-motorcycle-easiest-way/": 1796651380.9846625,
-"https://thenextweb.com/news/blue-origin-10bn-first-outside-round-140bn": 1796651845.9044323,
 "https://9to5google.com/2026/12/07/google-photos-recap-2026/": 1796652089.3614872,
 "https://9to5google.com/2026/12/07/discount-drops-the-nest-cam-outdoor-to-pre-price-hike-levels/": 1796652334.6217928,
 "https://thenextweb.com/news/pluto-security-report-employees-ai-agents-visibility": 1796652334.6217928,
@@ -353,9 +353,11 @@
 "https://thenextweb.com/news/jakub-pachocki-stopping-point-mit-technology-review": 1796662602.743373,
 "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/": 1796662842.1521177,
 "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/": 1796662842.1521177,
-"https://www.theverge.com/tech/1051315/reddit-age-prediction-teen-restrictions": 1796662842.1521177,
 "https://9to5google.com/2026/12/07/pixel-tag-review/": 1796662842.1521177,
-"https://www.theverge.com/entertainment/1037525/gta-6-details-hand-holding-coffee": 1796663079.9606538
+"https://www.theverge.com/entertainment/1037525/gta-6-details-hand-holding-coffee": 1796663079.9606538,
+"https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero": 1796663316.3347127,
+"https://thenextweb.com/news/viktor-ai-employee-100m-series-b-2b-valuation-dst-global": 1796663316.3347127,
+"https://thenextweb.com/news/kora-security-20m-seed-team8-striker-ai-security-teams": 1796663316.3347127
 },
 "fb_queue": [
 {
@@ -423,9 +425,15 @@
 "summary": "The company behind the minimalist Light Phone is launching a new app hub called the Tool Library to give users free extra features without adding distractions.\n▫️ The hub provides over 40 open-source tools built on LightOS, which is the device operating system.\n▫️ Available features include internet radio streaming, to-do lists, tip calculators, audiobooks, brain games, white noise machines, flight trackers, sketchpads, instruments, guitar tuners, digital tickets, and e-books.\n▫️ The feature is designed for the Light Phone III and the Light Flip, which begins shipping in early 2027.\n▫️ Independent developers can create custom features using LightSDK, a software development kit that helps build applications for the black-and-white screen interface.\n▫️ Every submitted tool undergoes a review process to verify that it has a clear purpose, protects user privacy, and contains no advertisements or infinite scroll feeds.\n▫️ A new Toolbox section helps users organize their added features and group them into folders on the Light Phone III and Light Flip.\nThis update helps users customize their minimalist phones while maintaining the goal of reducing excessive screen time.",
 "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Radio.jpg?quality=90&strip=all&crop=0%2C14.46652892664%2C100%2C71.06694214672&w=1200",
 "source": "The Verge"
+},
+{
+"title": "Reddit Introduces Stricter Safety Controls and Restrictions for Teen Users",
+"summary": "Reddit is rolling out worldwide safety updates to protect young users by limiting their access to certain features and mature material. The platform is taking these steps to comply with increasing pressure from regulators to make online spaces safer for minors.\n▫️ Teens can no longer use public profiles, have followers, or receive unrequested chat messages, as they must now start all chats themselves.\n▫️ Users under 18 or those predicted to be teens are blocked from viewing adult or Not Safe For Work content.\n▫️ The Safe Search filter is permanently locked on for all underage accounts and cannot be turned off.\n▫️ Quiet hours for notifications and restricted home feeds showing only followed communities are launching in the U.S. and European Union.\n▫️ An automated prediction model estimates user ages based on account details, history, and activity.\n▫️ Adults mistakenly labeled as teens can verify their actual age using app stores or third-party identity verification tools like Persona, or simply choose to keep using the restricted account without verifying.\n▫️ New parental control features are scheduled to arrive next year.\nThese new measures aim to create a much safer online environment for young people browsing the platform.",
+"img": "https://techcrunch.com/wp-content/uploads/2023/03/reddit-e1708636699632.jpg?resize=1200,800",
+"source": "TechCrunch"
 }
 ],
-"last_post_ts": 1796660224.940647,
+"last_post_ts": 1796663385.7885346,
 "titles": [
 [
 "10",
@@ -677,6 +685,25 @@
 "Minimalist",
 "Phone",
 "Tool"
+],
+[
+"Reddit",
+"access",
+"chat",
+"content",
+"mature",
+"teens",
+"tightens"
+],
+[
+"Controls",
+"Introduces",
+"Reddit",
+"Restrictions",
+"Safety",
+"Stricter",
+"Teen",
+"Users"
 ]
 ],
 "log": [
@@ -830,7 +857,19 @@
 "source": "The Verge",
 "cat": "Mobile",
 "link": "https://www.theverge.com/tech/1051256/light-phone-app-store-tool-library"
+},
+{
+"t": "2026-12-07T17:09:45.788573+00:00",
+"title": "Reddit Introduces Stricter Safety Controls and Restrictions for Teen Users",
+"summary": "Reddit is rolling out worldwide safety updates to protect young users by limiting their access to certain features and mature material. The platform is taking these steps to comply with increasing pressure from regulators to make online spaces safer for minors.\n▫️ Teens can no longer use public profiles, have followers, or receive unrequested chat messages, as they must now start all chats themselves.\n▫️ Users under 18 or those predicted to be teens are blocked from viewing adult or Not Safe For Work content.\n▫️ The Safe Search filter is permanently locked on for all underage accounts and cannot be turned off.\n▫️ Quiet hours for notifications and restricted home feeds showing only followed communities are launching in the U.S. and European Union.\n▫️ An automated prediction model estimates user ages based on account details, history, and activity.\n▫️ Adults mistakenly labeled as teens can verify their actual age using app stores or third-party identity verification tools like Persona, or simply choose to keep using the restricted account without verifying.\n▫️ New parental control features are scheduled to arrive next year.\nThese new measures aim to create a much safer online environment for young people browsing the platform.",
+"img": "https://techcrunch.com/wp-content/uploads/2023/03/reddit-e1708636699632.jpg?resize=1200,800",
+"imgs": [
+"https://techcrunch.com/wp-content/uploads/2023/03/reddit-e1708636699632.jpg?resize=1200,800"
+],
+"source": "TechCrunch",
+"cat": "Internet",
+"link": "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/"
 }
 ],
-"last_run": "2026-12-07T17:04:39.961480+00:00"
+"last_run": "2026-12-07T17:09:45.790468+00:00"
 }
