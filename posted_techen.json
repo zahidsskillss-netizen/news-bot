@@ -302,7 +302,10 @@
 "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/",
 "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
 "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-"https://www.engadget.com/2335331/can-iphone-18-pro-replace-digital-camera/"
+"https://www.engadget.com/2335331/can-iphone-18-pro-replace-digital-camera/",
+"https://thenextweb.com/news/nvidia-russell-reynolds-chief-compliance-officer-search",
+"https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
+"https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/"
 ],
 "first_seen": {
 "https://www.gsmarena.com/this_is_when_the_oneplus_pad_go_2r_is_launching_in_india-news-75796.php": 1796641660.9980602,
@@ -453,9 +456,15 @@
 "summary": "This report explores whether the latest smartphone cameras can truly match the performance of traditional digital cameras.\n▫️ Smartphone sensors are physically smaller than those in dedicated cameras, meaning they capture less light and struggle more in dark environments.\n▫️ While the iPhone 18 Pro features a 48-megapixel sensor, its surface area is much smaller than the sensors found in mirrorless cameras like the Canon EOS R7 or Sony A7 V.\n▫️ Most smartphone lenses are made of plastic to keep devices lightweight and affordable, whereas dedicated cameras use high-quality glass lenses that offer better durability and optical clarity.\n▫️ Traditional camera lenses allow for true optical zoom and superior background blur, known as bokeh, without relying on artificial intelligence tricks.\n▫️ Dedicated cameras give users full manual control over settings like shutter speed, aperture, and ISO for greater creative flexibility.\nAlthough modern smartphones produce impressive pictures, physics and hardware limitations mean they still cannot fully replace professional digital cameras.",
 "img": "https://www.engadget.com/img/gallery/can-your-iphone-18-pro-really-replace-a-dedicated-digital-camera/l-intro-1796318544.jpg",
 "source": "Engadget"
+},
+{
+"title": "Blue Origin Secures $10 Billion in First External Funding Round",
+"summary": "Blue Origin is bringing in outside investors for the first time to help finance its expensive space program after depending solely on its founder, Jeff Bezos, for over twenty years. The private space company revealed on Monday that it collected more than $10 billion in a Series A funding round, pushing its total company value past $140 billion. \n▫️ The funding round was led by Coatue and Jeff Bezos, alongside major financial institutions and technology companies like Amazon, Nvidia, and OpenAI.\n▫️ Company leaders plan to use this new money to accelerate the New Glenn rocket program by building more rockets and launching them more often.\n▫️ The New Glenn rocket first flew in January 2025 and successfully landed its booster on a drone ship during its second flight.\n▫️ After a rocket exploded during testing in May 2026, the company delayed its fourth launch to 2027 while working to return to flight.\n▫️ Blue Origin recently completed a hotfire test, which involves firing rocket engines while secured on the ground, and currently has eleven New Glenn rockets in production.\nThis major financial boost will help the company overcome past setbacks and continue developing its heavy-lift rockets for future space missions.",
+"img": "https://techcrunch.com/wp-content/uploads/2026/01/blue-origin-new-glenn.jpg?resize=1200,941",
+"source": "TechCrunch"
 }
 ],
-"last_post_ts": 1796666548.528739,
+"last_post_ts": 1796669656.7167509,
 "titles": [
 [
 "10",
@@ -748,6 +757,29 @@
 "Really",
 "Replace",
 "iPhone"
+],
+[
+"10B",
+"Bezos",
+"Blue",
+"Origin",
+"Silicon",
+"Street",
+"Valley",
+"Wall",
+"raises",
+"who"
+],
+[
+"10",
+"Billion",
+"Blue",
+"External",
+"First",
+"Funding",
+"Origin",
+"Round",
+"Secures"
 ]
 ],
 "log": [
@@ -929,7 +961,19 @@
 "source": "Engadget",
 "cat": "Mobile",
 "link": "https://www.engadget.com/2335331/can-iphone-18-pro-replace-digital-camera/"
+},
+{
+"t": "2026-12-07T18:54:16.716791+00:00",
+"title": "Blue Origin Secures $10 Billion in First External Funding Round",
+"summary": "Blue Origin is bringing in outside investors for the first time to help finance its expensive space program after depending solely on its founder, Jeff Bezos, for over twenty years. The private space company revealed on Monday that it collected more than $10 billion in a Series A funding round, pushing its total company value past $140 billion. \n▫️ The funding round was led by Coatue and Jeff Bezos, alongside major financial institutions and technology companies like Amazon, Nvidia, and OpenAI.\n▫️ Company leaders plan to use this new money to accelerate the New Glenn rocket program by building more rockets and launching them more often.\n▫️ The New Glenn rocket first flew in January 2025 and successfully landed its booster on a drone ship during its second flight.\n▫️ After a rocket exploded during testing in May 2026, the company delayed its fourth launch to 2027 while working to return to flight.\n▫️ Blue Origin recently completed a hotfire test, which involves firing rocket engines while secured on the ground, and currently has eleven New Glenn rockets in production.\nThis major financial boost will help the company overcome past setbacks and continue developing its heavy-lift rockets for future space missions.",
+"img": "https://techcrunch.com/wp-content/uploads/2026/01/blue-origin-new-glenn.jpg?resize=1200,941",
+"imgs": [
+"https://techcrunch.com/wp-content/uploads/2026/01/blue-origin-new-glenn.jpg?resize=1200,941"
+],
+"source": "TechCrunch",
+"cat": "Space",
+"link": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/"
 }
 ],
-"last_run": "2026-12-07T18:49:47.724296+00:00"
+"last_run": "2026-12-07T18:54:16.717856+00:00"
 }
