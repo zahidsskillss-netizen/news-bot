@@ -299,7 +299,10 @@
 "https://thenextweb.com/news/alice-huang-doj-foreign-agent-probe-cbs",
 "https://www.theverge.com/tech/1051256/light-phone-app-store-tool-library",
 "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
-"https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/"
+"https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/",
+"https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+"https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+"https://www.engadget.com/2335331/can-iphone-18-pro-replace-digital-camera/"
 ],
 "first_seen": {
 "https://www.gsmarena.com/this_is_when_the_oneplus_pad_go_2r_is_launching_in_india-news-75796.php": 1796641660.9980602,
@@ -361,7 +364,8 @@
 "https://thenextweb.com/news/gemini-api-prices-double-carbon-argon-flash": 1796665540.6512287,
 "https://thenextweb.com/news/new-york-times-buys-letterboxd-330m": 1796665540.6512287,
 "https://thenextweb.com/news/ibm-mit-dynamic-short-convolutions-transformers-training-compute": 1796665540.6512287,
-"https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/": 1796666260.326487
+"https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/": 1796666260.326487,
+"https://www.engadget.com/2335331/can-iphone-18-pro-replace-digital-camera/": 1796666498.0402875
 },
 "fb_queue": [
 {
@@ -435,9 +439,15 @@
 "summary": "Reddit is rolling out worldwide safety updates to protect young users by limiting their access to certain features and mature material. The platform is taking these steps to comply with increasing pressure from regulators to make online spaces safer for minors.\n▫️ Teens can no longer use public profiles, have followers, or receive unrequested chat messages, as they must now start all chats themselves.\n▫️ Users under 18 or those predicted to be teens are blocked from viewing adult or Not Safe For Work content.\n▫️ The Safe Search filter is permanently locked on for all underage accounts and cannot be turned off.\n▫️ Quiet hours for notifications and restricted home feeds showing only followed communities are launching in the U.S. and European Union.\n▫️ An automated prediction model estimates user ages based on account details, history, and activity.\n▫️ Adults mistakenly labeled as teens can verify their actual age using app stores or third-party identity verification tools like Persona, or simply choose to keep using the restricted account without verifying.\n▫️ New parental control features are scheduled to arrive next year.\nThese new measures aim to create a much safer online environment for young people browsing the platform.",
 "img": "https://techcrunch.com/wp-content/uploads/2023/03/reddit-e1708636699632.jpg?resize=1200,800",
 "source": "TechCrunch"
+},
+{
+"title": "Can the iPhone 18 Pro Really Replace a Dedicated Digital Camera?",
+"summary": "This report explores whether the latest smartphone cameras can truly match the performance of traditional digital cameras.\n▫️ Smartphone sensors are physically smaller than those in dedicated cameras, meaning they capture less light and struggle more in dark environments.\n▫️ While the iPhone 18 Pro features a 48-megapixel sensor, its surface area is much smaller than the sensors found in mirrorless cameras like the Canon EOS R7 or Sony A7 V.\n▫️ Most smartphone lenses are made of plastic to keep devices lightweight and affordable, whereas dedicated cameras use high-quality glass lenses that offer better durability and optical clarity.\n▫️ Traditional camera lenses allow for true optical zoom and superior background blur, known as bokeh, without relying on artificial intelligence tricks.\n▫️ Dedicated cameras give users full manual control over settings like shutter speed, aperture, and ISO for greater creative flexibility.\nAlthough modern smartphones produce impressive pictures, physics and hardware limitations mean they still cannot fully replace professional digital cameras.",
+"img": "https://www.engadget.com/img/gallery/can-your-iphone-18-pro-really-replace-a-dedicated-digital-camera/l-intro-1796318544.jpg",
+"source": "Engadget"
 }
 ],
-"last_post_ts": 1796663385.7885346,
+"last_post_ts": 1796666548.528739,
 "titles": [
 [
 "10",
@@ -708,6 +718,28 @@
 "Stricter",
 "Teen",
 "Users"
+],
+[
+"18",
+"Can",
+"Pro",
+"camera",
+"dedicated",
+"digital",
+"iPhone",
+"really",
+"replace"
+],
+[
+"18",
+"Camera",
+"Can",
+"Dedicated",
+"Digital",
+"Pro",
+"Really",
+"Replace",
+"iPhone"
 ]
 ],
 "log": [
@@ -873,7 +905,23 @@
 "source": "TechCrunch",
 "cat": "Internet",
 "link": "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/"
+},
+{
+"t": "2026-12-07T18:02:28.528777+00:00",
+"title": "Can the iPhone 18 Pro Really Replace a Dedicated Digital Camera?",
+"summary": "This report explores whether the latest smartphone cameras can truly match the performance of traditional digital cameras.\n▫️ Smartphone sensors are physically smaller than those in dedicated cameras, meaning they capture less light and struggle more in dark environments.\n▫️ While the iPhone 18 Pro features a 48-megapixel sensor, its surface area is much smaller than the sensors found in mirrorless cameras like the Canon EOS R7 or Sony A7 V.\n▫️ Most smartphone lenses are made of plastic to keep devices lightweight and affordable, whereas dedicated cameras use high-quality glass lenses that offer better durability and optical clarity.\n▫️ Traditional camera lenses allow for true optical zoom and superior background blur, known as bokeh, without relying on artificial intelligence tricks.\n▫️ Dedicated cameras give users full manual control over settings like shutter speed, aperture, and ISO for greater creative flexibility.\nAlthough modern smartphones produce impressive pictures, physics and hardware limitations mean they still cannot fully replace professional digital cameras.",
+"img": "https://www.engadget.com/img/gallery/can-your-iphone-18-pro-really-replace-a-dedicated-digital-camera/l-intro-1796318544.jpg",
+"imgs": [
+"https://www.engadget.com/img/gallery/can-your-iphone-18-pro-really-replace-a-dedicated-digital-camera/l-intro-1796318544.jpg",
+"https://www.engadget.com/img/gallery/can-your-iphone-18-pro-really-replace-a-dedicated-digital-camera/intro-1796318544.jpg",
+"https://www.engadget.com/img/gallery/can-your-iphone-18-pro-really-replace-a-dedicated-digital-camera/size-matters-1796318546.jpg",
+"https://www.engadget.com/img/gallery/can-your-iphone-18-pro-really-replace-a-dedicated-digital-camera/glass-vs-plastic-1796318547.jpg",
+"https://www.engadget.com/img/gallery/can-your-iphone-18-pro-really-replace-a-dedicated-digital-camera/real-cameras-give-more-control-1796318548.jpg"
+],
+"source": "Engadget",
+"cat": "Mobile",
+"link": "https://www.engadget.com/2335331/can-iphone-18-pro-replace-digital-camera/"
 }
 ],
-"last_run": "2026-12-07T17:57:40.327240+00:00"
+"last_run": "2026-12-07T18:02:28.530235+00:00"
 }
