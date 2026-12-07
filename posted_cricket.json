@@ -615,16 +615,13 @@
 "https://www.crictracker.com/cricket-news/prema-rawat-called-into-indias-odi-squad-for-south-africa-tour-as-vaishnavi-sharma-ruled-out/",
 "https://www.crictracker.com/cricket-news/aakash-chopra-questions-gautam-gambhirs-stance-on-vice-captaincy-removals-5365/",
 "https://www.crictracker.com/cricket-news/reports-jasprit-bumrah-set-to-miss-some-tests-in-2027-border-gavaskar-trophy-as-india-plan-spin-tracks-3148/",
-"https://www.crictracker.com/cricket-news/arfan-holds-nerve-in-final-over-as-dubai-capitals-clinch-thriller-against-desert-vipers-0414/"
+"https://www.crictracker.com/cricket-news/arfan-holds-nerve-in-final-over-as-dubai-capitals-clinch-thriller-against-desert-vipers-0414/",
+"https://www.crictracker.com/cricket-news/india-test-captain-shubman-gill-meets-neymar-jr-at-abu-dhabi-grand-prix-5282/"
 ],
-"first_seen": {},
-"fb_queue": [
-{
-"title": "ویدرالډ د غوره ځلېدو وروسته بېرته د استرالیا ملي لوبډلې ته وبلل شو",
-"summary": "جېک ویدرالډ په شیفیلډ شیلډ سیالیو کې د غوره ځلېدو له امله یو ځل بیا د استرالیا په ملي لوبډله کې ځای ترلاسه کړی دی. ورته مهال، د لوېدیځې استرالیا سپین توپ اچونکی کوري روکیچیولي هم د خپلو سپین غوراويو په لړ کې د لومړۍ لوبې کولو لپاره تر ارزونې لاندې دی. استرالیا هڅه کوي چې خپلو سپین غوراويو ته پراختیا ورکړي.",
-"img": "http://p.imgci.com/db/PICTURES/CMS/426100/426115.jpg",
-"source": "ESPNcricinfo"
+"first_seen": {
+"https://www.crictracker.com/cricket-news/india-test-captain-shubman-gill-meets-neymar-jr-at-abu-dhabi-grand-prix-5282/": 1796621846.8337395
 },
+"fb_queue": [
 {
 "title": "ټرویس هېډ په پرت ښار کې د مینه والو د غبرګون په اړه هیله څرګنده کړه",
 "summary": "د استرالیا کرکټ ملي لوبډلې لوبغاړي ټرویس هېډ تمه ښودلې چې په پرت ښار کې به نندارچیان د خپل هېواد لوبډله ونه غندي. دا اندېښنه وروسته له هغې راپورته شوه چې ښايي ځايي مینه وال د خپل سيمه‌یيز لوبغاړي کیمرون بنکرافټ د ننګه کولو په موخه دا کار وکړي. نوموړي هیله څرګنده کړې چې خلک به یوازې د کرکټ له لوبې خوند اخیستو لپاره لوبغالي ته راشي.",
@@ -798,9 +795,15 @@
 "summary": "محمد عرفان په وروستي اور کې ۱۵ منډې دفاع کړې او دوبۍ کپیټلز ته یې د ډیزرټ وایپرز پر وړاندې د څلورو منډو بریا وګټله. دا د ILT20 سیالیو ۲۱مه لوبه وه چې د ۲۰۲۶ کال د ډسمبر په ۶مه ترسره شوه.",
 "img": "https://media.crictracker.com/media/attachments/1779868858301_Untitled-design---2026-05-27T133038.jpeg",
 "source": "CricTracker"
+},
+{
+"title": "شوبمن ګېل له نیمار سره ولیدل",
+"summary": "د هندوستان ټېسټ لوبډلې مشر شوبمن ګېل د ډسمبر په ۶مه په ابوظبي کې د فارمولا ۱ د وروستۍ سیالۍ پر مهال له برازیلي فوټبال ستوري نیمار جونیور سره لیدلي دي.",
+"img": "https://media.crictracker.com/media/attachments/1789467953890_FotoJet-(1).jpeg",
+"source": "CricTracker"
 }
 ],
-"last_post_ts": 1796621116.5080683,
+"last_post_ts": 1796621857.022101,
 "titles": [
 [
 "000",
@@ -2932,6 +2935,27 @@
 "زړه",
 "پورې",
 "کپیټلز"
+],
+[
+"Abu",
+"Dhabi",
+"Gill",
+"Grand",
+"India",
+"Jr",
+"Neymar",
+"Prix",
+"Shubman",
+"Test",
+"at",
+"captain",
+"meets"
+],
+[
+"شوبمن",
+"نیمار",
+"ولیدل",
+"ګېل"
 ]
 ],
 "log": [
@@ -4096,9 +4120,24 @@
 "source": "CricTracker",
 "cat": "کرکټ",
 "link": "https://www.crictracker.com/cricket-news/arfan-holds-nerve-in-final-over-as-dubai-capitals-clinch-thriller-against-desert-vipers-0414/"
+},
+{
+"t": "2026-12-07T05:37:37.022135+00:00",
+"title": "شوبمن ګېل له نیمار سره ولیدل",
+"summary": "د هندوستان ټېسټ لوبډلې مشر شوبمن ګېل د ډسمبر په ۶مه په ابوظبي کې د فارمولا ۱ د وروستۍ سیالۍ پر مهال له برازیلي فوټبال ستوري نیمار جونیور سره لیدلي دي.",
+"img": "https://media.crictracker.com/media/attachments/1789467953890_FotoJet-(1).jpeg",
+"imgs": [
+"https://media.crictracker.com/media/attachments/1789467953890_FotoJet-(1).jpeg",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fverified_badge.d38dfdcb.png&amp;w=40&amp;q=75",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75",
+"https://media.crictracker.com/web/small/media/attachments/1784812131237_Untitled-design---2026-07-23T183846.webp"
+],
+"source": "CricTracker",
+"cat": "کرکټ",
+"link": "https://www.crictracker.com/cricket-news/india-test-captain-shubman-gill-meets-neymar-jr-at-abu-dhabi-grand-prix-5282/"
 }
 ],
-"last_run": "2026-12-07T05:33:22.692953+00:00",
+"last_run": "2026-12-07T05:37:37.025363+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
