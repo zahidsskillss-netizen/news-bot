@@ -627,16 +627,13 @@
 "https://www.crictracker.com/cricket-appeal/top-3-bowlers-who-picked-the-most-wickets-in-smat-2026/",
 "https://www.crictracker.com/cricket-news/sri-lanka-name-15-member-squad-for-australia-odis-harshitha-samarawickrama-takes-charge-as-captain/",
 "https://www.crictracker.com/cricket-news/its-a-lot-of-responsibility-smriti-mandhana-on-leading-india-in-inaugural-womens-champions-trophy-1228/",
-"https://www.cricinfo.com/ci/content/story/1565921.html?ex_cid=OTC-RSS"
+"https://www.cricinfo.com/ci/content/story/1565921.html?ex_cid=OTC-RSS",
+"https://www.crictracker.com/cricket-news/open-for-kerala-and-score-a-century-sreesanth-urges-sanju-samson-not-to-despair-over-india-axe-4302/"
 ],
-"first_seen": {},
-"fb_queue": [
-{
-"title": "سوفي ډېوین د ډبلیو بي بي ایل سیالیو پرېښودو اعلان وکړ",
-"summary": "د نیوزیلینډ ۳۷ کلنې لوبغاړې سوفي ډېوین د سیکسرز پر وړاندې له پایلوب وروسته د ښځینه وو په بېګ بېش لیګ (WBBL) کې د خپلو لوبو پای ته رسولو اعلان وکړ. هغې د ډسمبر په ۵مه په نارت سډني اوول کې خپلو همکارو لوبغاړو ته په احساساتي خبرو کې خپله پرېکړه شریکه کړه.",
-"img": "https://media.crictracker.com/media/attachments/1794131091291_FotoJet---2026-11-08T151420.jpeg",
-"source": "CricTracker"
+"first_seen": {
+"https://www.crictracker.com/cricket-news/open-for-kerala-and-score-a-century-sreesanth-urges-sanju-samson-not-to-despair-over-india-axe-4302/": 1796629764.4164355
 },
+"fb_queue": [
 {
 "title": "ډوپلیسی: جانسن نړیوال کرکټ ته ارزښت ورکړی",
 "summary": "پخواني سویلي افریقایي لوبغاړي فاف ډوپلیسی ویلي چې مارکو جانسن په T20 لیګونو کې د لوبېدو پر ځای نړیوال کرکټ او د یو ورځنیو نړیوال جام ته لومړیتوب ورکړی دی. هغه زیاته کړه چې د نړۍ ګڼ شمیر نور شل اوریز لیګونه هم لوبغاړو ته د خپلو خوښو سیالیو د ټاکلو واک ورکوي.",
@@ -810,9 +807,15 @@
 "summary": "هندي کرکټ ستورې سمرېتي مندهانا ویلي چې د ۲۰۲۷ کال د ښځینه چمپینز ټرافۍ لپاره د ملي لوبډل مشرۍ پر غاړه اخیستل یو لوی مسؤلیت دی. د یادونې وړ ده چې دا لومړنۍ سیالۍ به د راتلونکي کال د فبروري په ۱۴مه نېټه په ممبی او وډودرا کې پيل شي.",
 "img": "https://media.crictracker.com/media/attachments/1761241813988_Smriti-Mandhana.jpeg",
 "source": "CricTracker"
+},
+{
+"title": "سریسانت سانجو سامسن ته د کورنیو لوبو سپارښتنه وکړه",
+"summary": "پخواني هندي چټک توپ اچونکي سریسانت له هندۍ شل اوریزې لوبډلې څخه د سانجو سامسن د لرې کېدو په غبرګون کې ورته ویلي چې په کورنیو سیالیو کې د کېرالا لپاره خپله لوبه وکړي او سیزلۍ وکړي. هغه هڅه کړې چې سامسن په دې سره هڅولی وي چې ناامیده نه شي.",
+"img": "https://media.crictracker.com/media/attachments/1782970351404_Untitled-design---2026-07-02T110200.jpeg",
+"source": "CricTracker"
 }
 ],
-"last_post_ts": 1796627569.5600915,
+"last_post_ts": 1796629774.281389,
 "titles": [
 [
 "000",
@@ -3063,6 +3066,29 @@
 "مسؤلیت",
 "مشري",
 "مندهانا"
+],
+[
+"India",
+"Kerala",
+"Open",
+"Samson",
+"Sanju",
+"Sreesanth",
+"axe",
+"century",
+"despair",
+"not",
+"score",
+"urges"
+],
+[
+"سامسن",
+"سانجو",
+"سریسانت",
+"سپارښتنه",
+"لوبو",
+"وکړه",
+"کورنیو"
 ]
 ],
 "log": [
@@ -4301,9 +4327,25 @@
 "source": "CricTracker",
 "cat": "کرکټ",
 "link": "https://www.crictracker.com/cricket-news/its-a-lot-of-responsibility-smriti-mandhana-on-leading-india-in-inaugural-womens-champions-trophy-1228/"
+},
+{
+"t": "2026-12-07T07:49:34.281428+00:00",
+"title": "سریسانت سانجو سامسن ته د کورنیو لوبو سپارښتنه وکړه",
+"summary": "پخواني هندي چټک توپ اچونکي سریسانت له هندۍ شل اوریزې لوبډلې څخه د سانجو سامسن د لرې کېدو په غبرګون کې ورته ویلي چې په کورنیو سیالیو کې د کېرالا لپاره خپله لوبه وکړي او سیزلۍ وکړي. هغه هڅه کړې چې سامسن په دې سره هڅولی وي چې ناامیده نه شي.",
+"img": "https://media.crictracker.com/media/attachments/1782970351404_Untitled-design---2026-07-02T110200.jpeg",
+"imgs": [
+"https://media.crictracker.com/media/attachments/1782970351404_Untitled-design---2026-07-02T110200.jpeg",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fverified_badge.d38dfdcb.png&amp;w=40&amp;q=75",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75",
+"https://media.crictracker.com/web/small/media/attachments/1771932278939_FotoJet---2026-02-24T165413.webp",
+"https://media.crictracker.com/web/small/media/attachments/1796570933739_Baroda.webp"
+],
+"source": "CricTracker",
+"cat": "کرکټ",
+"link": "https://www.crictracker.com/cricket-news/open-for-kerala-and-score-a-century-sreesanth-urges-sanju-samson-not-to-despair-over-india-axe-4302/"
 }
 ],
-"last_run": "2026-12-07T07:45:20.567847+00:00",
+"last_run": "2026-12-07T07:49:34.284972+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
