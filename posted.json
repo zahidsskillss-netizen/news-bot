@@ -751,9 +751,10 @@
 "https://www.bbc.com/pashto/articles/c3grepyyrr0no?at_medium=RSS&at_campaign=rss",
 "https://www.ariananews.af/ps/%d9%88%d8%b2%db%8c%d8%b1-%d8%aa%d8%ac%d8%a7%d8%b1%d8%aa-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a8%d9%86%d8%af%d8%b1-%da%86%d8%a7%d8%a8%d9%87%d8%a7%d8%b1-%d8%a8%d8%a7%db%8c%d8%af/",
 "https://www.ariananews.af/ps/%d9%87%d9%86%d8%af-%d8%af%db%90-%d8%af-%d9%88%d9%84%d8%b3%d9%88%d8%a7%d9%84%db%8c%d9%88-%d8%af-%d8%b1%d9%88%d8%ba%d8%aa%d9%88%d9%86%d9%88%d9%86%d9%88-%d9%be%d9%87-%d8%b3%d9%85%d8%a8%d8%a7%d9%84%d9%88/",
-"https://shamshadnews.com/%d8%af-%d8%b2%d8%b1-%d9%bc%d9%86%d9%87-%d8%b3%d9%85%d9%86%d9%bc%d9%88-%d9%85%d8%ad%d9%85%d9%88%d9%84%d9%87-%d9%be%d9%87-%d9%84%d9%88%d9%85%da%93%d9%8a-%da%81%d9%84-%d8%af-%d9%87%d8%b1%d8%a7%d8%aa/"
+"https://shamshadnews.com/%d8%af-%d8%b2%d8%b1-%d9%bc%d9%86%d9%87-%d8%b3%d9%85%d9%86%d9%bc%d9%88-%d9%85%d8%ad%d9%85%d9%88%d9%84%d9%87-%d9%be%d9%87-%d9%84%d9%88%d9%85%da%93%d9%8a-%da%81%d9%84-%d8%af-%d9%87%d8%b1%d8%a7%d8%aa/",
+"https://shamshadnews.com/%d8%a8%d8%af%d8%ae%d8%b4%d8%a7%d9%86-%da%a9%db%90-%d8%af-%db%8c%d9%88%d9%87-%d8%b3%d8%aa%d8%b1-%d8%b3%d9%88%d8%af%d8%a7%da%ab%d8%b1%db%8c%d8%b2-%d9%85%d8%b1%da%a9%d8%b2-%d8%ac%d9%88%da%93%d9%88%d9%84/"
 ],
-"last_run": "2026-12-08T10:19:47.009332+00:00",
+"last_run": "2026-12-08T10:29:31.269400+00:00",
 "titles": [
 [
 "اندېښ",
@@ -3826,6 +3827,22 @@
 "ورسېده",
 "ټنه",
 "پریان"
+],
+[
+"بدخشان",
+"جوړولو",
+"ستر",
+"سوداګریز",
+"مرکز",
+"پیل",
+"چارې",
+"یوه"
+],
+[
+"بدخشان",
+"جوړېدل",
+"سوداګریز",
+"مرکز"
 ]
 ],
 "log": [
@@ -5480,8 +5497,30 @@
 "source": "شمشاد نیوز",
 "cat": "اقتصاد",
 "link": "https://shamshadnews.com/%d8%af-%d8%b2%d8%b1-%d9%bc%d9%86%d9%87-%d8%b3%d9%85%d9%86%d9%bc%d9%88-%d9%85%d8%ad%d9%85%d9%88%d9%84%d9%87-%d9%be%d9%87-%d9%84%d9%88%d9%85%da%93%d9%8a-%da%81%d9%84-%d8%af-%d9%87%d8%b1%d8%a7%d8%aa/"
+},
+{
+"t": "2026-12-08T10:29:31.265242+00:00",
+"title": "بدخشان کې د سوداګریز مرکز جوړېدل",
+"summary": "په بدخشان ولایت کې د یو لوی سوداګریز مرکز د جوړولو چارې په رسمي توګه پیل شوې. دغه اقدام به په سیمه کې سوداګریزو فعالیتونو ته وده ورکړي.",
+"img": "https://shamshadnews.com/wp-content/uploads/2026/12/بدخشان.jpg",
+"imgs": [
+"https://shamshadnews.com/wp-content/uploads/2026/12/بدخشان.jpg"
+],
+"source": "شمشاد نیوز",
+"cat": "اقتصاد",
+"link": "https://shamshadnews.com/%d8%a8%d8%af%d8%ae%d8%b4%d8%a7%d9%86-%da%a9%db%90-%d8%af-%db%8c%d9%88%d9%87-%d8%b3%d8%aa%d8%b1-%d8%b3%d9%88%d8%af%d8%a7%da%ab%d8%b1%db%8c%d8%b2-%d9%85%d8%b1%da%a9%d8%b2-%d8%ac%d9%88%da%93%d9%88%d9%84/"
 }
 ],
-"first_seen": {},
-"last_post_ts": 1796723298.08952
+"first_seen": {
+"https://shamshadnews.com/%d8%a8%d8%af%d8%ae%d8%b4%d8%a7%d9%86-%da%a9%db%90-%d8%af-%db%8c%d9%88%d9%87-%d8%b3%d8%aa%d8%b1-%d8%b3%d9%88%d8%af%d8%a7%da%ab%d8%b1%db%8c%d8%b2-%d9%85%d8%b1%da%a9%d8%b2-%d8%ac%d9%88%da%93%d9%88%d9%84/": 1796725660.2674398
+},
+"last_post_ts": 1796725771.2652116,
+"fb_queue": [
+{
+"title": "بدخشان کې د سوداګریز مرکز جوړېدل",
+"summary": "په بدخشان ولایت کې د یو لوی سوداګریز مرکز د جوړولو چارې په رسمي توګه پیل شوې. دغه اقدام به په سیمه کې سوداګریزو فعالیتونو ته وده ورکړي.",
+"img": "https://shamshadnews.com/wp-content/uploads/2026/12/بدخشان.jpg",
+"source": "شمشاد نیوز"
+}
+]
 }
