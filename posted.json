@@ -730,7 +730,7 @@
 "https://www.bbc.com/pashto/articles/cmqx5llqen7jo?at_medium=RSS&at_campaign=rss",
 "https://shamshadnews.com/%d9%85%d8%aa%d9%82%d9%8a-%d9%87%da%85%d9%87-%da%a9%d9%88%d9%88-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d9%84%d9%87-%d9%85%d8%b5%d8%b1%d9%81%d9%8a-%d9%be%d8%b1-%d8%aa%d9%88%d9%84%db%8c/"
 ],
-"last_run": "2026-12-08T04:27:38.940603+00:00",
+"last_run": "2026-12-08T04:31:43.127483+00:00",
 "titles": [
 [
 "اندېښ",
@@ -5128,15 +5128,7 @@
 }
 ],
 "first_seen": {
-"https://shamshadnews.com/%d9%85%d8%aa%d9%82%d9%8a-%d9%87%da%85%d9%87-%da%a9%d9%88%d9%88-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d9%84%d9%87-%d9%85%d8%b5%d8%b1%d9%81%d9%8a-%d9%be%d8%b1-%d8%aa%d9%88%d9%84%db%8c/": 1796704046.990009
+"https://www.bbc.com/pashto/articles/c65y1x1d312ro?at_medium=RSS&at_campaign=rss": 1796704303.127213
 },
-"last_post_ts": 1796704058.9366093,
-"fb_queue": [
-{
-"title": "د افغانستان پر تولیدي هېواد بدلېدو هڅې روانې دي",
-"summary": "د بهرنیو چارو سرپرست وزیر امیر خان متقي ویلي، چې هڅې یې پیل کړې ترڅو افغانستان له یوه مصرفي هېواد څخه په تولیدي هېواد بدل شي. نوموړي په دې برخه کې د هېواد پر ځانبسیاینې او د اقتصادي بنسټونو پر پیاوړتیا ټینګار کړی دی.",
-"img": "https://shamshadnews.com/wp-content/uploads/2026/12/متقي-تهران.jpg",
-"source": "شمشاد نیوز"
-}
-]
+"last_post_ts": 1796704058.9366093
 }
