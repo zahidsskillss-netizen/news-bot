@@ -731,7 +731,7 @@
 "https://shamshadnews.com/%d9%85%d8%aa%d9%82%d9%8a-%d9%87%da%85%d9%87-%da%a9%d9%88%d9%88-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d9%84%d9%87-%d9%85%d8%b5%d8%b1%d9%81%d9%8a-%d9%be%d8%b1-%d8%aa%d9%88%d9%84%db%8c/",
 "https://shamshadnews.com/%d8%b1%d9%88%d8%ba%d8%aa%d9%88%d9%86%d9%88%d9%86%d9%88-%d8%aa%d9%87-%d8%af-%d8%ae%d8%af%d9%85%d8%a7%d8%aa%d9%88-%d9%85%d8%b9%db%8c%d8%a7%d8%b1%d9%8a-%da%a9%d9%88%d9%84%d9%88-%d9%84%d9%be%d8%a7%d8%b1/"
 ],
-"last_run": "2026-12-08T04:55:37.607893+00:00",
+"last_run": "2026-12-08T04:59:46.395256+00:00",
 "titles": [
 [
 "اندېښ",
@@ -5160,16 +5160,7 @@
 }
 ],
 "first_seen": {
-"https://www.bbc.com/pashto/articles/c65y1x1d312ro?at_medium=RSS&at_campaign=rss": 1796704303.127213,
-"https://shamshadnews.com/%d8%b1%d9%88%d8%ba%d8%aa%d9%88%d9%86%d9%88%d9%86%d9%88-%d8%aa%d9%87-%d8%af-%d8%ae%d8%af%d9%85%d8%a7%d8%aa%d9%88-%d9%85%d8%b9%db%8c%d8%a7%d8%b1%d9%8a-%da%a9%d9%88%d9%84%d9%88-%d9%84%d9%be%d8%a7%d8%b1/": 1796705718.6196487
+"https://www.bbc.com/pashto/articles/c65y1x1d312ro?at_medium=RSS&at_campaign=rss": 1796704303.127213
 },
-"last_post_ts": 1796705737.6048388,
-"fb_queue": [
-{
-"title": "روغتونونو ته د روغتیايي خدماتو د معیاري کولو لپاره وخت ورکړ شو",
-"summary": "د هېواد په کچه ټولو روغتونونو ته امر شوی ترڅو خپل خدمات په شپږو میاشتو کې دننه د معیارونو برابر کړي. دا پرېکړه د روغتیايي چارو د ښه والي او خلکو ته د ښو خدماتو رسولو په موخه شوې ده.",
-"img": "https://shamshadnews.com/wp-content/uploads/2026/12/ولي-حقان.jpg",
-"source": "شمشاد نیوز"
-}
-]
+"last_post_ts": 1796705737.6048388
 }
