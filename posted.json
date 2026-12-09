@@ -770,9 +770,10 @@
 "https://www.bbc.com/pashto/articles/cx62pd0v43z9o?at_medium=RSS&at_campaign=rss",
 "https://shamshadnews.com/%d9%85%d9%86%d8%b5%d9%88%d8%b1-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%da%ab%d8%a7%d9%88%d9%86%da%89%db%8c%d9%88-%d9%87%db%90%d9%88%d8%a7%d8%af%d9%88%d9%86%d9%88-%d8%af-%d8%aa/",
 "https://www.ariananews.af/ps/%d8%af-%d8%b3%d8%b9%d9%88%d8%af%d9%8a-%d8%b9%d8%b1%d8%a8%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d8%b1%db%8c%d8%a7%d8%b6-%d9%be%d8%b1%d9%be%d8%a7%da%86%d8%a7%d9%87%d9%8a-%d8%a8%d8%b1%d8%ac-%d8%af/",
-"https://www.ariananews.af/ps/%d9%be%d9%87-%da%a9%d8%a7%d8%a8%d9%84-%da%a9%db%90-%d8%af-%da%a9%d8%a7%d8%b1%d9%85%d9%88%d9%86%d8%af%d9%86%db%90-%d9%84%d9%88%d9%85%da%93%d9%86%db%8c-%d9%86%d9%86%d8%af%d8%a7%d8%b1%d8%aa%d9%88%d9%86/"
+"https://www.ariananews.af/ps/%d9%be%d9%87-%da%a9%d8%a7%d8%a8%d9%84-%da%a9%db%90-%d8%af-%da%a9%d8%a7%d8%b1%d9%85%d9%88%d9%86%d8%af%d9%86%db%90-%d9%84%d9%88%d9%85%da%93%d9%86%db%8c-%d9%86%d9%86%d8%af%d8%a7%d8%b1%d8%aa%d9%88%d9%86/",
+"https://shamshadnews.com/%d8%af-%da%a9%d8%a7%d8%a8%d9%84-%d8%b3%db%8c%d9%86%d8%af-%d9%be%d8%a7%da%a9%d9%88%d9%84%d9%88%d8%8c-%d8%a8%db%8c%d8%a7%d8%b1%d8%ba%d9%88%d9%86%db%90-%d8%a7%d9%88-%d8%b3%d8%a7%d8%aa%d9%86%db%90-%d9%86/"
 ],
-"last_run": "2026-12-09T09:49:00.951500+00:00",
+"last_run": "2026-12-09T09:54:50.963423+00:00",
 "titles": [
 [
 "اندېښ",
@@ -3919,6 +3920,26 @@
 "پرانیستل",
 "کابل",
 "کارموندنې"
+],
+[
+"بیارغونې",
+"تایید",
+"ساتنې",
+"سیند",
+"شوه",
+"طرحه",
+"نوې",
+"پاکولو",
+"کابل"
+],
+[
+"بیارغونې",
+"سیند",
+"شوه",
+"طرحه",
+"منظوره",
+"پاکولو",
+"کابل"
 ]
 ],
 "log": [
@@ -5625,8 +5646,30 @@
 "source": "اریانا نیوز پښتو",
 "cat": "اقتصاد",
 "link": "https://www.ariananews.af/ps/%d9%be%d9%87-%da%a9%d8%a7%d8%a8%d9%84-%da%a9%db%90-%d8%af-%da%a9%d8%a7%d8%b1%d9%85%d9%88%d9%86%d8%af%d9%86%db%90-%d9%84%d9%88%d9%85%da%93%d9%86%db%8c-%d9%86%d9%86%d8%af%d8%a7%d8%b1%d8%aa%d9%88%d9%86/"
+},
+{
+"t": "2026-12-09T09:54:50.959113+00:00",
+"title": "د کابل سیند د پاکولو او بیارغونې طرحه منظوره شوه",
+"summary": "د کابل سیند د بنسټیز پاکولو، ساتنې او بیارغونې لپاره نوې طرحه تایید شوه. دا پرېکړه د ښاري نظم او د چاپېریال د ښه‌والي په موخه شوې ده.",
+"img": "https://shamshadnews.com/wp-content/uploads/2026/12/کابل-سیند.jpg",
+"imgs": [
+"https://shamshadnews.com/wp-content/uploads/2026/12/کابل-سیند.jpg"
+],
+"source": "شمشاد نیوز",
+"cat": "ټولنه",
+"link": "https://shamshadnews.com/%d8%af-%da%a9%d8%a7%d8%a8%d9%84-%d8%b3%db%8c%d9%86%d8%af-%d9%be%d8%a7%da%a9%d9%88%d9%84%d9%88%d8%8c-%d8%a8%db%8c%d8%a7%d8%b1%d8%ba%d9%88%d9%86%db%90-%d8%a7%d9%88-%d8%b3%d8%a7%d8%aa%d9%86%db%90-%d9%86/"
 }
 ],
-"first_seen": {},
-"last_post_ts": 1796803109.8100557
+"first_seen": {
+"https://shamshadnews.com/%d8%af-%da%a9%d8%a7%d8%a8%d9%84-%d8%b3%db%8c%d9%86%d8%af-%d9%be%d8%a7%da%a9%d9%88%d9%84%d9%88%d8%8c-%d8%a8%db%8c%d8%a7%d8%b1%d8%ba%d9%88%d9%86%db%90-%d8%a7%d9%88-%d8%b3%d8%a7%d8%aa%d9%86%db%90-%d9%86/": 1796809979.0623307
+},
+"last_post_ts": 1796810090.959075,
+"fb_queue": [
+{
+"title": "د کابل سیند د پاکولو او بیارغونې طرحه منظوره شوه",
+"summary": "د کابل سیند د بنسټیز پاکولو، ساتنې او بیارغونې لپاره نوې طرحه تایید شوه. دا پرېکړه د ښاري نظم او د چاپېریال د ښه‌والي په موخه شوې ده.",
+"img": "https://shamshadnews.com/wp-content/uploads/2026/12/کابل-سیند.jpg",
+"source": "شمشاد نیوز"
+}
+]
 }
