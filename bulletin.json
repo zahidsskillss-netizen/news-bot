@@ -2,49 +2,107 @@
  "offset": 68976453,
  "owner": 440243088,
  "current": {
-  "id": "20261209-1204",
-  "slot": "noon",
-  "label": "غرمني",
-  "created": 1796801665.8725555,
+  "id": "20261209-1801",
+  "slot": "evening",
+  "label": "ماښامني",
+  "created": 1796823097.5074444,
   "segs": [
    {
-    "title": "ریاض کې د حوثیانو توغندیز بريد",
-    "summary": "سعودي چارواکو ویلي چې د پلازمېنې ریاض پر برج المملکه ودانۍ د حوثي یاغیانو د توغندیو د شنډولو پر مهال لږترلږه ۱۳ کسان ټپیان شوي دي. دغه برید د سه شنبې په شپه ترسره شوی دی.",
-    "script": "السلام علیکم! د بصرام ټي وي غرمني خبرونو ته ښه راغلاست. نن ۹ دسمبر ۲۰۲۶ ده. لومړی خبر: سعودي چارواکو ویلي، د پلازمېنې ریاض پر «المملکه» ودانۍ د حوثي یاغیانو د توغندیو د شنډولو پر مهال لږترلږه ۱۳ کسان ټپیان شوي دي. دغه توغندیز بريد د سه شنبې په شپه ترسره شوی دی.",
-    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/4ceb/live/cfec2740-f38b-11f1-9e7d-d1c719f0455f.jpg",
+    "title": "په روان کال کې په افغانستان کې د ایچ آی وي ۴۰۰ نوې پېښې ثبت شوې",
+    "summary": "د عامې روغتیا وزارت په یوه خبري غونډه کې وویل چې سږ کال په هېواد کې د ایچ آی وي له څلور سوه ډېرې نوې پېښې ثبت شوي دي. د دغو تازه پېښو په ثبتېدو سره په هېواد کې پر دې ناروغۍ د اخته کسانو ټول شمېر ۴۵۹۴ تنو ته ورسېد. دا شمېرې د روغتیا وزارت د مرستیال عبدالبولي حقاني په مشرۍ د عامه پوهاوي په یو کنفرانس کې خپرې شوې.",
+    "script": "السلام علیکم! د بصرام ټي وي ماښامني خبرونو ته ښه راغلاست. نن ۹ دسمبر ۲۰۲۶ ده. لومړی خبر: د عامې روغتیا وزارت په یوه خبري غونډه کې وویل چې سږ کال په هېواد کې د ایچ آی وي له څلور سوه ډېرې نوې پېښې ثبت شوې دي. \n\nد دغو تازه پېښو په ثبتېدو سره، په هېواد کې پر دې ناروغۍ د اخته کسانو ټول شمېر څلور زره پنځه سوه څلور نوي تنو ته ورسېد. \n\nدا شمېرې د روغتیا وزارت د مرستیال عبدالبولي حقاني په مشرۍ د عامه پوهاوي په یو کنفرانس کې خپرې شوې.",
+    "img": "https://www.ariananews.af/wp-content/uploads/2026/12/HIV.webp",
     "imgs": [
-     "https://ichef.bbci.co.uk/news/1200/branded_pashto/4ceb/live/cfec2740-f38b-11f1-9e7d-d1c719f0455f.jpg",
-     "https://ichef.bbci.co.uk/images/ic/512xn/p0ps774w.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/4c9c/live/28c87420-f343-11f1-85b3-b3e77eab7443.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6098/live/835702f0-f24c-11f1-99b6-a35a62fa4264.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/c8d3/live/03328bd0-ec02-11f1-869f-09f725991889.png.webp"
+     "https://www.ariananews.af/wp-content/uploads/2026/12/HIV.webp"
     ],
-    "link": "https://www.bbc.com/pashto/articles/cx62pd0v43z9o?at_medium=RSS&at_campaign=rss",
+    "link": "https://www.ariananews.af/ps/more-than-400-people-diagnosed-with-hiv-in-afghanistan-this-year/",
+    "source": "اریانا نیوز پښتو",
+    "cat": "روغتیا"
+   },
+   {
+    "title": "په ایران کې د انفلونزا او انرژۍ بحران له امله عمومي رخصتي شوه",
+    "summary": "د ایران حکومت په ټول هېواد کې د ناڅاپي عمومي رخصتۍ خبر ورکړی دی. دا پرېکړه د انفلونزا د پراختیا او د سوځېدو وړ توکو د کمښت په غبرګون کې شوې ده. د چارواکو په خبره، موخه یې د انرژۍ سپما او د ناروغۍ مخنیوی دی.",
+    "script": "د ایران حکومت په ټول هېواد کې د ناڅاپي عمومي رخصتۍ خبر ورکړی دی. دا پرېکړه د انفلونزا د پراختیا او د انرژۍ د کمښت په غبرګون کې شوې ده. د چارواکو په خبره، د دې رخصتۍ موخه د انرژۍ سپما او د ناروغۍ مخنیوی دی.",
+    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/105e/live/a3ae0cd0-f3bc-11f1-99b6-a35a62fa4264.jpg",
+    "imgs": [
+     "https://ichef.bbci.co.uk/news/1200/branded_pashto/105e/live/a3ae0cd0-f3bc-11f1-99b6-a35a62fa4264.jpg",
+     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/105e/live/a3ae0cd0-f3bc-11f1-99b6-a35a62fa4264.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/cdde/live/8c882030-f3a9-11f1-a094-5fdc692f3e33.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/4ceb/live/cfec2740-f38b-11f1-9e7d-d1c719f0455f.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/f5eb/live/f8c86150-db59-11f1-a701-fddedf244c16.png.webp"
+    ],
+    "link": "https://www.bbc.com/pashto/articles/cmedqpeejd7do?at_medium=RSS&at_campaign=rss",
     "source": "بي بي سي پښتو",
     "cat": "نړۍ"
    },
    {
-    "title": "د افغان ځواکونو په ځوابي بريد کې پاکستان ته مرګژوبله اوښتې",
-    "summary": "د افغانستان دفاع وزارت په ډاګه کړې چې پر پاکستاني استخباراتي مرکز د ځوابي بريد پر مهال ۲۴ کسان مړه او ټپیان شول. دغه وزارت خبرداری ورکړی چې که د پاکستان پوځ بیاځلي د افغانستان خاورې ته تېری وکړي، له سخت او غاښ ماتونکي ځواب سره به مخ شي.",
-    "script": "د افغانستان دفاع وزارت په ډاګه کړې، چې پر یو پاکستاني استخباراتي مرکز د ځوابي بريد پر مهال ۲۴ کسان مړه او ټپیان شوي دي. دغه وزارت خبرداری ورکړی؛ که د پاکستان پوځ بیاځلي د افغانستان خاورې ته تېری وکړي، له سخت او غاښ ماتونکي ځواب سره به مخ شي. دا وو د نن خبرونه. له موږ سره د ملګرتیا مننه، د الله په امان.",
-    "img": "https://www.ariananews.af/wp-content/uploads/2024/08/MoD.jpg",
+    "title": "په نړۍ کې د خبریالانو وژنې کمې، خو تاوتریخوالی زیات شوی",
+    "summary": "د راپورونو له مخې، په تېر کال کې په نړۍ کې د وژل شویو خبریالانو شمېر راکم شوی، چې یو لامل یې په غزه کې د مرګ ژوبلو کمېدل دي. سره له دې هم، پر خبریالانو د تاوتریخوالي پېښې لوړې پاتې شوې دي او په سیمه کې د خبریالانو وژل کېدل د اسراییلي ځواکونو له لوري لا هم دوام لري.",
+    "script": "په نړۍ کې د خبریالانو د وژنې پېښې کمې شوې، خو پر رسنیو کارکوونکو تاوتریخوالی لا هم لوړ پاتې دی. د راپورونو له مخې، په تېر کال کې د وژل شویو خبریالانو د شمېر د کمېدو یو لامل په غزه کې د مرګ ژوبلو کمېدل دي؛ خو تر څنګ یې په سیمه کې د اسراییلي ځواکونو له لوري د خبریالانو وژل کېدل لا هم دوام لري.",
+    "img": "https://www.ariananews.af/wp-content/uploads/2026/12/Media.png",
     "imgs": [
-     "https://www.ariananews.af/wp-content/uploads/2024/08/MoD.jpg"
+     "https://www.ariananews.af/wp-content/uploads/2026/12/Media.png"
     ],
-    "link": "https://www.ariananews.af/ps/afghanistans-retaliatory-strikes-on-pakistan-intelligence-site-killed-or-wounded-24-mod/",
+    "link": "https://www.ariananews.af/ps/deadly-attacks-on-journalists-fall-worldwide-although-protest-related-violence-surges-in-france/",
+    "source": "اریانا نیوز پښتو",
+    "cat": "نړۍ"
+   },
+   {
+    "title": "نتنیاهو د لومړي وزیر له څوکۍ ل لرې کېدو په درشل کې",
+    "summary": "د اسرائیلو د پوځ پخواني لوی درستیز او د منځلاري ګوند مشر ګادي ایزنکوټ اعلان کړی چې د بېړني حکومت جوړولو ته چمتو دی. دغه اقدام د لومړي وزیر بنیامین نتنیاهو د واکمنۍ پای ته رسولو او د هغه د ځایناستي کېدو په لور یو بل مهم ګام بلل شوی دی.",
+    "script": "د اسرائیلو د پوځ پخواني لوی درستیز او د منځلاري ګوند مشر، ګادي ایزنکوټ اعلان کړی چې د بېړني حکومت جوړولو ته چمتو دی. دغه پرمختګ د لومړي وزیر بنیامین نتنیاهو د واکمنۍ پای ته رسولو او د هغه د ځایناستي کېدو په لور یو بل مهم ګام بلل شوی دی.",
+    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/f5eb/live/f8c86150-db59-11f1-a701-fddedf244c16.png",
+    "imgs": [
+     "https://ichef.bbci.co.uk/news/1200/branded_pashto/f5eb/live/f8c86150-db59-11f1-a701-fddedf244c16.png",
+     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/f5eb/live/f8c86150-db59-11f1-a701-fddedf244c16.png.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/cdde/live/8c882030-f3a9-11f1-a094-5fdc692f3e33.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/4ceb/live/cfec2740-f38b-11f1-9e7d-d1c719f0455f.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/c8d3/live/03328bd0-ec02-11f1-869f-09f725991889.png.webp"
+    ],
+    "link": "https://www.bbc.com/pashto/articles/cqrmgpznjx9zo?at_medium=RSS&at_campaign=rss",
+    "source": "بي بي سي پښتو",
+    "cat": "نړۍ"
+   },
+   {
+    "title": "د کابل سیند د پاکولو او بیارغونې طرحه منظوره شوه",
+    "summary": "د کابل سیند د بنسټیز پاکولو، ساتنې او بیارغونې لپاره نوې طرحه تایید شوه. دا پرېکړه د ښاري نظم او د چاپېریال د ښه‌والي په موخه شوې ده.",
+    "script": "د کابل سیند د بنسټیز پاکولو، ساتنې او بیارغونې لپاره نوې طرحه تایید شوه. دا پرېکړه د ښاري نظم او د چاپېریال د ښه‌والي په موخه شوې ده. د دې طرحې په پلي کېدو سره به د سیند په اوږدو کې شته ستونزې هوارې شي او چاپېریال به ورسره سمسور شي.",
+    "img": "https://shamshadnews.com/wp-content/uploads/2026/12/کابل-سیند.jpg",
+    "imgs": [
+     "https://shamshadnews.com/wp-content/uploads/2026/12/کابل-سیند.jpg"
+    ],
+    "link": "https://shamshadnews.com/%d8%af-%da%a9%d8%a7%d8%a8%d9%84-%d8%b3%db%8c%d9%86%d8%af-%d9%be%d8%a7%da%a9%d9%88%d9%84%d9%88%d8%8c-%d8%a8%db%8c%d8%a7%d8%b1%d8%ba%d9%88%d9%86%db%90-%d8%a7%d9%88-%d8%b3%d8%a7%d8%aa%d9%86%db%90-%d9%86/",
+    "source": "شمشاد نیوز",
+    "cat": "ټولنه"
+   },
+   {
+    "title": "په کابل کې د کارموندنې لومړنی نندارتون پرانیستل شو",
+    "summary": "په کابل کې د کارموندنې لومړنی نندارتون د ریاست‌الوزراء د اداري مرستیال په حضور کې پرانیستل شو. مولوي عبدالسلام حنفي په دې مراسمو کې وویل چې هېواد ته د راستنو شویو کډوالو د ثبت او په کارونو د ګومارلو لپاره په پولو کې ځانګړې کمېټې جوړې شوې دي.",
+    "script": "په کابل کې د کارموندنې لومړنی نندارتون د ریاست‌الوزراء د اداري مرستیال په حضور کې پرانیستل شو. مولوي عبدالسلام حنفي په دې مراسمو کې وویل، هېواد ته د راستنو شویو کډوالو د ثبت او په کارونو د ګومارلو لپاره په پولو کې ځانګړې کمېټې جوړې شوې دي.",
+    "img": "https://www.ariananews.af/wp-content/uploads/2026/12/Job-Fair.jpg",
+    "imgs": [
+     "https://www.ariananews.af/wp-content/uploads/2026/12/Job-Fair.jpg"
+    ],
+    "link": "https://www.ariananews.af/ps/%d9%be%d9%87-%da%a9%d8%a7%d8%a8%d9%84-%da%a9%db%90-%d8%af-%da%a9%d8%a7%d8%b1%d9%85%d9%88%d9%86%d8%af%d9%86%db%90-%d9%84%d9%88%d9%85%da%93%d9%86%db%8c-%d9%86%d9%86%d8%af%d8%a7%d8%b1%d8%aa%d9%88%d9%86/",
+    "source": "اریانا نیوز پښتو",
+    "cat": "اقتصاد"
+   },
+   {
+    "title": "کابل کې درې وسله‌وال غله وژل شوي",
+    "summary": "په کابل کې امنیتي ځواکونو د عملیاتو پر مهال درې وسله‌وال غله وژلي دي. له وژلو شویو کسانو څخه درې میله وسلې هم د امنيتي ځواکونو لاس ته ورغلې دي.",
+    "script": "په کابل کې امنیتي ځواکونو د یو لړ عملیاتو پر مهال درې وسله‌وال غله وژلي دي. د امنيتي ځواکونو په دې عملیاتو کې د وژل شویو کسانو درې میله وسلې هم د امنيتي ځواکونو لاسته ورغلې دي. دا وو د نن خبرونه. له موږ سره د ملګرتیا مننه، د الله په امان.",
+    "img": null,
+    "imgs": [],
+    "link": "https://www.ariananews.af/ps/%d9%be%d9%87-%da%a9%d8%a7%d8%a8%d9%84-%da%a9%db%90-%d8%af%d8%b1%db%90-%d9%88%d8%b3%d9%84%d9%87%d9%88%d8%a7%d9%84-%d8%ba%d9%84%d9%87-%d9%88%d9%88%da%98%d9%84-%d8%b4%d9%88%d9%84/",
     "source": "اریانا نیوز پښتو",
     "cat": "امنیت"
    }
   ],
   "voices": {},
-  "status": "done",
-  "redo": null,
-  "auto": true,
-  "render_started": 1796804283.8085139,
-  "video": "https://youtu.be/YGCo_pMXiZw"
+  "status": "waiting",
+  "redo": null
  },
  "done": [
-  "2026-12-03-morning",
   "2026-12-03-noon",
   "2026-12-03-evening",
   "2026-12-04-morning",
@@ -63,7 +121,8 @@
   "2026-12-08-noon",
   "2026-12-08-evening",
   "2026-12-09-morning",
-  "2026-12-09-noon"
+  "2026-12-09-noon",
+  "2026-12-09-evening"
  ],
  "yt_device": null,
  "yt_channel": "Bisram Tv",
@@ -161,6 +220,13 @@
   "https://www.ariananews.af/ps/%d8%a7%d8%af%d8%a7%d8%b1%d9%87-%d9%85%d9%84%db%8c-%d9%87%d9%88%d8%a7%d9%86%d9%88%d8%b1%d8%af%db%8c-%d9%88-%d9%81%d8%b6%d8%a7%db%8c%db%8c-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d9%86%d8%a7%d8%b3%d8%a7/",
   "https://www.bbc.com/pashto/articles/cmwy024kwv9lo?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.com/pashto/articles/cx62pd0v43z9o?at_medium=RSS&at_campaign=rss",
-  "https://www.ariananews.af/ps/afghanistans-retaliatory-strikes-on-pakistan-intelligence-site-killed-or-wounded-24-mod/"
+  "https://www.ariananews.af/ps/afghanistans-retaliatory-strikes-on-pakistan-intelligence-site-killed-or-wounded-24-mod/",
+  "https://www.ariananews.af/ps/more-than-400-people-diagnosed-with-hiv-in-afghanistan-this-year/",
+  "https://www.bbc.com/pashto/articles/cmedqpeejd7do?at_medium=RSS&at_campaign=rss",
+  "https://www.ariananews.af/ps/deadly-attacks-on-journalists-fall-worldwide-although-protest-related-violence-surges-in-france/",
+  "https://www.bbc.com/pashto/articles/cqrmgpznjx9zo?at_medium=RSS&at_campaign=rss",
+  "https://shamshadnews.com/%d8%af-%da%a9%d8%a7%d8%a8%d9%84-%d8%b3%db%8c%d9%86%d8%af-%d9%be%d8%a7%da%a9%d9%88%d9%84%d9%88%d8%8c-%d8%a8%db%8c%d8%a7%d8%b1%d8%ba%d9%88%d9%86%db%90-%d8%a7%d9%88-%d8%b3%d8%a7%d8%aa%d9%86%db%90-%d9%86/",
+  "https://www.ariananews.af/ps/%d9%be%d9%87-%da%a9%d8%a7%d8%a8%d9%84-%da%a9%db%90-%d8%af-%da%a9%d8%a7%d8%b1%d9%85%d9%88%d9%86%d8%af%d9%86%db%90-%d9%84%d9%88%d9%85%da%93%d9%86%db%8c-%d9%86%d9%86%d8%af%d8%a7%d8%b1%d8%aa%d9%88%d9%86/",
+  "https://www.ariananews.af/ps/%d9%be%d9%87-%da%a9%d8%a7%d8%a8%d9%84-%da%a9%db%90-%d8%af%d8%b1%db%90-%d9%88%d8%b3%d9%84%d9%87%d9%88%d8%a7%d9%84-%d8%ba%d9%84%d9%87-%d9%88%d9%88%da%98%d9%84-%d8%b4%d9%88%d9%84/"
  ]
 }
