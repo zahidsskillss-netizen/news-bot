@@ -766,9 +766,10 @@
 "https://shamshadnews.com/%d8%af-%d9%85%d8%aa%d9%82%d9%8a-%d8%a7%d9%88-%da%89%db%8c%da%a9%d8%a7%d8%b1%d9%84%d9%88-%d9%bc%db%8c%d9%84%d9%81%d9%88%d9%86%d9%8a-%d8%ae%d8%a8%d8%b1%d9%88-%da%a9%db%90-%d8%af-%d8%af%d9%88%d8%ad%db%90/",
 "https://www.ariananews.af/ps/%d8%af-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d9%be%d9%88%da%81%d9%8a-%d8%b1%da%98%db%8c%d9%85-%d8%af-%d8%a2%db%8c%d8%a7%d8%b3%d8%a2%db%8c-%d9%86%d9%88%d8%b4%da%a9%d9%8a-%d9%85/",
 "https://shamshadnews.com/%d8%a7%d8%b3%db%8c%d8%a7-%d9%be%d8%b1%d8%a7%d8%ae%d8%aa%db%8c%d8%a7%d9%8a%d9%8a-%d8%a8%d8%a7%d9%86%da%a9%d8%8c-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%b3%d8%b1%d9%87-%db%b2%db%b5/",
-"https://shamshadnews.com/%d9%85%d9%86%da%81%d9%86%db%8d-%d8%a7%d8%b3%db%8c%d8%a7-%d8%aa%d9%87-%d8%af-%d8%b3%d9%88%db%90%d9%84%d9%8a-%d8%a7%d8%b3%db%8c%d8%a7-%d8%af%d8%b1%d9%88%d8%a7%d8%b2%db%90-%d8%ac%d9%88%da%93%db%90%d8%af/"
+"https://shamshadnews.com/%d9%85%d9%86%da%81%d9%86%db%8d-%d8%a7%d8%b3%db%8c%d8%a7-%d8%aa%d9%87-%d8%af-%d8%b3%d9%88%db%90%d9%84%d9%8a-%d8%a7%d8%b3%db%8c%d8%a7-%d8%af%d8%b1%d9%88%d8%a7%d8%b2%db%90-%d8%ac%d9%88%da%93%db%90%d8%af/",
+"https://www.bbc.com/pashto/articles/cx62pd0v43z9o?at_medium=RSS&at_campaign=rss"
 ],
-"last_run": "2026-12-09T06:29:05.519984+00:00",
+"last_run": "2026-12-09T06:34:08.242340+00:00",
 "titles": [
 [
 "اندېښ",
@@ -3878,6 +3879,29 @@
 "پاکستان",
 "ځوابي",
 "ځواکونو"
+],
+[
+"حوثي",
+"ریاض",
+"سعودي",
+"لوړه",
+"لږترلږه",
+"نښه",
+"والو",
+"ودانۍ",
+"وسله",
+"ټپیان",
+"چارواکي",
+"کسان",
+"کړې",
+"یوه",
+"۱۳"
+],
+[
+"بريد",
+"توغندیز",
+"حوثیانو",
+"ریاض"
 ]
 ],
 "log": [
@@ -5556,8 +5580,34 @@
 "source": "اریانا نیوز پښتو",
 "cat": "امنیت",
 "link": "https://www.ariananews.af/ps/afghanistans-retaliatory-strikes-on-pakistan-intelligence-site-killed-or-wounded-24-mod/"
+},
+{
+"t": "2026-12-09T06:34:08.237803+00:00",
+"title": "ریاض کې د حوثیانو توغندیز بريد",
+"summary": "سعودي چارواکو ویلي چې د پلازمېنې ریاض پر برج المملکه ودانۍ د حوثي یاغیانو د توغندیو د شنډولو پر مهال لږترلږه ۱۳ کسان ټپیان شوي دي. دغه برید د سه شنبې په شپه ترسره شوی دی.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/4ceb/live/cfec2740-f38b-11f1-9e7d-d1c719f0455f.jpg",
+"imgs": [
+"https://ichef.bbci.co.uk/news/1200/branded_pashto/4ceb/live/cfec2740-f38b-11f1-9e7d-d1c719f0455f.jpg",
+"https://ichef.bbci.co.uk/images/ic/512xn/p0ps774w.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/4c9c/live/28c87420-f343-11f1-85b3-b3e77eab7443.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6098/live/835702f0-f24c-11f1-99b6-a35a62fa4264.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/c8d3/live/03328bd0-ec02-11f1-869f-09f725991889.png.webp"
+],
+"source": "بي بي سي پښتو",
+"cat": "نړۍ",
+"link": "https://www.bbc.com/pashto/articles/cx62pd0v43z9o?at_medium=RSS&at_campaign=rss"
 }
 ],
-"first_seen": {},
-"last_post_ts": 1796792032.510831
+"first_seen": {
+"https://www.bbc.com/pashto/articles/cx62pd0v43z9o?at_medium=RSS&at_campaign=rss": 1796797986.710237
+},
+"last_post_ts": 1796798048.2377632,
+"fb_queue": [
+{
+"title": "ریاض کې د حوثیانو توغندیز بريد",
+"summary": "سعودي چارواکو ویلي چې د پلازمېنې ریاض پر برج المملکه ودانۍ د حوثي یاغیانو د توغندیو د شنډولو پر مهال لږترلږه ۱۳ کسان ټپیان شوي دي. دغه برید د سه شنبې په شپه ترسره شوی دی.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/4ceb/live/cfec2740-f38b-11f1-9e7d-d1c719f0455f.jpg",
+"source": "بي بي سي پښتو"
+}
+]
 }
