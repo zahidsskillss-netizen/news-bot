@@ -759,9 +759,10 @@
 "https://shamshadnews.com/%d9%86%db%8c%d9%85%d8%b1%d9%88%d8%b2-%d8%af-%d9%be%d9%88%da%81%d9%8a-%d8%b1%da%98%d9%8a%d9%85-%d9%87%d9%88%d8%a7%d9%8a%d9%8a-%d8%a8%d8%b1%db%8c%d8%af-%da%a9%db%90-%db%8c%d9%88%d9%87-%d8%a7%d9%85/",
 "https://shamshadnews.com/%d9%be%d8%b1-%d9%86%db%8c%d9%85%d8%b1%d9%88%d8%b2-%d9%88%d9%84%d8%a7%db%8c%d8%aa-%d8%af-%d9%be%d9%88%da%81%d9%8a-%d8%b1%da%98%db%8c%d9%85-%d9%87%d9%88%d8%a7%d9%8a%d9%8a-%d8%a8%d8%b1%db%8c%d8%af%d8%8c/",
 "https://www.ariananews.af/ps/saar-reactions-to-pakistani-airstrikes-in-nimroz-discussed/",
-"https://www.ariananews.af/ps/%da%85%d8%a7%d8%b1-%d9%be%d9%87-%d9%86%db%8c%d9%85%d8%b1%d9%88%d8%b2-%d9%88%d9%84%d8%a7%db%8c%d8%aa-%da%a9%db%90-%d8%af-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86%d9%8a-%d8%b1%da%98%db%8c%d9%85/"
+"https://www.ariananews.af/ps/%da%85%d8%a7%d8%b1-%d9%be%d9%87-%d9%86%db%8c%d9%85%d8%b1%d9%88%d8%b2-%d9%88%d9%84%d8%a7%db%8c%d8%aa-%da%a9%db%90-%d8%af-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86%d9%8a-%d8%b1%da%98%db%8c%d9%85/",
+"https://www.ariananews.af/ps/afghanistans-retaliatory-strikes-on-pakistan-intelligence-site-killed-or-wounded-24-mod/"
 ],
-"last_run": "2026-12-09T04:49:40.043806+00:00",
+"last_run": "2026-12-09T04:53:52.514938+00:00",
 "titles": [
 [
 "اندېښ",
@@ -3850,6 +3851,27 @@
 "جوړېدل",
 "سوداګریز",
 "مرکز"
+],
+[
+"24",
+"Afghanistan",
+"MoD",
+"Pakistan",
+"intelligence",
+"killed",
+"retaliatory",
+"site",
+"strikes",
+"wounded"
+],
+[
+"افغان",
+"اوښتې",
+"بريد",
+"مرګژوبله",
+"پاکستان",
+"ځوابي",
+"ځواکونو"
 ]
 ],
 "log": [
@@ -5516,10 +5538,30 @@
 "source": "شمشاد نیوز",
 "cat": "اقتصاد",
 "link": "https://shamshadnews.com/%d8%a8%d8%af%d8%ae%d8%b4%d8%a7%d9%86-%da%a9%db%90-%d8%af-%db%8c%d9%88%d9%87-%d8%b3%d8%aa%d8%b1-%d8%b3%d9%88%d8%af%d8%a7%da%ab%d8%b1%db%8c%d8%b2-%d9%85%d8%b1%da%a9%d8%b2-%d8%ac%d9%88%da%93%d9%88%d9%84/"
+},
+{
+"t": "2026-12-09T04:53:52.510873+00:00",
+"title": "د افغان ځواکونو په ځوابي بريد کې پاکستان ته مرګژوبله اوښتې",
+"summary": "د افغانستان دفاع وزارت په ډاګه کړې چې پر پاکستاني استخباراتي مرکز د ځوابي بريد پر مهال ۲۴ کسان مړه او ټپیان شول. دغه وزارت خبرداری ورکړی چې که د پاکستان پوځ بیاځلي د افغانستان خاورې ته تېری وکړي، له سخت او غاښ ماتونکي ځواب سره به مخ شي.",
+"img": "https://www.ariananews.af/wp-content/uploads/2024/08/MoD.jpg",
+"imgs": [
+"https://www.ariananews.af/wp-content/uploads/2024/08/MoD.jpg"
+],
+"source": "اریانا نیوز پښتو",
+"cat": "امنیت",
+"link": "https://www.ariananews.af/ps/afghanistans-retaliatory-strikes-on-pakistan-intelligence-site-killed-or-wounded-24-mod/"
 }
 ],
 "first_seen": {
-"https://www.ariananews.af/ps/%da%85%d8%a7%d8%b1-%d9%be%d9%87-%d9%86%db%8c%d9%85%d8%b1%d9%88%d8%b2-%d9%88%d9%84%d8%a7%db%8c%d8%aa-%da%a9%db%90-%d8%af-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86%d9%8a-%d8%b1%da%98%db%8c%d9%85/": 1796791780.043605
+"https://www.ariananews.af/ps/afghanistans-retaliatory-strikes-on-pakistan-intelligence-site-killed-or-wounded-24-mod/": 1796792021.2241788
 },
-"last_post_ts": 1796725771.2652116
+"last_post_ts": 1796792032.510831,
+"fb_queue": [
+{
+"title": "د افغان ځواکونو په ځوابي بريد کې پاکستان ته مرګژوبله اوښتې",
+"summary": "د افغانستان دفاع وزارت په ډاګه کړې چې پر پاکستاني استخباراتي مرکز د ځوابي بريد پر مهال ۲۴ کسان مړه او ټپیان شول. دغه وزارت خبرداری ورکړی چې که د پاکستان پوځ بیاځلي د افغانستان خاورې ته تېری وکړي، له سخت او غاښ ماتونکي ځواب سره به مخ شي.",
+"img": "https://www.ariananews.af/wp-content/uploads/2024/08/MoD.jpg",
+"source": "اریانا نیوز پښتو"
+}
+]
 }
