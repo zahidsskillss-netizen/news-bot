@@ -762,7 +762,7 @@
 "https://www.ariananews.af/ps/%da%85%d8%a7%d8%b1-%d9%be%d9%87-%d9%86%db%8c%d9%85%d8%b1%d9%88%d8%b2-%d9%88%d9%84%d8%a7%db%8c%d8%aa-%da%a9%db%90-%d8%af-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86%d9%8a-%d8%b1%da%98%db%8c%d9%85/",
 "https://www.ariananews.af/ps/afghanistans-retaliatory-strikes-on-pakistan-intelligence-site-killed-or-wounded-24-mod/"
 ],
-"last_run": "2026-12-09T04:53:52.514938+00:00",
+"last_run": "2026-12-09T04:57:48.812827+00:00",
 "titles": [
 [
 "اندېښ",
@@ -5553,15 +5553,7 @@
 }
 ],
 "first_seen": {
-"https://www.ariananews.af/ps/afghanistans-retaliatory-strikes-on-pakistan-intelligence-site-killed-or-wounded-24-mod/": 1796792021.2241788
+"https://www.ariananews.af/ps/%d8%af-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d9%be%d9%88%da%81%d9%8a-%d8%b1%da%98%db%8c%d9%85-%d8%af-%d8%a2%db%8c%d8%a7%d8%b3%d8%a2%db%8c-%d9%85%d8%b1%da%a9%d8%b2-%d9%85/": 1796792268.8125007
 },
-"last_post_ts": 1796792032.510831,
-"fb_queue": [
-{
-"title": "د افغان ځواکونو په ځوابي بريد کې پاکستان ته مرګژوبله اوښتې",
-"summary": "د افغانستان دفاع وزارت په ډاګه کړې چې پر پاکستاني استخباراتي مرکز د ځوابي بريد پر مهال ۲۴ کسان مړه او ټپیان شول. دغه وزارت خبرداری ورکړی چې که د پاکستان پوځ بیاځلي د افغانستان خاورې ته تېری وکړي، له سخت او غاښ ماتونکي ځواب سره به مخ شي.",
-"img": "https://www.ariananews.af/wp-content/uploads/2024/08/MoD.jpg",
-"source": "اریانا نیوز پښتو"
-}
-]
+"last_post_ts": 1796792032.510831
 }
