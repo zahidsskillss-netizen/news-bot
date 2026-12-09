@@ -2,97 +2,45 @@
  "offset": 68976453,
  "owner": 440243088,
  "current": {
-  "id": "20261208-1801",
-  "slot": "evening",
-  "label": "ماښامني",
-  "created": 1796736678.873796,
+  "id": "20261209-1204",
+  "slot": "noon",
+  "label": "غرمني",
+  "created": 1796801665.8725555,
   "segs": [
    {
-    "title": "بدخشان کې د سوداګریز مرکز جوړېدل",
-    "summary": "په بدخشان ولایت کې د یو لوی سوداګریز مرکز د جوړولو چارې په رسمي توګه پیل شوې. دغه اقدام به په سیمه کې سوداګریزو فعالیتونو ته وده ورکړي.",
-    "script": "السلام علیکم! د بصرام ټي وي ماښامني خبرونو ته ښه راغلاست. نن ۸ دسمبر ۲۰۲۶ ده. لومړی خبر: په بدخشان ولایت کې د یو لوی سوداګریز مرکز د جوړولو چارې په رسمي توګه پیل شوې. مسؤلین وايي، چې د دغه مرکز په جوړېدو سره به په سیمه کې سوداګریزو فعالیتونو ته ستره وده ورسېږي او سیمه ییزو سوداګرو ته به ډېرې اسانتیاوې برابرې شي.",
-    "img": "https://shamshadnews.com/wp-content/uploads/2026/12/بدخشان.jpg",
+    "title": "ریاض کې د حوثیانو توغندیز بريد",
+    "summary": "سعودي چارواکو ویلي چې د پلازمېنې ریاض پر برج المملکه ودانۍ د حوثي یاغیانو د توغندیو د شنډولو پر مهال لږترلږه ۱۳ کسان ټپیان شوي دي. دغه برید د سه شنبې په شپه ترسره شوی دی.",
+    "script": "السلام علیکم! د بصرام ټي وي غرمني خبرونو ته ښه راغلاست. نن ۹ دسمبر ۲۰۲۶ ده. لومړی خبر: سعودي چارواکو ویلي، د پلازمېنې ریاض پر «المملکه» ودانۍ د حوثي یاغیانو د توغندیو د شنډولو پر مهال لږترلږه ۱۳ کسان ټپیان شوي دي. دغه توغندیز بريد د سه شنبې په شپه ترسره شوی دی.",
+    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/4ceb/live/cfec2740-f38b-11f1-9e7d-d1c719f0455f.jpg",
     "imgs": [
-     "https://shamshadnews.com/wp-content/uploads/2026/12/بدخشان.jpg"
+     "https://ichef.bbci.co.uk/news/1200/branded_pashto/4ceb/live/cfec2740-f38b-11f1-9e7d-d1c719f0455f.jpg",
+     "https://ichef.bbci.co.uk/images/ic/512xn/p0ps774w.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/4c9c/live/28c87420-f343-11f1-85b3-b3e77eab7443.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6098/live/835702f0-f24c-11f1-99b6-a35a62fa4264.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/c8d3/live/03328bd0-ec02-11f1-869f-09f725991889.png.webp"
     ],
-    "link": "https://shamshadnews.com/%d8%a8%d8%af%d8%ae%d8%b4%d8%a7%d9%86-%da%a9%db%90-%d8%af-%db%8c%d9%88%d9%87-%d8%b3%d8%aa%d8%b1-%d8%b3%d9%88%d8%af%d8%a7%da%ab%d8%b1%db%8c%d8%b2-%d9%85%d8%b1%da%a9%d8%b2-%d8%ac%d9%88%da%93%d9%88%d9%84/",
-    "source": "شمشاد نیوز",
-    "cat": "اقتصاد"
-   },
-   {
-    "title": "رباط پریان ته د زر ټنه سمنټو لومړنۍ محموله ورسېده",
-    "summary": "د هرات په رباط پریان تمځای کې د لومړي ځل لپاره د زر ټنه سمنټو یوه لویه محموله تر لاسه شوه. دا سوداګریز پرمختګ سیمه کې د توکو د لېږد-رالېږد او سوداګرۍ د پیاوړتیا په برخه کې یو مهم ګام بلل کېږي.",
-    "script": "د هرات په رباط پریان تمځای کې د لومړي ځل لپاره د زر ټنه سمنټو یوه لویه محموله ترلاسه شوه. مسوولین وايي، دا سوداګریز پرمختګ په سیمه کې د توکو د لېږد او سوداګرۍ د پیاوړتیا په برخه کې یو مهم ګام دی.",
-    "img": "https://shamshadnews.com/wp-content/uploads/2026/12/رباط-پریان.jpg",
-    "imgs": [
-     "https://shamshadnews.com/wp-content/uploads/2026/12/رباط-پریان.jpg"
-    ],
-    "link": "https://shamshadnews.com/%d8%af-%d8%b2%d8%b1-%d9%bc%d9%86%d9%87-%d8%b3%d9%85%d9%86%d9%bc%d9%88-%d9%85%d8%ad%d9%85%d9%88%d9%84%d9%87-%d9%be%d9%87-%d9%84%d9%88%d9%85%da%93%d9%8a-%da%81%d9%84-%d8%af-%d9%87%d8%b1%d8%a7%d8%aa/",
-    "source": "شمشاد نیوز",
-    "cat": "اقتصاد"
-   },
-   {
-    "title": "د روغتونونو په سمبالولو کې د هند همکاري وغوښتل شوه",
-    "summary": "د عامې روغتیا وزارت سرپرست په کابل کې له یوه رسنیز آدرس سره په مرکه کې له هند څخه غوښتنه وکړه چې د ولسوالیو په کچه د روغتونونو په پرمختګ او سمبالولو کې لاس ورکړي. نوموړي زیاته کړه چې په لرو پرتو سیمو کې د روغتیايي خدمتونو د پیاوړتیا لپاره د روغتونونو د جوړولو هڅې روانې دي.",
-    "script": "د عامې روغتیا وزارت سرپرست له هند څخه غوښتي، چې د ولسوالیو په کچه د روغتونونو په پرمختګ او سمبالولو کې همکاري وکړي. \n\nنوموړي په یوه مرکه کې زیاته کړې، چې په لرو پرتو سیمو کې د روغتیايي خدمتونو د پیاوړتیا لپاره د روغتونونو د جوړولو هڅې روانې دي.",
-    "img": "https://www.ariananews.af/wp-content/uploads/2026/12/Jalali.jpg",
-    "imgs": [
-     "https://www.ariananews.af/wp-content/uploads/2026/12/Jalali.jpg"
-    ],
-    "link": "https://www.ariananews.af/ps/%d9%87%d9%86%d8%af-%d8%af%db%90-%d8%af-%d9%88%d9%84%d8%b3%d9%88%d8%a7%d9%84%db%8c%d9%88-%d8%af-%d8%b1%d9%88%d8%ba%d8%aa%d9%88%d9%86%d9%88%d9%86%d9%88-%d9%be%d9%87-%d8%b3%d9%85%d8%a8%d8%a7%d9%84%d9%88/",
-    "source": "اریانا نیوز پښتو",
-    "cat": "روغتیا"
-   },
-   {
-    "title": "د چابهار بندر؛ د افغانستان او هند سوداګرۍ لپاره اساسي لاره",
-    "summary": "د افغانستان د صنعت او سوداګرۍ وزارت سرپرست د هند له خبري شبکې سره په مرکه کې ټینګار کړی، چې د ایران چابهار بندر باید د هند سره د سوداګرۍ او د بې‌وزلو خلکو د اقتصادي ملاتړ لپاره تلپاتې پرانیستی پاتې شي. نورالدین عزیزی زیاتوده چې دا لار د دواړو هېوادونو د سوداګریزې راکړې ورکړې په برخه کې خورا مهم رول لري.",
-    "script": "د صنعت او سوداګرۍ وزارت سرپرست ویلي، د ایران چابهار بندر باید د هند سره د سوداګرۍ او د بې‌وزلو خلکو د اقتصادي ملاتړ لپاره تلپاتې پرانیستی پاتې شي. نورالدین عزیزي زیاتوي، چې دا لار د دواړو هېوادونو د سوداګریزې راکړې ورکړې په برخه کې خورا مهم رول لري.",
-    "img": "https://www.ariananews.af/wp-content/uploads/2025/11/Azizi.jpg",
-    "imgs": [
-     "https://www.ariananews.af/wp-content/uploads/2025/11/Azizi.jpg"
-    ],
-    "link": "https://www.ariananews.af/ps/%d9%88%d8%b2%db%8c%d8%b1-%d8%aa%d8%ac%d8%a7%d8%b1%d8%aa-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a8%d9%86%d8%af%d8%b1-%da%86%d8%a7%d8%a8%d9%87%d8%a7%d8%b1-%d8%a8%d8%a7%db%8c%d8%af/",
-    "source": "اریانا نیوز پښتو",
-    "cat": "اقتصاد"
-   },
-   {
-    "title": "د ناسا فضايي تلسکوپ لومړني حیرانوونکي انځورونه خپاره کړل",
-    "summary": "امریکايي فضايي اداره ناسا د نانسي ګریس رومن تلسکوپ لومړني انځورونه خپاره کړل. په دغو انځورونو کې د کهکشان زړه او میلیونونه ستوري په ډېر روښانه ډول لیدل کېږي.",
-    "script": "امریکايي فضايي ادارې «ناسا» د نانسي ګریس رومن فضايي تلسکوپ لومړني حیرانوونکي انځورونه خپاره کړل. په دغو انځورونو کې د کهکشان زړه او میلیونونه ستوري په ډېر لوړ کیفیت او ډېر روښانه ډول لیدل کېږي.",
-    "img": "https://www.ariananews.af/wp-content/uploads/2026/12/Space.jpg",
-    "imgs": [
-     "https://www.ariananews.af/wp-content/uploads/2026/12/Space.jpg"
-    ],
-    "link": "https://www.ariananews.af/ps/%d8%a7%d8%af%d8%a7%d8%b1%d9%87-%d9%85%d9%84%db%8c-%d9%87%d9%88%d8%a7%d9%86%d9%88%d8%b1%d8%af%db%8c-%d9%88-%d9%81%d8%b6%d8%a7%db%8c%db%8c-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d9%86%d8%a7%d8%b3%d8%a7/",
-    "source": "اریانا نیوز پښتو",
-    "cat": "ټکنالوژي"
-   },
-   {
-    "title": "په غزه کې د یو قبرکیندونکي دردونکې کیسه",
-    "summary": "د غزې یو ۶۱ کلن اوسېدونکی یوسف احمد سلیم ابو حطب وايي چې له تېرو ۳۸ کلونو راهیسې په دې چارې بوخت دی. هغه زیاتوي چې د روانو جګړو په ترڅ کې یې په تېرو درېیو کلونو کې تر ۱۸ زرو ډېر کسان خاورو ته سپارلي دي.",
-    "script": "په غزه کې یو ۶۱ کلن قبرکیندونکی یوسف احمد سلیم ابو حطب وايي، چې له تېرو ۳۸ کلونو راهیسې په دې دنده بوخت دی. نوموړی زیاتوي، چې د روانو جګړو په ترڅ کې يې یوازې په تېرو درېیو کلونو کې تر ۱۸ زرو ډېر کسان خاورو ته سپارلي دي. دا وو د نن خبرونه. له موږ سره د ملګرتیا مننه، د الله په امان.",
-    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/c8d3/live/03328bd0-ec02-11f1-869f-09f725991889.png",
-    "imgs": [
-     "https://ichef.bbci.co.uk/news/1200/branded_pashto/c8d3/live/03328bd0-ec02-11f1-869f-09f725991889.png",
-     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/c8d3/live/03328bd0-ec02-11f1-869f-09f725991889.png.webp",
-     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/eeff/live/7e0347f0-ec02-11f1-99b6-a35a62fa4264.png.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/90c3/live/eeec5ea0-f2d5-11f1-99b6-a35a62fa4264.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e80f/live/a34e84d0-f255-11f1-a094-5fdc692f3e33.jpg.webp"
-    ],
-    "link": "https://www.bbc.com/pashto/articles/cmwy024kwv9lo?at_medium=RSS&at_campaign=rss",
+    "link": "https://www.bbc.com/pashto/articles/cx62pd0v43z9o?at_medium=RSS&at_campaign=rss",
     "source": "بي بي سي پښتو",
     "cat": "نړۍ"
+   },
+   {
+    "title": "د افغان ځواکونو په ځوابي بريد کې پاکستان ته مرګژوبله اوښتې",
+    "summary": "د افغانستان دفاع وزارت په ډاګه کړې چې پر پاکستاني استخباراتي مرکز د ځوابي بريد پر مهال ۲۴ کسان مړه او ټپیان شول. دغه وزارت خبرداری ورکړی چې که د پاکستان پوځ بیاځلي د افغانستان خاورې ته تېری وکړي، له سخت او غاښ ماتونکي ځواب سره به مخ شي.",
+    "script": "د افغانستان دفاع وزارت په ډاګه کړې، چې پر یو پاکستاني استخباراتي مرکز د ځوابي بريد پر مهال ۲۴ کسان مړه او ټپیان شوي دي. دغه وزارت خبرداری ورکړی؛ که د پاکستان پوځ بیاځلي د افغانستان خاورې ته تېری وکړي، له سخت او غاښ ماتونکي ځواب سره به مخ شي. دا وو د نن خبرونه. له موږ سره د ملګرتیا مننه، د الله په امان.",
+    "img": "https://www.ariananews.af/wp-content/uploads/2024/08/MoD.jpg",
+    "imgs": [
+     "https://www.ariananews.af/wp-content/uploads/2024/08/MoD.jpg"
+    ],
+    "link": "https://www.ariananews.af/ps/afghanistans-retaliatory-strikes-on-pakistan-intelligence-site-killed-or-wounded-24-mod/",
+    "source": "اریانا نیوز پښتو",
+    "cat": "امنیت"
    }
   ],
   "voices": {},
-  "status": "done",
-  "redo": null,
-  "auto": true,
-  "render_started": 1796739090.3571005,
-  "video": "https://youtu.be/QOT0i9_4YCY"
+  "status": "waiting",
+  "redo": null
  },
  "done": [
-  "2026-12-02-evening",
   "2026-12-03-morning",
   "2026-12-03-noon",
   "2026-12-03-evening",
@@ -111,7 +59,8 @@
   "2026-12-08-morning",
   "2026-12-08-noon",
   "2026-12-08-evening",
-  "2026-12-09-morning"
+  "2026-12-09-morning",
+  "2026-12-09-noon"
  ],
  "yt_device": null,
  "yt_channel": "Bisram Tv",
@@ -207,6 +156,8 @@
   "https://www.ariananews.af/ps/%d9%87%d9%86%d8%af-%d8%af%db%90-%d8%af-%d9%88%d9%84%d8%b3%d9%88%d8%a7%d9%84%db%8c%d9%88-%d8%af-%d8%b1%d9%88%d8%ba%d8%aa%d9%88%d9%86%d9%88%d9%86%d9%88-%d9%be%d9%87-%d8%b3%d9%85%d8%a8%d8%a7%d9%84%d9%88/",
   "https://www.ariananews.af/ps/%d9%88%d8%b2%db%8c%d8%b1-%d8%aa%d8%ac%d8%a7%d8%b1%d8%aa-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a8%d9%86%d8%af%d8%b1-%da%86%d8%a7%d8%a8%d9%87%d8%a7%d8%b1-%d8%a8%d8%a7%db%8c%d8%af/",
   "https://www.ariananews.af/ps/%d8%a7%d8%af%d8%a7%d8%b1%d9%87-%d9%85%d9%84%db%8c-%d9%87%d9%88%d8%a7%d9%86%d9%88%d8%b1%d8%af%db%8c-%d9%88-%d9%81%d8%b6%d8%a7%db%8c%db%8c-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d9%86%d8%a7%d8%b3%d8%a7/",
-  "https://www.bbc.com/pashto/articles/cmwy024kwv9lo?at_medium=RSS&at_campaign=rss"
+  "https://www.bbc.com/pashto/articles/cmwy024kwv9lo?at_medium=RSS&at_campaign=rss",
+  "https://www.bbc.com/pashto/articles/cx62pd0v43z9o?at_medium=RSS&at_campaign=rss",
+  "https://www.ariananews.af/ps/afghanistans-retaliatory-strikes-on-pakistan-intelligence-site-killed-or-wounded-24-mod/"
  ]
 }
