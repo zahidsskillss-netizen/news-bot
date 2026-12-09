@@ -772,9 +772,10 @@
 "https://www.ariananews.af/ps/%d8%af-%d8%b3%d8%b9%d9%88%d8%af%d9%8a-%d8%b9%d8%b1%d8%a8%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d8%b1%db%8c%d8%a7%d8%b6-%d9%be%d8%b1%d9%be%d8%a7%da%86%d8%a7%d9%87%d9%8a-%d8%a8%d8%b1%d8%ac-%d8%af/",
 "https://www.ariananews.af/ps/%d9%be%d9%87-%da%a9%d8%a7%d8%a8%d9%84-%da%a9%db%90-%d8%af-%da%a9%d8%a7%d8%b1%d9%85%d9%88%d9%86%d8%af%d9%86%db%90-%d9%84%d9%88%d9%85%da%93%d9%86%db%8c-%d9%86%d9%86%d8%af%d8%a7%d8%b1%d8%aa%d9%88%d9%86/",
 "https://shamshadnews.com/%d8%af-%da%a9%d8%a7%d8%a8%d9%84-%d8%b3%db%8c%d9%86%d8%af-%d9%be%d8%a7%da%a9%d9%88%d9%84%d9%88%d8%8c-%d8%a8%db%8c%d8%a7%d8%b1%d8%ba%d9%88%d9%86%db%90-%d8%a7%d9%88-%d8%b3%d8%a7%d8%aa%d9%86%db%90-%d9%86/",
-"https://www.bbc.com/pashto/articles/cqrmgpznjx9zo?at_medium=RSS&at_campaign=rss"
+"https://www.bbc.com/pashto/articles/cqrmgpznjx9zo?at_medium=RSS&at_campaign=rss",
+"https://www.ariananews.af/ps/deadly-attacks-on-journalists-fall-worldwide-although-protest-related-violence-surges-in-france/"
 ],
-"last_run": "2026-12-09T11:34:56.318336+00:00",
+"last_run": "2026-12-09T11:39:05.529187+00:00",
 "titles": [
 [
 "اندېښ",
@@ -3961,6 +3962,25 @@
 "وزیر",
 "څوکۍ",
 "کېدو"
+],
+[
+"تاوتریخوالی",
+"خبریالانو",
+"خو",
+"لږ",
+"نړۍ",
+"وړاندې",
+"وژنې",
+"ډېر"
+],
+[
+"تاوتریخوالی",
+"خبریالانو",
+"خو",
+"زیات",
+"نړۍ",
+"وژنې",
+"کمې"
 ]
 ],
 "log": [
@@ -5695,8 +5715,30 @@
 "source": "بي بي سي پښتو",
 "cat": "نړۍ",
 "link": "https://www.bbc.com/pashto/articles/cqrmgpznjx9zo?at_medium=RSS&at_campaign=rss"
+},
+{
+"t": "2026-12-09T11:39:05.524355+00:00",
+"title": "په نړۍ کې د خبریالانو وژنې کمې، خو تاوتریخوالی زیات شوی",
+"summary": "د راپورونو له مخې، په تېر کال کې په نړۍ کې د وژل شویو خبریالانو شمېر راکم شوی، چې یو لامل یې په غزه کې د مرګ ژوبلو کمېدل دي. سره له دې هم، پر خبریالانو د تاوتریخوالي پېښې لوړې پاتې شوې دي او په سیمه کې د خبریالانو وژل کېدل د اسراییلي ځواکونو له لوري لا هم دوام لري.",
+"img": "https://www.ariananews.af/wp-content/uploads/2026/12/Media.png",
+"imgs": [
+"https://www.ariananews.af/wp-content/uploads/2026/12/Media.png"
+],
+"source": "اریانا نیوز پښتو",
+"cat": "نړۍ",
+"link": "https://www.ariananews.af/ps/deadly-attacks-on-journalists-fall-worldwide-although-protest-related-violence-surges-in-france/"
 }
 ],
-"first_seen": {},
-"last_post_ts": 1796812060.1783452
+"first_seen": {
+"https://www.ariananews.af/ps/deadly-attacks-on-journalists-fall-worldwide-although-protest-related-violence-surges-in-france/": 1796816331.944943
+},
+"last_post_ts": 1796816345.524311,
+"fb_queue": [
+{
+"title": "په نړۍ کې د خبریالانو وژنې کمې، خو تاوتریخوالی زیات شوی",
+"summary": "د راپورونو له مخې، په تېر کال کې په نړۍ کې د وژل شویو خبریالانو شمېر راکم شوی، چې یو لامل یې په غزه کې د مرګ ژوبلو کمېدل دي. سره له دې هم، پر خبریالانو د تاوتریخوالي پېښې لوړې پاتې شوې دي او په سیمه کې د خبریالانو وژل کېدل د اسراییلي ځواکونو له لوري لا هم دوام لري.",
+"img": "https://www.ariananews.af/wp-content/uploads/2026/12/Media.png",
+"source": "اریانا نیوز پښتو"
+}
+]
 }
