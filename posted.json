@@ -790,7 +790,7 @@
 "https://www.ariananews.af/ps/%d9%be%d9%87-%d8%ad%db%8c%d8%b1%d8%aa%d8%a7%d9%86-%d8%a8%d9%86%d8%af%d8%b1-%da%a9%db%90-%d8%af-%db%b1-%db%b7%db%b9-%d9%85%db%8c%d9%84%db%8c%d9%88%d9%86-%da%89%d8%a7%d9%84%d8%b1%d9%88-%d8%a7%d9%88/",
 "https://www.ariananews.af/ps/kabul-childrens-hospital-highlights-growing-healthcare-needs-and-india-afghanistan-ties/"
 ],
-"last_run": "2026-12-10T12:35:32.199481+00:00",
+"last_run": "2026-12-10T12:39:33.209883+00:00",
 "titles": [
 [
 "اندېښ",
@@ -6008,17 +6008,6 @@
 "link": "https://www.ariananews.af/ps/kabul-childrens-hospital-highlights-growing-healthcare-needs-and-india-afghanistan-ties/"
 }
 ],
-"first_seen": {
-"https://www.ariananews.af/ps/%d9%be%d9%87-%d8%ad%db%8c%d8%b1%d8%aa%d8%a7%d9%86-%d8%a8%d9%86%d8%af%d8%b1-%da%a9%db%90-%d8%af-%db%b1-%db%b7%db%b9-%d9%85%db%8c%d9%84%db%8c%d9%88%d9%86-%da%89%d8%a7%d9%84%d8%b1%d9%88-%d8%a7%d9%88/": 1796904927.2321348,
-"https://www.ariananews.af/ps/kabul-childrens-hospital-highlights-growing-healthcare-needs-and-india-afghanistan-ties/": 1796905874.5374193
-},
-"last_post_ts": 1796906132.19502,
-"fb_queue": [
-{
-"title": "کابل کې د ماشومانو روغتون او د روغتیايي خدمتونو اړتیاوې",
-"summary": "د هېواد له بېلابېلو سیمو کورنۍ د خپلو ناروغه ماشومانو د ځانګړې درملنې لپاره کابل ته سفر کوي. دا په هېواد کې د روغتیايي خدمتونو د زیاتېدونکو اړتیاوو ښکارندويي کوي.",
-"img": "https://www.ariananews.af/wp-content/uploads/2026/12/kabul-childrens-hospital.png",
-"source": "اریانا نیوز پښتو"
-}
-]
+"first_seen": {},
+"last_post_ts": 1796906132.19502
 }
