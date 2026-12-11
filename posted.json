@@ -794,9 +794,10 @@
 "https://www.bbc.com/pashto/articles/cmn80qv0yed0o?at_medium=RSS&at_campaign=rss",
 "https://www.bbc.com/pashto/articles/cmy97rxxv3lyo?at_medium=RSS&at_campaign=rss",
 "https://www.bbc.com/pashto/articles/c6wy0l1kxvrno?at_medium=RSS&at_campaign=rss",
-"https://www.bbc.com/pashto/articles/cmwy4kxlegp0o?at_medium=RSS&at_campaign=rss"
+"https://www.bbc.com/pashto/articles/cmwy4kxlegp0o?at_medium=RSS&at_campaign=rss",
+"https://www.bbc.com/pashto/articles/cklye7v1ll61o?at_medium=RSS&at_campaign=rss"
 ],
-"last_run": "2026-12-11T08:29:19.919994+00:00",
+"last_run": "2026-12-11T08:33:42.528023+00:00",
 "titles": [
 [
 "اندېښ",
@@ -4190,18 +4191,25 @@
 "حقاني",
 "څرګندونې",
 "کابل"
+],
+[
+"اتل",
+"جواهیر",
+"خپله",
+"سېنداروف",
+"لمانځله",
+"ونه",
+"کلیزه"
+],
+[
+"اتل",
+"ازبکستانی",
+"شطرنج",
+"لوبغاړی",
+"نړیوال"
 ]
 ],
 "log": [
-{
-"t": "2026-11-24T04:27:53.499435+00:00",
-"title": "د لارو تړل کېدل؛ پاکستان په کال کې ۱.۲۵ میلیارد ډالره زیان کوي",
-"summary": "د افغانستان پر مخ د لارو د تړل کېدو له امله پاکستاني اقتصاد ته ستر زیان اوښتی دی. د راپورونو له مخې، اسلام‌اباد د دې پرېکړې له کبله هر کال ۱.۲۵ میلیارد ډالره مالي زیان ګالي.",
-"img": "https://shamshadnews.com/wp-content/uploads/2026/11/تجارت.jpg",
-"source": "شمشاد نیوز",
-"cat": "اقتصاد",
-"link": "https://shamshadnews.com/%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%b3%d8%b1%d9%87-%d8%af-%d9%84%d8%a7%d8%b1%d9%88-%d8%aa%da%93%d9%84%d9%88-%d9%be%d8%a7%db%8c%d9%84%d9%87%d8%8c-%d9%be%d8%a7%da%a9%d8%b3%d8%aa/"
-},
 {
 "t": "2026-11-24T04:58:54.998048+00:00",
 "title": "جېسن کرو: واشنګټن دې پر خپلو افغان همکارانو کړې ژمنې پوره کړي",
@@ -6041,8 +6049,34 @@
 "source": "بي بي سي پښتو",
 "cat": "سیاست",
 "link": "https://www.bbc.com/pashto/articles/cmn80qv0yed0o?at_medium=RSS&at_campaign=rss"
+},
+{
+"t": "2026-12-11T08:33:42.523295+00:00",
+"title": "ازبکستانی شطرنج‌لوبغاړی نړیوال اتل شو",
+"summary": "د ازبکستان نامتو شطرنج‌لوبغاړي جواهیر سېنداروف په ژینو کې د نړیوالو سیالیو په ګټلو سره د شطرنج نړیوال اتلولۍ ته ورسېد. نوموړي دغه بریا په داسې حال کې خپله کړه چې تازه یې خپل ۲۱مه کلیزه تیره کړې وه او په وروستۍ لوبه کې یې د خپل سیال د بریا مخه ونیوله.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/af80/live/0122d960-f53c-11f1-a11e-7d1d67700488.jpg",
+"imgs": [
+"https://ichef.bbci.co.uk/news/1200/branded_pashto/af80/live/0122d960-f53c-11f1-a11e-7d1d67700488.jpg",
+"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/af80/live/0122d960-f53c-11f1-a11e-7d1d67700488.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/cb53/live/578e6a30-f53c-11f1-a11e-7d1d67700488.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/440e/live/01a08530-f489-11f1-a11e-7d1d67700488.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/b033/live/b9ca6ea0-f501-11f1-8195-9b194497d3ab.jpg.webp"
+],
+"source": "بي بي سي پښتو",
+"cat": "سپورت",
+"link": "https://www.bbc.com/pashto/articles/cklye7v1ll61o?at_medium=RSS&at_campaign=rss"
 }
 ],
-"first_seen": {},
-"last_post_ts": 1796908764.1570275
+"first_seen": {
+"https://www.bbc.com/pashto/articles/cklye7v1ll61o?at_medium=RSS&at_campaign=rss": 1796977998.061307
+},
+"last_post_ts": 1796978022.5232522,
+"fb_queue": [
+{
+"title": "ازبکستانی شطرنج‌لوبغاړی نړیوال اتل شو",
+"summary": "د ازبکستان نامتو شطرنج‌لوبغاړي جواهیر سېنداروف په ژینو کې د نړیوالو سیالیو په ګټلو سره د شطرنج نړیوال اتلولۍ ته ورسېد. نوموړي دغه بریا په داسې حال کې خپله کړه چې تازه یې خپل ۲۱مه کلیزه تیره کړې وه او په وروستۍ لوبه کې یې د خپل سیال د بریا مخه ونیوله.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/af80/live/0122d960-f53c-11f1-a11e-7d1d67700488.jpg",
+"source": "بي بي سي پښتو"
+}
+]
 }
