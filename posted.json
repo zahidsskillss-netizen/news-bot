@@ -801,9 +801,10 @@
 "https://www.bbc.com/pashto/articles/c6wy4mnrz4jvo?at_medium=RSS&at_campaign=rss",
 "https://www.bbc.com/pashto/articles/ck1l01jv0jj3o?at_medium=RSS&at_campaign=rss",
 "https://www.bbc.com/pashto/articles/cmvg29d61w0vo?at_medium=RSS&at_campaign=rss",
-"https://www.bbc.com/pashto/articles/c50md7l3k4lzo?at_medium=RSS&at_campaign=rss"
+"https://www.bbc.com/pashto/articles/c50md7l3k4lzo?at_medium=RSS&at_campaign=rss",
+"https://www.bbc.com/pashto/articles/crgqx54n82v4o?at_medium=RSS&at_campaign=rss"
 ],
-"last_run": "2026-12-12T12:36:11.487391+00:00",
+"last_run": "2026-12-12T12:40:25.109951+00:00",
 "titles": [
 [
 "اندېښ",
@@ -4304,18 +4305,28 @@
 "ټولو",
 "کلنه",
 "۱۱۶"
+],
+[
+"افغانستان",
+"امله",
+"تبې",
+"ثبت",
+"شوه",
+"لومړنۍ",
+"مړینه",
+"ډینګي"
+],
+[
+"افغانستان",
+"امله",
+"تبې",
+"دی",
+"مړ",
+"ناروغ",
+"ډینګي"
 ]
 ],
 "log": [
-{
-"t": "2026-11-24T07:03:32.013736+00:00",
-"title": "په فلوریدا کې د ټرمپ او د ناټو سرمنشي لیدنه",
-"summary": "ډونلډ ټرمپ په فلوریدا ایالت کې د ناټو له سرمنشي سره کتلي دي. په دې ناسته کې د اوکراین د سولې پر راتلونکو خبرو اترو بحث شوی دی. په ورته وخت کې اروپایی هېوادونو هم د روسیې او اوکراین جګړې د پای ته رسولو په موخه په امریکايي هلوځلو کې د ګډون غوښتنه کړې ده.",
-"img": null,
-"source": "اریانا نیوز پښتو",
-"cat": "نړۍ",
-"link": "https://www.ariananews.af/ps/%d8%af%db%8c%d8%af%d8%a7%d8%b1-%d8%aa%d8%b1%d9%85%d9%be-%d8%a8%d8%a7-%d8%b3%d8%b1%d9%85%d9%86%d8%b4%db%8c-%d9%86%d8%a7%d8%aa%d9%88-%d8%af%d8%b1-%d9%81%d9%84%d9%88%d8%b1%db%8c%d8%af%d8%a7%d8%9b-%d8%a2/"
-},
 {
 "t": "2026-11-24T07:08:26.604351+00:00",
 "title": "پر بېړیو د سایبري بریدونو شک؛ پر ایران نوي بندیزونه ولګېدل",
@@ -6190,8 +6201,34 @@
 "source": "بي بي سي پښتو",
 "cat": "نړۍ",
 "link": "https://www.bbc.com/pashto/articles/cmvg29d61w0vo?at_medium=RSS&at_campaign=rss"
+},
+{
+"t": "2026-12-12T12:40:25.105503+00:00",
+"title": "افغانستان کې د ډینګي تبې له امله یو ناروغ مړ شوی دی",
+"summary": "د روغتیا نړیوال سازمان د هېواد په ختیځو سیمو کې د ډینګي تبې د خپرېدو په تړاو اندېښنه ښودلې او په ۲۰۲۶ کال کې یې د دغې ناروغۍ له کبله د لومړي کس د مړینې پخلی کړی دی. دغه سازمان څرګنده کړې چې د تېر اکتوبر په میاشت کې د ډینګي ناروغۍ شاوخوا ۱۷۰۰ شکمنې پېښې ثبت شوې دي. ورته مهال، د عامې روغتیا وزارت هم د دې ناروغۍ د پېژندنې او مخنیوي لپاره هڅې پیل کړې دي.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/3c1e/live/d0955c90-f61d-11f1-a11e-7d1d67700488.jpg",
+"imgs": [
+"https://ichef.bbci.co.uk/news/1200/branded_pashto/3c1e/live/d0955c90-f61d-11f1-a11e-7d1d67700488.jpg",
+"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/3c1e/live/d0955c90-f61d-11f1-a11e-7d1d67700488.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/81da/live/4194d9a0-f61b-11f1-8195-9b194497d3ab.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/f72f/live/4d72a440-f59f-11f1-a91c-e19c4d862283.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg.webp"
+],
+"source": "بي بي سي پښتو",
+"cat": "روغتیا",
+"link": "https://www.bbc.com/pashto/articles/crgqx54n82v4o?at_medium=RSS&at_campaign=rss"
 }
 ],
-"first_seen": {},
-"last_post_ts": 1797066635.840041
+"first_seen": {
+"https://www.bbc.com/pashto/articles/crgqx54n82v4o?at_medium=RSS&at_campaign=rss": 1797079204.5840158
+},
+"last_post_ts": 1797079225.105465,
+"fb_queue": [
+{
+"title": "افغانستان کې د ډینګي تبې له امله یو ناروغ مړ شوی دی",
+"summary": "د روغتیا نړیوال سازمان د هېواد په ختیځو سیمو کې د ډینګي تبې د خپرېدو په تړاو اندېښنه ښودلې او په ۲۰۲۶ کال کې یې د دغې ناروغۍ له کبله د لومړي کس د مړینې پخلی کړی دی. دغه سازمان څرګنده کړې چې د تېر اکتوبر په میاشت کې د ډینګي ناروغۍ شاوخوا ۱۷۰۰ شکمنې پېښې ثبت شوې دي. ورته مهال، د عامې روغتیا وزارت هم د دې ناروغۍ د پېژندنې او مخنیوي لپاره هڅې پیل کړې دي.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/3c1e/live/d0955c90-f61d-11f1-a11e-7d1d67700488.jpg",
+"source": "بي بي سي پښتو"
+}
+]
 }
