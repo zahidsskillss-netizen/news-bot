@@ -823,7 +823,6 @@
 "https://www.cricinfo.com/ci/content/story/1566784.html?ex_cid=OTC-RSS"
 ],
 "first_seen": {
-"https://www.cricinfo.com/ci/content/story/1566784.html?ex_cid=OTC-RSS": 1797143706.4983044,
 "https://www.cricinfo.com/ci/content/story/1566404.html?ex_cid=OTC-RSS": 1797143706.4983044,
 "https://www.cricinfo.com/ci/content/story/1566761.html?ex_cid=OTC-RSS": 1797143706.4983044,
 "https://www.cricinfo.com/ci/content/story/1566636.html?ex_cid=OTC-RSS": 1797143706.4983044,
@@ -855,9 +854,9 @@
 "https://www.crictracker.com/cricket-appeal/how-does-the-ipl-auction-work-key-points-to-note-before-ipl-2027-mini-auction/": 1797143706.4983044,
 "https://www.crictracker.com/cricket-appeal/ipl-2027-auction-3-players-who-could-spark-a-bidding-war-between-mi-and-csk/": 1797143706.4983044,
 "https://www.crictracker.com/cricket-news/how-will-he-discover-form-without-playing-aakash-chopra-questions-sirajs-selection-dilemma-ahead-of-sri-lanka-odis/": 1797143706.4983044,
-"https://www.crictracker.com/cricket-news/i-give-the-players-a-free-hand-in-the-middle-sri-lanka-captain-kusal-mendis-ahead-of-1st-odi-vs-india/": 1797143706.4983044,
 "https://www.crictracker.com/cricket-news/cwab-protests-medical-chairmans-inappropriate-remarks-on-player-injuries/": 1797146307.7779408,
-"https://www.crictracker.com/cricket-news/smriti-mandhana-backs-womens-world-test-championship-after-drawn-test-in-gqeberha-7484/": 1797146556.354918
+"https://www.crictracker.com/cricket-news/smriti-mandhana-backs-womens-world-test-championship-after-drawn-test-in-gqeberha-7484/": 1797146556.354918,
+"https://www.crictracker.com/cricket-news/allrounders-are-like-gold-ashton-turner-revels-in-scorchers-rich-all-round-depth-1296/": 1797147048.1769867
 },
 "fb_queue": [
 {
@@ -5471,7 +5470,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1566784.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-13T07:26:48.436182+00:00",
+"last_run": "2026-12-13T07:30:48.177366+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
