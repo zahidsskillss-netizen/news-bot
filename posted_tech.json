@@ -546,7 +546,9 @@
 "https://www.gsmarena.com/deals_pixel_11_pro_and_pixel_11_pro_xl_are_up_to_20_off_come_with_a_free_pixel_watch_5-news-75880.php",
 "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
 "https://thenextweb.com/news/european-startups-test-blockchain-for-identity-and-records",
-"https://thenextweb.com/news/why-ai-gives-confidently-wrong-answers-about-today"
+"https://thenextweb.com/news/why-ai-gives-confidently-wrong-answers-about-today",
+"https://thenextweb.com/news/gta-vi-game-of-the-year-game-awards-2026-winners",
+"https://www.gsmarena.com/weekly_poll_what_do_you_think_about_the_xiaomi_18_would_you_rather_have_it_or_the_xiaomi_18_pro-news-75856.php"
 ],
 "first_seen": {
 "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/": 1797143700.130829,
@@ -584,18 +586,11 @@
 "https://thenextweb.com/news/inside-veyra-capital-konstantin-katsev": 1797143700.130829,
 "https://thenextweb.com/news/anthropic-co-founder-tom-brown-pledges-a-share-each-to-20-million-children": 1797143700.130829,
 "https://thenextweb.com/news/apexx-breach-exposes-575000-ryanair-and-jet2-passengers-wizz-air-also-hit": 1797143700.130829,
-"https://thenextweb.com/news/why-ai-gives-confidently-wrong-answers-about-today": 1797143700.130829,
 "https://www.gsmarena.com/weekly_poll_what_do_you_think_about_the_xiaomi_18_would_you_rather_have_it_or_the_xiaomi_18_pro-news-75856.php": 1797160230.7504013,
 "https://www.engadget.com/2338042/amazon-smart-home-speaker-alternatives/": 1797162115.381119,
 "https://thenextweb.com/news/gta-vi-game-of-the-year-game-awards-2026-winners": 1797162115.381119
 },
 "fb_queue": [
-{
-"title": "د انټرنېټ سرعت په ۲۰۰۱ او ۲۰۲۶ کلونو کې",
-"summary": "اوسنیو کاروونکو ته په ثانیه کې د سلګونو مګابایټه انټرنېټ سرعت په اسانۍ سره ترلاسه کېږي، خو ۲۵ کاله وړاندې په ۲۰۰۰ او ۲۰۰۱ کلونو کې د براډبنډ انټرنېټ وضعیت ډېر توپیر درلود او اوسنی انټرنېټ په بېساري توګه چټک شوی دی.",
-"img": "https://www.engadget.com/img/gallery/broadband-speeds-in-2001-vs-2026-how-much-faster-are-they-25-years-later/l-intro-1796008245.jpg",
-"source": "Engadget"
-},
 {
 "title": "د آی او اس او انډرایډ امنیتي توپیرونه",
 "summary": "آی او اس او انډرایډ د خپلو کاروونکو د خوندیتوب لپاره بې‌لاره تګلارې لري، چې په مستقیم ډول د موبایل په امنیت او د ملاتړ په موده اغېز کوي. هر یو سیستم د خپلو ځانګړتیاوو له مخې معلومات ساتي.",
@@ -769,9 +764,15 @@
 "summary": "د غوږیو په نړۍ کې د ناتنګ (Nothing) او اپل (Apple) شرکتونو دوه نوي او پرمختللي غوږۍ، Headphone 1 Pro او AirPods Max 2، سره پرتله شوي دي چې په سختو سیالیو بوخت دي. د ناتنګ دا نوې وسیله په $۳۴۹ ډالرو پلورل کېږي، په داسې حال کې چې د اپل بیه $۵۴۹ ډالره ده، خو د سخت‌افزار له مخې د ناتنګ غوږۍ ډېر پرمختللي او ارزانه دي.\n\n▫️ د غږ او سپیکرو جوړښت: ناتنګ په هر غوږۍ کې درې ډرایوران کارولي دي چې د باس، غږ او لوړ غږونو لپاره جلا کار کوي او په کې د xMEMS سیلیکون ټکنالوژۍ څخه کار اخیستل شوی دی. په مقابل کې، اپل په هر کپ کې یو متحرک ډرایور او د H2 چپ کاروي چې د سافټویر له لارې غږ تنظیموي.\n▫️ د غږ بندولو (Noise Cancellation) سیسټم: ناتنګ په هر اړخ کې پنځه مایکروفونونه لري او تر 46dB پورې د غږ د بندولو ادعا کوي. اپل بیا د H2 چپ او ۹ مایکروفونونو په مرسته د پخواني ماډل په پرتله ۱.۵ ځلې ډېر قوي غږ بندونه وړاندې کوي.\n▫️ ارتباط او بټري: ناتنګ د بلوتوث 6.1 نوی سټنډرډ، د لوړ کیفیت LDAC او USB-C له لارې تر 24-bit/192kHz پورې بې‌کوره غږ ملاتړ کوي. د دې بټري د غږ بندولو سره تر ۳۰ ساعتونو پورې کار کوي. بلخوا، اپل د بلوتوث 5.3 کاروي او بټري یې تر ۲۰ ساعتونو پورې دوام کوي.\n\nپه پایله کې، که تاسو د سخت‌افزار او قیمت له مخې پرېکړه کوئ، د ناتنګ Headputs 1 Pro غوره انتخاب دی، خو که بشپړ د اپل په چاپېریال (Ecosystem) کې یاست، د اپل AirPods Max 2 هم ښه کار کوي.",
 "img": "https://www.engadget.com/img/gallery/nothing-headphone-1-pro-vs-apple-airpods-max-2-how-do-they-compare/l-intro-1796422589.jpg",
 "source": "Engadget"
+},
+{
+"title": "د شیاومي نوی موبایل شیاومي ۱۸ په چین کې په رسمي ډول معرفي شو",
+"summary": "د شیاومي شرکت خپل نوی سمارټ فون شیاومي ۱۸ (Xiaomi 18) په چین کې نندارې ته وړاندې کړ، چې له پرو ماډل سره ډېر ورته والی او لږ توپیرونه لري.\n\nدغه نوی موبایل له شیاومي ۱۸ پرو سره یوازې په سکرین کې دوه لوی توپیرونه لري؛ په دې موبایل کې شاته دویم اضافي سکرین نشته او د مخې پر ۶.۴ انچه اولېډ (OLED) سکرین باندې د محرمیت ساتلو یا پرایوسي ځانګړتیا هم نه لیدل کېږي. د دې ترڅنګ نورې ټولې مهمې برخې یې خورا پیاوړې جوړې شوې دي:\n\n▫️ پروسېسر او ځواک: په دې موبایل کې د پرو ماډل په څېر تر ټولو نوی سنیپ‌ډریګن ۸ ایلیټ جن ۶ (Snapdragon 8 Elite Gen 6) پروسېسر لګول شوی دی.\n▫️ بېټرۍ: د چینایي نسخې بېټرۍ یې ۷،۲۵۰ ملي امپیره ده چې د پرو تر ۷،۰۰۰ هم لږ غټه ده، او نړیواله نسخه به یې ښايي ۶،۱۲۰ ملي امپیره بېټرۍ ولري.\n▫️ کمرې: د شا درې واړه کمرې یې هم د پرو په شان دي؛ اصلي کمره یې ۲۰۰ مېګاپکسله، بله ټیلي‌فوټو هم ۲۰۰ مېګاپکسله او الټراوایډ یې ۵۰ مېګاپکسله ده.\n\nد شیاومي ۱۸ لومړنۍ بیه په چین کې د ۱۲ جی بي رېم او ۲۵۶ جی بي حافظې لپاره ۵،۵۰۰ یوان (شاوخوا ۸۲۵ ډالره) ټاکل شوې ده، په داسې حال کې چې د پرو ماډل بیه له ۶،۰۰۰ یوانو پیلېږي. د حافظې او رېم په لوړېدو سره د دواړو موبایلونو د بیو ترمنځ توپیر تر ۲۱ سلنې پورې زیاتېږي. په ټوله کې، دا موبایل د هغو کاروونکو لپاره خورا مناسب او ارزانه انتخاب دی چې د پرو ماډل ټول پیاوړي وسایل غواړي خو پر اضافي سکرینونو د ډېرو پیسو مصرفولو ته زړه نه ښه کوي.",
+"img": "https://fdn.gsmarena.com/imgroot/news/26/12/weekly-poll-xiaomi-18/-952x498w6/gsmarena_000.jpg",
+"source": "GSMArena"
 }
 ],
-"last_post_ts": 1797159522.8138537,
+"last_post_ts": 1797162615.7067769,
 "titles": [
 [
 "AI",
@@ -1939,6 +1940,28 @@
 "غوږۍ",
 "ناتنګ",
 "نوي"
+],
+[
+"18",
+"Pro",
+"Weekly",
+"What",
+"Would",
+"Xiaomi",
+"do",
+"poll",
+"rather",
+"think"
+],
+[
+"رسمي",
+"شیاومي",
+"معرفي",
+"موبایل",
+"نوی",
+"چین",
+"ډول",
+"۱۸"
 ]
 ],
 "log": [
@@ -2734,8 +2757,24 @@
 "source": "Engadget",
 "cat": "ټکنالوژي",
 "link": "https://www.engadget.com/2338692/nothing-headphone-1-pro-vs-apple-airpods-max-comparison/"
+},
+{
+"t": "2026-12-13T11:50:15.706826+00:00",
+"title": "د شیاومي نوی موبایل شیاومي ۱۸ په چین کې په رسمي ډول معرفي شو",
+"summary": "د شیاومي شرکت خپل نوی سمارټ فون شیاومي ۱۸ (Xiaomi 18) په چین کې نندارې ته وړاندې کړ، چې له پرو ماډل سره ډېر ورته والی او لږ توپیرونه لري.\n\nدغه نوی موبایل له شیاومي ۱۸ پرو سره یوازې په سکرین کې دوه لوی توپیرونه لري؛ په دې موبایل کې شاته دویم اضافي سکرین نشته او د مخې پر ۶.۴ انچه اولېډ (OLED) سکرین باندې د محرمیت ساتلو یا پرایوسي ځانګړتیا هم نه لیدل کېږي. د دې ترڅنګ نورې ټولې مهمې برخې یې خورا پیاوړې جوړې شوې دي:\n\n▫️ پروسېسر او ځواک: په دې موبایل کې د پرو ماډل په څېر تر ټولو نوی سنیپ‌ډریګن ۸ ایلیټ جن ۶ (Snapdragon 8 Elite Gen 6) پروسېسر لګول شوی دی.\n▫️ بېټرۍ: د چینایي نسخې بېټرۍ یې ۷،۲۵۰ ملي امپیره ده چې د پرو تر ۷،۰۰۰ هم لږ غټه ده، او نړیواله نسخه به یې ښايي ۶،۱۲۰ ملي امپیره بېټرۍ ولري.\n▫️ کمرې: د شا درې واړه کمرې یې هم د پرو په شان دي؛ اصلي کمره یې ۲۰۰ مېګاپکسله، بله ټیلي‌فوټو هم ۲۰۰ مېګاپکسله او الټراوایډ یې ۵۰ مېګاپکسله ده.\n\nد شیاومي ۱۸ لومړنۍ بیه په چین کې د ۱۲ جی بي رېم او ۲۵۶ جی بي حافظې لپاره ۵،۵۰۰ یوان (شاوخوا ۸۲۵ ډالره) ټاکل شوې ده، په داسې حال کې چې د پرو ماډل بیه له ۶،۰۰۰ یوانو پیلېږي. د حافظې او رېم په لوړېدو سره د دواړو موبایلونو د بیو ترمنځ توپیر تر ۲۱ سلنې پورې زیاتېږي. په ټوله کې، دا موبایل د هغو کاروونکو لپاره خورا مناسب او ارزانه انتخاب دی چې د پرو ماډل ټول پیاوړي وسایل غواړي خو پر اضافي سکرینونو د ډېرو پیسو مصرفولو ته زړه نه ښه کوي.",
+"img": "https://fdn.gsmarena.com/imgroot/news/26/12/weekly-poll-xiaomi-18/-952x498w6/gsmarena_000.jpg",
+"imgs": [
+"https://fdn.gsmarena.com/imgroot/news/26/12/weekly-poll-xiaomi-18/-952x498w6/gsmarena_000.jpg",
+"https://fdn.gsmarena.com/imgroot/news/26/12/weekly-poll-xiaomi-18/-728x314/gsmarena_000.jpg",
+"https://fdn.gsmarena.com/imgroot/news/26/12/weekly-poll-xiaomi-18/popup/-159/gsmarena_001.jpg",
+"https://fdn.gsmarena.com/imgroot/news/26/12/weekly-poll-xiaomi-18/popup/-159/gsmarena_002.jpg",
+"https://fdn.gsmarena.com/imgroot/news/26/12/weekly-poll-xiaomi-18/popup/-159/gsmarena_003.jpg"
+],
+"source": "GSMArena",
+"cat": "ټکنالوژي",
+"link": "https://www.gsmarena.com/weekly_poll_what_do_you_think_about_the_xiaomi_18_would_you_rather_have_it_or_the_xiaomi_18_pro-news-75856.php"
 }
 ],
-"last_run": "2026-12-13T11:45:53.186695+00:00",
+"last_run": "2026-12-13T11:50:15.709806+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
