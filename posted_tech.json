@@ -529,7 +529,12 @@
 "https://www.gsmarena.com/deals_pixel_11_phones_pair_discounts_with_a_free_watch_or_buds_poco_x8_pro_and_pro_max_also_on_sale-news-75879.php",
 "https://www.gsmarena.com/the_ultrahuman_ring_pro_is_22_off_with_our_special_discount_code-news-75873.php",
 "https://www.engadget.com/2338753/what-temperature-is-too-cold-for-lithium-ion-batteries/",
-"https://www.gsmarena.com/samsung_may_use_exynos_more_as_qualcomm_and_mediatek_chips_get_pricier-news-75881.php"
+"https://www.gsmarena.com/samsung_may_use_exynos_more_as_qualcomm_and_mediatek_chips_get_pricier-news-75881.php",
+"https://www.engadget.com/2338754/nvidia-gpu-closest-to-xbox-series-x/",
+"https://www.engadget.com/2337718/iconic-phones-every-millennial-remembers/",
+"https://www.engadget.com/2338746/things-to-know-before-buying-drone/",
+"https://www.engadget.com/2331625/how-to-make-playstation-5-run-faster/",
+"https://www.engadget.com/2338739/nvidia-graphics-card-ti-meaning/"
 ],
 "first_seen": {
 "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/": 1797143700.130829,
@@ -587,12 +592,6 @@
 "https://www.engadget.com/2338042/amazon-smart-home-speaker-alternatives/": 1797152326.7869697
 },
 "fb_queue": [
-{
-"title": "ولې ټلیویزیونونه د ډیسپلی پورټ پر ځای‌ایچ‌ډي‌ام‌آي کاروي؟",
-"summary": "ډیری خلک پوښتنه کوي چې ولې په نویو ټلیویزیونونو کې د ډیسپلی پورټ (DisplayPort) پر ځای‌ایچ‌ډي‌ام‌آي (HDMI) کارول کیږي. دلته دا علت بیان شوی چې ولې‌ایچ‌ډي‌ام‌آي لا تر اوسه د کور په تفریحي بازار کې خپل ځانګړی ځای ساتلی دی.",
-"img": "https://www.engadget.com/img/gallery/why-do-tvs-use-hdmi-instead-of-displayport/l-intro-1795623549.jpg",
-"source": "Engadget"
-},
 {
 "title": "زاړه آیپډ ته څنګه چټکتیا ورکړو؟",
 "summary": "که ستاسو آیپډ پخوانی شوی او په کراره کار کوي، ځینې ساده لارې شته چې په پلي کولو سره یې سرعت او فعالیت لا ښه کولای شئ.",
@@ -766,9 +765,15 @@
 "summary": "ډېره سړه هوا د موبایلونو او لپټاپونو د لیتیم ایون بېټرۍ زیانمنوي او د هغوی کارکړنه او عمر کموي. کله چې هوا ډېره سړېږي، د بېټرۍ دننه مایع غوړه او غلیظه کېږي، چې له امله یې برېښنا په سختۍ تېرېږي او ذخیره یې کمېږي. که هوا د سانتي ګراد تر صفر درجو (۳۲ فارنهایټ) ټیټه شي، د بېټرۍ وړتیا له ۶۰ تر ۸۰ سلنې پورې راټیټېږي. \n\nپه سړه هوا کې د بېټریو د خوندي ساتلو لپاره دا لارښوونې په پام کې ونیسئ:\n\n▫️ په یخنۍ کې بېټرۍ مه چارجوئ: که د هوا تودوخه له صفر ښکته وي، بېټرۍ هېڅکله په چارج مه لګوئ؛ ځکه دا کار بېټرۍ ته د تل لپاره زیان رسوي او د شارټۍ خطر جوړوي.\n▫️ بېټرۍ ته لومړی تودوخه ورکړئ: که بېټرۍ ډېره سړه شوې وي، لومړی یې د خونې عادي تودوخې ته راوړئ چې ورو او په طبیعي بڼه توده شي، بیا یې چارج کړئ. د ګرمولو لپاره هېڅکله له بخارۍ ګټه مه اخلئ.\n▫️ بېټرۍ نیمه چارج وساتئ: کله چې بېټرۍ یا لپټاپ په یخنۍ یا ګودام کې د ډېر وخت لپاره ږدئ، چارج یې ۱۰۰ سلنه مه پرېږدئ، بلکې تر ۵۰ سلنې پورې یې چارج کړئ.\n▫️ بېټرۍ په ګرم پوښ کې ونغاړئ: د دې لپاره چې د بېټرۍ دننه یخ نشي، هغه په یو تود ټوکر یا ځانګړي پوښ کې وساتئ.\n\nکه هوا تر منفي ۲۰ درجو (منفي ۴ فارنهایټ) سړه شي، بېټرۍ ښايي کنګل او دننه ماته شي؛ نو تر ټولو غوره چاره دا ده چې دا وسایل په داسې ځای کې ونه ساتئ چې هوا پکې تر صفر ټیټه وي.",
 "img": "https://www.engadget.com/img/gallery/how-cold-is-too-cold-for-lithium-ion-batteries/l-intro-1796336049.jpg",
 "source": "Engadget"
+},
+{
+"title": "د انویډیا په ګرافیک کارډونو کې د Ti نښې پوره مانا او اهمیت",
+"summary": "ډېر کسان چې کمپیوټر ته د انویډیا (NVIDIA) ګرافیک کارډ اخلي، د هغوی پر نومونو د «Ti» نښې پر مانا نه پوهېږي. دا نښه د «ټایټانیوم» لنډیز دی، خو په دې مانا نه ده چې ګواکې په کارډ کې دا فلز کارول شوی، بلکې موخه یې په یوه ماډل کې تر عادي هغې د خورا پیاوړې بڼې ښودل دي.\n\nد دې نښې کارول په ۲۰۰۱ زېږدیز کال کې د GeForce3 له ماډلونو پیل شول او وروسته د ۲۰۱۷ کال نامتو ماډل GTX 1080 Ti په ۶۹۹ ډالرو وپلورل شو، چې تر عادي ماډل یې ۳۵ سلنه چټک کار کاوه. \n\nد انویډیا د کارډونو د پېژندنې اسانه لارښود دا دی:\n▫️ لومړۍ دوه شمېرې د کارډ نسل او جوړښت ښيي؛ لکه د RTX 40 ماډلونه چې په «Ada Lovelace» جوړښت او نوي ۵۰ ماډلونه په «Blackwell» جوړښت سمبال دي.\n▫️ وروستۍ دوه شمېرې د کارډ د ځواک کچه څرګندوي؛ څومره چې دا شمېره لوړه وي، هماغومره پکې د پروسس زړونه (CUDA cores) ډېر او کارډ قوي وي. د بېلګې په توګه، په ۴۰ ماډلونو کې ۴۰۶۰ تر ټولو ټیټ، ۴۰۷۰ منځنی او ۴۰۸۰ خورا پیاوړی دی.\n▫️ د «Ti» او «Super» توري په اصل کې د دوو کچو ترمنځ منځنی پل جوړوي. یعنې RTX 4070 Ti تر ساده ۴۰۷۰ ډېر پیاوړی دی، خو تر ۴۰۸۰ کمزوری پاتې کېږي.\n▫️ د GTX پر ځای د RTX کارول په ۲۰۱۸ کال کې د رڼا د رښتیني انعکاس او ښودلو (Ray Tracing) ټکنالوژۍ له کبله پیل شول.\n\nپه دې توګه کله چې یو نوی کارډ ګورئ، لومړی د کورنۍ نوم (RTX)، بیا د نسل شمېره (۴۰)، ورپسې د ځواک کچه (۷۰) او په پای کې د هغې اضافي ځواک (Ti Super) دی، چې پېرودونکي ته د کارډ د اصلي وړتیا پوره اندازه ورکوي.",
+"img": "https://www.engadget.com/img/gallery/what-ti-means-on-an-nvidia-graphics-card/l-intro-1796418509.jpg",
+"source": "Engadget"
 }
 ],
-"last_post_ts": 1797150201.9221714,
+"last_post_ts": 1797153362.4294436,
 "titles": [
 [
 "AI",
@@ -1879,6 +1884,24 @@
 "هوا",
 "ولې",
 "ډېره"
+],
+[
+"NVIDIA",
+"Ti",
+"What",
+"card",
+"graphics",
+"means"
+],
+[
+"Ti",
+"انویډیا",
+"اهمیت",
+"مانا",
+"نښې",
+"پوره",
+"کارډونو",
+"ګرافیک"
 ]
 ],
 "log": [
@@ -2628,8 +2651,23 @@
 "source": "Engadget",
 "cat": "ټکنالوژي",
 "link": "https://www.engadget.com/2338753/what-temperature-is-too-cold-for-lithium-ion-batteries/"
+},
+{
+"t": "2026-12-13T09:16:02.429479+00:00",
+"title": "د انویډیا په ګرافیک کارډونو کې د Ti نښې پوره مانا او اهمیت",
+"summary": "ډېر کسان چې کمپیوټر ته د انویډیا (NVIDIA) ګرافیک کارډ اخلي، د هغوی پر نومونو د «Ti» نښې پر مانا نه پوهېږي. دا نښه د «ټایټانیوم» لنډیز دی، خو په دې مانا نه ده چې ګواکې په کارډ کې دا فلز کارول شوی، بلکې موخه یې په یوه ماډل کې تر عادي هغې د خورا پیاوړې بڼې ښودل دي.\n\nد دې نښې کارول په ۲۰۰۱ زېږدیز کال کې د GeForce3 له ماډلونو پیل شول او وروسته د ۲۰۱۷ کال نامتو ماډل GTX 1080 Ti په ۶۹۹ ډالرو وپلورل شو، چې تر عادي ماډل یې ۳۵ سلنه چټک کار کاوه. \n\nد انویډیا د کارډونو د پېژندنې اسانه لارښود دا دی:\n▫️ لومړۍ دوه شمېرې د کارډ نسل او جوړښت ښيي؛ لکه د RTX 40 ماډلونه چې په «Ada Lovelace» جوړښت او نوي ۵۰ ماډلونه په «Blackwell» جوړښت سمبال دي.\n▫️ وروستۍ دوه شمېرې د کارډ د ځواک کچه څرګندوي؛ څومره چې دا شمېره لوړه وي، هماغومره پکې د پروسس زړونه (CUDA cores) ډېر او کارډ قوي وي. د بېلګې په توګه، په ۴۰ ماډلونو کې ۴۰۶۰ تر ټولو ټیټ، ۴۰۷۰ منځنی او ۴۰۸۰ خورا پیاوړی دی.\n▫️ د «Ti» او «Super» توري په اصل کې د دوو کچو ترمنځ منځنی پل جوړوي. یعنې RTX 4070 Ti تر ساده ۴۰۷۰ ډېر پیاوړی دی، خو تر ۴۰۸۰ کمزوری پاتې کېږي.\n▫️ د GTX پر ځای د RTX کارول په ۲۰۱۸ کال کې د رڼا د رښتیني انعکاس او ښودلو (Ray Tracing) ټکنالوژۍ له کبله پیل شول.\n\nپه دې توګه کله چې یو نوی کارډ ګورئ، لومړی د کورنۍ نوم (RTX)، بیا د نسل شمېره (۴۰)، ورپسې د ځواک کچه (۷۰) او په پای کې د هغې اضافي ځواک (Ti Super) دی، چې پېرودونکي ته د کارډ د اصلي وړتیا پوره اندازه ورکوي.",
+"img": "https://www.engadget.com/img/gallery/what-ti-means-on-an-nvidia-graphics-card/l-intro-1796418509.jpg",
+"imgs": [
+"https://www.engadget.com/img/gallery/what-ti-means-on-an-nvidia-graphics-card/l-intro-1796418509.jpg",
+"https://www.engadget.com/img/gallery/what-ti-means-on-an-nvidia-graphics-card/intro-1796418509.jpg",
+"https://www.engadget.com/img/gallery/what-ti-means-on-an-nvidia-graphics-card/whats-the-difference-between-the-rtx-4070-4070-ti-and-4070-ti-super-1796418510.jpg",
+"https://www.engadget.com/img/gallery/what-ti-means-on-an-nvidia-graphics-card/gtx-rtx-and-where-ti-fits-in-1796418512.jpg"
+],
+"source": "Engadget",
+"cat": "ټکنالوژي",
+"link": "https://www.engadget.com/2338739/nvidia-graphics-card-ti-meaning/"
 }
 ],
-"last_run": "2026-12-13T09:10:28.045707+00:00",
+"last_run": "2026-12-13T09:16:02.432172+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
