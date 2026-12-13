@@ -98,8 +98,10 @@
    }
   ],
   "voices": {},
-  "status": "waiting",
-  "redo": null
+  "status": "rendering",
+  "redo": null,
+  "auto": true,
+  "render_started": 1797171348.2239952
  },
  "done": [
   "2026-12-07-noon",
