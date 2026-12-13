@@ -595,7 +595,6 @@
 "https://9to5google.com/2026/12/13/google-pixel-vacation-mode/": 1797170449.0580788,
 "https://thenextweb.com/news/suleyman-amodei-humility-huang-zuckerberg-60-minutes": 1797173595.041628,
 "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/": 1797174066.7352986,
-"https://www.engadget.com/2338784/samsung-galaxy-phone-water-drop-icon-meaning/": 1797174299.053503,
 "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027": 1797175967.0406494,
 "https://www.engadget.com/2338792/how-much-faster-apple-tv-vs-smart-tv-built-in-hardware/": 1797175967.0406494,
 "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026": 1797176925.7948852,
@@ -620,7 +619,8 @@
 "https://www.engadget.com/2338814/nintendo-switch-wont-charge-fix/": 1797189558.1670704,
 "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/": 1797190500.6828609,
 "https://www.engadget.com/2338815/android-auto-settings-affecting-experience/": 1797190500.6828609,
-"https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview": 1797191222.3472905
+"https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview": 1797191222.3472905,
+"https://www.engadget.com/2338960/what-jellyfin-used-for/": 1797191454.8244529
 },
 "fb_queue": [
 {
@@ -3093,6 +3093,6 @@
 "link": "https://www.engadget.com/2338813/how-to-factory-reset-macbook-pro/"
 }
 ],
-"last_run": "2026-12-13T19:47:02.347667+00:00",
+"last_run": "2026-12-13T19:50:54.824944+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
