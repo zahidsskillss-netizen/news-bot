@@ -596,7 +596,6 @@
 "https://thenextweb.com/news/suleyman-amodei-humility-huang-zuckerberg-60-minutes": 1797173595.041628,
 "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/": 1797174066.7352986,
 "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027": 1797175967.0406494,
-"https://www.engadget.com/2338792/how-much-faster-apple-tv-vs-smart-tv-built-in-hardware/": 1797175967.0406494,
 "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026": 1797176925.7948852,
 "https://www.theverge.com/entertainment/1055235/best-albums-of-2026": 1797176925.7948852,
 "https://www.engadget.com/2338795/unexpected-ways-companies-and-organizations-collect-data/": 1797176925.7948852,
@@ -622,7 +621,8 @@
 "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview": 1797191222.3472905,
 "https://www.engadget.com/2338960/what-jellyfin-used-for/": 1797191454.8244529,
 "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/": 1797192163.3646643,
-"https://www.engadget.com/2338989/malware-spyware-ransomware-differences/": 1797192163.3646643
+"https://www.engadget.com/2338989/malware-spyware-ransomware-differences/": 1797192163.3646643,
+"https://www.engadget.com/2339012/roku-tv-listen-to-music-with-screen-off/": 1797193101.6394491
 },
 "fb_queue": [
 {
@@ -3095,6 +3095,6 @@
 "link": "https://www.engadget.com/2338813/how-to-factory-reset-macbook-pro/"
 }
 ],
-"last_run": "2026-12-13T20:14:25.873319+00:00",
+"last_run": "2026-12-13T20:18:21.639926+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
