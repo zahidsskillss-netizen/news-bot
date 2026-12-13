@@ -535,7 +535,8 @@
 "https://www.engadget.com/2338746/things-to-know-before-buying-drone/",
 "https://www.engadget.com/2331625/how-to-make-playstation-5-run-faster/",
 "https://www.engadget.com/2338739/nvidia-graphics-card-ti-meaning/",
-"https://thenextweb.com/news/lutnick-reportedly-lobbies-senators-to-share-nvidia-blame-with-bessent"
+"https://thenextweb.com/news/lutnick-reportedly-lobbies-senators-to-share-nvidia-blame-with-bessent",
+"https://www.engadget.com/2338551/how-recognize-stop-spam-calendar-invites-apple-devices/"
 ],
 "first_seen": {
 "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/": 1797143700.130829,
@@ -587,12 +588,6 @@
 "https://www.engadget.com/2338042/amazon-smart-home-speaker-alternatives/": 1797155951.1447172
 },
 "fb_queue": [
-{
-"title": "زاړه آیپډ ته څنګه چټکتیا ورکړو؟",
-"summary": "که ستاسو آیپډ پخوانی شوی او په کراره کار کوي، ځینې ساده لارې شته چې په پلي کولو سره یې سرعت او فعالیت لا ښه کولای شئ.",
-"img": "https://www.engadget.com/img/gallery/4-ways-to-make-your-old-ipad-feel-faster/l-intro-1796311098.jpg",
-"source": "Engadget"
-},
 {
 "title": "د سامسنګ موبایلونو د وروستي اپډېټ ستونزه او حل لارې",
 "summary": "د سامسنګ پر ګالکسي موبایلونو د «One UI 9» نوي اپډېټ لګولو وروسته ځینې کاروونکي د سستوالي له ستونزې سره مخ شوي دي. دلته به ولولئ چې ولې دا ستونزه پیدا کېږي او څنګه یې چټکتیا بېرته ترلاسه کولی شئ.",
@@ -766,9 +761,15 @@
 "summary": "ډېر کسان چې کمپیوټر ته د انویډیا (NVIDIA) ګرافیک کارډ اخلي، د هغوی پر نومونو د «Ti» نښې پر مانا نه پوهېږي. دا نښه د «ټایټانیوم» لنډیز دی، خو په دې مانا نه ده چې ګواکې په کارډ کې دا فلز کارول شوی، بلکې موخه یې په یوه ماډل کې تر عادي هغې د خورا پیاوړې بڼې ښودل دي.\n\nد دې نښې کارول په ۲۰۰۱ زېږدیز کال کې د GeForce3 له ماډلونو پیل شول او وروسته د ۲۰۱۷ کال نامتو ماډل GTX 1080 Ti په ۶۹۹ ډالرو وپلورل شو، چې تر عادي ماډل یې ۳۵ سلنه چټک کار کاوه. \n\nد انویډیا د کارډونو د پېژندنې اسانه لارښود دا دی:\n▫️ لومړۍ دوه شمېرې د کارډ نسل او جوړښت ښيي؛ لکه د RTX 40 ماډلونه چې په «Ada Lovelace» جوړښت او نوي ۵۰ ماډلونه په «Blackwell» جوړښت سمبال دي.\n▫️ وروستۍ دوه شمېرې د کارډ د ځواک کچه څرګندوي؛ څومره چې دا شمېره لوړه وي، هماغومره پکې د پروسس زړونه (CUDA cores) ډېر او کارډ قوي وي. د بېلګې په توګه، په ۴۰ ماډلونو کې ۴۰۶۰ تر ټولو ټیټ، ۴۰۷۰ منځنی او ۴۰۸۰ خورا پیاوړی دی.\n▫️ د «Ti» او «Super» توري په اصل کې د دوو کچو ترمنځ منځنی پل جوړوي. یعنې RTX 4070 Ti تر ساده ۴۰۷۰ ډېر پیاوړی دی، خو تر ۴۰۸۰ کمزوری پاتې کېږي.\n▫️ د GTX پر ځای د RTX کارول په ۲۰۱۸ کال کې د رڼا د رښتیني انعکاس او ښودلو (Ray Tracing) ټکنالوژۍ له کبله پیل شول.\n\nپه دې توګه کله چې یو نوی کارډ ګورئ، لومړی د کورنۍ نوم (RTX)، بیا د نسل شمېره (۴۰)، ورپسې د ځواک کچه (۷۰) او په پای کې د هغې اضافي ځواک (Ti Super) دی، چې پېرودونکي ته د کارډ د اصلي وړتیا پوره اندازه ورکوي.",
 "img": "https://www.engadget.com/img/gallery/what-ti-means-on-an-nvidia-graphics-card/l-intro-1796418509.jpg",
 "source": "Engadget"
+},
+{
+"title": "په اپل وسیلو کې د کلیزې سپیم بلنې بندې کړئ",
+"summary": "په آی فون او نورو اپل وسیلو کې ناغوښتل شوې او جعلي کلیزې (Calendar) بلنې د هیکرانو یو خطرناک تکتیک دی چې غواړي ستاسو شخصي معلومات وغلا کړي. دا جعلي بلنې معمولاً د نامعلومو کسانو له لوري راځي، بېړني سرلیکونه لري او شکمن لینکونه پکې ځای پر ځای شوي وي. که تاسو ته داسې بلنې راغلې، پر هغو د «قبول» یا «رد» تڼۍ مه کلیک کوئ، بلکې په خلاصولو سره یې (Report Junk) یا د فضله په توګه راپور کړئ. د دې ستونزې د حل او مخنیوي لپاره لاندې اسانه ګامونه وکاروئ:\n▫️ که سپیم بلنه درته راغله، پر خلاصولو یې د (Report Junk) او بیا د (Delete and Report Junk) تڼۍ کېکاږئ.\n▫️ د اپل په کلیزه (Calendar) اپلیکېشن کې خپلو فعالو ګډونونو ته وګورئ او هغه ناپیژندل شوي یا اضافي لېستونه چې نه یې پېژنئ، لرې (Unsubscribe) کړئ.\n▫️ د آیفون په ترتیباتو کې (Settings > Apps > Calendar > Calendar Accounts) ته ورشئ او نامعلوم حسابونه یا اشتراکونه پاک کړئ.\n▫️ د آی کلاوډ (iCloud) ترتیباتو ته په تلو سره، د کلیزې د ترستېدو او راکړې ورکړې برخه پرېښودو سره تنظیم کړئ چې د کلیزې خبرتیاوې مخکې تر مخکې په اتومات ډول نه، بلکې ستاسو د برېښنالیک له لارې کنټرول شي.\n▫️ د سيری (Siri) هغه ځانګړتیا بنده کړئ چې په اتومات ډول له اپلیکېشنونو څخه د کلیزې پیښې په پام کې نیسي، ترڅو د جعلي خبرتیاو مخه ونیول شي.\nپه پای کې، که مو ناڅاپه پر کوم شکمن لینک کلیک کړی وي، سمدستي د خپلو مهمو حسابونو پټنوم بدل کړئ او دوه پړاوي تصدیق (Two-factor authentication) فعال کړئ.",
+"img": "https://www.engadget.com/img/gallery/how-to-recognize-and-stop-spam-calendar-invites-on-your-apple-devices/l-intro-1796674496.jpg",
+"source": "Engadget"
 }
 ],
-"last_post_ts": 1797153362.4294436,
+"last_post_ts": 1797156440.7669487,
 "titles": [
 [
 "AI",
@@ -1897,6 +1898,25 @@
 "پوره",
 "کارډونو",
 "ګرافیک"
+],
+[
+"Apple",
+"Calendar",
+"How",
+"devices",
+"invites",
+"recognize",
+"spam",
+"stop"
+],
+[
+"اپل",
+"بلنې",
+"بندې",
+"سپیم",
+"وسیلو",
+"کلیزې",
+"کړئ"
 ]
 ],
 "log": [
@@ -2661,8 +2681,23 @@
 "source": "Engadget",
 "cat": "ټکنالوژي",
 "link": "https://www.engadget.com/2338739/nvidia-graphics-card-ti-meaning/"
+},
+{
+"t": "2026-12-13T10:07:20.766982+00:00",
+"title": "په اپل وسیلو کې د کلیزې سپیم بلنې بندې کړئ",
+"summary": "په آی فون او نورو اپل وسیلو کې ناغوښتل شوې او جعلي کلیزې (Calendar) بلنې د هیکرانو یو خطرناک تکتیک دی چې غواړي ستاسو شخصي معلومات وغلا کړي. دا جعلي بلنې معمولاً د نامعلومو کسانو له لوري راځي، بېړني سرلیکونه لري او شکمن لینکونه پکې ځای پر ځای شوي وي. که تاسو ته داسې بلنې راغلې، پر هغو د «قبول» یا «رد» تڼۍ مه کلیک کوئ، بلکې په خلاصولو سره یې (Report Junk) یا د فضله په توګه راپور کړئ. د دې ستونزې د حل او مخنیوي لپاره لاندې اسانه ګامونه وکاروئ:\n▫️ که سپیم بلنه درته راغله، پر خلاصولو یې د (Report Junk) او بیا د (Delete and Report Junk) تڼۍ کېکاږئ.\n▫️ د اپل په کلیزه (Calendar) اپلیکېشن کې خپلو فعالو ګډونونو ته وګورئ او هغه ناپیژندل شوي یا اضافي لېستونه چې نه یې پېژنئ، لرې (Unsubscribe) کړئ.\n▫️ د آیفون په ترتیباتو کې (Settings > Apps > Calendar > Calendar Accounts) ته ورشئ او نامعلوم حسابونه یا اشتراکونه پاک کړئ.\n▫️ د آی کلاوډ (iCloud) ترتیباتو ته په تلو سره، د کلیزې د ترستېدو او راکړې ورکړې برخه پرېښودو سره تنظیم کړئ چې د کلیزې خبرتیاوې مخکې تر مخکې په اتومات ډول نه، بلکې ستاسو د برېښنالیک له لارې کنټرول شي.\n▫️ د سيری (Siri) هغه ځانګړتیا بنده کړئ چې په اتومات ډول له اپلیکېشنونو څخه د کلیزې پیښې په پام کې نیسي، ترڅو د جعلي خبرتیاو مخه ونیول شي.\nپه پای کې، که مو ناڅاپه پر کوم شکمن لینک کلیک کړی وي، سمدستي د خپلو مهمو حسابونو پټنوم بدل کړئ او دوه پړاوي تصدیق (Two-factor authentication) فعال کړئ.",
+"img": "https://www.engadget.com/img/gallery/how-to-recognize-and-stop-spam-calendar-invites-on-your-apple-devices/l-intro-1796674496.jpg",
+"imgs": [
+"https://www.engadget.com/img/gallery/how-to-recognize-and-stop-spam-calendar-invites-on-your-apple-devices/l-intro-1796674496.jpg",
+"https://www.engadget.com/img/gallery/how-to-recognize-and-stop-spam-calendar-invites-on-your-apple-devices/intro-1796674496.jpg",
+"https://www.engadget.com/img/gallery/how-to-recognize-and-stop-spam-calendar-invites-on-your-apple-devices/why-do-i-keep-getting-spam-calendar-invites-on-my-iphone-1796674497.jpg",
+"https://www.engadget.com/img/gallery/how-to-recognize-and-stop-spam-calendar-invites-on-your-apple-devices/how-do-i-get-rid-of-spam-calendar-invites-1796674499.jpg"
+],
+"source": "Engadget",
+"cat": "ټکنالوژي",
+"link": "https://www.engadget.com/2338551/how-recognize-stop-spam-calendar-invites-apple-devices/"
 }
 ],
-"last_run": "2026-12-13T10:03:08.015444+00:00",
+"last_run": "2026-12-13T10:07:20.769589+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
