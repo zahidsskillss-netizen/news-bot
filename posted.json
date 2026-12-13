@@ -817,9 +817,10 @@
 "https://www.bbc.com/pashto/articles/cmwy0r0dgpg1o?at_medium=RSS&at_campaign=rss",
 "https://www.ariananews.af/ps/%d9%87%da%85%d9%87-%da%a9%d9%88%d9%88-%d9%be%d9%87-%d9%87%db%90%d9%88%d8%a7%d8%af-%da%a9%db%90-%d9%85%d8%b9%db%8c%d8%a7%d8%b1%d9%8a-%d8%b1%d9%88%d8%ba%d8%aa%db%8c%d8%a7%d9%8a%d9%8a-%d9%86%d8%b8%d8%a7/",
 "https://www.ariananews.af/ps/%d9%85%d8%ac%d8%a7%d9%87%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%ae%d9%88%d8%a7%d9%87%d8%a7%d9%86-%d8%ac%d9%86%da%af-%d8%a8%d8%a7-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86/",
-"https://www.ariananews.af/ps/%d9%87%db%8c%da%86%d8%a7%d8%aa%d9%87-%d8%af-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%af-%d8%a7%d9%85%d9%86%db%8c%d8%aa-%d9%be%d8%b1-%d8%b6%d8%af-%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d8%ae%d8%a7%d9%88/"
+"https://www.ariananews.af/ps/%d9%87%db%8c%da%86%d8%a7%d8%aa%d9%87-%d8%af-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%af-%d8%a7%d9%85%d9%86%db%8c%d8%aa-%d9%be%d8%b1-%d8%b6%d8%af-%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d8%ae%d8%a7%d9%88/",
+"https://www.bbc.com/pashto/articles/cw0k6m620pg7o?at_medium=RSS&at_campaign=rss"
 ],
-"last_run": "2026-12-13T07:40:46.698997+00:00",
+"last_run": "2026-12-13T07:45:47.436420+00:00",
 "titles": [
 [
 "اندېښ",
@@ -4407,18 +4408,31 @@
 "ملل",
 "پاکستان",
 "کړې"
+],
+[
+"اسرائیل",
+"برید",
+"رایستل",
+"غزه",
+"ماشوم",
+"مېندوارې",
+"نسه",
+"هوايي",
+"وژل",
+"ژوندی",
+"ښځې"
+],
+[
+"غزې",
+"ماشوم",
+"مېندوارې",
+"وژغورل",
+"وژل",
+"ژوندی",
+"ښځې"
 ]
 ],
 "log": [
-{
-"t": "2026-11-24T07:36:20.588739+00:00",
-"title": "د افغانستان او ازبکستان سوداګریز حجم ۱.۳۸ میلیارد ډالرو ته ورسېد",
-"summary": "د افغانستان او ازبکستان ترمنځ د سوداګرۍ کچه ۱.۳۸ میلیارد ډالرو ته لوړه شوې ده. په دې موده کې له افغانستان څخه ازبکستان ته صادرات ۱۹۲.۷ میلیون ډالر وو، چې ۴۷ سلنې زیاتوالی ښيي. دواړه هېوادونه د خپلو اقتصادي اړیکو د لا پراخولو هڅې کوي.",
-"img": "https://www.ariananews.af/wp-content/uploads/2026/11/Uzbekistan-1.jpg",
-"source": "اریانا نیوز پښتو",
-"cat": "اقتصاد",
-"link": "https://www.ariananews.af/ps/%d8%ad%d8%ac%d9%85-%d8%aa%d8%ac%d8%a7%d8%b1%d8%aa-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d9%88-%d8%a7%d8%b2%d8%a8%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d8%a8%d9%87-%db%b1-%db%b3%db%b8-%d9%85/"
-},
 {
 "t": "2026-11-24T07:48:08.338505+00:00",
 "title": "تاجکستان د جزا نړیوالې محکمې پرېښودو پرېکړه وکړه",
@@ -6313,8 +6327,34 @@
 "source": "اریانا نیوز پښتو",
 "cat": "سیاست",
 "link": "https://www.ariananews.af/ps/%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d9%86%da%af%d8%b1%d8%a7%d9%86%db%8c%d9%87%d8%a7%db%8c-%d8%ae%d9%88%d8%af-%d8%af%d8%b1%d8%a8%d8%a7%d8%b1%d9%87-%d9%88%d8%b6%d8%b9%db%8c%d8%aa-%d8%a7/"
+},
+{
+"t": "2026-12-13T07:45:47.433321+00:00",
+"title": "غزې کې له وژل شوې مېندوارې ښځې ژوندی ماشوم وژغورل شو",
+"summary": "د غزې روغتیايي چارواکي وایي چې د اسراییلي ځواکونو په هوايي بريد کې د یوې مېندوارې ښځې او د هغې د خاوند تر وژل کېدو وروسته، ډاکټرانو وکړای شول چې د یادې ښځې له نسه ژوندی ماشوم په بریالیتوب سره راوباسي.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/a504/live/995654e0-f6c8-11f1-a11e-7d1d67700488.jpg",
+"imgs": [
+"https://ichef.bbci.co.uk/news/1200/branded_pashto/a504/live/995654e0-f6c8-11f1-a11e-7d1d67700488.jpg",
+"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/a504/live/995654e0-f6c8-11f1-a11e-7d1d67700488.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6ba6/live/86c7ef00-f637-11f1-bbc1-63997c6f5d9c.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/a220/live/e079c860-f6bf-11f1-8195-9b194497d3ab.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/81da/live/4194d9a0-f61b-11f1-8195-9b194497d3ab.jpg.webp"
+],
+"source": "بي بي سي پښتو",
+"cat": "نړۍ",
+"link": "https://www.bbc.com/pashto/articles/cw0k6m620pg7o?at_medium=RSS&at_campaign=rss"
 }
 ],
-"first_seen": {},
-"last_post_ts": 1797142532.3231258
+"first_seen": {
+"https://www.bbc.com/pashto/articles/cw0k6m620pg7o?at_medium=RSS&at_campaign=rss": 1797147886.827307
+},
+"last_post_ts": 1797147947.4332807,
+"fb_queue": [
+{
+"title": "غزې کې له وژل شوې مېندوارې ښځې ژوندی ماشوم وژغورل شو",
+"summary": "د غزې روغتیايي چارواکي وایي چې د اسراییلي ځواکونو په هوايي بريد کې د یوې مېندوارې ښځې او د هغې د خاوند تر وژل کېدو وروسته، ډاکټرانو وکړای شول چې د یادې ښځې له نسه ژوندی ماشوم په بریالیتوب سره راوباسي.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/a504/live/995654e0-f6c8-11f1-a11e-7d1d67700488.jpg",
+"source": "بي بي سي پښتو"
+}
+]
 }
