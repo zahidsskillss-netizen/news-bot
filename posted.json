@@ -829,7 +829,7 @@
 "https://www.ariananews.af/ps/%d9%be%d9%87-%da%a9%d8%a7%d8%a8%d9%84-%da%a9%db%90-%d8%af-%d8%a7%d8%b3%d9%84%d8%a7%d9%85%d9%8a-%d8%a7%d9%85%d8%a7%d8%b1%d8%aa-%d8%af-%d8%b1%d9%87%d8%a8%d8%b1-%d9%be%d8%b1-%d9%86%d9%88%d9%85-%d8%af/",
 "https://www.ariananews.af/ps/%d8%b1%d8%a7%d8%b4%d8%af-%d8%ae%d8%a7%d9%86-%d8%a8%d9%87%d8%aa%d8%b1%db%8c%d9%86-%d8%aa%d9%88%d9%be%d8%a7%d9%86%d8%af%d8%a7%d8%b2-%d8%b3%d8%a7%d9%84-%da%a9%d8%b1%db%8c%da%a9%d8%aa-%db%8c/"
 ],
-"last_run": "2026-12-13T12:11:37.850071+00:00",
+"last_run": "2026-12-13T12:15:43.914586+00:00",
 "titles": [
 [
 "اندېښ",
@@ -6507,16 +6507,6 @@
 "link": "https://www.ariananews.af/ps/%d8%b1%d8%a7%d8%b4%d8%af-%d8%ae%d8%a7%d9%86-%d8%a8%d9%87%d8%aa%d8%b1%db%8c%d9%86-%d8%aa%d9%88%d9%be%d8%a7%d9%86%d8%af%d8%a7%d8%b2-%d8%b3%d8%a7%d9%84-%da%a9%d8%b1%db%8c%da%a9%d8%aa-%db%8c/"
 }
 ],
-"first_seen": {
-"https://www.ariananews.af/ps/%d8%b1%d8%a7%d8%b4%d8%af-%d8%ae%d8%a7%d9%86-%d8%a8%d9%87%d8%aa%d8%b1%db%8c%d9%86-%d8%aa%d9%88%d9%be%d8%a7%d9%86%d8%af%d8%a7%d8%b2-%d8%b3%d8%a7%d9%84-%da%a9%d8%b1%db%8c%da%a9%d8%aa-%db%8c/": 1797163643.760148
-},
-"last_post_ts": 1797163897.8460646,
-"fb_queue": [
-{
-"title": "راشد خان د نړۍ تر ټولو غوره یو ورځنی بالر شو",
-"summary": "افغان لوبغاړي راشد خان د یو ورځنیو سیالیو د کال د تر ټولو غوره بالر لقب خپل کړ. دا لویه لاسته راوړنه په نړیواله کچه د افغان کرکټ ارزښت او مقام نور هم لوړوي.",
-"img": "https://www.ariananews.af/wp-content/uploads/2026/12/rashidCEAT.jpg",
-"source": "اریانا نیوز پښتو"
-}
-]
+"first_seen": {},
+"last_post_ts": 1797163897.8460646
 }
