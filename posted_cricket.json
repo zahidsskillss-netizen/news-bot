@@ -916,9 +916,7 @@
 "https://www.cricinfo.com/ci/content/story/1566894.html?ex_cid=OTC-RSS",
 "https://www.crictracker.com/cricket-news/ind-vs-sl-2026-india-vs-sri-lanka-highlights-review-1st-odi/"
 ],
-"first_seen": {
-"https://www.crictracker.com/cricket-news/ind-vs-sl-2026-india-vs-sri-lanka-highlights-review-1st-odi/": 1797183760.4525814
-},
+"first_seen": {},
 "fb_queue": [
 {
 "title": "بېګ باش لیګ: بریزبن هیټ او سیډني سکسرز نوي لوبډلمشران وټاکل",
@@ -6681,7 +6679,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1566876.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-13T17:42:48.608181+00:00",
+"last_run": "2026-12-13T17:46:49.300402+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
