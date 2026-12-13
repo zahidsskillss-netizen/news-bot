@@ -563,7 +563,9 @@
 "https://www.engadget.com/2338773/dont-throw-away-old-fire-tv-stick-use-for-travel/",
 "https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins",
 "https://www.engadget.com/2338769/how-to-clear-browser-cache-cookie-for-one-website/",
-"https://www.engadget.com/2338787/common-mistake-filling-iphone-storage/"
+"https://www.engadget.com/2338787/common-mistake-filling-iphone-storage/",
+"https://9to5google.com/2026/12/12/samsung-galaxy-bigger-batteries-silicon-carbon/",
+"https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on"
 ],
 "first_seen": {
 "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/": 1797143700.130829,
@@ -605,15 +607,10 @@
 "https://www.theverge.com/entertainment/1055235/best-albums-of-2026": 1797176925.7948852,
 "https://www.engadget.com/2338795/unexpected-ways-companies-and-organizations-collect-data/": 1797176925.7948852,
 "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/": 1797177633.482595,
-"https://www.engadget.com/2338796/amount-of-security-cameras-needed-for-home/": 1797177869.694713
+"https://www.engadget.com/2338796/amount-of-security-cameras-needed-for-home/": 1797177869.694713,
+"https://www.gsmarena.com/samsung_is_reportedly_preparing_sleep_detection_for_the_galaxy_buds4_and_buds4_pro-news-75891.php": 1797178107.6813037
 },
 "fb_queue": [
-{
-"title": "هغه کمپیوټر برخه چې هېڅکله یې باید په دوم‌لاس ونه پیرئ",
-"summary": "د کمپیوټر ځینې برخې د دوم‌لاس یا روفربش (Refurbished) په توגה پېرل خطرناک دي او کېدای شي ستاسو دستګاه ته اوږدمهاله زیان ورسوي. د دې برخې په پېرلو کې لږه سپما د لویو ستونزو لامل کېږي.",
-"img": "https://www.engadget.com/img/gallery/the-one-pc-part-you-should-never-buy-used-or-refurbished/l-intro-1796154185.jpg",
-"source": "Engadget"
-},
 {
 "title": "د ګوګل او سامسنګ سمارټ ټرېکر پرتله",
 "summary": "د ګوګل پکسل ټګ او سامسنګ ګلېکسي سمارټ ټګ ۳ ترمنځ د ډیزاین، بیټرۍ، خبرتیاوو او بیو له مخې پرتله شوي دي. پدې کې لیدل کیږي چې دا دواړه سمارټ وسایل څنګه له یو بل سره توپیر لري.",
@@ -787,9 +784,15 @@
 "summary": "ډېری وخت د آیفون کاروونکي د حافظې له کمښت سره مخ کېږي، چې تر ټولو لویه ستونزه د پیغام رسونې اپلیکېشنونو (لکه واټساپ، ټیلیګرام او آی‌میج) ډېر پاتې شوني او فایلونه دي. دا اپلیکېشنونه ټولې لېږل شوې او تر لاسه شوې ویډیوګانې، عکسونه او غږونه په خپله ساتي چې حافظه ډکوي. \nدلته د حافظې چک کولو او پاکولو اسانه لارې دي:\n▫️ لومړی د آیفون په ترتیباتو (Settings) کې General ته لاړ شئ او بیا iPhone Storage پرانیزئ ترڅو وګورئ چې کوم اپلیکېشن څومره ځای نیولی دی.\n▫️ د اپل په خپل (Messages) اپلیکېشن کې کولی شئ لوی فایلونه او زاړه خبرې اترې په نښه او پاکې کړئ. د دې لپاره چې زاړه پیغامونه په خپله پاک شي، د پیغامونو په ترتیباتو کې Keep Messages پرانیزئ او هغه پر 1 Year یا 30 Days بدل کړئ.\n▫️ د واټساپ د حافظې پاکولو لپاره، د اپلیکېشن په Settings کې Storage and Data او بیا Free Up Storage ته لاړ شئ ترڅو اضافي فایلونه پاک کړئ. همدارنګه، د Save to Photos تڼۍ بنده کړئ ترڅو د واټساپ عکسونه ستاسو د تلیفون په ګالري کې ذخیره نه شي.\n▫️ د ټیلیګرام د حافظې کنټرولولو لپاره، په Settings کې Data and Storage او بیا Storage Usage ته لاړ شئ؛ دلته کولی شئ Clean Entire Cache کښېکاږئ یا د حافظې لپاره یو حد (لکه 5GB یا 20GB) وټاکئ.\nپه پای کې، د دې ترتیباتو په بدلولو سره به ستاسو د آیفون حافظه خالي شي او د ډکېدو مخه به یې ونیول شي.",
 "img": "https://www.engadget.com/img/gallery/the-common-mistake-thats-filling-your-iphones-storage-and-how-to-fix-it/l-intro-1796458186.jpg",
 "source": "Engadget"
+},
+{
+"title": "د بوکس پیکو کوچنی کتاب لوستونکی",
+"summary": "د بوکس (Boox) شرکت د «پیکو (Picco)» په نوم یو نوی او ډېر کوچنی الکترونیکي کتاب لوستونکی (e-reader) بازار ته راویستلی چې د موبایل په اندازه جیب کې هم ځدېږي او د کتاب لوستلو مینه والو لپاره یو په زړه پورې وسیله ده.\n▫️ دا وسیله د ۱۱۰ ډالرو په شاوخوا بیه پلورل کېږي او د پلاستيکي وسایلو پر ځای په کې له الومونیم او ښه کیفیت لرونکو توکو کار اخیستل شوی دی.\n▫️ د پیکو سکرین ۳ اعشاریه ۹۷ انچه دی او د اسانه چارج لپاره د USB-C پورټ لري، چې د تڼیو ترڅنګ یې د مخ پر مخ او شاته تګ لپاره فلزي تڼۍ او یو ځانګړی سلایډر هم په پام کې نیول شوی دی.\n▫️ د دې وسیله سافټویر په ځانګړې توګه یوازې د کتاب لوستلو لپاره جوړ شوی، چې د انټرنېټ او موبایل په څیر نورو بوختیاوو مخنیوی کوي او د شپې لخوا د لوستلو لپاره د سکرین رڼا هم پکې د تنظیم وړ ده.\n▫️ پخوا به کتابونه په کې د یوې ځانګړې اپلیکېشن له لارې اچول کېدل، خو په وروستي اپډېټ کې اوس کاروونکي کولی شي په اسانۍ سره په مستقیم ډول په کې د EPUB فایلونه کاپي او وکاروي.\nپه پایله کې، که څه هم دا وسیله د لویو ټبلېټونو یا کینډل (Kindle) په څیر ټولې اسانتیاوې نه لري، خو د کوچني والي او د کتاب لوستلو پر مهال د موبایل د خبرتیاوو د نه شتون له امله د کتاب لوستلو د مینه والو لپاره یو ډېر ښه او ګټور انتخاب دی.",
+"img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/booxpicco1.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+"source": "The Verge"
 }
 ],
-"last_post_ts": 1797175019.646014,
+"last_post_ts": 1797178119.460213,
 "titles": [
 [
 "AI",
@@ -2052,6 +2055,21 @@
 "لامل",
 "پاکولو",
 "ډکېدو"
+],
+[
+"Boox",
+"Picco",
+"crown",
+"reader",
+"takes",
+"tiny"
+],
+[
+"بوکس",
+"لوستونکی",
+"پیکو",
+"کتاب",
+"کوچنی"
 ]
 ],
 "log": [
@@ -2919,8 +2937,21 @@
 "source": "Engadget",
 "cat": "ټکنالوژي",
 "link": "https://www.engadget.com/2338787/common-mistake-filling-iphone-storage/"
+},
+{
+"t": "2026-12-13T16:08:39.460242+00:00",
+"title": "د بوکس پیکو کوچنی کتاب لوستونکی",
+"summary": "د بوکس (Boox) شرکت د «پیکو (Picco)» په نوم یو نوی او ډېر کوچنی الکترونیکي کتاب لوستونکی (e-reader) بازار ته راویستلی چې د موبایل په اندازه جیب کې هم ځدېږي او د کتاب لوستلو مینه والو لپاره یو په زړه پورې وسیله ده.\n▫️ دا وسیله د ۱۱۰ ډالرو په شاوخوا بیه پلورل کېږي او د پلاستيکي وسایلو پر ځای په کې له الومونیم او ښه کیفیت لرونکو توکو کار اخیستل شوی دی.\n▫️ د پیکو سکرین ۳ اعشاریه ۹۷ انچه دی او د اسانه چارج لپاره د USB-C پورټ لري، چې د تڼیو ترڅنګ یې د مخ پر مخ او شاته تګ لپاره فلزي تڼۍ او یو ځانګړی سلایډر هم په پام کې نیول شوی دی.\n▫️ د دې وسیله سافټویر په ځانګړې توګه یوازې د کتاب لوستلو لپاره جوړ شوی، چې د انټرنېټ او موبایل په څیر نورو بوختیاوو مخنیوی کوي او د شپې لخوا د لوستلو لپاره د سکرین رڼا هم پکې د تنظیم وړ ده.\n▫️ پخوا به کتابونه په کې د یوې ځانګړې اپلیکېشن له لارې اچول کېدل، خو په وروستي اپډېټ کې اوس کاروونکي کولی شي په اسانۍ سره په مستقیم ډول په کې د EPUB فایلونه کاپي او وکاروي.\nپه پایله کې، که څه هم دا وسیله د لویو ټبلېټونو یا کینډل (Kindle) په څیر ټولې اسانتیاوې نه لري، خو د کوچني والي او د کتاب لوستلو پر مهال د موبایل د خبرتیاوو د نه شتون له امله د کتاب لوستلو د مینه والو لپاره یو ډېر ښه او ګټور انتخاب دی.",
+"img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/booxpicco1.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+"imgs": [
+"https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/booxpicco1.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+"https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/booxpicco1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+],
+"source": "The Verge",
+"cat": "ټکنالوژي",
+"link": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on"
 }
 ],
-"last_run": "2026-12-13T16:04:29.695400+00:00",
+"last_run": "2026-12-13T16:08:39.463006+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
