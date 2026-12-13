@@ -579,7 +579,9 @@
 "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
 "https://www.gsmarena.com/huawei_launches_emui_16_beta_program_testing-news-75885.php",
 "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-"https://9to5google.com/2026/12/12/gemini-live-redesign-type-talk/"
+"https://9to5google.com/2026/12/12/gemini-live-redesign-type-talk/",
+"https://www.gsmarena.com/the_samsung_galaxy_s26_is_down_to_705-news-75883.php",
+"https://www.engadget.com/2338813/how-to-factory-reset-macbook-pro/"
 ],
 "first_seen": {
 "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/": 1797143700.130829,
@@ -592,7 +594,6 @@
 "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend": 1797166901.914284,
 "https://www.gsmarena.com/huawei_pura_x_max_camera_samples_a_walk_through_istanbul-news-75889.php": 1797169515.0630915,
 "https://9to5google.com/2026/12/13/google-pixel-vacation-mode/": 1797170449.0580788,
-"https://www.engadget.com/2338783/googlebook-limited-time-perks-buying-new/": 1797173359.161859,
 "https://thenextweb.com/news/suleyman-amodei-humility-huang-zuckerberg-60-minutes": 1797173595.041628,
 "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/": 1797174066.7352986,
 "https://www.engadget.com/2338784/samsung-galaxy-phone-water-drop-icon-meaning/": 1797174299.053503,
@@ -618,15 +619,11 @@
 "https://www.engadget.com/2338945/gpu-making-noise-when-you-should-worry-why-it-happens/": 1797187656.928428,
 "https://www.engadget.com/2338813/how-to-factory-reset-macbook-pro/": 1797188609.106644,
 "https://thenextweb.com/news/daniela-amodei-anthropic-doom-fears-huang-export-controls-podcast": 1797189091.078306,
-"https://www.engadget.com/2338814/nintendo-switch-wont-charge-fix/": 1797189558.1670704
+"https://www.engadget.com/2338814/nintendo-switch-wont-charge-fix/": 1797189558.1670704,
+"https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/": 1797190500.6828609,
+"https://www.engadget.com/2338815/android-auto-settings-affecting-experience/": 1797190500.6828609
 },
 "fb_queue": [
-{
-"title": "د شیائومي ۱۸ سمارټ‌فون د لل لړۍ نېټه اعلان شوه",
-"summary": "شیائومي شرکت په خپله یوه وروستۍ خبرتیا کې تایید کړې چې د دوی نوی سمارټ‌فون «شیائومي ۱۸» به د ډسمبر په لل نېټه په چین کې بازار ته وړاندې شي. همدارنګه، د دې راتلونکي موبایل یو نوی رنګ هم د خلکو مخې ته ایښودل شوی دی.",
-"img": "https://fdn.gsmarena.com/imgroot/news/26/12/xiaomi-18-launch-date/-952x498w6/gsmarena_00.jpg",
-"source": "GSMArena"
-},
 {
 "title": "د مایکرو سافټ چارواکی: مصنوعي ځیرکتیا باید په ټول شرکت کې وکارول شي",
 "summary": "د مایکرو سافټ د متحده عربي اماراتو مشر امر کامل په یوه مرکه کې ویلي چې شرکتونه باید مصنوعي ځیرکتیا یوازې په جلا پروژو کې نه، بلکې په خپلو ټولو برخو او ادارو کې وکاروي. نوموړي زیاته کړې چې په هېواد کې دننه د ډیټا سنټرونو شتون او د کوپایلوټ ډیټا ساتل په همدې سيمه کې، شرکتونو ته اجازه ورکوي چې د خپلو معلوماتو بشپړ کنټرول ولري او قانوني اصول مراعات کړي. \n\n▫️ مایکرو سافټ له ۲۰۰۳ تر ۲۰۲۹ کال پورې په اماراتو کې ۱۵.۲ میلیارد ډالره پانګونه کوي، چې تر ۲۰۲۶ وروسته به یې تر ۷.۹ میلیارد ډالرو ډېره برخه ولګول شي.\n▫️ د کوپایلوټ ټولې اړینې چارې په اماراتو کې دننه پروسس کېږي، چې د بانکدارۍ، انرژۍ او حکومت په څېر حساسو برخو سره مرسته کوي.\n▫️ د مصنوعي ځیرکتیا اېجنټان اوس په حکومتي او انرژۍ برخو کې کارول کېږي، خو مهمه دا ده چې د پرېکړې کولو پر مهال د انسان نظارت او مسؤلیت همداسې پاتې شي.\n▫️ مایکرو سافټ ژمنه کړې چې تر ۲۰۲۷ کال پورې به په اماراتو کې یو ملیون کسانو ته د مصنوعي ځیرکتیا اړین مهارتونه ور زده کړي.\n▫️ په جیتیکس ۲۰۲۶ نندارتون کې به مایکرو سافټ وښيي چې څنګه مصنوعي ځیرکتیا، اېجنټان او د شرکتونو ډیټا په خوندي توګه یو ځای کار کوي.\n\nپه پای کې، د مصنوعي ځیرکتیا بریا یوازې په پرمختللو وسایلو پورې نه ده تړلې، بلکې د هغو خلکو په وړتیاوو پورې هم تړلې ده چې دا ټکنالوژي اداره کوي او تر څنګ یې انساني تګلاره او ځیرکتیا ساتي.",
@@ -800,9 +797,15 @@
 "summary": "هواوي شرکت خپلو نړیوالو موبایلونو ته د نوې «ای‌اېم‌یوآی ۱۶» (EMUI 16) سافټویر د ازمایښت پروګرام پیل کړی دی، ترڅو کاروونکي مخکې له مخکې پرې پوه شي. \n\n▫️ که تاسې د هواوي میټ ۸۰ پرو (Mate 80 Pro)، پیورا ۸۰ پرو (Pura 80 Pro)، پیورا ۸۰ الټرا (Pura 80 Ultra) یا نووا ۱۴ پرو (Nova 14 Pro) موبایل لرئ، کولای شئ په دې ازمایښت کې برخه واخلئ.\n▫️ د دې لپاره باید د هواوي بیټا اپلیکېشن پرانیزئ او په یاد پروګرام کې ځان ثبت کړئ.\n▫️ په دې نوې نسخه کې د موبایل سکرین او بڼې ته ډېر ښکلي بدلونونه ورکړل شوي دي.\n▫️ د مصنوعي ځیرکتیا (AI) په مساعدة ځینې نوې ځانګړتیاوې ورته اضافه شوې دي.\n▫️ د «سیلیا» په نوم د هواوي شخصي مرستیال هم ډېر ځیرک او غښتلی شوی دی.\n\nپه پای کې، هواوي به وروسته دا پروګرام نورو موبایلونو ته هم وغځوي، خو اوسمهال یوازې یاد شوي څلور موبایلونه کولای شي دا نوې ازمایښتي نسخه تر لاسه کړي.",
 "img": "https://fdn.gsmarena.com/imgroot/news/26/12/huawei-emui-16-beta-open/-952x498w6/gsmarena_000.jpg",
 "source": "GSMArena"
+},
+{
+"title": "د مک‌بوک پرو د کارخانې حالت ته د راګرځولو لار",
+"summary": "▫️ د مک‌بوک پرو (MacBook Pro) لپټاپ د کارخانې حالت ته رسول یا فېکتري رسټ (Factory Reset) کول خورا اسانه دي، چې که غواړئ خپل لپټاپ وپلورئ او یا یې معلومات له سره پاک کړئ، له دې لارې ګټه اخیستلی شئ.\n▫️ مخکې له دې چې خپل لپټاپ رسټ کړئ، یاد ولرئ چې دا کار ټول فایلونه، اپلیکېشنونه او تنظیمات له منځه وړي؛ نو لومړی باید خپل معلومات په یوه بله برخه کې خوندي (Backup) کړئ او لپټاپ مو په چارج ولګوئ.\n▫️ لومړی د اپل مینو (Apple Menu) ته لاړ شئ، د سیستم تنظیمات (System Settings) پرانیزئ او په غاړه کې پر جنرال (General) کلیک وکړئ.\n▫️ لاندې لاړ شئ او پر ټرانسفر یا رسټ (Transfer or Reset) کلیک وکړئ.\n▫️ وروسته د ټولو محتوياتو او تنظیماتو د پاکولو (Erase All Content and Settings) گزینه وټاکئ.\n▫️ خپل پټنوم (Password) یا د اپل اکاونټ معلومات دننه کړئ.\n▫️ په پای کې پر دغه همدې اختیار بیا کلیک وکړئ، ترڅو لپټاپ خپل پخواني حالت ته راګرځي او بیا له سره چالان شي.\n▫️ مخکې له دې چې لپټاپ په بشپړه توګه رسټ کړئ، ښه ده چې لومړی خپل اپلیکېشنونه پاک کړئ، لپټاپ یو ځل بند او بلان کړئ، او یا د سافټویر نوی اپډېټ (Software Update) وګورئ، ترڅو ستونزه مو په اسانه حل شي.",
+"img": "https://www.engadget.com/img/gallery/how-to-easily-factory-reset-your-macbook-pro/l-intro-1796422265.jpg",
+"source": "Engadget"
 }
 ],
-"last_post_ts": 1797187427.4097016,
+"last_post_ts": 1797190512.1276238,
 "titles": [
 [
 "AI",
@@ -2135,6 +2138,23 @@
 "پیل",
 "یوآی",
 "۱۶"
+],
+[
+"How",
+"MacBook",
+"Pro",
+"easily",
+"factory",
+"reset"
+],
+[
+"بوک",
+"حالت",
+"راګرځولو",
+"لار",
+"مک",
+"پرو",
+"کارخانې"
 ]
 ],
 "log": [
@@ -3058,8 +3078,22 @@
 "source": "GSMArena",
 "cat": "ټکنالوژي",
 "link": "https://www.gsmarena.com/huawei_launches_emui_16_beta_program_testing-news-75885.php"
+},
+{
+"t": "2026-12-13T19:35:12.127664+00:00",
+"title": "د مک‌بوک پرو د کارخانې حالت ته د راګرځولو لار",
+"summary": "▫️ د مک‌بوک پرو (MacBook Pro) لپټاپ د کارخانې حالت ته رسول یا فېکتري رسټ (Factory Reset) کول خورا اسانه دي، چې که غواړئ خپل لپټاپ وپلورئ او یا یې معلومات له سره پاک کړئ، له دې لارې ګټه اخیستلی شئ.\n▫️ مخکې له دې چې خپل لپټاپ رسټ کړئ، یاد ولرئ چې دا کار ټول فایلونه، اپلیکېشنونه او تنظیمات له منځه وړي؛ نو لومړی باید خپل معلومات په یوه بله برخه کې خوندي (Backup) کړئ او لپټاپ مو په چارج ولګوئ.\n▫️ لومړی د اپل مینو (Apple Menu) ته لاړ شئ، د سیستم تنظیمات (System Settings) پرانیزئ او په غاړه کې پر جنرال (General) کلیک وکړئ.\n▫️ لاندې لاړ شئ او پر ټرانسفر یا رسټ (Transfer or Reset) کلیک وکړئ.\n▫️ وروسته د ټولو محتوياتو او تنظیماتو د پاکولو (Erase All Content and Settings) گزینه وټاکئ.\n▫️ خپل پټنوم (Password) یا د اپل اکاونټ معلومات دننه کړئ.\n▫️ په پای کې پر دغه همدې اختیار بیا کلیک وکړئ، ترڅو لپټاپ خپل پخواني حالت ته راګرځي او بیا له سره چالان شي.\n▫️ مخکې له دې چې لپټاپ په بشپړه توګه رسټ کړئ، ښه ده چې لومړی خپل اپلیکېشنونه پاک کړئ، لپټاپ یو ځل بند او بلان کړئ، او یا د سافټویر نوی اپډېټ (Software Update) وګورئ، ترڅو ستونزه مو په اسانه حل شي.",
+"img": "https://www.engadget.com/img/gallery/how-to-easily-factory-reset-your-macbook-pro/l-intro-1796422265.jpg",
+"imgs": [
+"https://www.engadget.com/img/gallery/how-to-easily-factory-reset-your-macbook-pro/l-intro-1796422265.jpg",
+"https://www.engadget.com/img/gallery/how-to-easily-factory-reset-your-macbook-pro/intro-1796422265.jpg",
+"https://www.engadget.com/img/gallery/how-to-easily-factory-reset-your-macbook-pro/options-to-try-before-resetting-a-macbook-pro-1796422267.jpg"
+],
+"source": "Engadget",
+"cat": "ټکنالوژي",
+"link": "https://www.engadget.com/2338813/how-to-factory-reset-macbook-pro/"
 }
 ],
-"last_run": "2026-12-13T19:31:03.000404+00:00",
+"last_run": "2026-12-13T19:35:12.131078+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
