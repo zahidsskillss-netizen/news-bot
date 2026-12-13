@@ -812,7 +812,13 @@
 "https://www.cricinfo.com/ci/content/story/1566803.html?ex_cid=OTC-RSS",
 "https://www.crictracker.com/cricket-news/watch-nathan-smith-snaps-alex-careys-bat-clean-in-two-on-day-five-at-perth/",
 "https://www.crictracker.com/cricket-news/andy-roberts-discharged-from-hospital-after-pacemaker-procedure-3489/",
-"https://www.cricinfo.com/ci/content/story/1566658.html?ex_cid=OTC-RSS"
+"https://www.cricinfo.com/ci/content/story/1566658.html?ex_cid=OTC-RSS",
+"https://www.cricinfo.com/ci/content/story/1566759.html?ex_cid=OTC-RSS",
+"https://www.crictracker.com/cricket-news/mitchell-marsh-retires-from-ipl-citing-family-reasons-confirms-psl-2027-availability-2830/",
+"https://www.crictracker.com/cricket-news/vijay-hazare-trophy-2026-27-schedule-teams-live-streaming-broadcasters-all-you-need-to-know-7614/",
+"https://www.cricinfo.com/ci/content/story/1566789.html?ex_cid=OTC-RSS",
+"https://www.crictracker.com/cricket-news/why-overseas-players-cannot-earn-more-than-18-crore-at-ipl-mini-auctions-2678/",
+"https://www.crictracker.com/cricket-news/do-ipl-players-earn-a-match-fee-on-top-of-their-auction-price/"
 ],
 "first_seen": {
 "https://www.cricinfo.com/ci/content/story/1566789.html?ex_cid=OTC-RSS": 1797143706.4983044,
@@ -859,12 +865,6 @@
 "https://www.crictracker.com/cricket-news/virat-kohli-doesnt-shy-away-from-sharing-his-opinion-or-giving-his-advice-shubman-gill/": 1797143706.4983044
 },
 "fb_queue": [
-{
-"title": "شوبمن ګېل له نیمار سره ولیدل",
-"summary": "د هندوستان ټېسټ لوبډلې مشر شوبمن ګېل د ډسمبر په ۶مه په ابوظبي کې د فارمولا ۱ د وروستۍ سیالۍ پر مهال له برازیلي فوټبال ستوري نیمار جونیور سره لیدلي دي.",
-"img": "https://media.crictracker.com/media/attachments/1789467953890_FotoJet-(1).jpeg",
-"source": "CricTracker"
-},
 {
 "title": "راچین راویندرا په استرالیا کې د تاریخي بریا هیله لري",
 "summary": "نیوزیلنډي لوبغاړي راچین راویندرا ویلي چې لوبډله یې په استرالیا کې د ۴۱ کلونو وروسته د لومړي ټېسټ لړۍ ګټلو په لټه کې ده. د تورې خولۍ لرونکو لوبډله په پهرت ښار کې د چهارشنبې په ورځ د کرکټ نړیوال ټېسټ اتلولۍ څلورم پړاو سیالۍ پیلوي.",
@@ -1038,9 +1038,15 @@
 "summary": "د ویسټ انډیز پخوانی نامتو او پیاوړی چټک توپ اچوونکی انډي رابرټس د زړه له درملنې وروسته له روغتون څخه رخصت شوی دی. ډاکټرانو د نوموړي د زړه د درزا د سستوالي له تشخیص وروسته، په انټيګوا کې د سر لېسټر برډ په نوم روغتون کې د هغه په زړه کې پېسمېکر یا د زړه د درزا برېښنایي تنظیموونکې الې لګولې ده. د ویسټ انډیز د کرکټ دا پخوانی وتلی ستوری اوسمهال ۷۵ کلن دی او د زړه د یادې پروسې له بشپړېدو وروسته یې روغتیایي وضعیت ښه بلل شوی دی. رابرټس د نړۍ په کچه د خپل وخت یو له خورا وېروونکو او تکړه چټکو توپ اچوونکو څخه شمېرل کېږي. دا پروسه پر هغه د ښې روغتیا او د زړه د حرکت د عادي ساتلو په موخه په بریالیتوب سره ترسره شوه.",
 "img": "https://media.crictracker.com/media/attachments/1713797844681_injnk.jpeg",
 "source": "CricTracker"
+},
+{
+"title": "د اې پي اېل لوبغاړو ته د لومړي ځل لپاره د لوبې فیس ورکول کیږي",
+"summary": "د هندي پریمیر لیګ یا اې پي اېل په تاریخ کې د لومړي ځل لپاره د لوبې فیس ټاکل شوی دی. د هند کرکټ بورډ د ۲۰۲۵ څخه تر ۲۰۲۷ کلونو پورې د لوبغاړو لپاره د نویو پوروړیو په ترڅ کې د میچ فیس لایحه هم شامله کړې ده. د دې پرېکړې له مخې به اوس لوبغاړي د لیلام له اصلي قیمت سربیره، د هرې لوبې لپاره جلا فیس هم ترلاسه کوي. دا اقدام د لوبغاړو د مالي ملاتړ په موخه شوی دی. د هندي بورډ دا نوې تګلاره به د اې پي اېل په راتلونکو پړاوونو کې پلي شي. د کرکټ کارپوهان دغه پرېکړه د لیګ د ودې او د لوبغاړو د هڅونې لپاره یوه مهمه برخه ګڼي.",
+"img": "https://media.crictracker.com/media/attachments/1763961366874_GT-IPL-Auction.jpeg",
+"source": "CricTracker"
 }
 ],
-"last_post_ts": 1797145306.029896,
+"last_post_ts": 1797146062.6768246,
 "titles": [
 [
 "000",
@@ -3814,6 +3820,30 @@
 "ویسټ",
 "پخوانی",
 "چټک"
+],
+[
+"Do",
+"IPL",
+"auction",
+"earn",
+"fee",
+"match",
+"players",
+"price",
+"their",
+"top"
+],
+[
+"اې",
+"اېل",
+"فیس",
+"لوبغاړو",
+"لوبې",
+"لومړي",
+"ورکول",
+"پي",
+"ځل",
+"کیږي"
 ]
 ],
 "log": [
@@ -5400,9 +5430,23 @@
 "source": "CricTracker",
 "cat": "کرکټ",
 "link": "https://www.crictracker.com/cricket-news/andy-roberts-discharged-from-hospital-after-pacemaker-procedure-3489/"
+},
+{
+"t": "2026-12-13T07:14:22.676860+00:00",
+"title": "د اې پي اېل لوبغاړو ته د لومړي ځل لپاره د لوبې فیس ورکول کیږي",
+"summary": "د هندي پریمیر لیګ یا اې پي اېل په تاریخ کې د لومړي ځل لپاره د لوبې فیس ټاکل شوی دی. د هند کرکټ بورډ د ۲۰۲۵ څخه تر ۲۰۲۷ کلونو پورې د لوبغاړو لپاره د نویو پوروړیو په ترڅ کې د میچ فیس لایحه هم شامله کړې ده. د دې پرېکړې له مخې به اوس لوبغاړي د لیلام له اصلي قیمت سربیره، د هرې لوبې لپاره جلا فیس هم ترلاسه کوي. دا اقدام د لوبغاړو د مالي ملاتړ په موخه شوی دی. د هندي بورډ دا نوې تګلاره به د اې پي اېل په راتلونکو پړاوونو کې پلي شي. د کرکټ کارپوهان دغه پرېکړه د لیګ د ودې او د لوبغاړو د هڅونې لپاره یوه مهمه برخه ګڼي.",
+"img": "https://media.crictracker.com/media/attachments/1763961366874_GT-IPL-Auction.jpeg",
+"imgs": [
+"https://media.crictracker.com/media/attachments/1763961366874_GT-IPL-Auction.jpeg",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75",
+"https://media.crictracker.com/web/small/media/attachments/1721491383799_IPL-Auction.webp"
+],
+"source": "CricTracker",
+"cat": "کرکټ",
+"link": "https://www.crictracker.com/cricket-news/do-ipl-players-earn-a-match-fee-on-top-of-their-auction-price/"
 }
 ],
-"last_run": "2026-12-13T07:09:43.224374+00:00",
+"last_run": "2026-12-13T07:14:22.680703+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
