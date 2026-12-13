@@ -559,7 +559,10 @@
 "https://9to5google.com/2026/12/12/google-opens-android-auto-beta-to-everyone-as-redesign-rolls-out/",
 "https://www.engadget.com/2338766/give-ipad-an-iphone-duo-experience-with-ipados-27-2-update/",
 "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
-"https://www.gsmarena.com/huawei_matepad_air_z_handson-news-75884.php"
+"https://www.gsmarena.com/huawei_matepad_air_z_handson-news-75884.php",
+"https://www.engadget.com/2338773/dont-throw-away-old-fire-tv-stick-use-for-travel/",
+"https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins",
+"https://www.engadget.com/2338769/how-to-clear-browser-cache-cookie-for-one-website/"
 ],
 "first_seen": {
 "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/": 1797143700.130829,
@@ -596,12 +599,6 @@
 "https://www.engadget.com/2338773/dont-throw-away-old-fire-tv-stick-use-for-travel/": 1797171389.7764196
 },
 "fb_queue": [
-{
-"title": "د اېن‌وي‌ډیا ډي‌اېل‌اېس‌اېس لپاره نوی اویاسورس بدیل",
-"summary": "د اېن‌وي‌ډیا (NVIDIA) شرکت د مصنوعي ځیرکتیا پر بنسټ د ډي‌اېل‌اېس‌اېس (DLSS) ټکنالوژۍ په وړاندې یو نوی خلاص سرچینه (open-source) سیال راپورته شوی دی. دا نوې ټکنالوژي هڅه کوي چې د انځورونو د کیفیت لوړولو او چوکاټ جوړونې په برخه کې پخواني معیارونه ننګوي.",
-"img": "https://www.engadget.com/img/gallery/this-open-source-alternative-could-give-nvidias-dlss-a-run-for-its-money/l-intro-1795766522.jpg",
-"source": "Engadget"
-},
 {
 "title": "د هند د پروسسر جوړولو صنعت پرمختګ",
 "summary": "هند د حکومت په ملاتړ د سیمی کنډکټر یا چپ جوړولو په برخه کې د پرمختګ په حال کې دی. خو متخصصین وایي چې له تایوان او جنوبي کوریا سره سیالي او ورته رسول اوږد وخت غواړي او اصلي ننګونې لا مخکې دي.",
@@ -775,9 +772,15 @@
 "summary": "اپل شرکت په خپل تازه اپډېټ (iPadOS 27.2) کې د آیپډ لپاره د سکرین د ویشلو او څو کارونو (multitasking) پروسه ډېره اسانه کړې ده، چې کاروونکو ته د موبایل په څېر د سکرین کارولو تجربه ورکوي. که غواړئ له دې نوې ځانګړتیا ګټه پورته کړئ، دا لارښوونې تعقیب کړئ:\n▫️ لومړی د آیپډ په ترتیباتو (Settings) کې د Multitasking & Gestures برخې ته لاړ شئ او Windowed یا Stage Manager فعاله کړئ.\n▫️ خپل لومړی اپلیکېشن پرانیزئ او د پورتنۍ برخې په چپ اړخ کې پر تڼیو (traffic lights) یا د اپلیکېشن پر نوم کلیک وکړئ او وساتئ.\n▫️ د Move & Resize تر لاندې د سکرین د ویشلو لپاره مناسبه برخه (لکه چپه، ښۍ، پورتنۍ یا لاندنۍ) وټاکئ.\n▫️ اوس دویم اپلیکېشن له سکرین یا ډاک (Dock) څخه وټاکئ تر څو دواړه یو ځای پر سکرین پرانیستل شي، او د هغوی د اندازې بدلولو لپاره ترمنځ سپینه کرښه کش کړئ.\nدغه نوې ځانګړتیا په ځانګړتیا توګه د ۱۱ انچه آیپډونو لپاره ډېره ګټوره ده، ځکه چې د سکرین له ځای څخه په پوره توګه ګټه اخلي. د دې ترڅنګ، که اړتیا وي لاهم کولی شئ څو اپلیکېشنونه یوځای پرانیزئ او خپل کارونه په چټکۍ سره مخ ته یوسئ.",
 "img": "https://www.engadget.com/img/gallery/you-can-give-your-ipad-an-iphone-duo-like-experience-with-this-update/l-intro-1796681726.jpg",
 "source": "Engadget"
+},
+{
+"title": "د یوه وېبسایټ کیش او کوکیز پاکولو لارې",
+"summary": "کله ناکله ځینې وېبسایټونه په ستونزو مخ شي او موږ غواړو چې یوازې د همغه یو پټ ځای (کیش) او کوکیز پاک کړو، پرته له دې چې د نورو ټولو پاڼو معلومات له لاسه ورکړو. دلته په خپلو انټرنېټي لټونګرانو (Browsers) کې د یوه ځانګړي وېبسایټ د معلوماتو د پاکولو اسانه لارې بیان شوې دي:\n\n▫️ کروم (Chrome): د درېیو ټکو مینو ته لاړ شئ، بیا Settings، وروسته Privacy and Security، بیا Site Settings او بیا View Permissions and Data Stored Across Sites وټاکئ. دلته خپل وېبسایټ پیدا کړئ او د کثافاتو په نښه (Trash) کلیک وکړئ تر څو پاک شي.\n▫️ سفاري (Safari): د پورتنۍ مینو بار څخه Settings ته لاړ شئ، بیا Privacy، بیا Manage Website Settings، وېبسایټ وټاکئ او Remove کلیک کړئ.\n▫️ ایج (Edge): د درېیو ټکو مینو ته لاړ شئ، Settings، Privacy and Security، Site Settings، او بیا View Permissions and data stored across sites ته لاړ شئ؛ وېبسایټ ومومئ او د پاکولو نښه کښیکاږئ.\n▫️ فایرفاکس (Firefox): د پورتنۍ کیڼې زاویې ډال نښه (Shield icon) کښیکاږئ او Clear cookies and site data وټاکئ. یا د ترتیباتو له لارې د ځانګړو سایټونو ډېټا پاکه کړئ.\n▫️ اوپرا (Opera): په هغه سایټ کې چې غواړئ پاک یې کړئ، د پته بار (Address bar) په قفل نښه کلیک وکړئ او د محرمیت له لارې یې لرې کړئ.\n▫️ په موبایل کې: په آی فون کې د سفاري له لارې او په انډرایډ کې د کروم یا فایرفاکس موبایل براوزر په مرسته هم کولی شئ د یوې ځانګړې پاڼې کوکیز او ډېټا پاکې کړئ.\n\nپه پای کې، د دې کار په تر ترسره کولو وروسته به اړتیا وي چې یو ځل بیا په وېبسایټ کې خپله کارن نوم او پټ نوم داخل کړئ او لومړنی ځل به پاڼه یو څه په کراره پرانیستل شي.",
+"img": "https://www.engadget.com/img/gallery/how-to-clear-your-browser-cache-and-cookies-for-just-one-website/l-intro-1796585600.jpg",
+"source": "Engadget"
 }
 ],
-"last_post_ts": 1797168808.1793342,
+"last_post_ts": 1797171926.995302,
 "titles": [
 [
 "AI",
@@ -2005,6 +2008,24 @@
 "نوې",
 "کارولو",
 "یوځای"
+],
+[
+"How",
+"browser",
+"cache",
+"clear",
+"cookies",
+"just",
+"one",
+"website"
+],
+[
+"لارې",
+"وېبسایټ",
+"پاکولو",
+"کوکیز",
+"کیش",
+"یوه"
 ]
 ],
 "log": [
@@ -2843,8 +2864,22 @@
 "source": "Engadget",
 "cat": "ټکنالوژي",
 "link": "https://www.engadget.com/2338766/give-ipad-an-iphone-duo-experience-with-ipados-27-2-update/"
+},
+{
+"t": "2026-12-13T14:25:26.995337+00:00",
+"title": "د یوه وېبسایټ کیش او کوکیز پاکولو لارې",
+"summary": "کله ناکله ځینې وېبسایټونه په ستونزو مخ شي او موږ غواړو چې یوازې د همغه یو پټ ځای (کیش) او کوکیز پاک کړو، پرته له دې چې د نورو ټولو پاڼو معلومات له لاسه ورکړو. دلته په خپلو انټرنېټي لټونګرانو (Browsers) کې د یوه ځانګړي وېبسایټ د معلوماتو د پاکولو اسانه لارې بیان شوې دي:\n\n▫️ کروم (Chrome): د درېیو ټکو مینو ته لاړ شئ، بیا Settings، وروسته Privacy and Security، بیا Site Settings او بیا View Permissions and Data Stored Across Sites وټاکئ. دلته خپل وېبسایټ پیدا کړئ او د کثافاتو په نښه (Trash) کلیک وکړئ تر څو پاک شي.\n▫️ سفاري (Safari): د پورتنۍ مینو بار څخه Settings ته لاړ شئ، بیا Privacy، بیا Manage Website Settings، وېبسایټ وټاکئ او Remove کلیک کړئ.\n▫️ ایج (Edge): د درېیو ټکو مینو ته لاړ شئ، Settings، Privacy and Security، Site Settings، او بیا View Permissions and data stored across sites ته لاړ شئ؛ وېبسایټ ومومئ او د پاکولو نښه کښیکاږئ.\n▫️ فایرفاکس (Firefox): د پورتنۍ کیڼې زاویې ډال نښه (Shield icon) کښیکاږئ او Clear cookies and site data وټاکئ. یا د ترتیباتو له لارې د ځانګړو سایټونو ډېټا پاکه کړئ.\n▫️ اوپرا (Opera): په هغه سایټ کې چې غواړئ پاک یې کړئ، د پته بار (Address bar) په قفل نښه کلیک وکړئ او د محرمیت له لارې یې لرې کړئ.\n▫️ په موبایل کې: په آی فون کې د سفاري له لارې او په انډرایډ کې د کروم یا فایرفاکس موبایل براوزر په مرسته هم کولی شئ د یوې ځانګړې پاڼې کوکیز او ډېټا پاکې کړئ.\n\nپه پای کې، د دې کار په تر ترسره کولو وروسته به اړتیا وي چې یو ځل بیا په وېبسایټ کې خپله کارن نوم او پټ نوم داخل کړئ او لومړنی ځل به پاڼه یو څه په کراره پرانیستل شي.",
+"img": "https://www.engadget.com/img/gallery/how-to-clear-your-browser-cache-and-cookies-for-just-one-website/l-intro-1796585600.jpg",
+"imgs": [
+"https://www.engadget.com/img/gallery/how-to-clear-your-browser-cache-and-cookies-for-just-one-website/l-intro-1796585600.jpg",
+"https://www.engadget.com/img/gallery/how-to-clear-your-browser-cache-and-cookies-for-just-one-website/intro-1796585600.jpg",
+"https://www.engadget.com/img/gallery/how-to-clear-your-browser-cache-and-cookies-for-just-one-website/how-to-clear-the-cache-for-a-specific-website-on-a-phone-1796585602.jpg"
+],
+"source": "Engadget",
+"cat": "ټکنالوژي",
+"link": "https://www.engadget.com/2338769/how-to-clear-browser-cache-cookie-for-one-website/"
 }
 ],
-"last_run": "2026-12-13T14:20:31.735919+00:00",
+"last_run": "2026-12-13T14:25:26.997549+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
