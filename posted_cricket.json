@@ -897,9 +897,12 @@
 "https://www.wisden.com/series/vijay-hazare-trophy-2026-27/cricket-news/vijay-hazare-trophy-2026-27-live-streaming-and-tv-channels-match-timings",
 "https://www.cricinfo.com/ci/content/story/1566839.html?ex_cid=OTC-RSS",
 "https://www.crictracker.com/cricket-news/vijay-hazare-trophy-2026-27-where-to-watch-live-tv-channels-and-streaming-details/",
-"https://www.crictracker.com/cricket-appeal/ipl-2027-auction-3-players-pbks-could-target-to-address-their-biggest-weakness/"
+"https://www.crictracker.com/cricket-appeal/ipl-2027-auction-3-players-pbks-could-target-to-address-their-biggest-weakness/",
+"https://www.cricinfo.com/ci/content/story/1566176.html?ex_cid=OTC-RSS"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.cricinfo.com/ci/content/story/1566176.html?ex_cid=OTC-RSS": 1797170076.0461962
+},
 "fb_queue": [
 {
 "title": "د ناتن سمېټ په تېز بال د الېکس کېري بېټ مات شو",
@@ -6445,7 +6448,7 @@
 "link": "https://www.crictracker.com/cricket-appeal/ipl-2027-auction-3-players-pbks-could-target-to-address-their-biggest-weakness/"
 }
 ],
-"last_run": "2026-12-13T13:50:31.609135+00:00",
+"last_run": "2026-12-13T13:54:44.783698+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
