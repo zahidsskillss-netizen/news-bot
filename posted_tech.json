@@ -543,7 +543,8 @@
 "https://thenextweb.com/news/openai-missed-its-enterprise-sales-target-by-42-wsj-reports",
 "https://www.engadget.com/2338692/nothing-headphone-1-pro-vs-apple-airpods-max-comparison/",
 "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
-"https://www.gsmarena.com/deals_pixel_11_pro_and_pixel_11_pro_xl_are_up_to_20_off_come_with_a_free_pixel_watch_5-news-75880.php"
+"https://www.gsmarena.com/deals_pixel_11_pro_and_pixel_11_pro_xl_are_up_to_20_off_come_with_a_free_pixel_watch_5-news-75880.php",
+"https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
 ],
 "first_seen": {
 "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/": 1797143700.130829,
@@ -575,7 +576,6 @@
 "https://www.gsmarena.com/the_samsung_galaxy_s26_is_down_to_705-news-75883.php": 1797143700.130829,
 "https://www.gsmarena.com/motorolas_next_earbuds_have_builtin_cameras_heres_what_they_look_like-news-75890.php": 1797143700.130829,
 "https://www.gsmarena.com/huawei_matepad_air_z_handson-news-75884.php": 1797143700.130829,
-"https://www.gsmarena.com/deals_pixel_11_pro_and_pixel_11_pro_xl_are_up_to_20_off_come_with_a_free_pixel_watch_5-news-75880.php": 1797143700.130829,
 "https://9to5google.com/2026/12/12/gemini-live-redesign-type-talk/": 1797143700.130829,
 "https://9to5google.com/2026/12/12/samsung-galaxy-bigger-batteries-silicon-carbon/": 1797143700.130829,
 "https://9to5google.com/2026/12/12/google-opens-android-auto-beta-to-everyone-as-redesign-rolls-out/": 1797143700.130829,
@@ -586,7 +586,7 @@
 "https://thenextweb.com/news/why-ai-gives-confidently-wrong-answers-about-today": 1797143700.130829,
 "https://thenextweb.com/news/european-startups-test-blockchain-for-identity-and-records": 1797143700.130829,
 "https://www.gsmarena.com/weekly_poll_what_do_you_think_about_the_xiaomi_18_would_you_rather_have_it_or_the_xiaomi_18_pro-news-75856.php": 1797160230.7504013,
-"https://www.engadget.com/2335235/when-is-cellular-smartwatch-worth-it/": 1797160469.9332135
+"https://www.engadget.com/2338042/amazon-smart-home-speaker-alternatives/": 1797160704.6226816
 },
 "fb_queue": [
 {
@@ -2735,6 +2735,6 @@
 "link": "https://www.engadget.com/2338692/nothing-headphone-1-pro-vs-apple-airpods-max-comparison/"
 }
 ],
-"last_run": "2026-12-13T11:14:29.933778+00:00",
+"last_run": "2026-12-13T11:18:24.623211+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
