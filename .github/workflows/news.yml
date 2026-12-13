@@ -66,21 +66,16 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          # که کوم بل روباټ ودرېدلی وي (له ۲۰ دقیقو زیات هېڅ نه دی چلېدلی)، بیا یې پیلوو
-          now=$(date +%s)
+          # که کوم بل روباټ ودرېدلی وي (په ۲۰ دقیقو کې هېڅ نوی run نه وي)، بیا یې پیلوو.
+          # (زاړه بند پاتې runs نه شمېرل کېږي)
+          since=$(date -u -d '-20 min' +%Y-%m-%dT%H:%M:%SZ)
           for w in cricket tech; do
             [ -f ".github/workflows/$w.yml" ] || continue
-            active=$(gh run list -R "${{ github.repository }}" -w "$w.yml" -L 5 --json status -q '[.[]|select(.status=="in_progress" or .status=="queued" or .status=="waiting" or .status=="pending")]|length')
-            last=$(gh run list -R "${{ github.repository }}" -w "$w.yml" -L 1 --json createdAt -q '.[0].createdAt')
-            age=$(( now - $(date -d "${last:-1970-01-01}" +%s) ))
-            if [ "${active:-0}" = 0 ] && [ $age -gt 1200 ]; then
-              echo "↻ $w ودرېدلی و ($age ثانیې) — بیا پیل"; gh workflow run "$w.yml" --ref main -R "${{ github.repository }}" || true
-            elif [ $age -gt 3600 ]; then
-              # یو ساعت په لیکه کې بند پاتې: لغوه او بیا
-              for id in $(gh run list -R "${{ github.repository }}" -w "$w.yml" -L 5 --json databaseId,status -q '.[]|select(.status=="queued")|.databaseId'); do
-                gh run cancel "$id" -R "${{ github.repository }}" || true
-              done
-              sleep 5; gh workflow run "$w.yml" --ref main -R "${{ github.repository }}" || true
+            recent=$(gh run list -R "${{ github.repository }}" -w "$w.yml" -L 10 --json createdAt,status,conclusion \
+              -q "[.[]|select(.createdAt > \"$since\" and (.conclusion // \"\") != \"startup_failure\")]|length")
+            if [ "${recent:-0}" = 0 ]; then
+              echo "↻ $w ودرېدلی و — بیا پیل"
+              gh workflow run "$w.yml" --ref main -R "${{ github.repository }}" || true
             fi
           done
 
