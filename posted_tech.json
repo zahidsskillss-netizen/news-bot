@@ -576,7 +576,8 @@
 "https://www.engadget.com/2338810/android-device-n-icon-meaning-explained/",
 "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
 "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
-"https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/"
+"https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
+"https://www.gsmarena.com/huawei_launches_emui_16_beta_program_testing-news-75885.php"
 ],
 "first_seen": {
 "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/": 1797143700.130829,
@@ -618,12 +619,6 @@
 "https://www.gsmarena.com/huawei_launches_emui_16_beta_program_testing-news-75885.php": 1797187180.638525
 },
 "fb_queue": [
-{
-"title": "د سکرین رنګ بدلېدل؛ لاملونه او حل لارې",
-"summary": "که ستاسو د سکرین رنګ ژیړ یا ګلابي شوی وي، دا د ډیسپلي یا سیسټم د تنظیماتو ستونزه ده. د چک کولو او تشخیص له لارې کولای شئ دغه ستونزه وڅېړئ او حل یې ومومئ.",
-"img": "https://www.engadget.com/img/gallery/what-is-screen-discoloration-and-can-it-be-fixed/l-intro-1796153179.jpg",
-"source": "Engadget"
-},
 {
 "title": "د شیائومي ۱۸ سمارټ‌فون د لل لړۍ نېټه اعلان شوه",
 "summary": "شیائومي شرکت په خپله یوه وروستۍ خبرتیا کې تایید کړې چې د دوی نوی سمارټ‌فون «شیائومي ۱۸» به د ډسمبر په لل نېټه په چین کې بازار ته وړاندې شي. همدارنګه، د دې راتلونکي موبایل یو نوی رنګ هم د خلکو مخې ته ایښودل شوی دی.",
@@ -797,9 +792,15 @@
 "summary": "په انډرایډ موبایلونو کې د پورتني سکرین په برخه کې ځینې وختونه د سپینې څلورکونې په منځ کې یو کوچنی «N» توری ښکاري، چې ډېر خلک یې په مانا نه پوهېږي. دا نښه د (NFC) یا «نیر فیلډ کمیونیکیشن» استازیتوب کوي، چې د نږدې واټن بې‌سیمه اړیکې ټیکنالوژي ده. دا ټیکنالوژي موبایلونو ته اجازه ورکوي چې له نږدې واټن سره بل وسیله یا ماشین سره معلومات تبادله کړي. \n\nد NFC ځانګړتیا په موبایل کې تر ټولو ډېر په لاندې برخو کې کارول کېږي:\n▫️ د بې‌ترازو یا ډیجیټل پیسو ورکړې لپاره، چې د پيسو د اجرا پر مهال ماشین سره په نږدې کولو کار کوي.\n▫️ له سمارټ ټاګونو سره د نښلولو لپاره، چې د موبایل ځینې کارونه لکه د وای فای پټنوم شریکول یا د موبایل نور ترتیبات اتومات کوي.\n\nکه غواړئ دا ځانګړتیا بنده کړئ، په ډېرې اسانۍ سره یې تر لاسه کولای شئ:\n▫️ د موبایل ترتیباتو (Settings) ته لاړ شئ.\n▫️ د (Connections) یا (Connected Devices) برخه پیدا کړئ.\n▫️ هلته د (NFC) اختیار ومومئ او په بندولو یې سکرین څخه دا نښه ورکه کړئ. همدارنګه په ځینو موبایلونو کې دا تڼۍ د سکرین په سر کې د لاندې په کشولو سره په اسانۍ موندل کېږي.\n\nپه پای کې، د «N» نښه ستاسو د موبایل یو ګټور او عادي خدمت دی چې په ډېری چارو کې اسانتیا راولي، او که اړتیا نه وي، په اسانۍ سره یې بندولی هم شئ.",
 "img": "https://www.engadget.com/img/gallery/what-the-little-n-icon-means-on-your-android-device/l-intro-1796395204.jpg",
 "source": "Engadget"
+},
+{
+"title": "هواوي د ای‌اېم‌یوآی ۱۶ ازمایښت پیل کړ",
+"summary": "هواوي شرکت خپلو نړیوالو موبایلونو ته د نوې «ای‌اېم‌یوآی ۱۶» (EMUI 16) سافټویر د ازمایښت پروګرام پیل کړی دی، ترڅو کاروونکي مخکې له مخکې پرې پوه شي. \n\n▫️ که تاسې د هواوي میټ ۸۰ پرو (Mate 80 Pro)، پیورا ۸۰ پرو (Pura 80 Pro)، پیورا ۸۰ الټرا (Pura 80 Ultra) یا نووا ۱۴ پرو (Nova 14 Pro) موبایل لرئ، کولای شئ په دې ازمایښت کې برخه واخلئ.\n▫️ د دې لپاره باید د هواوي بیټا اپلیکېشن پرانیزئ او په یاد پروګرام کې ځان ثبت کړئ.\n▫️ په دې نوې نسخه کې د موبایل سکرین او بڼې ته ډېر ښکلي بدلونونه ورکړل شوي دي.\n▫️ د مصنوعي ځیرکتیا (AI) په مساعدة ځینې نوې ځانګړتیاوې ورته اضافه شوې دي.\n▫️ د «سیلیا» په نوم د هواوي شخصي مرستیال هم ډېر ځیرک او غښتلی شوی دی.\n\nپه پای کې، هواوي به وروسته دا پروګرام نورو موبایلونو ته هم وغځوي، خو اوسمهال یوازې یاد شوي څلور موبایلونه کولای شي دا نوې ازمایښتي نسخه تر لاسه کړي.",
+"img": "https://fdn.gsmarena.com/imgroot/news/26/12/huawei-emui-16-beta-open/-952x498w6/gsmarena_000.jpg",
+"source": "GSMArena"
 }
 ],
-"last_post_ts": 1797184308.3730466,
+"last_post_ts": 1797187427.4097016,
 "titles": [
 [
 "AI",
@@ -2114,6 +2115,24 @@
 "موبایل",
 "نښې",
 "کارونه"
+],
+[
+"16",
+"EMUI",
+"Huawei",
+"beta",
+"launches",
+"program",
+"testing"
+],
+[
+"ازمایښت",
+"ای",
+"اېم",
+"هواوي",
+"پیل",
+"یوآی",
+"۱۶"
 ]
 ],
 "log": [
@@ -3021,8 +3040,24 @@
 "source": "Engadget",
 "cat": "ټکنالوژي",
 "link": "https://www.engadget.com/2338810/android-device-n-icon-meaning-explained/"
+},
+{
+"t": "2026-12-13T18:43:47.409736+00:00",
+"title": "هواوي د ای‌اېم‌یوآی ۱۶ ازمایښت پیل کړ",
+"summary": "هواوي شرکت خپلو نړیوالو موبایلونو ته د نوې «ای‌اېم‌یوآی ۱۶» (EMUI 16) سافټویر د ازمایښت پروګرام پیل کړی دی، ترڅو کاروونکي مخکې له مخکې پرې پوه شي. \n\n▫️ که تاسې د هواوي میټ ۸۰ پرو (Mate 80 Pro)، پیورا ۸۰ پرو (Pura 80 Pro)، پیورا ۸۰ الټرا (Pura 80 Ultra) یا نووا ۱۴ پرو (Nova 14 Pro) موبایل لرئ، کولای شئ په دې ازمایښت کې برخه واخلئ.\n▫️ د دې لپاره باید د هواوي بیټا اپلیکېشن پرانیزئ او په یاد پروګرام کې ځان ثبت کړئ.\n▫️ په دې نوې نسخه کې د موبایل سکرین او بڼې ته ډېر ښکلي بدلونونه ورکړل شوي دي.\n▫️ د مصنوعي ځیرکتیا (AI) په مساعدة ځینې نوې ځانګړتیاوې ورته اضافه شوې دي.\n▫️ د «سیلیا» په نوم د هواوي شخصي مرستیال هم ډېر ځیرک او غښتلی شوی دی.\n\nپه پای کې، هواوي به وروسته دا پروګرام نورو موبایلونو ته هم وغځوي، خو اوسمهال یوازې یاد شوي څلور موبایلونه کولای شي دا نوې ازمایښتي نسخه تر لاسه کړي.",
+"img": "https://fdn.gsmarena.com/imgroot/news/26/12/huawei-emui-16-beta-open/-952x498w6/gsmarena_000.jpg",
+"imgs": [
+"https://fdn.gsmarena.com/imgroot/news/26/12/huawei-emui-16-beta-open/-952x498w6/gsmarena_000.jpg",
+"https://fdn.gsmarena.com/imgroot/news/26/12/huawei-emui-16-beta-open/-728x314/gsmarena_000.jpg",
+"https://fdn.gsmarena.com/imgroot/news/26/12/huawei-emui-16-beta-open/-184x111/gsmarena_000.jpg",
+"https://fdn.gsmarena.com/imgroot/news/26/12/huawei-emui-16-beta-open/-1200/gsmarena_000.jpg",
+"https://fdn.gsmarena.com/imgroot/news/26/12/huawei-matepad-air-z-global/-184x111/gsmarena_000.jpg"
+],
+"source": "GSMArena",
+"cat": "ټکنالوژي",
+"link": "https://www.gsmarena.com/huawei_launches_emui_16_beta_program_testing-news-75885.php"
 }
 ],
-"last_run": "2026-12-13T18:39:40.639069+00:00",
+"last_run": "2026-12-13T18:43:47.412939+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
