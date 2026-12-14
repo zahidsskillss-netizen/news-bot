@@ -832,7 +832,7 @@
 "https://www.bbc.com/pashto/articles/cwly4xyy4le3o?at_medium=RSS&at_campaign=rss",
 "https://shamshadnews.com/%da%a9%d8%a7%d8%a8%d9%84-%d8%aa%d9%87-%d8%af-%d8%a7%db%8c%d8%b1%d8%a7%d9%86%d9%8a-%d9%be%d9%84%d8%a7%d9%88%d9%8a-%d8%b3%d9%81%d8%b1%d8%9b-%d8%af-%d8%a7%da%93%db%8c%da%a9%d9%88-%d8%a7%d9%88-%d9%be/"
 ],
-"last_run": "2026-12-14T04:31:24.720016+00:00",
+"last_run": "2026-12-14T04:35:20.930590+00:00",
 "titles": [
 [
 "اندېښ",
@@ -6534,16 +6534,6 @@
 "link": "https://shamshadnews.com/%da%a9%d8%a7%d8%a8%d9%84-%d8%aa%d9%87-%d8%af-%d8%a7%db%8c%d8%b1%d8%a7%d9%86%d9%8a-%d9%be%d9%84%d8%a7%d9%88%d9%8a-%d8%b3%d9%81%d8%b1%d8%9b-%d8%af-%d8%a7%da%93%db%8c%da%a9%d9%88-%d8%a7%d9%88-%d9%be/"
 }
 ],
-"first_seen": {
-"https://shamshadnews.com/%da%a9%d8%a7%d8%a8%d9%84-%d8%aa%d9%87-%d8%af-%d8%a7%db%8c%d8%b1%d8%a7%d9%86%d9%8a-%d9%be%d9%84%d8%a7%d9%88%d9%8a-%d8%b3%d9%81%d8%b1%d8%9b-%d8%af-%d8%a7%da%93%db%8c%da%a9%d9%88-%d8%a7%d9%88-%d9%be/": 1797222674.4643977
-},
-"last_post_ts": 1797222684.7172868,
-"fb_queue": [
-{
-"title": "کابل ته د ایراني پلاوي سفر او د همکاریو پر پراختیا خبرې",
-"summary": "یو ایراني پلاوی کابل ته تللی ترڅو د دواړو لورو ترمنځ په سیاسي، اقتصادي او سرحدي چارو کې د همکاریو د پیاوړتیا په اړه خبرې اترې وکړي. په دې لیدنو کې د اړیکو پر لا ټینګښت او ګډو ګټو بحث شوی دی.",
-"img": "https://shamshadnews.com/wp-content/uploads/2026/12/Iran-Delegation.jpg",
-"source": "شمشاد نیوز"
-}
-]
+"first_seen": {},
+"last_post_ts": 1797222684.7172868
 }
