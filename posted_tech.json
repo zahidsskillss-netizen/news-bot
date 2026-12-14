@@ -659,7 +659,6 @@
 "https://www.engadget.com/2338836/how-to-clear-browsing-history-amazon-account/": 1797256727.8695376,
 "https://www.engadget.com/2339146/outlook-mass-delete-all-emails-easy-way/": 1797257929.9387846,
 "https://9to5google.com/2026/12/14/the-first-xreal-aura-update-improves-hand-tracking-thermals-wired-mirror-quality-and-more/": 1797260319.0933225,
-"https://www.theverge.com/tech/1055401/first-love-synthesizer-hands-on": 1797260557.13605,
 "https://www.engadget.com/2344950/nothing-ear-note-review/": 1797260796.0602984,
 "https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/": 1797260796.0602984,
 "https://arstechnica.com/science/2026/12/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/": 1797262974.7436378,
@@ -713,7 +712,9 @@
 "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/": 1797276271.5611994,
 "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/": 1797276989.118714,
 "https://www.engadget.com/2339646/why-avoid-pressing-router-reset-button/": 1797276989.118714,
-"https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/": 1797277228.4455144
+"https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/": 1797277228.4455144,
+"https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok": 1797277476.1421576,
+"https://9to5toys.com/2026/12/14/todays-highlight-google-play-deals-61/": 1797277476.1421576
 },
 "fb_queue": [
 {
@@ -4122,6 +4123,6 @@
 "link": "https://www.engadget.com/2345672/apples-redesigned-health-app-is-here-as-ios-273-goes-live/"
 }
 ],
-"last_run": "2026-12-14T19:40:28.446413+00:00",
+"last_run": "2026-12-14T19:44:36.142926+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
