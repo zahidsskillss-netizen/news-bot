@@ -614,7 +614,8 @@
 "https://www.gsmarena.com/nothing_headphone_1_pro_review-news-75801.php",
 "https://thenextweb.com/news/south-korea-ai-for-all-free-service-launch",
 "https://9to5google.com/2026/12/14/a-renewed-512gb-galaxy-s26-ultra-is-a-steal-at-just-879/",
-"https://www.gsmarena.com/oneplus_turbo_7_series_is_going_official_later_this_week-news-75897.php"
+"https://www.gsmarena.com/oneplus_turbo_7_series_is_going_official_later_this_week-news-75897.php",
+"https://www.gsmarena.com/honor_tablet_x10_note_to_debut_soon_with_a_75inch_display_preorders_go_live-news-75898.php"
 ],
 "first_seen": {
 "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend": 1797166901.914284,
@@ -646,15 +647,10 @@
 "https://thenextweb.com/news/uk-fsb-energy-cyberattack-sanctions": 1797240907.9404309,
 "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss": 1797242096.1069655,
 "https://thenextweb.com/news/indigo-flights-cancelled-microsoft-azure-outage": 1797242096.1069655,
-"https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/": 1797243057.9822743
+"https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/": 1797243057.9822743,
+"https://www.gsmarena.com/honor_tablet_x10_note_to_debut_soon_with_a_75inch_display_preorders_go_live-news-75898.php": 1797243779.5917132
 },
 "fb_queue": [
-{
-"title": "ډېره سړه هوا د لیتیم ایون بېټریو ته ولې زیان رسوي؟",
-"summary": "ډېره سړه هوا د موبایلونو او لپټاپونو د لیتیم ایون بېټرۍ زیانمنوي او د هغوی کارکړنه او عمر کموي. کله چې هوا ډېره سړېږي، د بېټرۍ دننه مایع غوړه او غلیظه کېږي، چې له امله یې برېښنا په سختۍ تېرېږي او ذخیره یې کمېږي. که هوا د سانتي ګراد تر صفر درجو (۳۲ فارنهایټ) ټیټه شي، د بېټرۍ وړتیا له ۶۰ تر ۸۰ سلنې پورې راټیټېږي. \n\nپه سړه هوا کې د بېټریو د خوندي ساتلو لپاره دا لارښوونې په پام کې ونیسئ:\n\n▫️ په یخنۍ کې بېټرۍ مه چارجوئ: که د هوا تودوخه له صفر ښکته وي، بېټرۍ هېڅکله په چارج مه لګوئ؛ ځکه دا کار بېټرۍ ته د تل لپاره زیان رسوي او د شارټۍ خطر جوړوي.\n▫️ بېټرۍ ته لومړی تودوخه ورکړئ: که بېټرۍ ډېره سړه شوې وي، لومړی یې د خونې عادي تودوخې ته راوړئ چې ورو او په طبیعي بڼه توده شي، بیا یې چارج کړئ. د ګرمولو لپاره هېڅکله له بخارۍ ګټه مه اخلئ.\n▫️ بېټرۍ نیمه چارج وساتئ: کله چې بېټرۍ یا لپټاپ په یخنۍ یا ګودام کې د ډېر وخت لپاره ږدئ، چارج یې ۱۰۰ سلنه مه پرېږدئ، بلکې تر ۵۰ سلنې پورې یې چارج کړئ.\n▫️ بېټرۍ په ګرم پوښ کې ونغاړئ: د دې لپاره چې د بېټرۍ دننه یخ نشي، هغه په یو تود ټوکر یا ځانګړي پوښ کې وساتئ.\n\nکه هوا تر منفي ۲۰ درجو (منفي ۴ فارنهایټ) سړه شي، بېټرۍ ښايي کنګل او دننه ماته شي؛ نو تر ټولو غوره چاره دا ده چې دا وسایل په داسې ځای کې ونه ساتئ چې هوا پکې تر صفر ټیټه وي.",
-"img": "https://www.engadget.com/img/gallery/how-cold-is-too-cold-for-lithium-ion-batteries/l-intro-1796336049.jpg",
-"source": "Engadget"
-},
 {
 "title": "د انویډیا په ګرافیک کارډونو کې د Ti نښې پوره مانا او اهمیت",
 "summary": "ډېر کسان چې کمپیوټر ته د انویډیا (NVIDIA) ګرافیک کارډ اخلي، د هغوی پر نومونو د «Ti» نښې پر مانا نه پوهېږي. دا نښه د «ټایټانیوم» لنډیز دی، خو په دې مانا نه ده چې ګواکې په کارډ کې دا فلز کارول شوی، بلکې موخه یې په یوه ماډل کې تر عادي هغې د خورا پیاوړې بڼې ښودل دي.\n\nد دې نښې کارول په ۲۰۰۱ زېږدیز کال کې د GeForce3 له ماډلونو پیل شول او وروسته د ۲۰۱۷ کال نامتو ماډل GTX 1080 Ti په ۶۹۹ ډالرو وپلورل شو، چې تر عادي ماډل یې ۳۵ سلنه چټک کار کاوه. \n\nد انویډیا د کارډونو د پېژندنې اسانه لارښود دا دی:\n▫️ لومړۍ دوه شمېرې د کارډ نسل او جوړښت ښيي؛ لکه د RTX 40 ماډلونه چې په «Ada Lovelace» جوړښت او نوي ۵۰ ماډلونه په «Blackwell» جوړښت سمبال دي.\n▫️ وروستۍ دوه شمېرې د کارډ د ځواک کچه څرګندوي؛ څومره چې دا شمېره لوړه وي، هماغومره پکې د پروسس زړونه (CUDA cores) ډېر او کارډ قوي وي. د بېلګې په توګه، په ۴۰ ماډلونو کې ۴۰۶۰ تر ټولو ټیټ، ۴۰۷۰ منځنی او ۴۰۸۰ خورا پیاوړی دی.\n▫️ د «Ti» او «Super» توري په اصل کې د دوو کچو ترمنځ منځنی پل جوړوي. یعنې RTX 4070 Ti تر ساده ۴۰۷۰ ډېر پیاوړی دی، خو تر ۴۰۸۰ کمزوری پاتې کېږي.\n▫️ د GTX پر ځای د RTX کارول په ۲۰۱۸ کال کې د رڼا د رښتیني انعکاس او ښودلو (Ray Tracing) ټکنالوژۍ له کبله پیل شول.\n\nپه دې توګه کله چې یو نوی کارډ ګورئ، لومړی د کورنۍ نوم (RTX)، بیا د نسل شمېره (۴۰)، ورپسې د ځواک کچه (۷۰) او په پای کې د هغې اضافي ځواک (Ti Super) دی، چې پېرودونکي ته د کارډ د اصلي وړتیا پوره اندازه ورکوي.",
@@ -828,9 +824,15 @@
 "summary": "د وان‌پلس شرکت په پام کې لري چې د راتلونکې اونۍ په ترڅ کې په چین کې د خپل نوي ټربو ۷ (OnePlus Turbo 7) موبایل لړۍ په رسمي توګه پرانیزي. \n\nدا نوي موبایلونه به په لاندې ځانګړتیاو سمبال وي:\n▫️ د ډسمبر په ۱۷مه به د دې لړۍ رسمي پرانیسته په چین کې ترسره شي او اوسمهال یې مخکېنی فرمایش (Pre-order) هم پیل شوی دی.\n▫️ د ټربو ۷ په نوم ماډل به لویه ۱۰ زره ملي امپیره (10,000mAh) بېټري ولري، چې تر دې دمه په هېڅ بل وان‌پلس موبایل کې نه وه کارول شوې.\n▫️ د ټربو ۷ پرو ماډل به د سنيپ ډراګن ۸ جن ۵ (Snapdragon 8 Gen 5) پروسسر او د ۱۸۵ هيرټز په چټکتیا د سکرین کارولو وړتیا ولري.\n▫️ په دې بکس کې به یو داسې یخوونکی غلاف (Cooling case) هم وي چې په فین سمبال دی او د موبایل د تودوخې مخنیوی کوي.\n\nپه پای کې، د دې ځواکمنو موبایلونو په بازار ته راتګ سره به کاروونکي وکولای شي چې تر پخوا ډېر ځسند او د اوږدې مودې لپاره د بېټري شارژ لرونکي وسایل وکاروي.",
 "img": "https://fdn.gsmarena.com/imgroot/news/26/12/oneplus-turbo-7-pro-launch-date/-952x498w6/gsmarena_00.jpg",
 "source": "GSMArena"
+},
+{
+"title": "د هانور ټابلیټ ۱۰ نوټ په ۷.۵ انچه سکرین سره راځي",
+"summary": "د هانور شرکت په چین کې خپل نوی ټابلیټ «Honor Tablet X10 Note» د پېرلو لپاره مخکېنی ثبت پیل کړی او ډېر ژر به بازار ته راووځي. د دې وسیلې په اړه ځینې مهم مشخصات په لاندې ډول دي:\n\n▫️ سکرین: دا ټابلیټ ۷.۵ انچه LCD سکرین او د ۱۶:۹ په تناسب ننداره لري.\n▫️ کامره: په شا کې یې ۵۰ مېګاپکسله اصلي کامره لګولې ده.\n▫️ پروسېسر: په دې کې د سنيپ ډریګن ۴ جن ۲ فایو جی (Snapdragon 4 Gen 2 5G) چپسیټ کارول شوی او د سیمکارټ ملاتړ هم کوي.\n▫️ بېټري: د ۸۸۰۰ ملي امپېر ساعته په اندازه لویه بېټري لري.\n▫️ نورې ځانګړتیاوې: د قلم (stylus) ملاتړ کوي او په درېیو رنګونو کې به تر لاسه شي.\n\nپه پای کې، تمه ده چې د دې ټابلیټ پلور د دې میاشتې په پای کې په رسمي توګه پیل شي.",
+"img": "https://fdn.gsmarena.com/imgroot/news/26/12/honor-tablet-x10-note/-952x498w6/gsmarena_00.jpg",
+"source": "GSMArena"
 }
 ],
-"last_post_ts": 1797240442.097559,
+"last_post_ts": 1797243842.274287,
 "titles": [
 [
 "AI",
@@ -2502,6 +2504,29 @@
 "پلس",
 "چین",
 "کېږي"
+],
+[
+"Honor",
+"Note",
+"Tablet",
+"X10",
+"debut",
+"display",
+"go",
+"inch",
+"live",
+"orders",
+"pre",
+"soon"
+],
+[
+"انچه",
+"راځي",
+"سکرین",
+"نوټ",
+"هانور",
+"ټابلیټ",
+"۱۰"
 ]
 ],
 "log": [
@@ -3670,8 +3695,24 @@
 "source": "GSMArena",
 "cat": "ټکنالوژي",
 "link": "https://www.gsmarena.com/oneplus_turbo_7_series_is_going_official_later_this_week-news-75897.php"
+},
+{
+"t": "2026-12-14T10:24:02.274330+00:00",
+"title": "د هانور ټابلیټ ۱۰ نوټ په ۷.۵ انچه سکرین سره راځي",
+"summary": "د هانور شرکت په چین کې خپل نوی ټابلیټ «Honor Tablet X10 Note» د پېرلو لپاره مخکېنی ثبت پیل کړی او ډېر ژر به بازار ته راووځي. د دې وسیلې په اړه ځینې مهم مشخصات په لاندې ډول دي:\n\n▫️ سکرین: دا ټابلیټ ۷.۵ انچه LCD سکرین او د ۱۶:۹ په تناسب ننداره لري.\n▫️ کامره: په شا کې یې ۵۰ مېګاپکسله اصلي کامره لګولې ده.\n▫️ پروسېسر: په دې کې د سنيپ ډریګن ۴ جن ۲ فایو جی (Snapdragon 4 Gen 2 5G) چپسیټ کارول شوی او د سیمکارټ ملاتړ هم کوي.\n▫️ بېټري: د ۸۸۰۰ ملي امپېر ساعته په اندازه لویه بېټري لري.\n▫️ نورې ځانګړتیاوې: د قلم (stylus) ملاتړ کوي او په درېیو رنګونو کې به تر لاسه شي.\n\nپه پای کې، تمه ده چې د دې ټابلیټ پلور د دې میاشتې په پای کې په رسمي توګه پیل شي.",
+"img": "https://fdn.gsmarena.com/imgroot/news/26/12/honor-tablet-x10-note/-952x498w6/gsmarena_00.jpg",
+"imgs": [
+"https://fdn.gsmarena.com/imgroot/news/26/12/honor-tablet-x10-note/-952x498w6/gsmarena_00.jpg",
+"https://fdn.gsmarena.com/imgroot/news/26/12/honor-tablet-x10-note/-728x314/gsmarena_00.jpg",
+"https://fdn.gsmarena.com/imgroot/news/26/12/honor-tablet-x10-note/-184x111/gsmarena_00.jpg",
+"https://fdn.gsmarena.com/imgroot/news/26/12/honor-tablet-x10-note/inline/-1200/gsmarena_001.jpg",
+"https://fdn.gsmarena.com/imgroot/news/26/12/honor-tablet-x10-note/popup/-215/gsmarena_002.jpg"
+],
+"source": "GSMArena",
+"cat": "ټکنالوژي",
+"link": "https://www.gsmarena.com/honor_tablet_x10_note_to_debut_soon_with_a_75inch_display_preorders_go_live-news-75898.php"
 }
 ],
-"last_run": "2026-12-14T10:14:56.377347+00:00",
+"last_run": "2026-12-14T10:24:02.277484+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
