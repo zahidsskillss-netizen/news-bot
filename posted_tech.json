@@ -631,10 +631,12 @@
 "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
 "https://www.theverge.com/entertainment/1055235/best-albums-of-2026",
 "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027",
-"https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026"
+"https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
+"https://9to5google.com/2026/12/14/the-excellent-nothing-headphone-a-are-down-to-just-109-right-now/",
+"https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+"https://www.gsmarena.com/motorola_razr_27_has_its_name_confirmed_by_a_new_certification-news-75903.php"
 ],
 "first_seen": {
-"https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026": 1797176925.7948852,
 "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/": 1797177633.482595,
 "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/": 1797181682.0259185,
 "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/": 1797187656.928428,
@@ -675,12 +677,6 @@
 "https://thenextweb.com/news/jared-kaplan-ai-discoveries-2027-nature-amodei-thin-skin": 1797262464.1397653
 },
 "fb_queue": [
-{
-"title": "په آیپډ کې د دوه اپلیکېشنونو یوځای کارولو نوې اسانه لار",
-"summary": "اپل شرکت په خپل تازه اپډېټ (iPadOS 27.2) کې د آیپډ لپاره د سکرین د ویشلو او څو کارونو (multitasking) پروسه ډېره اسانه کړې ده، چې کاروونکو ته د موبایل په څېر د سکرین کارولو تجربه ورکوي. که غواړئ له دې نوې ځانګړتیا ګټه پورته کړئ، دا لارښوونې تعقیب کړئ:\n▫️ لومړی د آیپډ په ترتیباتو (Settings) کې د Multitasking & Gestures برخې ته لاړ شئ او Windowed یا Stage Manager فعاله کړئ.\n▫️ خپل لومړی اپلیکېشن پرانیزئ او د پورتنۍ برخې په چپ اړخ کې پر تڼیو (traffic lights) یا د اپلیکېشن پر نوم کلیک وکړئ او وساتئ.\n▫️ د Move & Resize تر لاندې د سکرین د ویشلو لپاره مناسبه برخه (لکه چپه، ښۍ، پورتنۍ یا لاندنۍ) وټاکئ.\n▫️ اوس دویم اپلیکېشن له سکرین یا ډاک (Dock) څخه وټاکئ تر څو دواړه یو ځای پر سکرین پرانیستل شي، او د هغوی د اندازې بدلولو لپاره ترمنځ سپینه کرښه کش کړئ.\nدغه نوې ځانګړتیا په ځانګړتیا توګه د ۱۱ انچه آیپډونو لپاره ډېره ګټوره ده، ځکه چې د سکرین له ځای څخه په پوره توګه ګټه اخلي. د دې ترڅنګ، که اړتیا وي لاهم کولی شئ څو اپلیکېشنونه یوځای پرانیزئ او خپل کارونه په چټکۍ سره مخ ته یوسئ.",
-"img": "https://www.engadget.com/img/gallery/you-can-give-your-ipad-an-iphone-duo-like-experience-with-this-update/l-intro-1796681726.jpg",
-"source": "Engadget"
-},
 {
 "title": "د یوه وېبسایټ کیش او کوکیز پاکولو لارې",
 "summary": "کله ناکله ځینې وېبسایټونه په ستونزو مخ شي او موږ غواړو چې یوازې د همغه یو پټ ځای (کیش) او کوکیز پاک کړو، پرته له دې چې د نورو ټولو پاڼو معلومات له لاسه ورکړو. دلته په خپلو انټرنېټي لټونګرانو (Browsers) کې د یوه ځانګړي وېبسایټ د معلوماتو د پاکولو اسانه لارې بیان شوې دي:\n\n▫️ کروم (Chrome): د درېیو ټکو مینو ته لاړ شئ، بیا Settings، وروسته Privacy and Security، بیا Site Settings او بیا View Permissions and Data Stored Across Sites وټاکئ. دلته خپل وېبسایټ پیدا کړئ او د کثافاتو په نښه (Trash) کلیک وکړئ تر څو پاک شي.\n▫️ سفاري (Safari): د پورتنۍ مینو بار څخه Settings ته لاړ شئ، بیا Privacy، بیا Manage Website Settings، وېبسایټ وټاکئ او Remove کلیک کړئ.\n▫️ ایج (Edge): د درېیو ټکو مینو ته لاړ شئ، Settings، Privacy and Security، Site Settings، او بیا View Permissions and data stored across sites ته لاړ شئ؛ وېبسایټ ومومئ او د پاکولو نښه کښیکاږئ.\n▫️ فایرفاکس (Firefox): د پورتنۍ کیڼې زاویې ډال نښه (Shield icon) کښیکاږئ او Clear cookies and site data وټاکئ. یا د ترتیباتو له لارې د ځانګړو سایټونو ډېټا پاکه کړئ.\n▫️ اوپرا (Opera): په هغه سایټ کې چې غواړئ پاک یې کړئ، د پته بار (Address bar) په قفل نښه کلیک وکړئ او د محرمیت له لارې یې لرې کړئ.\n▫️ په موبایل کې: په آی فون کې د سفاري له لارې او په انډرایډ کې د کروم یا فایرفاکس موبایل براوزر په مرسته هم کولی شئ د یوې ځانګړې پاڼې کوکیز او ډېټا پاکې کړئ.\n\nپه پای کې، د دې کار په تر ترسره کولو وروسته به اړتیا وي چې یو ځل بیا په وېبسایټ کې خپله کارن نوم او پټ نوم داخل کړئ او لومړنی ځل به پاڼه یو څه په کراره پرانیستل شي.",
@@ -854,9 +850,15 @@
 "summary": "د سامسنګ شرکت لوی سکرین لرونکی او پرمختللی ګلکسۍ ایس ۲۶ پلس موبایل اوس په امازون کې په ډېره کمه بیه پلورل کېږي. \n\n▫️ د دې موبایل ۲۵۶ جيګابایټه نسخه اوس ۷۹۲ ډالرو ته راټیټه شوې ده، چې د اصلي بیې پرتله یې نږدې ۲۵ سلنه تخفیف خوړلی دی.\n▫️ دا وسیله د هغو کسانو لپاره خورا مناسبه ده چې یو پاک، باکیفیته او روزمره کارېدونکی موبایل غواړي او غواړي په مناسبه بیه ترې کار واخلي.\n▫️ د دې ترڅنګ، که څوک د کارول شویو خو ډېرو جوړو وسایلو خوښونکی وي، د الټرا ماډل هم په نسبتاً ښه بیه پیدا کېږي، خو نوی موبایل بیا خپل جلا خوند او ډاډ لري.\n\nپه پای کې، که تاسو غواړئ یو نوی، باوري او اسانه موبایل واخلئ چې ښه حافظه او نرم افزار ولري، د ګلکسۍ ایس ۲۶ پلس اوسنی تخفیف يو ښه فرصت دی.",
 "img": "https://9to5google.com/wp-content/themes/ninetofive/dist/images/google-preferred-source-badge-dark.png",
 "source": "9to5Google"
+},
+{
+"title": "د موټرولا ریزر ۲۷ موبایل نوم تایید شو",
+"summary": "▫️ موټرولا شرکت پلان لري چې د خپل راتلونکي تاش کیدونکي موبایل نوم «رایزر ۲۷» (Razr 27) وټاکي، کوم چې په متحده عربي اماراتو کې د ټډرا (TDRA) په تصدیق پاڼه کې په څرګند ډول یاد شوی دی.\n▫️ تر دې مخکې شرکت د کال شمیره یوازې د شمالي امریکا لپاره کاروله او په نورو سیمو کې به یې ورته موبایلونو ته بل نوم ورکاوه، خو اوس ښکاري چې دا نوم به په ټولو سیمو کې یو شان وي.\n▫️ د دې موبایل د ماډل نمبر XT2765 دی او د ۵جي (5G)، وای فای، بلوتوث، این ایف سي او بې سیم چارج کولو په څیر اسانتیاوې به ولري.\n▫️ د ځینو راپورونو له مخې، دا موبایل به ۶.۹ انچه اصلي تاش کیدونکی سکرین د ۱۴۴ هيرتز په کچه، ۴ انچه بهرنی سکرین، د میډیاټیک ډیمینسي ۷۵۵۰ایکس پروسسر، ۸ جیګابایټ رم او ۲۵۶ جیګابایټ د ذخیره کولو ځای ولري.\n▫️ همدارنګه د دې ۵۰۰۰ ملي امپیره بټۍ به د ۴۵ واټه مزي او ۱۵ واټه بې سیم چارج ملاتړ وکړي.\nپه پای کې، موټرولا به د دې موبایل تر څو نورې نوې نسخې لکه د «رایزر فلیکس ۲۷» او «رایزر فولډ ۲۷» هم بازار ته راوباسي.",
+"img": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-razr-27-certified/-952x498w6/gsmarena_000.jpg",
+"source": "GSMArena"
 }
 ],
-"last_post_ts": 1797259608.811787,
+"last_post_ts": 1797262732.7577343,
 "titles": [
 [
 "AI",
@@ -2659,6 +2661,22 @@
 "کمه",
 "ګلکسۍ",
 "۲۶"
+],
+[
+"27",
+"Motorola",
+"Razr",
+"certification",
+"confirmed",
+"name"
+],
+[
+"تایید",
+"ریزر",
+"موبایل",
+"موټرولا",
+"نوم",
+"۲۷"
 ]
 ],
 "log": [
@@ -3914,8 +3932,24 @@
 "source": "9to5Google",
 "cat": "ټکنالوژي",
 "link": "https://9to5google.com/2026/12/14/the-galaxy-s26-is-at-its-cheapest-price-for-months/"
+},
+{
+"t": "2026-12-14T15:38:52.757773+00:00",
+"title": "د موټرولا ریزر ۲۷ موبایل نوم تایید شو",
+"summary": "▫️ موټرولا شرکت پلان لري چې د خپل راتلونکي تاش کیدونکي موبایل نوم «رایزر ۲۷» (Razr 27) وټاکي، کوم چې په متحده عربي اماراتو کې د ټډرا (TDRA) په تصدیق پاڼه کې په څرګند ډول یاد شوی دی.\n▫️ تر دې مخکې شرکت د کال شمیره یوازې د شمالي امریکا لپاره کاروله او په نورو سیمو کې به یې ورته موبایلونو ته بل نوم ورکاوه، خو اوس ښکاري چې دا نوم به په ټولو سیمو کې یو شان وي.\n▫️ د دې موبایل د ماډل نمبر XT2765 دی او د ۵جي (5G)، وای فای، بلوتوث، این ایف سي او بې سیم چارج کولو په څیر اسانتیاوې به ولري.\n▫️ د ځینو راپورونو له مخې، دا موبایل به ۶.۹ انچه اصلي تاش کیدونکی سکرین د ۱۴۴ هيرتز په کچه، ۴ انچه بهرنی سکرین، د میډیاټیک ډیمینسي ۷۵۵۰ایکس پروسسر، ۸ جیګابایټ رم او ۲۵۶ جیګابایټ د ذخیره کولو ځای ولري.\n▫️ همدارنګه د دې ۵۰۰۰ ملي امپیره بټۍ به د ۴۵ واټه مزي او ۱۵ واټه بې سیم چارج ملاتړ وکړي.\nپه پای کې، موټرولا به د دې موبایل تر څو نورې نوې نسخې لکه د «رایزر فلیکس ۲۷» او «رایزر فولډ ۲۷» هم بازار ته راوباسي.",
+"img": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-razr-27-certified/-952x498w6/gsmarena_000.jpg",
+"imgs": [
+"https://fdn.gsmarena.com/imgroot/news/26/12/motorola-razr-27-certified/-952x498w6/gsmarena_000.jpg",
+"https://fdn.gsmarena.com/imgroot/news/26/12/motorola-razr-27-certified/-728x314/gsmarena_000.jpg",
+"https://fdn.gsmarena.com/imgroot/news/26/12/motorola-razr-27-certified/inline/-1200/gsmarena_001.jpg",
+"https://fdn.gsmarena.com/imgroot/static/stores/amazon-com1.png",
+"https://fdn.gsmarena.com/imgroot/static/stores/amazon-uk1.png"
+],
+"source": "GSMArena",
+"cat": "ټکنالوژي",
+"link": "https://www.gsmarena.com/motorola_razr_27_has_its_name_confirmed_by_a_new_certification-news-75903.php"
 }
 ],
-"last_run": "2026-12-14T15:34:24.140376+00:00",
+"last_run": "2026-12-14T15:38:52.762538+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
