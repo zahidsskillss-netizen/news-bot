@@ -644,7 +644,6 @@
 "https://www.gsmarena.com/samsung_is_reportedly_preparing_sleep_detection_for_the_galaxy_buds4_and_buds4_pro-news-75891.php": 1797224977.7486546,
 "https://www.gsmarena.com/huawei_pura_x_max_camera_samples_a_walk_through_istanbul-news-75889.php": 1797224977.7486546,
 "https://www.gsmarena.com/oneplus_nord_5_nord_ce5_coloros_17_update-news-75892.php": 1797228558.503168,
-"https://thenextweb.com/news/planqc-beaqcon-14m-proqure-quantum-cambridge": 1797228791.9850965,
 "https://www.gsmarena.com/leaked_patent_hints_that_samsung_is_experimenting_with_motorassisted_hinges_again-news-75896.php": 1797231910.8628213,
 "https://thenextweb.com/news/atlas-copco-cyberattack-apps-offline": 1797237718.57226,
 "https://thenextweb.com/news/dario-amodei-60-minutes-dont-know-how-ai-speed-limit": 1797238437.234332,
@@ -653,7 +652,9 @@
 "https://thenextweb.com/news/indigo-flights-cancelled-microsoft-azure-outage": 1797242096.1069655,
 "https://www.gsmarena.com/realme_17_ultra_design_and_color_options_revealed-news-75899.php": 1797247552.8946872,
 "https://www.theverge.com/entertainment/1048609/best-games-2026": 1797249918.2317367,
-"https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/": 1797250156.1921022
+"https://thenextweb.com/news/techex-global-2027-olympia-london": 1797250435.4518957,
+"https://thenextweb.com/news/vay-austin-remote-driven-rental-cars-second-city": 1797250435.4518957,
+"https://www.ariananews.af/ps/lahore-high-court-rules-against-deportation-of-afghan-medical-students/": 1797250435.4518957
 },
 "fb_queue": [
 {
@@ -3787,6 +3788,6 @@
 "link": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/"
 }
 ],
-"last_run": "2026-12-14T12:09:58.192674+00:00",
+"last_run": "2026-12-14T12:13:55.452436+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
