@@ -661,10 +661,8 @@
 "https://www.engadget.com/2338836/how-to-clear-browsing-history-amazon-account/": 1797256727.8695376,
 "https://www.engadget.com/2339146/outlook-mass-delete-all-emails-easy-way/": 1797257929.9387846,
 "https://www.gsmarena.com/this_is_what_samsungs_rollable_slidable_display_phone_will_probably_be_called-news-75902.php": 1797258639.036616,
-"https://thenextweb.com/news/clickhouse-500m-series-e-25b-valuation-goldman": 1797258877.7169204,
 "https://9to5google.com/2026/12/14/the-first-xreal-aura-update-improves-hand-tracking-thermals-wired-mirror-quality-and-more/": 1797260319.0933225,
 "https://www.theverge.com/tech/1055401/first-love-synthesizer-hands-on": 1797260557.13605,
-"https://thenextweb.com/news/google-suspends-mercor-ai-training-data-forbes": 1797260557.13605,
 "https://www.engadget.com/2344950/nothing-ear-note-review/": 1797260796.0602984,
 "https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/": 1797260796.0602984,
 "https://thenextweb.com/news/jared-kaplan-ai-discoveries-2027-nature-amodei-thin-skin": 1797262464.1397653,
@@ -695,7 +693,9 @@
 "https://www.engadget.com/2338837/how-long-expect-apple-ipad-last/": 1797270697.246858,
 "https://www.gsmarena.com/deals_sony_wireless_headphones_overear_and_tws_are_on_sale_at_amazon_us-news-75901.php": 1797270942.7920156,
 "https://thenextweb.com/news/google-gemini-agent-free-shops-calls-businesses": 1797270942.7920156,
-"https://arstechnica.com/gaming/2026/12/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement/": 1797271182.5474577
+"https://arstechnica.com/gaming/2026/12/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement/": 1797271182.5474577,
+"https://thenextweb.com/news/anthropic-auto-model-router-claude-enterprise": 1797271423.372734,
+"https://thenextweb.com/news/perplexity-35bn-valuation-nvidia-srinivas": 1797271423.372734
 },
 "fb_queue": [
 {
@@ -4039,6 +4039,6 @@
 "link": "https://9to5google.com/2026/12/14/gemini-live-agentic-google-messages/"
 }
 ],
-"last_run": "2026-12-14T17:59:42.548097+00:00",
+"last_run": "2026-12-14T18:03:43.373766+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
