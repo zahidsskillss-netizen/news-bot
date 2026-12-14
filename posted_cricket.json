@@ -1009,10 +1009,7 @@
 "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sb3VFOUFWQ0NrV3ZHSi1obllvZzNYTU03TGtDZ0Vmb1kxTjVfMERWWS0wSTFmSU9hbGR5VDBLQzRwZEx1cTFLQ2F6TVFOMVNIOFpvRGhycVdPbDdRYV9udDNNQmxFd3JXOHh2ZkdqMUFSeFZPQUJJeFo0MA?oc=5",
 "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMVdjai1NRjZiazN0N1BuM2VxR0l4OWJfUjVIWkZOMklmRDRfbHA4OWtVT0VjYVdkSkFNN1JHSjR4M1BSdnl0X3MxRjl2UldyODh5LThHcTFmaU56Q2l5VnpaUm1wV1hRNzdzN1FkbnhjYUdvVkpxY0o3R2V3N1RJMU0yTjJoYTVGeDMwLWc0ZUNucG1ubUp4ZlNQd0dSOWMwMUdRcEFlTklMRDVESDl0UlJfRUw1TnFfY1dyQ1FtajFRMVNDaERkMEZKRlZWdDN6d2FuOTh2UC1GS3pJ?oc=5"
 ],
-"first_seen": {
-"https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMVdjai1NRjZiazN0N1BuM2VxR0l4OWJfUjVIWkZOMklmRDRfbHA4OWtVT0VjYVdkSkFNN1JHSjR4M1BSdnl0X3MxRjl2UldyODh5LThHcTFmaU56Q2l5VnpaUm1wV1hRNzdzN1FkbnhjYUdvVkpxY0o3R2V3N1RJMU0yTjJoYTVGeDMwLWc0ZUNucG1ubUp4ZlNQd0dSOWMwMUdRcEFlTklMRDVESDl0UlJfRUw1TnFfY1dyQ1FtajFRMVNDaERkMEZKRlZWdDN6d2FuOTh2UC1GS3pJ?oc=5": 1797272798.6153126,
-"https://news.google.com/rss/articles/CBMie0FVX3lxTE9sb3VFOUFWQ0NrV3ZHSi1obllvZzNYTU03TGtDZ0Vmb1kxTjVfMERWWS0wSTFmSU9hbGR5VDBLQzRwZEx1cTFLQ2F6TVFOMVNIOFpvRGhycVdPbDdRYV9udDNNQmxFd3JXOHh2ZkdqMUFSeFZPQUJJeFo0MA?oc=5": 1797272798.6153126
-},
+"first_seen": {},
 "fb_queue": [
 {
 "title": "د هند او سریلانکا لومړۍ یو ورځنۍ لوبه؛ د هوا حال او پچ راپور",
@@ -7448,7 +7445,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1567028.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-14T18:26:38.857988+00:00",
+"last_run": "2026-12-14T18:30:54.746372+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
