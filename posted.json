@@ -845,9 +845,10 @@
 "https://www.bbc.com/pashto/articles/cm1dvl0l2e7go?at_medium=RSS&at_campaign=rss",
 "https://www.bbc.com/pashto/articles/c3grev1pxjw0o?at_medium=RSS&at_campaign=rss",
 "https://www.bbc.com/pashto/articles/cm0l3rx8rye2o?at_medium=RSS&at_campaign=rss",
-"https://shamshadnews.com/%d9%87%d8%b1%d8%a7%d8%aa-%da%a9%db%90-%d8%a8%d9%88%d9%bc-%d8%aa%d9%88%d9%84%db%8c%d8%af%d9%88%d9%88%d9%86%da%a9%d9%8a-%d8%af-%d9%bc%db%8c%d9%bc-%da%a9%db%8c%d9%81%db%8c%d8%aa%d9%87-%d9%88%d8%a7%d8%b1/"
+"https://shamshadnews.com/%d9%87%d8%b1%d8%a7%d8%aa-%da%a9%db%90-%d8%a8%d9%88%d9%bc-%d8%aa%d9%88%d9%84%db%8c%d8%af%d9%88%d9%88%d9%86%da%a9%d9%8a-%d8%af-%d9%bc%db%8c%d9%bc-%da%a9%db%8c%d9%81%db%8c%d8%aa%d9%87-%d9%88%d8%a7%d8%b1/",
+"https://shamshadnews.com/%d8%a7%d9%88%d8%b3%db%90%d8%af%d9%88%d9%86%da%a9%d9%8a-%d8%a7%d9%88-%d8%b3%d9%88%d8%af%d8%a7%da%ab%d8%b1-%da%89%da%a9%db%90-%d8%aa%d9%87-%d8%af-%d8%aa%d9%88%d8%b1%d8%ae%d9%85-%da%9a%d8%a7%d8%b1%da%ab/"
 ],
-"last_run": "2026-12-14T10:25:51.349475+00:00",
+"last_run": "2026-12-14T10:30:47.787112+00:00",
 "titles": [
 [
 "اندېښ",
@@ -4733,18 +4734,26 @@
 "وارداتو",
 "ټیټ",
 "کیفیته"
+],
+[
+"اوسېدونکي",
+"تورخم",
+"سوداګر",
+"لېږدولو",
+"هرکلی",
+"ډکې",
+"ښارګوټی"
+],
+[
+"تورخم",
+"خلک",
+"خوښ",
+"دي",
+"لېږد",
+"ښارګوټي"
 ]
 ],
 "log": [
-{
-"t": "2026-11-24T18:52:18.801233+00:00",
-"title": "فرانسه افغان نجونو ته تحصیلي بورسونه ورکوي",
-"summary": "د فرانسې د بهرنیو چارو وزیر ژان نويل باروټ په ولسي جرګه کې وویل چې په افغانستان کې د ښځو وضعیت د اندېښنې وړ دی. نوموړي زیاته کړه چې هېواد یې هوډ لري د افغان مېرمنو د ملاتړ په موخه دوی ته تحصیلي بورسونه برابر کړي.",
-"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/a9ed/live/acfaed80-e836-11f1-a094-5fdc692f3e33.jpg",
-"source": "بي بي سي پښتو",
-"cat": "نړۍ",
-"link": "https://www.bbc.com/pashto/articles/cm3egn8q0dlyo?at_medium=RSS&at_campaign=rss"
-},
 {
 "t": "2026-11-25T07:35:13.052602+00:00",
 "title": "ټرمپ: د ایران پر ضد جګړې بودیجه د جنورۍ تر پایه محدوده ده",
@@ -6694,8 +6703,30 @@
 "source": "شمشاد نیوز",
 "cat": "اقتصاد",
 "link": "https://shamshadnews.com/%d9%87%d8%b1%d8%a7%d8%aa-%da%a9%db%90-%d8%a8%d9%88%d9%bc-%d8%aa%d9%88%d9%84%db%8c%d8%af%d9%88%d9%88%d9%86%da%a9%d9%8a-%d8%af-%d9%bc%db%8c%d9%bc-%da%a9%db%8c%d9%81%db%8c%d8%aa%d9%87-%d9%88%d8%a7%d8%b1/"
+},
+{
+"t": "2026-12-14T10:30:47.780950+00:00",
+"title": "د تورخم ښارګوټي لېږد؛ خلک خوښ دي",
+"summary": "د تورخم ښارګوټي اوسېدونکي او سوداګر ډکې سیمې ته د یاد ښارګوټي د لېږدولو پرېکړه ستايي. دوی هیله لري چې په دې سره به د سوداګرۍ او تګ راتګ په برخه کې شته ستونزې هوارې شي.",
+"img": "https://shamshadnews.com/wp-content/uploads/2026/12/تورخم.jpg",
+"imgs": [
+"https://shamshadnews.com/wp-content/uploads/2026/12/تورخم.jpg"
+],
+"source": "شمشاد نیوز",
+"cat": "ټولنه",
+"link": "https://shamshadnews.com/%d8%a7%d9%88%d8%b3%db%90%d8%af%d9%88%d9%86%da%a9%d9%8a-%d8%a7%d9%88-%d8%b3%d9%88%d8%af%d8%a7%da%ab%d8%b1-%da%89%da%a9%db%90-%d8%aa%d9%87-%d8%af-%d8%aa%d9%88%d8%b1%d8%ae%d9%85-%da%9a%d8%a7%d8%b1%da%ab/"
 }
 ],
-"first_seen": {},
-"last_post_ts": 1797241336.139635
+"first_seen": {
+"https://shamshadnews.com/%d8%a7%d9%88%d8%b3%db%90%d8%af%d9%88%d9%86%da%a9%d9%8a-%d8%a7%d9%88-%d8%b3%d9%88%d8%af%d8%a7%da%ab%d8%b1-%da%89%da%a9%db%90-%d8%aa%d9%87-%d8%af-%d8%aa%d9%88%d8%b1%d8%ae%d9%85-%da%9a%d8%a7%d8%b1%da%ab/": 1797244187.5644662
+},
+"last_post_ts": 1797244247.7809076,
+"fb_queue": [
+{
+"title": "د تورخم ښارګوټي لېږد؛ خلک خوښ دي",
+"summary": "د تورخم ښارګوټي اوسېدونکي او سوداګر ډکې سیمې ته د یاد ښارګوټي د لېږدولو پرېکړه ستايي. دوی هیله لري چې په دې سره به د سوداګرۍ او تګ راتګ په برخه کې شته ستونزې هوارې شي.",
+"img": "https://shamshadnews.com/wp-content/uploads/2026/12/تورخم.jpg",
+"source": "شمشاد نیوز"
+}
+]
 }
