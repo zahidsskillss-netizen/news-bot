@@ -926,9 +926,12 @@
 "https://news.google.com/rss/articles/CBMifkFVX3lxTE9PQkw3M3FkYzRYUmNMcjVpbVM3a0JzdGl0aVE4SmY4UTBURjFlUUVwMzRMNGo3ZC1DN3hNYl9DUktBNzJBU04yOFJhUTRMc3d3U2ZEVnBmeTk0OEM0dUQweldxMGhFcjhwczZvTmd3VXhTWWFJNUxLMHVpcnM5dw?oc=5",
 "https://www.crictracker.com/cricket-news/ipl-2027-bcci-restores-marco-jansens-inr-7-crore-fee-to-punjab-kings-purse/",
 "https://news.google.com/rss/articles/CBMilAFBVV95cUxNM3Q4SkRYR0ZjNnpJdXRJTDgyT1BlRU8tTHRFTnUxYXB2YVhBb0tadGgzeE5xT2tWTWZCelNzWTh5bnpRZGtFaHVjT2c3Rnd5NjlpNHpGejhvZEFTWnhWd1N6N2ZnN01TZkpxZDhkSVVaT1VNN2VSS2FDVjB2eHViYktUektSUnd1V1dteXFqRjhLbVRf?oc=5",
-"https://acb.af/ps-AF/post/acb-announces-final-apl-player-replacement-draft-for-14-december"
+"https://acb.af/ps-AF/post/acb-announces-final-apl-player-replacement-draft-for-14-december",
+"https://news.google.com/rss/articles/CBMidEFVX3lxTE5JbC1wRko1U2ZzOVhFdDV3ZS1BQ0dKZW1zN1Bvd3BBRmctUTF5ZF9sb2I3VGxmejhDcU5ZVFN0Znd4U3NoZ0MxZHBBZ2xvM0ZfODkxc2NELTUtNUEyalRYRFRVUDlsS1AwQ1R4SThLZWEwcHB4?oc=5"
 ],
-"first_seen": {},
+"first_seen": {
+"https://news.google.com/rss/articles/CBMidEFVX3lxTE5JbC1wRko1U2ZzOVhFdDV3ZS1BQ0dKZW1zN1Bvd3BBRmctUTF5ZF9sb2I3VGxmejhDcU5ZVFN0Znd4U3NoZ0MxZHBBZ2xvM0ZfODkxc2NELTUtNUEyalRYRFRVUDlsS1AwQ1R4SThLZWEwcHB4?oc=5": 1797227014.4119303
+},
 "fb_queue": [
 {
 "title": "د هند پر وړاندې سریلانکا لومړی د توپ اچونې پرېکړه وکړه",
@@ -6765,7 +6768,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1566930.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-14T05:39:25.373099+00:00",
+"last_run": "2026-12-14T05:43:34.734337+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
