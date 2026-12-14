@@ -649,7 +649,9 @@
 "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
 "https://www.engadget.com/2345672/apples-redesigned-health-app-is-here-as-ios-273-goes-live/",
 "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-"https://thenextweb.com/news/openai-skydive-chatgpt-mac-computer-use-voice"
+"https://thenextweb.com/news/openai-skydive-chatgpt-mac-computer-use-voice",
+"https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters",
+"https://thenextweb.com/news/bytedance-seed3d-3-0-3d-model-parts-robot-simulation"
 ],
 "first_seen": {
 "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss": 1797242096.1069655,
@@ -682,7 +684,6 @@
 "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/": 1797270697.246858,
 "https://www.engadget.com/2339534/oled-tv-randomly-getting-brighter-fix/": 1797270697.246858,
 "https://www.engadget.com/2338837/how-long-expect-apple-ipad-last/": 1797270697.246858,
-"https://thenextweb.com/news/google-gemini-agent-free-shops-calls-businesses": 1797270942.7920156,
 "https://arstechnica.com/gaming/2026/12/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement/": 1797271182.5474577,
 "https://thenextweb.com/news/anthropic-auto-model-router-claude-enterprise": 1797271423.372734,
 "https://thenextweb.com/news/perplexity-35bn-valuation-nvidia-srinivas": 1797271423.372734,
@@ -721,15 +722,11 @@
 "https://thenextweb.com/news/cma-orders-meta-whatsapp-rival-ai-agents-interim-measures": 1797279923.922357,
 "https://9to5google.com/2026/12/14/android-find-hub-wallet-statik-smartcard-incognito-tracker/": 1797280397.97622,
 "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok": 1797280869.4414413,
-"https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/": 1797281103.9587567
+"https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/": 1797281103.9587567,
+"https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters": 1797281581.5128314,
+"https://thenextweb.com/news/bytedance-seed3d-3-0-3d-model-parts-robot-simulation": 1797281581.5128314
 },
 "fb_queue": [
-{
-"title": "هواوي د ای‌اېم‌یوآی ۱۶ ازمایښت پیل کړ",
-"summary": "هواوي شرکت خپلو نړیوالو موبایلونو ته د نوې «ای‌اېم‌یوآی ۱۶» (EMUI 16) سافټویر د ازمایښت پروګرام پیل کړی دی، ترڅو کاروونکي مخکې له مخکې پرې پوه شي. \n\n▫️ که تاسې د هواوي میټ ۸۰ پرو (Mate 80 Pro)، پیورا ۸۰ پرو (Pura 80 Pro)، پیورا ۸۰ الټرا (Pura 80 Ultra) یا نووا ۱۴ پرو (Nova 14 Pro) موبایل لرئ، کولای شئ په دې ازمایښت کې برخه واخلئ.\n▫️ د دې لپاره باید د هواوي بیټا اپلیکېشن پرانیزئ او په یاد پروګرام کې ځان ثبت کړئ.\n▫️ په دې نوې نسخه کې د موبایل سکرین او بڼې ته ډېر ښکلي بدلونونه ورکړل شوي دي.\n▫️ د مصنوعي ځیرکتیا (AI) په مساعدة ځینې نوې ځانګړتیاوې ورته اضافه شوې دي.\n▫️ د «سیلیا» په نوم د هواوي شخصي مرستیال هم ډېر ځیرک او غښتلی شوی دی.\n\nپه پای کې، هواوي به وروسته دا پروګرام نورو موبایلونو ته هم وغځوي، خو اوسمهال یوازې یاد شوي څلور موبایلونه کولای شي دا نوې ازمایښتي نسخه تر لاسه کړي.",
-"img": "https://fdn.gsmarena.com/imgroot/news/26/12/huawei-emui-16-beta-open/-952x498w6/gsmarena_000.jpg",
-"source": "GSMArena"
-},
 {
 "title": "د مک‌بوک پرو د کارخانې حالت ته د راګرځولو لار",
 "summary": "▫️ د مک‌بوک پرو (MacBook Pro) لپټاپ د کارخانې حالت ته رسول یا فېکتري رسټ (Factory Reset) کول خورا اسانه دي، چې که غواړئ خپل لپټاپ وپلورئ او یا یې معلومات له سره پاک کړئ، له دې لارې ګټه اخیستلی شئ.\n▫️ مخکې له دې چې خپل لپټاپ رسټ کړئ، یاد ولرئ چې دا کار ټول فایلونه، اپلیکېشنونه او تنظیمات له منځه وړي؛ نو لومړی باید خپل معلومات په یوه بله برخه کې خوندي (Backup) کړئ او لپټاپ مو په چارج ولګوئ.\n▫️ لومړی د اپل مینو (Apple Menu) ته لاړ شئ، د سیستم تنظیمات (System Settings) پرانیزئ او په غاړه کې پر جنرال (General) کلیک وکړئ.\n▫️ لاندې لاړ شئ او پر ټرانسفر یا رسټ (Transfer or Reset) کلیک وکړئ.\n▫️ وروسته د ټولو محتوياتو او تنظیماتو د پاکولو (Erase All Content and Settings) گزینه وټاکئ.\n▫️ خپل پټنوم (Password) یا د اپل اکاونټ معلومات دننه کړئ.\n▫️ په پای کې پر دغه همدې اختیار بیا کلیک وکړئ، ترڅو لپټاپ خپل پخواني حالت ته راګرځي او بیا له سره چالان شي.\n▫️ مخکې له دې چې لپټاپ په بشپړه توګه رسټ کړئ، ښه ده چې لومړی خپل اپلیکېشنونه پاک کړئ، لپټاپ یو ځل بند او بلان کړئ، او یا د سافټویر نوی اپډېټ (Software Update) وګورئ، ترڅو ستونزه مو په اسانه حل شي.",
@@ -903,9 +900,15 @@
 "summary": "د اوپن‌ای‌اي شرکت «Skydive» په نوم یوه نوې ځانګړتیا راایستلې چې د مک کمپیوټر کاروونکو ته اجازه ورکوي ترڅو خپل کمپیوټر په خبرو یا لیکلو سره په ډېره چټکۍ سره کنټرول کړي. \n\n▫️ دا نوې ځانګړتیا کولای شي چې په خپله پروګرامونه پرانیزي، برېښنالیکونه وليکي، سکرین کې وینډوز بدلې کړي او پیغامونه وګوري.\n▫️ د پخوانۍ ځانګړتیا پر ځای چې سکرین شاټونه یې اخیستل، «Skydive» د ډیسکټوپ ژوندۍ ویډیو ماډل ته لېږي چې له امله یې تر ۲۶ برابره چټک کار کوي.\n▫️ دا مهال دا ځانګړتیا د مک کمپیوټر لپاره د پرو او بېزنس پریمیم کاروونکو ته ورکول کېږي، خو د اروپا ځینې سیمې ترې اوس بې‌برخې دي او د وینډوز لپاره به هم وروسته راشي.\n▫️ شرکت وايي چې د سکرین ویډیو او غږ نه خوندي کوي، خو د امنیت لپاره ښايي ځینې لنډیزونه او د کار ریکارډونه وساتي.\n\nپه پای کې، دا نوې ټکنالوژي د کمپیوټر کارول نور هم اسانه کوي او په چټکۍ سره د انسان په څېر د امرونو د ترسره کولو وړتیا لري.",
 "img": "https://media.thenextweb.com/2026/12/skydive-app-icon-macos-dock-tooltip.jpg",
 "source": "The Next Web"
+},
+{
+"title": "بټ‌ډانس د روبوټونو لپاره نوی ۳ ډي ماډل معرفي کړ",
+"summary": "▫️ د بټ‌ډانس (ByteDance) شرکت د «Seed3D 3.0» په نوم یو نوی مصنوعي ځیرکتیا ماډل راویستلی چې له انځورونو څخه درې‌بعدي (3D) شیان جوړوي او پر بېلابېلو برخو یې وېشلی شي.\n▫️ دا نوې ټکنالوژي د روبوټونو د روزنې لپاره جوړه شوې ده ترڅو وکړای شي په مصنوعي چاپېریال کې مختلف شیان لکه د مېکرووېف دروازه پرانیزي او اوبه وڅښي.\n▫️ دغه ماډل د یوه څخه تر شپږو انځورونو په کارولو سره د شي اړخونه او شا برخه په ډېر دقت سره جوړوي.\n▫️ د کارپوهانو په وینا، دا طریقه د روبوټونو د روزنې لپاره د درې‌بعدي محتوا جوړول ډېر چټک او ارزانه کوي.\n▫️ په پای کې باید وویل شي چې دا ماډل لا هم د مخونو، ګوتو او ډېرو باریکو شیانو په جوړولو کې ځینې ستونزې لري، خو د روبوټکس په برخه کې یو لوی پرمختګ دی.",
+"img": "https://media.thenextweb.com/2026/12/exploded-3d-camera-model-parts-grey-background.jpg",
+"source": "The Next Web"
 }
 ],
-"last_post_ts": 1797278492.4969099,
+"last_post_ts": 1797281617.6024485,
 "titles": [
 [
 "AI",
@@ -2824,6 +2827,25 @@
 "ځانګړتیا",
 "چټ",
 "کمپیوټر"
+],
+[
+"3D",
+"ByteDance",
+"apart",
+"builds",
+"model",
+"objects",
+"robots",
+"take"
+],
+[
+"بټ",
+"روبوټونو",
+"ماډل",
+"معرفي",
+"نوی",
+"ډانس",
+"ډي"
 ]
 ],
 "log": [
@@ -4164,8 +4186,21 @@
 "source": "The Next Web",
 "cat": "ټکنالوژي",
 "link": "https://thenextweb.com/news/openai-skydive-chatgpt-mac-computer-use-voice"
+},
+{
+"t": "2026-12-14T20:53:37.602485+00:00",
+"title": "بټ‌ډانس د روبوټونو لپاره نوی ۳ ډي ماډل معرفي کړ",
+"summary": "▫️ د بټ‌ډانس (ByteDance) شرکت د «Seed3D 3.0» په نوم یو نوی مصنوعي ځیرکتیا ماډل راویستلی چې له انځورونو څخه درې‌بعدي (3D) شیان جوړوي او پر بېلابېلو برخو یې وېشلی شي.\n▫️ دا نوې ټکنالوژي د روبوټونو د روزنې لپاره جوړه شوې ده ترڅو وکړای شي په مصنوعي چاپېریال کې مختلف شیان لکه د مېکرووېف دروازه پرانیزي او اوبه وڅښي.\n▫️ دغه ماډل د یوه څخه تر شپږو انځورونو په کارولو سره د شي اړخونه او شا برخه په ډېر دقت سره جوړوي.\n▫️ د کارپوهانو په وینا، دا طریقه د روبوټونو د روزنې لپاره د درې‌بعدي محتوا جوړول ډېر چټک او ارزانه کوي.\n▫️ په پای کې باید وویل شي چې دا ماډل لا هم د مخونو، ګوتو او ډېرو باریکو شیانو په جوړولو کې ځینې ستونزې لري، خو د روبوټکس په برخه کې یو لوی پرمختګ دی.",
+"img": "https://media.thenextweb.com/2026/12/exploded-3d-camera-model-parts-grey-background.jpg",
+"imgs": [
+"https://media.thenextweb.com/2026/12/exploded-3d-camera-model-parts-grey-background.jpg",
+"https://media.thenextweb.com/2026/12/exploded-3d-camera-model-parts-grey-background.avif"
+],
+"source": "The Next Web",
+"cat": "ټکنالوژي",
+"link": "https://thenextweb.com/news/bytedance-seed3d-3-0-3d-model-parts-robot-simulation"
 }
 ],
-"last_run": "2026-12-14T20:49:01.880742+00:00",
+"last_run": "2026-12-14T20:53:37.606208+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
