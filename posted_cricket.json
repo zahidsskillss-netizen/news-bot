@@ -1009,9 +1009,12 @@
 "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sb3VFOUFWQ0NrV3ZHSi1obllvZzNYTU03TGtDZ0Vmb1kxTjVfMERWWS0wSTFmSU9hbGR5VDBLQzRwZEx1cTFLQ2F6TVFOMVNIOFpvRGhycVdPbDdRYV9udDNNQmxFd3JXOHh2ZkdqMUFSeFZPQUJJeFo0MA?oc=5",
 "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMVdjai1NRjZiazN0N1BuM2VxR0l4OWJfUjVIWkZOMklmRDRfbHA4OWtVT0VjYVdkSkFNN1JHSjR4M1BSdnl0X3MxRjl2UldyODh5LThHcTFmaU56Q2l5VnpaUm1wV1hRNzdzN1FkbnhjYUdvVkpxY0o3R2V3N1RJMU0yTjJoYTVGeDMwLWc0ZUNucG1ubUp4ZlNQd0dSOWMwMUdRcEFlTklMRDVESDl0UlJfRUw1TnFfY1dyQ1FtajFRMVNDaERkMEZKRlZWdDN6d2FuOTh2UC1GS3pJ?oc=5",
 "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOXR4YTN1ZGMzWjBEM29mVU9HWlV2aFdWbl9jeUh6UUV6eF8zUlZnSkJBTy1LX1VNYTAyWEpjUDJYUkZUcXE4andEZ2d3eG5ud2UtZUlUTW56OW9Ca2FhalFhS3E5S2xzTERDdndrQzZFZ3hFWUh1U1JkclYzYTBTUUgtZW1CaXRGalVzdGZHZ2N5QVVw0gGaAUFVX3lxTE9nOVl0dXBhdXpTRHQ0dFRFOUQ1Sk9NalpIdlVITEdVVGJ2am00bTNFS2UtdDliTHRqeDg3NGYtYnZNMGh1VDVHeWM2WVdfdjc4OHZGYl9oTVFBSWNkNXBNOGZWbTUwUEgtY0U0WEFLaG54bWQwZW1paXJKWUN0d0FKOERPMjZwR2x1ZS16b3NMMjhib211a3p2OFE?oc=5",
-"https://www.cricinfo.com/ci/content/story/1566504.html?ex_cid=OTC-RSS"
+"https://www.cricinfo.com/ci/content/story/1566504.html?ex_cid=OTC-RSS",
+"https://news.google.com/rss/articles/CBMimwFBVV95cUxQS1VmSV82V1ZpdWtUaFZMOHhzcUFkYmplVEpsZTN5UEtYb2ppSXFPc3l6RmN5cjU2N0JWMGhoaFhTYmRIWkthcHJqOTFBNDVuNElKeXFwNlZ5Mk9wcHZMZ1Z1bk10ell0bndWYTJyc0F3WXZ6cnVBZVBNOXluQndNNW9qSXo3Sm00dGhJVnVpaEp4SGU3Tm9jdkJwSQ?oc=5"
 ],
-"first_seen": {},
+"first_seen": {
+"https://news.google.com/rss/articles/CBMimwFBVV95cUxQS1VmSV82V1ZpdWtUaFZMOHhzcUFkYmplVEpsZTN5UEtYb2ppSXFPc3l6RmN5cjU2N0JWMGhoaFhTYmRIWkthcHJqOTFBNDVuNElKeXFwNlZ5Mk9wcHZMZ1Z1bk10ell0bndWYTJyc0F3WXZ6cnVBZVBNOXluQndNNW9qSXo3Sm00dGhJVnVpaEp4SGU3Tm9jdkJwSQ?oc=5": 1797279474.6832619
+},
 "fb_queue": [
 {
 "title": "سویلي افریقا پچ وګټله، لومړی یې توپ اچونه غوره کړه",
@@ -7464,7 +7467,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1566504.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-14T20:13:54.199908+00:00",
+"last_run": "2026-12-14T20:18:03.686459+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
