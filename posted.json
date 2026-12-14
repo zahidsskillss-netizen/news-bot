@@ -829,9 +829,10 @@
 "https://www.ariananews.af/ps/%d9%be%d9%87-%da%a9%d8%a7%d8%a8%d9%84-%da%a9%db%90-%d8%af-%d8%a7%d8%b3%d9%84%d8%a7%d9%85%d9%8a-%d8%a7%d9%85%d8%a7%d8%b1%d8%aa-%d8%af-%d8%b1%d9%87%d8%a8%d8%b1-%d9%be%d8%b1-%d9%86%d9%88%d9%85-%d8%af/",
 "https://www.ariananews.af/ps/%d8%b1%d8%a7%d8%b4%d8%af-%d8%ae%d8%a7%d9%86-%d8%a8%d9%87%d8%aa%d8%b1%db%8c%d9%86-%d8%aa%d9%88%d9%be%d8%a7%d9%86%d8%af%d8%a7%d8%b2-%d8%b3%d8%a7%d9%84-%da%a9%d8%b1%db%8c%da%a9%d8%aa-%db%8c/",
 "https://www.ariananews.af/ps/%d8%b1%d8%a7%d8%b4%d8%af-%d8%ae%d8%a7%d9%86-%d8%af-%db%8c%d9%88-%d9%88%d8%b1%da%81%d9%86%db%8c%d9%88-%d8%b3%db%8c%d8%a7%d9%84%db%8c%d9%88-%d8%af-%da%a9%d8%a7%d9%84-%d8%ba%d9%88%d8%b1%d9%87-%d8%aa/",
-"https://www.bbc.com/pashto/articles/cwly4xyy4le3o?at_medium=RSS&at_campaign=rss"
+"https://www.bbc.com/pashto/articles/cwly4xyy4le3o?at_medium=RSS&at_campaign=rss",
+"https://shamshadnews.com/%da%a9%d8%a7%d8%a8%d9%84-%d8%aa%d9%87-%d8%af-%d8%a7%db%8c%d8%b1%d8%a7%d9%86%d9%8a-%d9%be%d9%84%d8%a7%d9%88%d9%8a-%d8%b3%d9%81%d8%b1%d8%9b-%d8%af-%d8%a7%da%93%db%8c%da%a9%d9%88-%d8%a7%d9%88-%d9%be/"
 ],
-"last_run": "2026-12-14T04:27:24.018993+00:00",
+"last_run": "2026-12-14T04:31:24.720016+00:00",
 "titles": [
 [
 "اندېښ",
@@ -4575,18 +4576,30 @@
 "نړۍ",
 "ورځنی",
 "ټولو"
+],
+[
+"اقتصادي",
+"اړیکو",
+"ایراني",
+"خبرې",
+"سفر",
+"همکاریو",
+"ټینګښت",
+"پلاوي",
+"پولو",
+"کابل"
+],
+[
+"ایراني",
+"خبرې",
+"سفر",
+"همکاریو",
+"پراختیا",
+"پلاوي",
+"کابل"
 ]
 ],
 "log": [
-{
-"t": "2026-11-24T10:14:10.434448+00:00",
-"title": "د ژورنالیستو د ملاتړ کمېټې د افغان خبریال د خوشې کېدو غوښتنه وکړه",
-"summary": "د ژورنالیستو د ساتنې کمېټې (CPJ) له امریکايي چارواکو غوښتي چې بندی شوی افغان خبریال سمدستي خوشې کړي. د همدې میاشتې په شپږمه نېټه د کالیفورنیا د ختیځې محکمې یو قضايي مسؤل هم د نوموړي د ازادېدو سپارښتنه کړې وه.",
-"img": "https://www.ariananews.af/wp-content/uploads/2026/11/US-afghan-journalist.jpg",
-"source": "اریانا نیوز پښتو",
-"cat": "نړۍ",
-"link": "https://www.ariananews.af/ps/cpj-urges-us-to-release-detained-afghan-journalist/"
-},
 {
 "t": "2026-11-24T10:22:35.804924+00:00",
 "title": "له هرات څخه د ۲۱ میلیون ډالرو صادرات",
@@ -6507,8 +6520,30 @@
 "source": "اریانا نیوز پښتو",
 "cat": "کرکټ",
 "link": "https://www.ariananews.af/ps/%d8%b1%d8%a7%d8%b4%d8%af-%d8%ae%d8%a7%d9%86-%d8%a8%d9%87%d8%aa%d8%b1%db%8c%d9%86-%d8%aa%d9%88%d9%be%d8%a7%d9%86%d8%af%d8%a7%d8%b2-%d8%b3%d8%a7%d9%84-%da%a9%d8%b1%db%8c%da%a9%d8%aa-%db%8c/"
+},
+{
+"t": "2026-12-14T04:31:24.717320+00:00",
+"title": "کابل ته د ایراني پلاوي سفر او د همکاریو پر پراختیا خبرې",
+"summary": "یو ایراني پلاوی کابل ته تللی ترڅو د دواړو لورو ترمنځ په سیاسي، اقتصادي او سرحدي چارو کې د همکاریو د پیاوړتیا په اړه خبرې اترې وکړي. په دې لیدنو کې د اړیکو پر لا ټینګښت او ګډو ګټو بحث شوی دی.",
+"img": "https://shamshadnews.com/wp-content/uploads/2026/12/Iran-Delegation.jpg",
+"imgs": [
+"https://shamshadnews.com/wp-content/uploads/2026/12/Iran-Delegation.jpg"
+],
+"source": "شمشاد نیوز",
+"cat": "سیاست",
+"link": "https://shamshadnews.com/%da%a9%d8%a7%d8%a8%d9%84-%d8%aa%d9%87-%d8%af-%d8%a7%db%8c%d8%b1%d8%a7%d9%86%d9%8a-%d9%be%d9%84%d8%a7%d9%88%d9%8a-%d8%b3%d9%81%d8%b1%d8%9b-%d8%af-%d8%a7%da%93%db%8c%da%a9%d9%88-%d8%a7%d9%88-%d9%be/"
 }
 ],
-"first_seen": {},
-"last_post_ts": 1797163897.8460646
+"first_seen": {
+"https://shamshadnews.com/%da%a9%d8%a7%d8%a8%d9%84-%d8%aa%d9%87-%d8%af-%d8%a7%db%8c%d8%b1%d8%a7%d9%86%d9%8a-%d9%be%d9%84%d8%a7%d9%88%d9%8a-%d8%b3%d9%81%d8%b1%d8%9b-%d8%af-%d8%a7%da%93%db%8c%da%a9%d9%88-%d8%a7%d9%88-%d9%be/": 1797222674.4643977
+},
+"last_post_ts": 1797222684.7172868,
+"fb_queue": [
+{
+"title": "کابل ته د ایراني پلاوي سفر او د همکاریو پر پراختیا خبرې",
+"summary": "یو ایراني پلاوی کابل ته تللی ترڅو د دواړو لورو ترمنځ په سیاسي، اقتصادي او سرحدي چارو کې د همکاریو د پیاوړتیا په اړه خبرې اترې وکړي. په دې لیدنو کې د اړیکو پر لا ټینګښت او ګډو ګټو بحث شوی دی.",
+"img": "https://shamshadnews.com/wp-content/uploads/2026/12/Iran-Delegation.jpg",
+"source": "شمشاد نیوز"
+}
+]
 }
