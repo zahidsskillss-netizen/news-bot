@@ -931,9 +931,12 @@
 "https://acb.af/fa-AF/post/wazir-mohammad-akbar-khan-provincial-grade-ii-event-begins-on-november-25",
 "https://www.crictracker.com/cricket-news/how-do-you-react-to-trolls-virat-kohlis-old-instagram-response-resurfaces-after-vizag-century-gesture-1939/",
 "https://www.cricinfo.com/ci/content/story/1566947.html?ex_cid=OTC-RSS",
-"https://www.cricinfo.com/ci/content/story/1566948.html?ex_cid=OTC-RSS"
+"https://www.cricinfo.com/ci/content/story/1566948.html?ex_cid=OTC-RSS",
+"https://www.crictracker.com/cricket-match-predictions/sri-lanka-women-vs-australia-women-prediction-1st-odi-who-will-win-todays-match-between-sl-w-vs-aus-w-0976/"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.crictracker.com/cricket-match-predictions/sri-lanka-women-vs-australia-women-prediction-1st-odi-who-will-win-todays-match-between-sl-w-vs-aus-w-0976/": 1797232385.186561
+},
 "fb_queue": [
 {
 "title": "ټوم ټېلر تر ۲۰۲۹ پورې له ورسیسټرشایر سره تړون غځولی",
@@ -6850,7 +6853,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1566948.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-14T07:08:57.875782+00:00",
+"last_run": "2026-12-14T07:13:05.479269+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
