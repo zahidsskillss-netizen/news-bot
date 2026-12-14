@@ -841,7 +841,7 @@
 "https://shamshadnews.com/%d8%af-%d9%85%d8%a7%d9%84%db%8c%db%90-%d9%88%d8%b2%db%8c%d8%b1-%d9%be%d9%87-%d9%85%d8%b4%d8%b1%db%8d%d8%8c-%d9%84%d9%88%da%93-%d9%be%d9%88%da%93%db%8c-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d9%be%d9%84%d8%a7/",
 "https://shamshadnews.com/%d8%af-%d8%a8%d9%87%d8%b1-%d9%85%db%90%d8%b4%d8%aa%d9%88-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d8%b4%d8%ae%d8%b5%db%8c%d8%aa%d9%88%d9%86%d9%88-%db%8c%d9%88%db%90-%da%89%d9%84%db%90-%d8%af-%d8%a7%d8%b3%d9%84/"
 ],
-"last_run": "2026-12-14T06:28:15.226623+00:00",
+"last_run": "2026-12-14T06:32:20.472435+00:00",
 "titles": [
 [
 "اندېښ",
@@ -6613,16 +6613,7 @@
 }
 ],
 "first_seen": {
-"https://www.ariananews.af/ps/%d8%af-%da%86%db%8c%d9%86-%d9%be%d9%87-%d8%b4%d9%85%d8%a7%d9%84-%d9%84%d9%88%db%8c%d8%af%db%8c%da%81-%da%a9%db%90-%d8%af-%d8%b2%d9%84%d8%b2%d9%84%db%90-%d9%84%d9%87-%da%a9%d8%a8%d9%84%d9%87-%d9%84/": 1797228718.9295058,
-"https://shamshadnews.com/%d8%af-%d8%a8%d9%87%d8%b1-%d9%85%db%90%d8%b4%d8%aa%d9%88-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d8%b4%d8%ae%d8%b5%db%8c%d8%aa%d9%88%d9%86%d9%88-%db%8c%d9%88%db%90-%da%89%d9%84%db%90-%d8%af-%d8%a7%d8%b3%d9%84/": 1797229683.836331
+"https://www.ariananews.af/ps/%d8%af-%da%86%db%8c%d9%86-%d9%be%d9%87-%d8%b4%d9%85%d8%a7%d9%84-%d9%84%d9%88%db%8c%d8%af%db%8c%da%81-%da%a9%db%90-%d8%af-%d8%b2%d9%84%d8%b2%d9%84%db%90-%d9%84%d9%87-%da%a9%d8%a8%d9%84%d9%87-%d9%84/": 1797228718.9295058
 },
-"last_post_ts": 1797229695.2224016,
-"fb_queue": [
-{
-"title": "بهر مېشتو افغان شخصیتونو له افغان چارواکو سره لیدلي",
-"summary": "د بهر مېشتو افغان شخصیتونو یوې ډلې د اسلامي امارت له چارواکو سره کتنه کړې ده. په دې لیدنه کې پر مختلفو مسایلو خبرې اترې شوې دي.",
-"img": "https://shamshadnews.com/wp-content/uploads/2026/12/جرګه.jpg",
-"source": "شمشاد نیوز"
-}
-]
+"last_post_ts": 1797229695.2224016
 }
