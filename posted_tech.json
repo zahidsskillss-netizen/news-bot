@@ -638,7 +638,11 @@
 "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
 "https://www.gsmarena.com/samsung_is_reportedly_preparing_sleep_detection_for_the_galaxy_buds4_and_buds4_pro-news-75891.php",
 "https://www.engadget.com/2339455/make-macbook-pointer-easier-to-see/",
-"https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/"
+"https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
+"https://thenextweb.com/news/apple-smart-glasses-2027-six-iphones-gurman",
+"https://thenextweb.com/news/mtn-telkom-2-5b-bid-south-africa-fibre",
+"https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms/",
+"https://9to5google.com/2026/12/14/gemini-live-agentic-google-messages/"
 ],
 "first_seen": {
 "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/": 1797187656.928428,
@@ -692,12 +696,6 @@
 "https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms/": 1797268726.7197497
 },
 "fb_queue": [
-{
-"title": "د آی‌فون ډکېدو لامل او د پاکولو لارې",
-"summary": "ډېری وخت د آیفون کاروونکي د حافظې له کمښت سره مخ کېږي، چې تر ټولو لویه ستونزه د پیغام رسونې اپلیکېشنونو (لکه واټساپ، ټیلیګرام او آی‌میج) ډېر پاتې شوني او فایلونه دي. دا اپلیکېشنونه ټولې لېږل شوې او تر لاسه شوې ویډیوګانې، عکسونه او غږونه په خپله ساتي چې حافظه ډکوي. \nدلته د حافظې چک کولو او پاکولو اسانه لارې دي:\n▫️ لومړی د آیفون په ترتیباتو (Settings) کې General ته لاړ شئ او بیا iPhone Storage پرانیزئ ترڅو وګورئ چې کوم اپلیکېشن څومره ځای نیولی دی.\n▫️ د اپل په خپل (Messages) اپلیکېشن کې کولی شئ لوی فایلونه او زاړه خبرې اترې په نښه او پاکې کړئ. د دې لپاره چې زاړه پیغامونه په خپله پاک شي، د پیغامونو په ترتیباتو کې Keep Messages پرانیزئ او هغه پر 1 Year یا 30 Days بدل کړئ.\n▫️ د واټساپ د حافظې پاکولو لپاره، د اپلیکېشن په Settings کې Storage and Data او بیا Free Up Storage ته لاړ شئ ترڅو اضافي فایلونه پاک کړئ. همدارنګه، د Save to Photos تڼۍ بنده کړئ ترڅو د واټساپ عکسونه ستاسو د تلیفون په ګالري کې ذخیره نه شي.\n▫️ د ټیلیګرام د حافظې کنټرولولو لپاره، په Settings کې Data and Storage او بیا Storage Usage ته لاړ شئ؛ دلته کولی شئ Clean Entire Cache کښېکاږئ یا د حافظې لپاره یو حد (لکه 5GB یا 20GB) وټاکئ.\nپه پای کې، د دې ترتیباتو په بدلولو سره به ستاسو د آیفون حافظه خالي شي او د ډکېدو مخه به یې ونیول شي.",
-"img": "https://www.engadget.com/img/gallery/the-common-mistake-thats-filling-your-iphones-storage-and-how-to-fix-it/l-intro-1796458186.jpg",
-"source": "Engadget"
-},
 {
 "title": "د بوکس پیکو کوچنی کتاب لوستونکی",
 "summary": "د بوکس (Boox) شرکت د «پیکو (Picco)» په نوم یو نوی او ډېر کوچنی الکترونیکي کتاب لوستونکی (e-reader) بازار ته راویستلی چې د موبایل په اندازه جیب کې هم ځدېږي او د کتاب لوستلو مینه والو لپاره یو په زړه پورې وسیله ده.\n▫️ دا وسیله د ۱۱۰ ډالرو په شاوخوا بیه پلورل کېږي او د پلاستيکي وسایلو پر ځای په کې له الومونیم او ښه کیفیت لرونکو توکو کار اخیستل شوی دی.\n▫️ د پیکو سکرین ۳ اعشاریه ۹۷ انچه دی او د اسانه چارج لپاره د USB-C پورټ لري، چې د تڼیو ترڅنګ یې د مخ پر مخ او شاته تګ لپاره فلزي تڼۍ او یو ځانګړی سلایډر هم په پام کې نیول شوی دی.\n▫️ د دې وسیله سافټویر په ځانګړې توګه یوازې د کتاب لوستلو لپاره جوړ شوی، چې د انټرنېټ او موبایل په څیر نورو بوختیاوو مخنیوی کوي او د شپې لخوا د لوستلو لپاره د سکرین رڼا هم پکې د تنظیم وړ ده.\n▫️ پخوا به کتابونه په کې د یوې ځانګړې اپلیکېشن له لارې اچول کېدل، خو په وروستي اپډېټ کې اوس کاروونکي کولی شي په اسانۍ سره په مستقیم ډول په کې د EPUB فایلونه کاپي او وکاروي.\nپه پایله کې، که څه هم دا وسیله د لویو ټبلېټونو یا کینډل (Kindle) په څیر ټولې اسانتیاوې نه لري، خو د کوچني والي او د کتاب لوستلو پر مهال د موبایل د خبرتیاوو د نه شتون له امله د کتاب لوستلو د مینه والو لپاره یو ډېر ښه او ګټور انتخاب دی.",
@@ -871,9 +869,15 @@
 "summary": "په مک‌بوک یا مک کمپیوټرونو کې د موږک غشی (Cursor) ډېر ځله د پردې پر سر د بوختیا پر مهال له پامه غورځېږي، خو تاسو کولی شئ په خپله خوښې د هغه اندازه او رنګ بدل کړئ تر څو په اسانۍ سره یې ووينئ. د دې کار لپاره هېڅ کوم بل پروګرام ته اړتیا نشته، بلکې په خپله ماک او اېس (macOS) سیسټم کې دننه دا اسانتیا شته. \n\n▫️ لومړی د سیسټم تنظیمات (System Settings) خلاص کړئ.\n▫️ د (Accessibility) مینو ته لاړ شئ چې د نیلي نښان لرونکې ده.\n▫️ پر (Display) کلیک وکړئ او لاندې د (Pointer) برخه پیدا کړئ.\n▫️ دلته د (Pointer Size) تڼۍ په مخکښې کولو سره کولی شئ د موږک غشی لوی یا کوچنی کړئ.\n▫️ همدارنګه د (Pointer Fill Color) او (Pointer Outline Color) په مرسته د غشي اصلي او څنډو رنګ بدل کړئ.\n▫️ که غواړئ چې غشی لوی نه کړئ، په همدې برخه کې د (Shake Mouse Pointer To Locate) فیچر فعال کړئ، ترڅو د موږک په چټک خوځولو سره غشی لنډمهاله لوی شي.\n▫️ د تنظیماتو د بېرته ګرځولو لپاره یوازې پر (Reset Colors) کلیک وکړئ.\n\nپه پای کې، دا تنظیمات یوازې ستاسو په شخصي اکاونټ کې بدلون مومي او د نورو کاروونکو په اکاونټونو هېڅ اغېز نه کوي.",
 "img": "https://www.engadget.com/img/gallery/you-can-make-your-macbook-pointer-easier-to-see-with-just-a-few-clicks/l-intro-1796747924.jpg",
 "source": "Engadget"
+},
+{
+"title": "د جیمینيلایف پرمختللې ځانګړتیاوې معرفي شوې",
+"summary": "ګوګل د انډرایډ او آی او اس کاروونکو لپاره په جیمینيلایف (Gemini Live) او جیمیني اېجنټ کې نوي او په زړه پورې کاري وړتیاوې خپرې کړې دي. دا نوې ځانګړتیاوې ستاسو کارونه ډېر اسانه کوي او په یو وخت کې څو کارونه په خپله مخکې وړي.\n\n▫️ د جیمینيلایف له لارې تاسې کولای شئ په یو ځل څو کارونه په خوله وویاست، او جیمیني به یې په ګوګل ډرایو، جیمل، کلیډر او نورو پروګرامونو کې په خپله تنظیم کړي.\n▫️ جیمینيلایف تر خبرو اترو وروسته هم په شاليد (background) کې کار ته دوام ورکوي او کله چې ستاسو د سند یا برېښنالیک مسوده چمتو شي، خبرتیا درکوي.\n▫️ د کادر او سکرین د لیدنې له لارې کولای شئ د هټۍ توکي سکین کړئ او په ګوګل ډاکس یا شیټ کې یې وژغورئ.\n▫️ ژر به جیمیني اېجنټ د ګوګل مېسج (Google Messages) پیغامونو ته هم لاسرسی ومومي، چې پر بنسټ به یې ستاسو د پیغامونو تاریخچه وڅېړي، په خبرو به مو پوه کړي او د ځوابونو په لیکلو او لېږلو کې به مرسته وکړي.\n\nپه پای کې، دا نوې ځانګړتیاوې نن په ټوله نړۍ کې په وړیا توګه پرمخ روانې دي، خو د پیغامونو ځانګړتیا لومړی د انډرایډ لپاره په ازمایښتي بڼه وړاندې کېږي او محرمیت ته په کې بشپړ پام شوی دی.",
+"img": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Live-agentic-redesign.jpg?quality=82&strip=all&resize=1200,628",
+"source": "9to5Google"
 }
 ],
-"last_post_ts": 1797265854.6084135,
+"last_post_ts": 1797269010.9415734,
 "titles": [
 [
 "AI",
@@ -2712,6 +2716,24 @@
 "لویول",
 "موږک",
 "مک"
+],
+[
+"Gemini",
+"Google",
+"Live",
+"Messages",
+"access",
+"agent",
+"agentic",
+"get",
+"goes",
+"soon"
+],
+[
+"جیمینيلایف",
+"معرفي",
+"پرمختللې",
+"ځانګړتیاوې"
 ]
 ],
 "log": [
@@ -3998,8 +4020,23 @@
 "source": "Engadget",
 "cat": "ټکنالوژي",
 "link": "https://www.engadget.com/2339455/make-macbook-pointer-easier-to-see/"
+},
+{
+"t": "2026-12-14T17:23:30.941611+00:00",
+"title": "د جیمینيلایف پرمختللې ځانګړتیاوې معرفي شوې",
+"summary": "ګوګل د انډرایډ او آی او اس کاروونکو لپاره په جیمینيلایف (Gemini Live) او جیمیني اېجنټ کې نوي او په زړه پورې کاري وړتیاوې خپرې کړې دي. دا نوې ځانګړتیاوې ستاسو کارونه ډېر اسانه کوي او په یو وخت کې څو کارونه په خپله مخکې وړي.\n\n▫️ د جیمینيلایف له لارې تاسې کولای شئ په یو ځل څو کارونه په خوله وویاست، او جیمیني به یې په ګوګل ډرایو، جیمل، کلیډر او نورو پروګرامونو کې په خپله تنظیم کړي.\n▫️ جیمینيلایف تر خبرو اترو وروسته هم په شاليد (background) کې کار ته دوام ورکوي او کله چې ستاسو د سند یا برېښنالیک مسوده چمتو شي، خبرتیا درکوي.\n▫️ د کادر او سکرین د لیدنې له لارې کولای شئ د هټۍ توکي سکین کړئ او په ګوګل ډاکس یا شیټ کې یې وژغورئ.\n▫️ ژر به جیمیني اېجنټ د ګوګل مېسج (Google Messages) پیغامونو ته هم لاسرسی ومومي، چې پر بنسټ به یې ستاسو د پیغامونو تاریخچه وڅېړي، په خبرو به مو پوه کړي او د ځوابونو په لیکلو او لېږلو کې به مرسته وکړي.\n\nپه پای کې، دا نوې ځانګړتیاوې نن په ټوله نړۍ کې په وړیا توګه پرمخ روانې دي، خو د پیغامونو ځانګړتیا لومړی د انډرایډ لپاره په ازمایښتي بڼه وړاندې کېږي او محرمیت ته په کې بشپړ پام شوی دی.",
+"img": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Live-agentic-redesign.jpg?quality=82&strip=all&resize=1200,628",
+"imgs": [
+"https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Live-agentic-redesign.jpg?quality=82&strip=all&resize=1200,628",
+"https://9to5google.com/wp-content/themes/ninetofive/dist/images/google-preferred-source-badge-dark.png",
+"https://9to5google.com/wp-content/themes/ninetofive/dist/images/google-preferred-source-badge-light.png",
+"https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Live-agentic-redesign.jpg?quality=82&#038;strip=all&#038;w=1600"
+],
+"source": "9to5Google",
+"cat": "ټکنالوژي",
+"link": "https://9to5google.com/2026/12/14/gemini-live-agentic-google-messages/"
 }
 ],
-"last_run": "2026-12-14T17:18:46.720724+00:00",
+"last_run": "2026-12-14T17:23:30.945941+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
