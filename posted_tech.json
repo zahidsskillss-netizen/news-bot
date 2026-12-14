@@ -636,7 +636,8 @@
 "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
 "https://www.gsmarena.com/motorola_razr_27_has_its_name_confirmed_by_a_new_certification-news-75903.php",
 "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-"https://www.gsmarena.com/samsung_is_reportedly_preparing_sleep_detection_for_the_galaxy_buds4_and_buds4_pro-news-75891.php"
+"https://www.gsmarena.com/samsung_is_reportedly_preparing_sleep_detection_for_the_galaxy_buds4_and_buds4_pro-news-75891.php",
+"https://www.engadget.com/2339455/make-macbook-pointer-easier-to-see/"
 ],
 "first_seen": {
 "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/": 1797181682.0259185,
@@ -680,12 +681,6 @@
 "https://techcrunch.com/2026/12/14/this-iphone-app-recreates-the-ipod-and-turns-the-duo-into-an-itunes-library/": 1797265358.1236458
 },
 "fb_queue": [
-{
-"title": "د یوه وېبسایټ کیش او کوکیز پاکولو لارې",
-"summary": "کله ناکله ځینې وېبسایټونه په ستونزو مخ شي او موږ غواړو چې یوازې د همغه یو پټ ځای (کیش) او کوکیز پاک کړو، پرته له دې چې د نورو ټولو پاڼو معلومات له لاسه ورکړو. دلته په خپلو انټرنېټي لټونګرانو (Browsers) کې د یوه ځانګړي وېبسایټ د معلوماتو د پاکولو اسانه لارې بیان شوې دي:\n\n▫️ کروم (Chrome): د درېیو ټکو مینو ته لاړ شئ، بیا Settings، وروسته Privacy and Security، بیا Site Settings او بیا View Permissions and Data Stored Across Sites وټاکئ. دلته خپل وېبسایټ پیدا کړئ او د کثافاتو په نښه (Trash) کلیک وکړئ تر څو پاک شي.\n▫️ سفاري (Safari): د پورتنۍ مینو بار څخه Settings ته لاړ شئ، بیا Privacy، بیا Manage Website Settings، وېبسایټ وټاکئ او Remove کلیک کړئ.\n▫️ ایج (Edge): د درېیو ټکو مینو ته لاړ شئ، Settings، Privacy and Security، Site Settings، او بیا View Permissions and data stored across sites ته لاړ شئ؛ وېبسایټ ومومئ او د پاکولو نښه کښیکاږئ.\n▫️ فایرفاکس (Firefox): د پورتنۍ کیڼې زاویې ډال نښه (Shield icon) کښیکاږئ او Clear cookies and site data وټاکئ. یا د ترتیباتو له لارې د ځانګړو سایټونو ډېټا پاکه کړئ.\n▫️ اوپرا (Opera): په هغه سایټ کې چې غواړئ پاک یې کړئ، د پته بار (Address bar) په قفل نښه کلیک وکړئ او د محرمیت له لارې یې لرې کړئ.\n▫️ په موبایل کې: په آی فون کې د سفاري له لارې او په انډرایډ کې د کروم یا فایرفاکس موبایل براوزر په مرسته هم کولی شئ د یوې ځانګړې پاڼې کوکیز او ډېټا پاکې کړئ.\n\nپه پای کې، د دې کار په تر ترسره کولو وروسته به اړتیا وي چې یو ځل بیا په وېبسایټ کې خپله کارن نوم او پټ نوم داخل کړئ او لومړنی ځل به پاڼه یو څه په کراره پرانیستل شي.",
-"img": "https://www.engadget.com/img/gallery/how-to-clear-your-browser-cache-and-cookies-for-just-one-website/l-intro-1796585600.jpg",
-"source": "Engadget"
-},
 {
 "title": "د آی‌فون ډکېدو لامل او د پاکولو لارې",
 "summary": "ډېری وخت د آیفون کاروونکي د حافظې له کمښت سره مخ کېږي، چې تر ټولو لویه ستونزه د پیغام رسونې اپلیکېشنونو (لکه واټساپ، ټیلیګرام او آی‌میج) ډېر پاتې شوني او فایلونه دي. دا اپلیکېشنونه ټولې لېږل شوې او تر لاسه شوې ویډیوګانې، عکسونه او غږونه په خپله ساتي چې حافظه ډکوي. \nدلته د حافظې چک کولو او پاکولو اسانه لارې دي:\n▫️ لومړی د آیفون په ترتیباتو (Settings) کې General ته لاړ شئ او بیا iPhone Storage پرانیزئ ترڅو وګورئ چې کوم اپلیکېشن څومره ځای نیولی دی.\n▫️ د اپل په خپل (Messages) اپلیکېشن کې کولی شئ لوی فایلونه او زاړه خبرې اترې په نښه او پاکې کړئ. د دې لپاره چې زاړه پیغامونه په خپله پاک شي، د پیغامونو په ترتیباتو کې Keep Messages پرانیزئ او هغه پر 1 Year یا 30 Days بدل کړئ.\n▫️ د واټساپ د حافظې پاکولو لپاره، د اپلیکېشن په Settings کې Storage and Data او بیا Free Up Storage ته لاړ شئ ترڅو اضافي فایلونه پاک کړئ. همدارنګه، د Save to Photos تڼۍ بنده کړئ ترڅو د واټساپ عکسونه ستاسو د تلیفون په ګالري کې ذخیره نه شي.\n▫️ د ټیلیګرام د حافظې کنټرولولو لپاره، په Settings کې Data and Storage او بیا Storage Usage ته لاړ شئ؛ دلته کولی شئ Clean Entire Cache کښېکاږئ یا د حافظې لپاره یو حد (لکه 5GB یا 20GB) وټاکئ.\nپه پای کې، د دې ترتیباتو په بدلولو سره به ستاسو د آیفون حافظه خالي شي او د ډکېدو مخه به یې ونیول شي.",
@@ -859,9 +854,15 @@
 "summary": "▫️ موټرولا شرکت پلان لري چې د خپل راتلونکي تاش کیدونکي موبایل نوم «رایزر ۲۷» (Razr 27) وټاکي، کوم چې په متحده عربي اماراتو کې د ټډرا (TDRA) په تصدیق پاڼه کې په څرګند ډول یاد شوی دی.\n▫️ تر دې مخکې شرکت د کال شمیره یوازې د شمالي امریکا لپاره کاروله او په نورو سیمو کې به یې ورته موبایلونو ته بل نوم ورکاوه، خو اوس ښکاري چې دا نوم به په ټولو سیمو کې یو شان وي.\n▫️ د دې موبایل د ماډل نمبر XT2765 دی او د ۵جي (5G)، وای فای، بلوتوث، این ایف سي او بې سیم چارج کولو په څیر اسانتیاوې به ولري.\n▫️ د ځینو راپورونو له مخې، دا موبایل به ۶.۹ انچه اصلي تاش کیدونکی سکرین د ۱۴۴ هيرتز په کچه، ۴ انچه بهرنی سکرین، د میډیاټیک ډیمینسي ۷۵۵۰ایکس پروسسر، ۸ جیګابایټ رم او ۲۵۶ جیګابایټ د ذخیره کولو ځای ولري.\n▫️ همدارنګه د دې ۵۰۰۰ ملي امپیره بټۍ به د ۴۵ واټه مزي او ۱۵ واټه بې سیم چارج ملاتړ وکړي.\nپه پای کې، موټرولا به د دې موبایل تر څو نورې نوې نسخې لکه د «رایزر فلیکس ۲۷» او «رایزر فولډ ۲۷» هم بازار ته راوباسي.",
 "img": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-razr-27-certified/-952x498w6/gsmarena_000.jpg",
 "source": "GSMArena"
+},
+{
+"title": "په مک‌بوک کې د موږک غشي لویول او رنګ بدلول",
+"summary": "په مک‌بوک یا مک کمپیوټرونو کې د موږک غشی (Cursor) ډېر ځله د پردې پر سر د بوختیا پر مهال له پامه غورځېږي، خو تاسو کولی شئ په خپله خوښې د هغه اندازه او رنګ بدل کړئ تر څو په اسانۍ سره یې ووينئ. د دې کار لپاره هېڅ کوم بل پروګرام ته اړتیا نشته، بلکې په خپله ماک او اېس (macOS) سیسټم کې دننه دا اسانتیا شته. \n\n▫️ لومړی د سیسټم تنظیمات (System Settings) خلاص کړئ.\n▫️ د (Accessibility) مینو ته لاړ شئ چې د نیلي نښان لرونکې ده.\n▫️ پر (Display) کلیک وکړئ او لاندې د (Pointer) برخه پیدا کړئ.\n▫️ دلته د (Pointer Size) تڼۍ په مخکښې کولو سره کولی شئ د موږک غشی لوی یا کوچنی کړئ.\n▫️ همدارنګه د (Pointer Fill Color) او (Pointer Outline Color) په مرسته د غشي اصلي او څنډو رنګ بدل کړئ.\n▫️ که غواړئ چې غشی لوی نه کړئ، په همدې برخه کې د (Shake Mouse Pointer To Locate) فیچر فعال کړئ، ترڅو د موږک په چټک خوځولو سره غشی لنډمهاله لوی شي.\n▫️ د تنظیماتو د بېرته ګرځولو لپاره یوازې پر (Reset Colors) کلیک وکړئ.\n\nپه پای کې، دا تنظیمات یوازې ستاسو په شخصي اکاونټ کې بدلون مومي او د نورو کاروونکو په اکاونټونو هېڅ اغېز نه کوي.",
+"img": "https://www.engadget.com/img/gallery/you-can-make-your-macbook-pointer-easier-to-see-with-just-a-few-clicks/l-intro-1796747924.jpg",
+"source": "Engadget"
 }
 ],
-"last_post_ts": 1797262732.7577343,
+"last_post_ts": 1797265854.6084135,
 "titles": [
 [
 "AI",
@@ -2680,6 +2681,26 @@
 "موټرولا",
 "نوم",
 "۲۷"
+],
+[
+"MacBook",
+"You",
+"clicks",
+"easier",
+"few",
+"just",
+"make",
+"pointer",
+"see"
+],
+[
+"بدلول",
+"بوک",
+"رنګ",
+"غشي",
+"لویول",
+"موږک",
+"مک"
 ]
 ],
 "log": [
@@ -3951,8 +3972,23 @@
 "source": "GSMArena",
 "cat": "ټکنالوژي",
 "link": "https://www.gsmarena.com/motorola_razr_27_has_its_name_confirmed_by_a_new_certification-news-75903.php"
+},
+{
+"t": "2026-12-14T16:30:54.608454+00:00",
+"title": "په مک‌بوک کې د موږک غشي لویول او رنګ بدلول",
+"summary": "په مک‌بوک یا مک کمپیوټرونو کې د موږک غشی (Cursor) ډېر ځله د پردې پر سر د بوختیا پر مهال له پامه غورځېږي، خو تاسو کولی شئ په خپله خوښې د هغه اندازه او رنګ بدل کړئ تر څو په اسانۍ سره یې ووينئ. د دې کار لپاره هېڅ کوم بل پروګرام ته اړتیا نشته، بلکې په خپله ماک او اېس (macOS) سیسټم کې دننه دا اسانتیا شته. \n\n▫️ لومړی د سیسټم تنظیمات (System Settings) خلاص کړئ.\n▫️ د (Accessibility) مینو ته لاړ شئ چې د نیلي نښان لرونکې ده.\n▫️ پر (Display) کلیک وکړئ او لاندې د (Pointer) برخه پیدا کړئ.\n▫️ دلته د (Pointer Size) تڼۍ په مخکښې کولو سره کولی شئ د موږک غشی لوی یا کوچنی کړئ.\n▫️ همدارنګه د (Pointer Fill Color) او (Pointer Outline Color) په مرسته د غشي اصلي او څنډو رنګ بدل کړئ.\n▫️ که غواړئ چې غشی لوی نه کړئ، په همدې برخه کې د (Shake Mouse Pointer To Locate) فیچر فعال کړئ، ترڅو د موږک په چټک خوځولو سره غشی لنډمهاله لوی شي.\n▫️ د تنظیماتو د بېرته ګرځولو لپاره یوازې پر (Reset Colors) کلیک وکړئ.\n\nپه پای کې، دا تنظیمات یوازې ستاسو په شخصي اکاونټ کې بدلون مومي او د نورو کاروونکو په اکاونټونو هېڅ اغېز نه کوي.",
+"img": "https://www.engadget.com/img/gallery/you-can-make-your-macbook-pointer-easier-to-see-with-just-a-few-clicks/l-intro-1796747924.jpg",
+"imgs": [
+"https://www.engadget.com/img/gallery/you-can-make-your-macbook-pointer-easier-to-see-with-just-a-few-clicks/l-intro-1796747924.jpg",
+"https://www.engadget.com/img/gallery/you-can-make-your-macbook-pointer-easier-to-see-with-just-a-few-clicks/intro-1796747924.jpg",
+"https://www.engadget.com/img/gallery/you-can-make-your-macbook-pointer-easier-to-see-with-just-a-few-clicks/change-your-macbook-pointers-size-and-color-1796747925.jpg",
+"https://www.engadget.com/img/gallery/you-can-make-your-macbook-pointer-easier-to-see-with-just-a-few-clicks/shake-the-pointer-to-find-it-quickly-1796747926.jpg"
+],
+"source": "Engadget",
+"cat": "ټکنالوژي",
+"link": "https://www.engadget.com/2339455/make-macbook-pointer-easier-to-see/"
 }
 ],
-"last_run": "2026-12-14T16:26:42.800112+00:00",
+"last_run": "2026-12-14T16:30:54.612458+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
