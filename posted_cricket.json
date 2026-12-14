@@ -946,20 +946,17 @@
 "https://www.bbc.co.uk/sport/cricket/articles/cw074l53g5plo?at_medium=RSS&at_campaign=rss",
 "https://www.cricinfo.com/ci/content/story/1566953.html?ex_cid=OTC-RSS",
 "https://www.crictracker.com/cricket-news/you-cannot-depend-on-two-batters-sunil-gavaskar-criticises-indias-middle-order-0339/",
-"https://news.google.com/rss/articles/CBMikAFBVV95cUxQWnN6eE9SX0hNZ09EalA2VzhXak1XaENjZ0ZxYmt1emF0T1RZNl9aUTJwWjA3Vmtfdy1XcDUtYUo2TzlkUWxGZUdHUWxjazR5Q0p3RDdXNGRUQUNzZWdnYTVkcGlPUk5yVmx4dzJ2a05DZEV3Zm8tR3NBMmhiblBheWRSWV92bFE0RHJsTW9sN2E?oc=5"
+"https://news.google.com/rss/articles/CBMikAFBVV95cUxQWnN6eE9SX0hNZ09EalA2VzhXak1XaENjZ0ZxYmt1emF0T1RZNl9aUTJwWjA3Vmtfdy1XcDUtYUo2TzlkUWxGZUdHUWxjazR5Q0p3RDdXNGRUQUNzZWdnYTVkcGlPUk5yVmx4dzJ2a05DZEV3Zm8tR3NBMmhiblBheWRSWV92bFE0RHJsTW9sN2E?oc=5",
+"https://www.cricinfo.com/ci/content/story/1566958.html?ex_cid=OTC-RSS"
 ],
 "first_seen": {
 "https://www.crictracker.com/cricket-news/vaibhav-sooryavanshi-creates-history-with-41-ball-hundred-on-list-a-captaincy-debut-3474/": 1797242451.1268594,
 "https://www.cricinfo.com/ci/content/story/1566958.html?ex_cid=OTC-RSS": 1797243202.712134,
-"https://www.cricinfo.com/ci/content/story/1566954.html?ex_cid=OTC-RSS": 1797243202.712134
+"https://www.cricinfo.com/ci/content/story/1566954.html?ex_cid=OTC-RSS": 1797243202.712134,
+"https://www.crictracker.com/cricket-news/delhi-capitals-appoint-kl-rahul-new-captain-ipl-2027/": 1797243446.207052,
+"https://www.crictracker.com/cricket-news/brydon-carse-earns-test-and-odi-recalls-as-england-name-squad-for-south-africa-odis-7792/": 1797243446.207052
 },
 "fb_queue": [
-{
-"title": "د هند او سویلي افریقا ترمنځ د ټسټ لوبه په زړه پورې ډول مساوي شوه",
-"summary": "د هند او سویلي افریقا د کرکټ ملي لوبډلو ترمنځ لوبه په خورا حساس او په زړه پورې حالت کې مساوي پای ته ورسېده. سویلي افریقا د خپلې پاڼۍ له زړور اعلان وروسته هند ته د بریا هدف وټاکه. د لوبې د وروستي ساعت په پیل کې، هندي لوبډلې د خپلو پنځو پاتې ویکټو په شتون کې ۱۱۲ منډو ته اړتیا درلوده. په پای کې دواړو خواوو سخت مقاومت وښود او لوبه یې له ماتې وژغورله. دغه ټسټ سیالي د وروستۍ شېبې تر ډراماتیکې مقابلې وروسته پرته له کومې پایلې پای ته ورسېده.",
-"img": "http://p.imgci.com/db/PICTURES/CMS/426400/426494.jpg",
-"source": "ESPNcricinfo"
-},
 {
 "title": "کمېنس: د بوختو ټسټونو ترڅنګ په ای پي اېل کې هم لوبېږم",
 "summary": "د اسټرالیا ټسټ لوبډلمشر پټ کمېنس څرګنده کړې چې د ملي لوبډلې د سخت او فشرده ټسټ مهالویش سره سره، د هغه اصلي پلان په انډین پریمیر لیګ (ای پي اېل) کې ګډون کول دي. نوموړي په خپلو وروستیو څرګندونو کې تایید کړې چې د روانو ننګونو او بوختیاوو په ترڅ کې به په دې T20 لیګ کې د سنرایزرس حیدراباد لوبډلې لپاره خپله لوبه دوامداره وساتي. کمېنس زیاته کړې چې که څه هم د اوږده فارمیټ لوبې ډېرې دي، خو د ای پي اېل لپاره د ځان چمتو کول او په نوموړي سیالیو کې لوبېدل د هغه په راتلونکو موخو کې ځای لري. د یادونې وړ ده چې پټ کمېنس په نړیوال کرکټ کې د اسټرالیا لپاره یو له تر ټولو اغېزناکو او مهمو لوبغاړو څخه شمېرل کېږي. د اسټرالیا دا چټک توپ اچوونکی په سوداګریزو لیګونو کې هم لویه تجربه لري او د حیدراباد لوبډلې مشري هم پر غاړه لري. د کرکټ څارونکي د نوموړي د دې پرېکړې په اړه بېلابېل نظرونه لري، خو پټ کمېنس په دواړو برخو کې د برابرۍ ساتلو هڅه کوي.",
@@ -1133,9 +1130,15 @@
 "summary": "د افغانستان پریمیر لیګ سیالیو لپاره د نویو او بدیلو لوبغاړو د غوراوي ځانګړی بهیر نن په متحده عربي اماراتو کې تر سره کېږي. په دې غونډه کې به بېلابېلې لوبډلې د هغو لوبغاړو پر ځای نوي کسان وټاکي چې په دې ټورنمنټ کې د ګډون چانس نه لري. دا پروسه د دې لپاره پلان شوې ترڅو ټولې لوبډلې خپل پاتې تشو ځایونو ته پیاوړي لوبغاړي راجلب کړي. د لوبډلو مسوولین او روزونکي د سیالیو تر پیل مخکې د خپلو ډلو د لا پیاوړتیا په موخه دغو انتخابونو ته چمتو دي. دا بهیر به له ټولو لوبډلو سره مرسته وکړي چې د راتلونکو سیالیو لپاره بشپړ چمتووالی ولري. په دې سره به د ټورنمنټ د پیل لپاره د لوبډلو وروستي نوملړونه هم بشپړ شي.",
 "img": "https://pajhwok.com/wp-content/uploads/2026/12/APL-T20-794x630.webp",
 "source": "Pajhwok Afghan News"
+},
+{
+"title": "کل راهول د ډیلي کپیټلټس نوی کپتان شو",
+"summary": "د هند کرکټ بورډ وتلی لوبغاړی کل راهول د ډیلي کپیټلټس فرنچائز له لوري د راتلونکي ای پي اېل فصل لپاره د لوبډلمشر په توګه اعلان شو. نوموړی به په دې لوبډله کې د نوي سر روزونکي سورو ګنګولي او مرستیال روزونکي یوراج سنګ تر لارښوونې لاندې خپله دنده پر مخ بوځي. د ډیلي لوبډلې مدیریت هیله من دی چې د یادو تجربه‌کارو څېرو په شتون سره به د لوبډلې په کړنو کې مثبت بدلون راشي. کل راهول مخکې هم په ای پي اېل کې د مشرۍ ښه تجربه لرلې ده. تمه کېږي چې د نوموړي په ګمارلو سره به د ډیلي کپیټلټس لوبډله په سیالیو کې پیاوړی حضور ولري. د دې پرېکړې په ترڅ کې د یادې لوبډلې مینه وال هم خوښي ښودلې ده.",
+"img": "http://p.imgci.com/db/PICTURES/CMS/399300/399352.jpg",
+"source": "ESPNcricinfo"
 }
 ],
-"last_post_ts": 1797242713.6695747,
+"last_post_ts": 1797243506.7794602,
 "titles": [
 [
 "000",
@@ -4925,19 +4928,26 @@
 "لیګ",
 "پریمیر",
 "کېږي"
+],
+[
+"2027",
+"DC",
+"IPL",
+"KL",
+"Rahul",
+"appoint",
+"captain"
+],
+[
+"راهول",
+"نوی",
+"ډیلي",
+"کل",
+"کپتان",
+"کپیټلټس"
 ]
 ],
 "log": [
-{
-"t": "2026-12-05T08:24:31.081647+00:00",
-"title": "د ۲۰۲۷ آی پي ایل لپاره د ۲۷ بهرنیو لوبغاړو نوملړ",
-"summary": "د ۲۰۲۷ کال د انډین پریمیر لیګ (آی پي ایل) بولۍ لپاره د سریلانکا، ویسټ انډیز، افغانستان، امریکا او زیمبابوې د ۲۷ لوبغاړو بشپړ نوملړ خپور شو. پدې کې د افغان لوبغاړو نومونه هم شامل دي چې د پام وړ ارزښت لري.",
-"img": null,
-"imgs": [],
-"source": "Cricket Addictor",
-"cat": "کرکټ",
-"link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSUpnOTFuaXlRYkVCczZCSHhZcHNsUXhYOGVDcUk1dlZneEdFWEtqRUZhbE9pMDJSek8teUFTMFRtWjlLUWVYakd4cUU3QkFRR1ZEcEwxdnczcndOdU1lZVFlTzRjN0VSNV9MSElOMXlubklLWnJtbTNuZ19ZRmZKUHBSQUt3TE9yNGFacG85dFpwYXZ6eVBpazRoTFQ2akNQeC1CQmdxeUMyNVhJTEE4WXdYQkRyV29jNHByd0JZWUlvWmFWalhWMmNmUFpMaW1SODFmb2xQMk1McGZHN3c?oc=5"
-},
 {
 "t": "2026-12-05T08:37:05.830272+00:00",
 "title": "ویدرالډ په ۶ پاڼیو کې خپله څلورمه سلیزه ووهله",
@@ -6996,9 +7006,21 @@
 "source": "Pajhwok Afghan News",
 "cat": "کرکټ",
 "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWnN6eE9SX0hNZ09EalA2VzhXak1XaENjZ0ZxYmt1emF0T1RZNl9aUTJwWjA3Vmtfdy1XcDUtYUo2TzlkUWxGZUdHUWxjazR5Q0p3RDdXNGRUQUNzZWdnYTVkcGlPUk5yVmx4dzJ2a05DZEV3Zm8tR3NBMmhiblBheWRSWV92bFE0RHJsTW9sN2E?oc=5"
+},
+{
+"t": "2026-12-14T10:18:26.779493+00:00",
+"title": "کل راهول د ډیلي کپیټلټس نوی کپتان شو",
+"summary": "د هند کرکټ بورډ وتلی لوبغاړی کل راهول د ډیلي کپیټلټس فرنچائز له لوري د راتلونکي ای پي اېل فصل لپاره د لوبډلمشر په توګه اعلان شو. نوموړی به په دې لوبډله کې د نوي سر روزونکي سورو ګنګولي او مرستیال روزونکي یوراج سنګ تر لارښوونې لاندې خپله دنده پر مخ بوځي. د ډیلي لوبډلې مدیریت هیله من دی چې د یادو تجربه‌کارو څېرو په شتون سره به د لوبډلې په کړنو کې مثبت بدلون راشي. کل راهول مخکې هم په ای پي اېل کې د مشرۍ ښه تجربه لرلې ده. تمه کېږي چې د نوموړي په ګمارلو سره به د ډیلي کپیټلټس لوبډله په سیالیو کې پیاوړی حضور ولري. د دې پرېکړې په ترڅ کې د یادې لوبډلې مینه وال هم خوښي ښودلې ده.",
+"img": "http://p.imgci.com/db/PICTURES/CMS/399300/399352.jpg",
+"imgs": [
+"http://p.imgci.com/db/PICTURES/CMS/399300/399352.jpg"
+],
+"source": "ESPNcricinfo",
+"cat": "کرکټ",
+"link": "https://www.cricinfo.com/ci/content/story/1566958.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-14T10:13:22.712342+00:00",
+"last_run": "2026-12-14T10:18:26.784269+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
