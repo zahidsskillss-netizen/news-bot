@@ -679,7 +679,6 @@
 "https://www.theverge.com/tech/1055733/google-gemini-ai-agent": 1797268242.524765,
 "https://arstechnica.com/cars/2026/12/thought-regular-cars-were-extinct-the-nissan-sentra-says-otherwise/": 1797269251.6079662,
 "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview": 1797269970.4665627,
-"https://thenextweb.com/news/cryptographers-anthropic-openai-open-letter-research-limits": 1797269970.4665627,
 "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/": 1797270697.246858,
 "https://www.engadget.com/2339534/oled-tv-randomly-getting-brighter-fix/": 1797270697.246858,
 "https://www.engadget.com/2338837/how-long-expect-apple-ipad-last/": 1797270697.246858,
@@ -719,7 +718,8 @@
 "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok": 1797278737.0476544,
 "https://www.engadget.com/2345768/apple-is-delaing-siri-recap-and-live-rewind-audio-intelligence-apple-watch-features/": 1797278737.0476544,
 "https://9to5toys.com/2026/12/14/todays-highlight-google-play-deals-61/": 1797278737.0476544,
-"https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/": 1797279211.233106
+"https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/": 1797279211.233106,
+"https://thenextweb.com/news/cma-orders-meta-whatsapp-rival-ai-agents-interim-measures": 1797279923.922357
 },
 "fb_queue": [
 {
@@ -4164,6 +4164,6 @@
 "link": "https://thenextweb.com/news/openai-skydive-chatgpt-mac-computer-use-voice"
 }
 ],
-"last_run": "2026-12-14T20:21:27.634432+00:00",
+"last_run": "2026-12-14T20:25:23.923261+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
