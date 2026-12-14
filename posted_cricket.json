@@ -928,9 +928,12 @@
 "https://news.google.com/rss/articles/CBMilAFBVV95cUxNM3Q4SkRYR0ZjNnpJdXRJTDgyT1BlRU8tTHRFTnUxYXB2YVhBb0tadGgzeE5xT2tWTWZCelNzWTh5bnpRZGtFaHVjT2c3Rnd5NjlpNHpGejhvZEFTWnhWd1N6N2ZnN01TZkpxZDhkSVVaT1VNN2VSS2FDVjB2eHViYktUektSUnd1V1dteXFqRjhLbVRf?oc=5",
 "https://acb.af/ps-AF/post/acb-announces-final-apl-player-replacement-draft-for-14-december",
 "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JbC1wRko1U2ZzOVhFdDV3ZS1BQ0dKZW1zN1Bvd3BBRmctUTF5ZF9sb2I3VGxmejhDcU5ZVFN0Znd4U3NoZ0MxZHBBZ2xvM0ZfODkxc2NELTUtNUEyalRYRFRVUDlsS1AwQ1R4SThLZWEwcHB4?oc=5",
-"https://acb.af/fa-AF/post/wazir-mohammad-akbar-khan-provincial-grade-ii-event-begins-on-november-25"
+"https://acb.af/fa-AF/post/wazir-mohammad-akbar-khan-provincial-grade-ii-event-begins-on-november-25",
+"https://www.crictracker.com/cricket-news/how-do-you-react-to-trolls-virat-kohlis-old-instagram-response-resurfaces-after-vizag-century-gesture-1939/"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.crictracker.com/cricket-news/how-do-you-react-to-trolls-virat-kohlis-old-instagram-response-resurfaces-after-vizag-century-gesture-1939/": 1797230425.9110699
+},
 "fb_queue": [
 {
 "title": "پټ کمېنس په هند کې د تاریخي ټسټ بریا په لټه کې دی",
@@ -6805,7 +6808,7 @@
 "link": "https://acb.af/fa-AF/post/wazir-mohammad-akbar-khan-provincial-grade-ii-event-begins-on-november-25"
 }
 ],
-"last_run": "2026-12-14T06:36:25.046903+00:00",
+"last_run": "2026-12-14T06:40:34.124063+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
