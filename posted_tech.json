@@ -615,7 +615,6 @@
 "https://thenextweb.com/news/south-korea-ai-for-all-free-service-launch"
 ],
 "first_seen": {
-"https://thenextweb.com/news/phone-launches-gemini-glasses-huawei-pura-x-max-xiaomi-18": 1797163804.540996,
 "https://thenextweb.com/news/trump-ai-cyber-memo-agencies-internet-systems": 1797166193.3585784,
 "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend": 1797166901.914284,
 "https://9to5google.com/2026/12/13/google-pixel-vacation-mode/": 1797170449.0580788,
@@ -642,7 +641,8 @@
 "https://www.gsmarena.com/oneplus_nord_5_nord_ce5_coloros_17_update-news-75892.php": 1797228558.503168,
 "https://thenextweb.com/news/planqc-beaqcon-14m-proqure-quantum-cambridge": 1797228791.9850965,
 "https://www.gsmarena.com/leaked_patent_hints_that_samsung_is_experimenting_with_motorassisted_hinges_again-news-75896.php": 1797231910.8628213,
-"https://thenextweb.com/news/atlas-copco-cyberattack-apps-offline": 1797237718.57226
+"https://thenextweb.com/news/atlas-copco-cyberattack-apps-offline": 1797237718.57226,
+"https://thenextweb.com/news/dario-amodei-60-minutes-dont-know-how-ai-speed-limit": 1797238437.234332
 },
 "fb_queue": [
 {
@@ -3633,6 +3633,6 @@
 "link": "https://thenextweb.com/news/south-korea-ai-for-all-free-service-launch"
 }
 ],
-"last_run": "2026-12-14T08:50:02.955596+00:00",
+"last_run": "2026-12-14T08:53:57.234821+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
