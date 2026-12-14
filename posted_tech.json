@@ -665,11 +665,9 @@
 "https://www.engadget.com/2339426/slow-laptop-dont-replace-do-this-instead/": 1797263445.2381518,
 "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss": 1797263920.4483275,
 "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026": 1797264162.503691,
-"https://thenextweb.com/news/meta-project-vellum-book-scanning-politico": 1797264162.503691,
 "https://9to5google.com/2026/12/14/aawireless-nano-android-auto-carplay-review/": 1797265118.8288252,
 "https://techcrunch.com/2026/12/14/this-iphone-app-recreates-the-ipod-and-turns-the-duo-into-an-itunes-library/": 1797265358.1236458,
 "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/": 1797266572.0210588,
-"https://thenextweb.com/news/invariant-subspace-problem-anthropic-claude-counterexample": 1797266572.0210588,
 "https://techcrunch.com/2026/12/14/vay-is-bringing-its-remotely-driven-cars-to-robotaxi-country/": 1797266811.4964929,
 "https://www.engadget.com/2339503/why-you-should-never-turn-off-pc-during-windows-update/": 1797267051.0102298,
 "https://9to5google.com/2026/12/14/deals-galaxy-watch-9-ultra-2-kindle-airfly-drive/": 1797267051.0102298,
@@ -700,7 +698,9 @@
 "https://www.theverge.com/gadgets/1055700/beats-360-apple-watch-se-amazon-deal-sale": 1797272396.5919442,
 "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind": 1797272396.5919442,
 "https://www.engadget.com/2339584/tesla-hidden-features-didnt-realize-existed/": 1797272396.5919442,
-"https://9to5google.com/2026/12/14/libernovo-omni-pro-review/": 1797273108.6137984
+"https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability": 1797273347.1480832,
+"https://thenextweb.com/news/instinct-ai-agent-booking-expedia-hotel-bookings": 1797273347.1480832,
+"https://thenextweb.com/news/akira-ransomware-takedown-europol-romania-arrest": 1797273347.1480832
 },
 "fb_queue": [
 {
@@ -4077,6 +4077,6 @@
 "link": "https://thenextweb.com/news/deepseek-huawei-nvidia-chips-v4-1-flash-1214"
 }
 ],
-"last_run": "2026-12-14T18:31:48.614847+00:00",
+"last_run": "2026-12-14T18:35:47.148914+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
