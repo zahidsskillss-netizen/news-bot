@@ -947,7 +947,11 @@
 "https://www.cricinfo.com/ci/content/story/1566953.html?ex_cid=OTC-RSS",
 "https://www.crictracker.com/cricket-news/you-cannot-depend-on-two-batters-sunil-gavaskar-criticises-indias-middle-order-0339/",
 "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWnN6eE9SX0hNZ09EalA2VzhXak1XaENjZ0ZxYmt1emF0T1RZNl9aUTJwWjA3Vmtfdy1XcDUtYUo2TzlkUWxGZUdHUWxjazR5Q0p3RDdXNGRUQUNzZWdnYTVkcGlPUk5yVmx4dzJ2a05DZEV3Zm8tR3NBMmhiblBheWRSWV92bFE0RHJsTW9sN2E?oc=5",
-"https://www.cricinfo.com/ci/content/story/1566958.html?ex_cid=OTC-RSS"
+"https://www.cricinfo.com/ci/content/story/1566958.html?ex_cid=OTC-RSS",
+"https://www.cricinfo.com/ci/content/story/1566954.html?ex_cid=OTC-RSS",
+"https://www.crictracker.com/cricket-news/delhi-capitals-appoint-kl-rahul-new-captain-ipl-2027/",
+"https://www.crictracker.com/cricket-news/brydon-carse-earns-test-and-odi-recalls-as-england-name-squad-for-south-africa-odis-7792/",
+"https://www.crictracker.com/cricket-news/vaibhav-sooryavanshi-creates-history-with-41-ball-hundred-on-list-a-captaincy-debut-3474/"
 ],
 "first_seen": {
 "https://www.crictracker.com/cricket-news/vaibhav-sooryavanshi-creates-history-with-41-ball-hundred-on-list-a-captaincy-debut-3474/": 1797242451.1268594,
@@ -956,12 +960,6 @@
 "https://www.crictracker.com/cricket-news/brydon-carse-earns-test-and-odi-recalls-as-england-name-squad-for-south-africa-odis-7792/": 1797243446.207052
 },
 "fb_queue": [
-{
-"title": "کمېنس: د بوختو ټسټونو ترڅنګ په ای پي اېل کې هم لوبېږم",
-"summary": "د اسټرالیا ټسټ لوبډلمشر پټ کمېنس څرګنده کړې چې د ملي لوبډلې د سخت او فشرده ټسټ مهالویش سره سره، د هغه اصلي پلان په انډین پریمیر لیګ (ای پي اېل) کې ګډون کول دي. نوموړي په خپلو وروستیو څرګندونو کې تایید کړې چې د روانو ننګونو او بوختیاوو په ترڅ کې به په دې T20 لیګ کې د سنرایزرس حیدراباد لوبډلې لپاره خپله لوبه دوامداره وساتي. کمېنس زیاته کړې چې که څه هم د اوږده فارمیټ لوبې ډېرې دي، خو د ای پي اېل لپاره د ځان چمتو کول او په نوموړي سیالیو کې لوبېدل د هغه په راتلونکو موخو کې ځای لري. د یادونې وړ ده چې پټ کمېنس په نړیوال کرکټ کې د اسټرالیا لپاره یو له تر ټولو اغېزناکو او مهمو لوبغاړو څخه شمېرل کېږي. د اسټرالیا دا چټک توپ اچوونکی په سوداګریزو لیګونو کې هم لویه تجربه لري او د حیدراباد لوبډلې مشري هم پر غاړه لري. د کرکټ څارونکي د نوموړي د دې پرېکړې په اړه بېلابېل نظرونه لري، خو پټ کمېنس په دواړو برخو کې د برابرۍ ساتلو هڅه کوي.",
-"img": "http://p.imgci.com/db/PICTURES/CMS/417500/417526.jpg",
-"source": "ESPNcricinfo"
-},
 {
 "title": "روهیت شرما د درېیم امپایر په پرېکړه له سوځېدو وژغورل شو",
 "summary": "د هند او سریلانکا ترمنځ په یوه مهمه لوبه کې د هند وتلی لوبغاړی روهیت شرما په خورا نېکمرغه توګه له سوځېدو پاتې شو. د اېسیتا فرناندو په یوه لنډ توپ د روهیت شرما لخوا ترسره شوی شاټ د ډیپ سکویر لیګ په سیمه کې د یوه فیلډر لخوا ونیول شو، چې لومړی داسې ښکارېده چې نوموړی سوځېدلی دی. خو وروسته د درېیم امپایر لخوا په تکراري بڼه وکتل شو چې د سریلانکايي لوبغاړي جانېت لیاناګې پښه د توپ د نیولو پر مهال د روسني پر پوله لګېدلې وه. د دې تخنیکي تېروتنې له امله امپایر دغه کیچ رد کړ او روهیت شرما ته یې د نه سوځېدو چانس ورکړ. دغه پېښې د لوبې په ترکيب او حساسیت کې مهم رول ولوباوه او د لوبغاړي ژوند یې په مسابقه کې وژغوره.",
@@ -1135,9 +1133,15 @@
 "summary": "د هند کرکټ بورډ وتلی لوبغاړی کل راهول د ډیلي کپیټلټس فرنچائز له لوري د راتلونکي ای پي اېل فصل لپاره د لوبډلمشر په توګه اعلان شو. نوموړی به په دې لوبډله کې د نوي سر روزونکي سورو ګنګولي او مرستیال روزونکي یوراج سنګ تر لارښوونې لاندې خپله دنده پر مخ بوځي. د ډیلي لوبډلې مدیریت هیله من دی چې د یادو تجربه‌کارو څېرو په شتون سره به د لوبډلې په کړنو کې مثبت بدلون راشي. کل راهول مخکې هم په ای پي اېل کې د مشرۍ ښه تجربه لرلې ده. تمه کېږي چې د نوموړي په ګمارلو سره به د ډیلي کپیټلټس لوبډله په سیالیو کې پیاوړی حضور ولري. د دې پرېکړې په ترڅ کې د یادې لوبډلې مینه وال هم خوښي ښودلې ده.",
 "img": "http://p.imgci.com/db/PICTURES/CMS/399300/399352.jpg",
 "source": "ESPNcricinfo"
+},
+{
+"title": "وېبهو سوریاونشي په لیسټ اې لوبو کې تاریخ جوړ کړ",
+"summary": "ځوان هندي لوبغاړي وېبهو سوریاونشي د لیسټ اې سیالیو په لومړي ځل د کپتانۍ په توګه په یوه ځانګړي او بې ساري ریکارډ جوړولو سره په یوازې ۴۱ توپونو خپله سلیزه بشپړه کړه. د هغه دې طوفاني او چټک پیل د برار لوبډلې ته د هدف په تعقیب کې پیاوړی او خورا ښه ملاتړ چمتو کړ. که څه هم دغه پيل د میلمنو لپاره ګټور ثابت شو، خو بیا هم د دوی مخې ته یو ستونزمن او غټ هدف پروت و چې باید ترلاسه کړی یې وای. د نوموړي دغه په زړه پورې او تېز البوم په کورنیو لوبو کې د کرکټ مینه وال حیران کړل. دغه لوبغاړي په خپله پرېکړه کونکې توپ وهنه سره د ټیم لپاره یوه نوې هیله راوزیږوله. د لوبې په جریان کې د هغه بریدګر انداز د مخالفې لوبډلې توپ اچوونکي تر فشار لاندې ووېستل. دا په لیسټ اې تاریخ کې یو له تر ټولو چټکو سلیزو څخه شمېرل کیږي چې د یاد ځوان لوبغاړي نوم یې په زرینو ټکو ثبت کړ.",
+"img": "https://media.crictracker.com/media/attachments/1783173054545_FotoJet-(15)-(1).jpeg",
+"source": "CricTracker"
 }
 ],
-"last_post_ts": 1797243506.7794602,
+"last_post_ts": 1797244356.5405638,
 "titles": [
 [
 "000",
@@ -4944,21 +4948,30 @@
 "کل",
 "کپتان",
 "کپیټلټس"
+],
+[
+"41",
+"List",
+"Sooryavanshi",
+"Vaibhav",
+"ball",
+"captaincy",
+"creates",
+"debut",
+"history",
+"hundred"
+],
+[
+"اې",
+"تاریخ",
+"جوړ",
+"سوریاونشي",
+"لوبو",
+"لیسټ",
+"وېبهو"
 ]
 ],
 "log": [
-{
-"t": "2026-12-05T08:37:05.830272+00:00",
-"title": "ویدرالډ په ۶ پاڼیو کې خپله څلورمه سلیزه ووهله",
-"summary": "د ټېسټ لوبډلې له ټاکل کېدو وړاندې کین ویدرالډ په شپږو پاڼیو کې څلورمه سلیزه ترلاسه کړه. دغه کیڼ لاسي توپوهونکي په اډلایډ کې د ۱۴۸ منډو په جوړولو سره خپله لوبډله، سویلي اسټرالیا بریا ته نږدې کړه.",
-"img": "http://p.imgci.com/db/PICTURES/CMS/426100/426115.jpg",
-"imgs": [
-"http://p.imgci.com/db/PICTURES/CMS/426100/426115.jpg"
-],
-"source": "ESPNcricinfo",
-"cat": "کرکټ",
-"link": "https://www.cricinfo.com/ci/content/story/1565705.html?ex_cid=OTC-RSS"
-},
 {
 "t": "2026-12-05T08:51:46.579246+00:00",
 "title": "براد هډین د ناتن لیون ملاتړ وکړ",
@@ -7017,9 +7030,23 @@
 "source": "ESPNcricinfo",
 "cat": "کرکټ",
 "link": "https://www.cricinfo.com/ci/content/story/1566958.html?ex_cid=OTC-RSS"
+},
+{
+"t": "2026-12-14T10:32:36.540602+00:00",
+"title": "وېبهو سوریاونشي په لیسټ اې لوبو کې تاریخ جوړ کړ",
+"summary": "ځوان هندي لوبغاړي وېبهو سوریاونشي د لیسټ اې سیالیو په لومړي ځل د کپتانۍ په توګه په یوه ځانګړي او بې ساري ریکارډ جوړولو سره په یوازې ۴۱ توپونو خپله سلیزه بشپړه کړه. د هغه دې طوفاني او چټک پیل د برار لوبډلې ته د هدف په تعقیب کې پیاوړی او خورا ښه ملاتړ چمتو کړ. که څه هم دغه پيل د میلمنو لپاره ګټور ثابت شو، خو بیا هم د دوی مخې ته یو ستونزمن او غټ هدف پروت و چې باید ترلاسه کړی یې وای. د نوموړي دغه په زړه پورې او تېز البوم په کورنیو لوبو کې د کرکټ مینه وال حیران کړل. دغه لوبغاړي په خپله پرېکړه کونکې توپ وهنه سره د ټیم لپاره یوه نوې هیله راوزیږوله. د لوبې په جریان کې د هغه بریدګر انداز د مخالفې لوبډلې توپ اچوونکي تر فشار لاندې ووېستل. دا په لیسټ اې تاریخ کې یو له تر ټولو چټکو سلیزو څخه شمېرل کیږي چې د یاد ځوان لوبغاړي نوم یې په زرینو ټکو ثبت کړ.",
+"img": "https://media.crictracker.com/media/attachments/1783173054545_FotoJet-(15)-(1).jpeg",
+"imgs": [
+"https://media.crictracker.com/media/attachments/1783173054545_FotoJet-(15)-(1).jpeg",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75",
+"https://media.crictracker.com/web/small/media/attachments/1780136358481_Untitled-design---2026-05-30T154835.webp"
+],
+"source": "CricTracker",
+"cat": "کرکټ",
+"link": "https://www.crictracker.com/cricket-news/vaibhav-sooryavanshi-creates-history-with-41-ball-hundred-on-list-a-captaincy-debut-3474/"
 }
 ],
-"last_run": "2026-12-14T10:26:34.936059+00:00",
+"last_run": "2026-12-14T10:32:36.546253+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
