@@ -644,7 +644,6 @@
 "https://www.engadget.com/2337903/android-phones-more-ram-than-samsung-galaxy-s26/": 1797200291.5247643,
 "https://www.gsmarena.com/xiaomi_18_iqoo_16s_are_official_a_look_at_samsungs_dynamic_island_week_50_in_review-news-75886.php": 1797224977.7486546,
 "https://www.gsmarena.com/samsung_is_reportedly_preparing_sleep_detection_for_the_galaxy_buds4_and_buds4_pro-news-75891.php": 1797224977.7486546,
-"https://www.gsmarena.com/huawei_pura_x_max_camera_samples_a_walk_through_istanbul-news-75889.php": 1797224977.7486546,
 "https://www.gsmarena.com/oneplus_nord_5_nord_ce5_coloros_17_update-news-75892.php": 1797228558.503168,
 "https://www.gsmarena.com/leaked_patent_hints_that_samsung_is_experimenting_with_motorassisted_hinges_again-news-75896.php": 1797231910.8628213,
 "https://thenextweb.com/news/atlas-copco-cyberattack-apps-offline": 1797237718.57226,
@@ -661,7 +660,8 @@
 "https://thenextweb.com/news/ai-hacks-nasa-us-agencies-microsoft-iis": 1797253622.3881655,
 "https://www.sciencedaily.com/releases/2026/12/261213004654.htm": 1797254564.7318306,
 "https://www.gsmarena.com/ulefone_armor_35_pro_with_a_12km_laser_rangefinder_goes_on_sale_from_42999-news-75834.php": 1797254798.659601,
-"https://www.engadget.com/2338834/what-happens-to-subscriptions-when-owner-dies/": 1797255037.3777726
+"https://www.engadget.com/2338834/what-happens-to-subscriptions-when-owner-dies/": 1797255037.3777726,
+"https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/": 1797255746.5980122
 },
 "fb_queue": [
 {
@@ -3835,6 +3835,6 @@
 "link": "https://www.gsmarena.com/gurman_apple_is_kicking_off_2027_with_new_entrylevel_iphones_base_ipad_and_updated_macbook_air_and_n-news-75900.php"
 }
 ],
-"last_run": "2026-12-14T13:38:30.663226+00:00",
+"last_run": "2026-12-14T13:42:26.598630+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
