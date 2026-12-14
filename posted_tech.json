@@ -661,7 +661,6 @@
 "https://www.engadget.com/2338834/what-happens-to-subscriptions-when-owner-dies/": 1797255037.3777726,
 "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/": 1797255746.5980122,
 "https://www.engadget.com/2338836/how-to-clear-browsing-history-amazon-account/": 1797256727.8695376,
-"https://thenextweb.com/news/g20-ai-rules-without-us-china": 1797257688.1086402,
 "https://www.engadget.com/2339146/outlook-mass-delete-all-emails-easy-way/": 1797257929.9387846,
 "https://www.gsmarena.com/this_is_what_samsungs_rollable_slidable_display_phone_will_probably_be_called-news-75902.php": 1797258639.036616,
 "https://thenextweb.com/news/clickhouse-500m-series-e-25b-valuation-goldman": 1797258877.7169204,
@@ -690,7 +689,9 @@
 "https://thenextweb.com/news/suno-v6-1-ai-music-model-update": 1797267767.6310418,
 "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/": 1797268001.3086913,
 "https://www.theverge.com/tech/1055733/google-gemini-ai-agent": 1797268242.524765,
-"https://arstechnica.com/cars/2026/12/thought-regular-cars-were-extinct-the-nissan-sentra-says-otherwise/": 1797269251.6079662
+"https://arstechnica.com/cars/2026/12/thought-regular-cars-were-extinct-the-nissan-sentra-says-otherwise/": 1797269251.6079662,
+"https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview": 1797269970.4665627,
+"https://thenextweb.com/news/cryptographers-anthropic-openai-open-letter-research-limits": 1797269970.4665627
 },
 "fb_queue": [
 {
@@ -4034,6 +4035,6 @@
 "link": "https://9to5google.com/2026/12/14/gemini-live-agentic-google-messages/"
 }
 ],
-"last_run": "2026-12-14T17:31:30.609504+00:00",
+"last_run": "2026-12-14T17:39:30.467193+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
