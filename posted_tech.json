@@ -625,7 +625,6 @@
 "https://www.gsmarena.com/gurman_apple_is_kicking_off_2027_with_new_entrylevel_iphones_base_ipad_and_updated_macbook_air_and_n-news-75900.php"
 ],
 "first_seen": {
-"https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend": 1797166901.914284,
 "https://9to5google.com/2026/12/13/google-pixel-vacation-mode/": 1797170449.0580788,
 "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/": 1797174066.7352986,
 "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027": 1797175967.0406494,
@@ -656,8 +655,9 @@
 "https://thenextweb.com/news/techex-global-2027-olympia-london": 1797250435.4518957,
 "https://thenextweb.com/news/vay-austin-remote-driven-rental-cars-second-city": 1797250435.4518957,
 "https://www.theverge.com/entertainment/1048609/best-games-2026": 1797250910.865735,
-"https://www.gsmarena.com/gurman_apple_is_kicking_off_2027_with_new_entrylevel_iphones_base_ipad_and_updated_macbook_air_and_n-news-75900.php": 1797251152.7833261,
-"https://9to5google.com/2026/12/14/android-auto-redesign-will-probably-remove-your-weather-card-again-at-least-for-now/": 1797253290.0889888
+"https://9to5google.com/2026/12/14/android-auto-redesign-will-probably-remove-your-weather-card-again-at-least-for-now/": 1797253290.0889888,
+"https://thenextweb.com/news/terma-space-inventor-acquisition-satellites": 1797253622.3881655,
+"https://thenextweb.com/news/ai-hacks-nasa-us-agencies-microsoft-iis": 1797253622.3881655
 },
 "fb_queue": [
 {
@@ -3831,6 +3831,6 @@
 "link": "https://www.gsmarena.com/gurman_apple_is_kicking_off_2027_with_new_entrylevel_iphones_base_ipad_and_updated_macbook_air_and_n-news-75900.php"
 }
 ],
-"last_run": "2026-12-14T13:03:03.056374+00:00",
+"last_run": "2026-12-14T13:07:02.388788+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
