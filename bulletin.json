@@ -2,110 +2,65 @@
  "offset": 68976453,
  "owner": 440243088,
  "current": {
-  "id": "20261213-1802",
-  "slot": "evening",
-  "label": "ماښامني",
-  "created": 1797168743.5573328,
+  "id": "20261214-1202",
+  "slot": "noon",
+  "label": "غرمني",
+  "created": 1797233562.7588868,
   "segs": [
    {
-    "title": "راشد خان د نړۍ تر ټولو غوره یو ورځنی بالر شو",
-    "summary": "افغان لوبغاړي راشد خان د یو ورځنیو سیالیو د کال د تر ټولو غوره بالر لقب خپل کړ. دا لویه لاسته راوړنه په نړیواله کچه د افغان کرکټ ارزښت او مقام نور هم لوړوي.",
-    "script": "السلام علیکم! د بصرام ټي وي ماښامني خبرونو ته ښه راغلاست. نن ۱۳ دسمبر ۲۰۲۶ ده. لومړی خبر: د «بصرام ټي وي» خبر:\n\nافغان لوبغاړي راشد خان د یو ورځنیو سیالیو د کال د تر ټولو غوره بالر لقب خپل کړ. دا لویه لاسته راوړنه په نړیواله کچه د افغان کرکټ ارزښت او مقام نور هم لوړوي.",
-    "img": "https://www.ariananews.af/wp-content/uploads/2026/12/rashidCEAT.jpg",
+    "title": "بهر مېشتو افغان شخصیتونو له افغان چارواکو سره لیدلي",
+    "summary": "د بهر مېشتو افغان شخصیتونو یوې ډلې د اسلامي امارت له چارواکو سره کتنه کړې ده. په دې لیدنه کې پر مختلفو مسایلو خبرې اترې شوې دي.",
+    "script": "السلام علیکم! د بصرام ټي وي غرمني خبرونو ته ښه راغلاست. نن ۱۴ دسمبر ۲۰۲۶ ده. لومړی خبر: بصرام ټي وي ته خبر:\n\nد بهر مېشتو افغان شخصیتونو یوې ډلې د اسلامي امارت له چارواکو سره کتنه کړې ده. په دې ناسته کې دواړو لورو پر بېلابېلو مهمو مسایلو او د هېواد پر روانو حالاتو خبرې اترې کړې دي.",
+    "img": "https://shamshadnews.com/wp-content/uploads/2026/12/جرګه.jpg",
     "imgs": [
-     "https://www.ariananews.af/wp-content/uploads/2026/12/rashidCEAT.jpg"
+     "https://shamshadnews.com/wp-content/uploads/2026/12/جرګه.jpg"
     ],
-    "link": "https://www.ariananews.af/ps/%d8%b1%d8%a7%d8%b4%d8%af-%d8%ae%d8%a7%d9%86-%d8%a8%d9%87%d8%aa%d8%b1%db%8c%d9%86-%d8%aa%d9%88%d9%be%d8%a7%d9%86%d8%af%d8%a7%d8%b2-%d8%b3%d8%a7%d9%84-%da%a9%d8%b1%db%8c%da%a9%d8%aa-%db%8c/",
-    "source": "اریانا نیوز پښتو",
-    "cat": "کرکټ"
+    "link": "https://shamshadnews.com/%d8%af-%d8%a8%d9%87%d8%b1-%d9%85%db%90%d8%b4%d8%aa%d9%88-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d8%b4%d8%ae%d8%b5%db%8c%d8%aa%d9%88%d9%86%d9%88-%db%8c%d9%88%db%90-%da%89%d9%84%db%90-%d8%af-%d8%a7%d8%b3%d9%84/",
+    "source": "شمشاد نیوز",
+    "cat": "سیاست"
    },
    {
-    "title": "په کابل کې د ۵۰ زره لمونځ‌کوونکو په ظرفیت یو لوی جومات جوړېږي",
-    "summary": "کابل ښاروالي وايي چې په پایتخت کې د اسلامي امارت د مشر په نوم د ۵۰ زره لمونځ‌کوونکو په ګنجایش یو لوی جومات جوړېږي. په دې لویه پروژه کې د کتابتون، پارک، مېلمستون او معیاري تمځای په څېر مهمې برخې هم شاملې دي.",
-    "script": "کابل ښاروالي وايي، په پایتخت کې د اسلامي امارت د مشر په نوم د پنځوس زره لمونځ‌کوونکو په ظرفیت یو لوی جومات جوړېږي. دغه لویه پروژه کې کتابتون، پارک، مېلمستون او معیاري تمځای هم شامل دي.",
-    "img": "https://www.ariananews.af/wp-content/uploads/2026/12/Mosque.jpg",
+    "title": "سعودي عربستان ته د افغان لوړپوړي پلاوي سفر",
+    "summary": "د مالیې وزیر ملا محمد ناصر اخوند په مشرۍ یو افغان پلاوی د شنبې په ورځ په رسمي سفر سعودي عربستان ته ورسېد. دا پلاوی به هلته د اقتصادي کمېټې د راتلونکو غونډو په تړاو له سعودي چارواکو سره خبرې وکړي.",
+    "script": "د بصرام ټي وي قدرمنو لیدونکو، السلام علیکم!\n\nد مالیې وزیر ملا محمد ناصر اخوند په مشرۍ یو افغان لوړپوړی پلاوی د شنبې په ورځ په رسمي سفر سعودي عربستان ته ورسېد. \n\nدغه پلاوی به په سعودي عربستان کې د اقتصادي کمېټې د راتلونکو غونډو په تړاو له کورنیو چارواکو سره مهمې خبرې اترې وکړي.",
+    "img": "https://shamshadnews.com/wp-content/uploads/2026/12/مالیې-وزارت.jpg",
     "imgs": [
-     "https://www.ariananews.af/wp-content/uploads/2026/12/Mosque.jpg"
+     "https://shamshadnews.com/wp-content/uploads/2026/12/مالیې-وزارت.jpg"
     ],
-    "link": "https://www.ariananews.af/ps/%d9%be%d9%87-%da%a9%d8%a7%d8%a8%d9%84-%da%a9%db%90-%d8%af-%d8%a7%d8%b3%d9%84%d8%a7%d9%85%d9%8a-%d8%a7%d9%85%d8%a7%d8%b1%d8%aa-%d8%af-%d8%b1%d9%87%d8%a8%d8%b1-%d9%be%d8%b1-%d9%86%d9%88%d9%85-%d8%af/",
-    "source": "اریانا نیوز پښتو",
+    "link": "https://shamshadnews.com/%d8%af-%d9%85%d8%a7%d9%84%db%8c%db%90-%d9%88%d8%b2%db%8c%d8%b1-%d9%be%d9%87-%d9%85%d8%b4%d8%b1%db%8d%d8%8c-%d9%84%d9%88%da%93-%d9%be%d9%88%da%93%db%8c-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d9%be%d9%84%d8%a7/",
+    "source": "شمشاد نیوز",
+    "cat": "سیاست"
+   },
+   {
+    "title": "د چهلستون غره د زیانمنو شویو برخو نړول پیل شول",
+    "summary": "په کابل کې د چهلستون غره د هغو برخو د خوندي نړولو پروسه پیل شوې چې زیانمنې شوې وې. دا اقدام د احتمالي خطراتو د مخنیوي او د سیمې د خوندي کولو په موخه تر لاس لاندې نیول شوی دی.",
+    "script": "په کابل کې د چهلستون غره د زیانمنو شویو برخو د خوندي نړولو پروسه پیل شوه. مسوولین وايي، دا اقدام د احتمالي پېښو د مخنیوي او د سیمې د خوندي کولو په موخه تر لاس لاندې نیول شوی دی.",
+    "img": "https://shamshadnews.com/wp-content/uploads/2026/12/چهل-ستون.jpg",
+    "imgs": [
+     "https://shamshadnews.com/wp-content/uploads/2026/12/چهل-ستون.jpg"
+    ],
+    "link": "https://shamshadnews.com/%d8%af-%da%86%d9%87%d9%84%d8%b3%d8%aa%d9%88%d9%86-%d8%ba%d8%b1%d9%87-%d8%b2%db%8c%d8%a7%d9%86%d9%85%d9%86%db%90-%d8%b4%d9%88%db%90-%d8%a8%d8%b1%d8%ae%db%90-%d8%af-%d8%ae%d9%88%d9%86%d8%af%d9%8a-%d9%86/",
+    "source": "شمشاد نیوز",
     "cat": "ټولنه"
    },
    {
-    "title": "په اته ولایتونو کې د پولیو واکسین کمپاین پیل",
-    "summary": "د هېواد په اته ولایتونو کې د ماشومانو د فلج ضد واکسین کمپاین پیلېږي. دغه پروسه به د سې‌شنبې په ورځ په کندهار، هلمند، زابل او روزګان کې هم عملي شي.",
-    "script": "د هېواد په اته ولایتونو کې د ماشومانو د فلج ضد واکسین کمپاین پیلېږي. چارواکي وايي، دغه پروسه به د سې‌شنبې په ورځ په کندهار، هلمند، زابل، روزګان او څلورو نورو ولایتونو کې هم عملي شي.",
-    "img": "https://www.ariananews.af/wp-content/uploads/2023/05/Polio-1000x600.png",
+    "title": "کابل ته د ایراني پلاوي سفر او د همکاریو پر پراختیا خبرې",
+    "summary": "یو ایراني پلاوی کابل ته تللی ترڅو د دواړو لورو ترمنځ په سیاسي، اقتصادي او سرحدي چارو کې د همکاریو د پیاوړتیا په اړه خبرې اترې وکړي. په دې لیدنو کې د اړیکو پر لا ټینګښت او ګډو ګټو بحث شوی دی.",
+    "script": "يو ايراني پلاوی کابل ته تللی دی. دغه پلاوی به د دواړو لورو ترمنځ په سياسي، اقتصادي او سرحدي چارو کې د همکاریو د پیاوړتیا په اړه خبرې اترې وکړي. په دې لیدنو کې به د دواړو هېوادونو د اړیکو پر لا ټینګښت او ګډو ګټو هم بحث وشي. دا وو د نن خبرونه. له موږ سره د ملګرتیا مننه، د الله په امان.",
+    "img": "https://shamshadnews.com/wp-content/uploads/2026/12/Iran-Delegation.jpg",
     "imgs": [
-     "https://www.ariananews.af/wp-content/uploads/2023/05/Polio-1000x600.png",
-     "https://www.ariananews.af/wp-content/uploads/2023/05/Polio.png"
+     "https://shamshadnews.com/wp-content/uploads/2026/12/Iran-Delegation.jpg"
     ],
-    "link": "https://www.ariananews.af/ps/%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d9%be%d9%87-%d8%a7%d8%aa%d9%87-%d9%88%d9%84%d8%a7%db%8c%d8%aa%d9%88%d9%86%d9%88-%da%a9%db%90-%d8%af-%da%ab%d9%88%d8%b2%da%bc-%d9%88%d8%a7/",
-    "source": "اریانا نیوز پښتو",
-    "cat": "روغتیا"
-   },
-   {
-    "title": "د هرات والي او ترکي قونسل پر اقتصادي اړیکو غږېدلي",
-    "summary": "د هرات والي نور احمد اسلام‌جار په دغه ولایت کې د ترکي له سرکنسول تزجان اوغلو سره لیدلي دي. په دې ناسته کې دواړو لورو د سوداګرۍ پیاوړتیا، د هرات له اقتصادي وړتیاوو پر استفادې او پراختیایي پروژو خبرې کړې دي.",
-    "script": "د هرات والي نور احمد اسلام‌جار په دغه ولایت کې د ترکي له سرکنسول تزجان اوغلو سره لیدلي دي. په دې ناسته کې دواړو لورو د سوداګرۍ پر پیاوړتیا، د هرات پر اقتصادي وړتیاوو او پراختیایي پروژو خبرې کړې دي.",
-    "img": "https://www.ariananews.af/wp-content/uploads/2026/10/Herat-governor-office.jpg",
-    "imgs": [
-     "https://www.ariananews.af/wp-content/uploads/2026/10/Herat-governor-office.jpg"
-    ],
-    "link": "https://www.ariananews.af/ps/%d9%88%d8%a7%d9%84%db%8c-%d9%87%d8%b1%d8%a7%d8%aa-%d8%a8%d8%a7-%d8%ac%d9%86%d8%b1%d8%a7%d9%84-%d9%82%d9%88%d9%86%d8%b3%d9%84-%d8%aa%d8%b1%da%a9%db%8c%d9%87-%d8%af%d8%b1%d8%a8%d8%a7%d8%b1%d9%87-%da%af/",
-    "source": "اریانا نیوز پښتو",
-    "cat": "سیاست"
-   },
-   {
-    "title": "د لارو تړل کېدل؛ پاکستان په کال کې یو میلیارد ډالر زیان مومي",
-    "summary": "پاکستان څرګنده کړې چې له افغانستان سره د لارو د پرله‌پسې بندېدو له امله د دغه هېواد صادراتو ته په کال کې تر یوه میلیارد ډالرو پورې مالي زیان رسېږي. دغه هېواد د سوداګرۍ په برخه کې د پرتو خنډونو د لرې کولو غوښتنه کړې ده.",
-    "script": "بصرام ټي وي ته خبر:\n\nپاکستان وايي، له افغانستان سره د لارو پرله‌پسې بندېدو د دغه هېواد صادراتو ته په کال کې تر یو میلیارد ډالرو پورې مالي زیان اړولی دی. اسلام‌اباد غوښتنه کړې چې د سوداګرۍ په برخه کې دې پرتو خنډونه لرې شي.",
-    "img": "https://shamshadnews.com/wp-content/uploads/2026/12/صادرات-پاکستان.jpg",
-    "imgs": [
-     "https://shamshadnews.com/wp-content/uploads/2026/12/صادرات-پاکستان.jpg"
-    ],
-    "link": "https://shamshadnews.com/%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%b3%d8%b1%d9%87-%d9%84%d9%87-%d9%84%d8%a7%d8%b1%d9%88-%d8%aa%da%93%d9%84%d9%88-%d9%88%d8%b1%d9%88%d8%b3%d8%aa%d9%87%d8%8c-%d8%af-%d9%be%d8%a7/",
-    "source": "شمشاد نیوز",
-    "cat": "اقتصاد"
-   },
-   {
-    "title": "حنفي له یوناما او نړیوالو بنسټونو د عیني واقعیتونو پر بنسټ د راپورونو غوښتنه وکړه",
-    "summary": "د اسلامي امارت چارواکي عبدالسلام حنفي له یوناما او نورو بهرنیو ادارو وغوښتل چې په خپلو خپرونو کې واقعیتونه په پام کې ونیسي. نوموړي ټینګار کړی چې دغه بنسټونه باید حقایق نادیده ونه ګڼي.",
-    "script": "د اسلامي امارت چارواکي عبدالسلام حنفي له یوناما او نورو بهرنیو ادارو غوښتي چې په خپلو راپورونو او خپرونو کې عیني واقعیتونه په پام کې ونیسي. نوموړي ټینګار کړی چې نړیوال بنسټونه باید حقایق نادیده ونه ګڼي.",
-    "img": "https://shamshadnews.com/wp-content/uploads/2026/12/خالد-حنفي.jpg",
-    "imgs": [
-     "https://shamshadnews.com/wp-content/uploads/2026/12/خالد-حنفي.jpg"
-    ],
-    "link": "https://shamshadnews.com/%d8%ad%d9%86%d9%81%d9%8a-%db%8c%d9%88%d9%86%d8%a7%d9%85%d8%a7-%d8%a7%d9%88-%d9%86%da%93%db%8c%d9%88%d8%a7%d9%84-%d8%a8%d9%86%d8%b3%d9%bc%d9%88%d9%86%d9%87-%d8%af%db%90-%d8%ae%d9%be%d9%84%d9%88-%d8%b1/",
+    "link": "https://shamshadnews.com/%da%a9%d8%a7%d8%a8%d9%84-%d8%aa%d9%87-%d8%af-%d8%a7%db%8c%d8%b1%d8%a7%d9%86%d9%8a-%d9%be%d9%84%d8%a7%d9%88%d9%8a-%d8%b3%d9%81%d8%b1%d8%9b-%d8%af-%d8%a7%da%93%db%8c%da%a9%d9%88-%d8%a7%d9%88-%d9%be/",
     "source": "شمشاد نیوز",
     "cat": "سیاست"
-   },
-   {
-    "title": "غزې کې له وژل شوې مېندوارې ښځې ژوندی ماشوم وژغورل شو",
-    "summary": "د غزې روغتیايي چارواکي وایي چې د اسراییلي ځواکونو په هوايي بريد کې د یوې مېندوارې ښځې او د هغې د خاوند تر وژل کېدو وروسته، ډاکټرانو وکړای شول چې د یادې ښځې له نسه ژوندی ماشوم په بریالیتوب سره راوباسي.",
-    "script": "په غزه کې د اسراییلي ځواکونو په هوايي بريد کې د یوې مېندوارې ښځې او د هغې د خاوند تر وژل کېدو وروسته، ډاکټرانو وکړای شول چې د یادې ښځې له نسه ژوندی ماشوم په بریالیتوب سره راوباسي. روغتیايي چارواکي وايي، نوی زیږېدلی ماشوم اوس تر ژغورنې لاندې دی. دا وو د نن خبرونه. له موږ سره د ملګرتیا مننه، د الله په امان.",
-    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/a504/live/995654e0-f6c8-11f1-a11e-7d1d67700488.jpg",
-    "imgs": [
-     "https://ichef.bbci.co.uk/news/1200/branded_pashto/a504/live/995654e0-f6c8-11f1-a11e-7d1d67700488.jpg",
-     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/a504/live/995654e0-f6c8-11f1-a11e-7d1d67700488.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6ba6/live/86c7ef00-f637-11f1-bbc1-63997c6f5d9c.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/a220/live/e079c860-f6bf-11f1-8195-9b194497d3ab.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/81da/live/4194d9a0-f61b-11f1-8195-9b194497d3ab.jpg.webp"
-    ],
-    "link": "https://www.bbc.com/pashto/articles/cw0k6m620pg7o?at_medium=RSS&at_campaign=rss",
-    "source": "بي بي سي پښتو",
-    "cat": "نړۍ"
    }
   ],
   "voices": {},
-  "status": "done",
-  "redo": null,
-  "auto": true,
-  "render_started": 1797171348.2239952,
-  "video": "https://youtu.be/-d42u22mfRw"
+  "status": "waiting",
+  "redo": null
  },
  "done": [
-  "2026-12-07-evening",
   "2026-12-08-morning",
   "2026-12-08-noon",
   "2026-12-08-evening",
@@ -124,15 +79,12 @@
   "2026-12-13-morning",
   "2026-12-13-noon",
   "2026-12-13-evening",
-  "2026-12-14-morning"
+  "2026-12-14-morning",
+  "2026-12-14-noon"
  ],
  "yt_device": null,
  "yt_channel": "Bisram Tv",
  "used_links": [
-  "https://www.bbc.com/pashto/articles/cw8dveq00j7ro?at_medium=RSS&at_campaign=rss",
-  "https://www.bbc.com/pashto/articles/c9gklrxeg00eo?at_medium=RSS&at_campaign=rss",
-  "https://www.bbc.com/pashto/articles/cje395pq37kyo?at_medium=RSS&at_campaign=rss",
-  "https://www.bbc.com/pashto/articles/ck7v27v77e92o?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.com/pashto/articles/c65y1kz9n8jgo?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.com/pashto/articles/cmewvyqzq2gro?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.com/pashto/articles/cjkgklpgg150o?at_medium=RSS&at_campaign=rss",
@@ -248,6 +200,10 @@
   "https://www.ariananews.af/ps/%d9%88%d8%a7%d9%84%db%8c-%d9%87%d8%b1%d8%a7%d8%aa-%d8%a8%d8%a7-%d8%ac%d9%86%d8%b1%d8%a7%d9%84-%d9%82%d9%88%d9%86%d8%b3%d9%84-%d8%aa%d8%b1%da%a9%db%8c%d9%87-%d8%af%d8%b1%d8%a8%d8%a7%d8%b1%d9%87-%da%af/",
   "https://shamshadnews.com/%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%b3%d8%b1%d9%87-%d9%84%d9%87-%d9%84%d8%a7%d8%b1%d9%88-%d8%aa%da%93%d9%84%d9%88-%d9%88%d8%b1%d9%88%d8%b3%d8%aa%d9%87%d8%8c-%d8%af-%d9%be%d8%a7/",
   "https://shamshadnews.com/%d8%ad%d9%86%d9%81%d9%8a-%db%8c%d9%88%d9%86%d8%a7%d9%85%d8%a7-%d8%a7%d9%88-%d9%86%da%93%db%8c%d9%88%d8%a7%d9%84-%d8%a8%d9%86%d8%b3%d9%bc%d9%88%d9%86%d9%87-%d8%af%db%90-%d8%ae%d9%be%d9%84%d9%88-%d8%b1/",
-  "https://www.bbc.com/pashto/articles/cw0k6m620pg7o?at_medium=RSS&at_campaign=rss"
+  "https://www.bbc.com/pashto/articles/cw0k6m620pg7o?at_medium=RSS&at_campaign=rss",
+  "https://shamshadnews.com/%d8%af-%d8%a8%d9%87%d8%b1-%d9%85%db%90%d8%b4%d8%aa%d9%88-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d8%b4%d8%ae%d8%b5%db%8c%d8%aa%d9%88%d9%86%d9%88-%db%8c%d9%88%db%90-%da%89%d9%84%db%90-%d8%af-%d8%a7%d8%b3%d9%84/",
+  "https://shamshadnews.com/%d8%af-%d9%85%d8%a7%d9%84%db%8c%db%90-%d9%88%d8%b2%db%8c%d8%b1-%d9%be%d9%87-%d9%85%d8%b4%d8%b1%db%8d%d8%8c-%d9%84%d9%88%da%93-%d9%be%d9%88%da%93%db%8c-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d9%be%d9%84%d8%a7/",
+  "https://shamshadnews.com/%d8%af-%da%86%d9%87%d9%84%d8%b3%d8%aa%d9%88%d9%86-%d8%ba%d8%b1%d9%87-%d8%b2%db%8c%d8%a7%d9%86%d9%85%d9%86%db%90-%d8%b4%d9%88%db%90-%d8%a8%d8%b1%d8%ae%db%90-%d8%af-%d8%ae%d9%88%d9%86%d8%af%d9%8a-%d9%86/",
+  "https://shamshadnews.com/%da%a9%d8%a7%d8%a8%d9%84-%d8%aa%d9%87-%d8%af-%d8%a7%db%8c%d8%b1%d8%a7%d9%86%d9%8a-%d9%be%d9%84%d8%a7%d9%88%d9%8a-%d8%b3%d9%81%d8%b1%d8%9b-%d8%af-%d8%a7%da%93%db%8c%da%a9%d9%88-%d8%a7%d9%88-%d9%be/"
  ]
 }
