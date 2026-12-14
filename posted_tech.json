@@ -641,7 +641,6 @@
 "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/"
 ],
 "first_seen": {
-"https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/": 1797181682.0259185,
 "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/": 1797187656.928428,
 "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/": 1797190500.6828609,
 "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview": 1797191222.3472905,
@@ -688,7 +687,8 @@
 "https://9to5google.com/2026/12/14/gemini-app-agent/": 1797267767.6310418,
 "https://thenextweb.com/news/suno-v6-1-ai-music-model-update": 1797267767.6310418,
 "https://thenextweb.com/news/apple-smart-glasses-2027-six-iphones-gurman": 1797267767.6310418,
-"https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/": 1797268001.3086913
+"https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/": 1797268001.3086913,
+"https://www.theverge.com/tech/1055733/google-gemini-ai-agent": 1797268242.524765
 },
 "fb_queue": [
 {
@@ -3999,6 +3999,6 @@
 "link": "https://www.engadget.com/2339455/make-macbook-pointer-easier-to-see/"
 }
 ],
-"last_run": "2026-12-14T17:06:41.309293+00:00",
+"last_run": "2026-12-14T17:10:42.525545+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
