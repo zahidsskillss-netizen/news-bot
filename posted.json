@@ -867,7 +867,7 @@
 "https://www.ariananews.af/ps/%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d9%85%d8%b1%da%a9%d8%b2%d9%8a-%d8%a7%d9%81%d8%b1%db%8c%d9%82%d8%a7-%d8%aa%d9%87-%d8%af-%db%8c%d9%88%d9%87-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d9%84%d9%87-%d8%b4%da%93/",
 "https://shamshadnews.com/%d8%af-%d9%82%d8%b1%d8%ba%db%90%d8%b2%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d8%b3%d8%aa%d8%a7%d8%b2%d9%8a-%d8%a7%d9%85%d9%86%db%8c%d8%aa-%d8%b4%d9%88%d8%b1%d8%a7-%da%a9%db%90-%d8%a7%d9%81%d8%ba%d8%a7%d9%86/"
 ],
-"last_run": "2026-12-15T06:28:46.080218+00:00",
+"last_run": "2026-12-15T06:32:45.673406+00:00",
 "titles": [
 [
 "اندېښ",
@@ -6910,16 +6910,6 @@
 "link": "https://shamshadnews.com/%d8%af-%d9%82%d8%b1%d8%ba%db%90%d8%b2%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d8%b3%d8%aa%d8%a7%d8%b2%d9%8a-%d8%a7%d9%85%d9%86%db%8c%d8%aa-%d8%b4%d9%88%d8%b1%d8%a7-%da%a9%db%90-%d8%a7%d9%81%d8%ba%d8%a7%d9%86/"
 }
 ],
-"first_seen": {
-"https://shamshadnews.com/%d8%af-%d9%82%d8%b1%d8%ba%db%90%d8%b2%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d8%b3%d8%aa%d8%a7%d8%b2%d9%8a-%d8%a7%d9%85%d9%86%db%8c%d8%aa-%d8%b4%d9%88%d8%b1%d8%a7-%da%a9%db%90-%d8%a7%d9%81%d8%ba%d8%a7%d9%86/": 1797316114.0600104
-},
-"last_post_ts": 1797316126.0772753,
-"fb_queue": [
-{
-"title": "قرغېزستان د ملګرو ملتونو په امنیت شورا کې پر افغانستان ټینګار وکړ",
-"summary": "د قرغېزستان استازي د ملګرو ملتونو په امنیت شورا کې ژمنه کړې چې هېواد به یې افغانستان ته ځانګړې پاملرنه کوي. دغه استازي د یاد سازمان په غونډه کې د افغان مسایلو په تړاو د همکارۍ او پاملرنې څرګندونه کړې ده.",
-"img": "https://shamshadnews.com/wp-content/uploads/2026/12/قرغېزستان.jpg",
-"source": "شمشاد نیوز"
-}
-]
+"first_seen": {},
+"last_post_ts": 1797316126.0772753
 }
