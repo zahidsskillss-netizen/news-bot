@@ -1073,11 +1073,7 @@
 "https://news.google.com/rss/articles/CBMiekFVX3lxTE1kRldNWExuRXhxb2ZNZzF5SVRLRGN3aGFLVi13QUhnMkN3NFNJaGNOZE5uR0VnUzNTNlFJYnZDV0RNWUdVbTFmcGNOY3NHdlR1UGttRjZucVNSczJ2VElkUXZCTGVINVp5VE1KOUUzR1pWRHdOTF92N2h3?oc=5",
 "https://www.crictracker.com/cricket-appeal/7-lesser-known-facts-about-ipl-auctions/"
 ],
-"first_seen": {
-"https://news.google.com/rss/articles/CBMiekFVX3lxTE1kRldNWExuRXhxb2ZNZzF5SVRLRGN3aGFLVi13QUhnMkN3NFNJaGNOZE5uR0VnUzNTNlFJYnZDV0RNWUdVbTFmcGNOY3NHdlR1UGttRjZucVNSczJ2VElkUXZCTGVINVp5VE1KOUUzR1pWRHdOTF92N2h3?oc=5": 1797327094.167867,
-"https://news.google.com/rss/articles/CBMipgFBVV95cUxOVURDNHBHRlFzQ19waFBabW9HNHJJbmdCMUpDVVlhWFVqcmo3TVdEYmJic2ZvSDBDOW9ZRXNUdENCVDlRQmFhdWE3ZDc1Y0dLYUdkRzhZeGNGcGxzRGROczQxeldORFdXTXBYWDgwMzY1Ti1DVjJheFVKeDd1bFNHSDl3cDA0ZzFLZmdIeTJXVGJGSHlCclpuanQzaktsRnB4ZVRFY2JB?oc=5": 1797327094.167867,
-"https://www.crictracker.com/cricket-appeal/7-lesser-known-facts-about-ipl-auctions/": 1797327094.167867
-},
+"first_seen": {},
 "fb_queue": [
 {
 "title": "د هند کرکټ بورډ رسنیو سره د چلند نوې لارښوونې خپرې کړې",
@@ -7898,7 +7894,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1567068.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-15T09:32:07.331565+00:00",
+"last_run": "2026-12-15T09:36:13.338634+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
