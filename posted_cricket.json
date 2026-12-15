@@ -1174,9 +1174,12 @@
 "https://news.google.com/rss/articles/CBMifkFVX3lxTE9HOG5VeUJBTkpibFBUMHZTNUdLak1KTEUtTTltYWpId3JFUHhRQXJ0MWRsSjB1b1NnaUtmV1pJbXhMX1doNjRwTXMzSDVGWnN3LVZmNGxiNktfVXoxdk5VakxCTUQ0UEg1YmpPRmh0RnlVd1JMeVNvZGNCUkp2QQ?oc=5",
 "https://news.google.com/rss/articles/CBMiekFVX3lxTFB4SlNaVnhBLVZDbXZRYUpLbTYwcEZwYlVlRmM3WDlnLUhVdWdLTE9XOFZkR0Raa1ZSYXhmaHM4cXJzV3NITkQtTGFFa0RmQ0tTakNYM2RVUS12Q3dlN3UyQkxyN2tqNmdaNjVSeEoydFhocWZrSWNyTHln?oc=5",
 "https://news.google.com/rss/articles/CBMiX0FVX3lxTE94Rnp3NWxPRHBualNHV0l1d2FKUXBieFNSRkttVU1pWUVIcFpqc3Rxd2dDYVpnRVF6STJ6OTZYQV9rSHlreDRNaVN4ZGJyTzZRTzBBdkdtQVFEd25EYXJ3?oc=5",
-"https://news.google.com/rss/articles/CBMiekFVX3lxTE9FTktyRk9jNFlMMktxWk1CNkQta0FsNllUV1R3SDllUV85NEVOeDdPV0R6QndZaUpFdjBTNkYtdzhUeVNMLVlCX1BoRjNoclpUSXpTVFQtQWJBS0piMkpINUt6VDRidTBzN2ZIRTV4NHBMaTBwNmhCRFN3?oc=5"
+"https://news.google.com/rss/articles/CBMiekFVX3lxTE9FTktyRk9jNFlMMktxWk1CNkQta0FsNllUV1R3SDllUV85NEVOeDdPV0R6QndZaUpFdjBTNkYtdzhUeVNMLVlCX1BoRjNoclpUSXpTVFQtQWJBS0piMkpINUt6VDRidTBzN2ZIRTV4NHBMaTBwNmhCRFN3?oc=5",
+"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQend0TFdhSnEwcXhrNWUzZFJLNlM5Q0JGamlhZDhpTFd3VHEzUWttUXlHOEE4VURyTnB0NlhmXzlDNlhZRmdiZzRkNEtJMEg2SlNBb2IwSTNYSzBjWkt2NFZSV1JNNmVtY1haNzJtN19uUFNVNTZtM3RENXdwVExZbFdGT1NNMWFGNjBpQW1ucm5xLVRVOFpHR2lJYVp3WUlGMlpuOG5zOHp6MTZndVA5MC1mTHI2c0hURU1R?oc=5"
 ],
-"first_seen": {},
+"first_seen": {
+"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQend0TFdhSnEwcXhrNWUzZFJLNlM5Q0JGamlhZDhpTFd3VHEzUWttUXlHOEE4VURyTnB0NlhmXzlDNlhZRmdiZzRkNEtJMEg2SlNBb2IwSTNYSzBjWkt2NFZSV1JNNmVtY1haNzJtN19uUFNVNTZtM3RENXdwVExZbFdGT1NNMWFGNjBpQW1ucm5xLVRVOFpHR2lJYVp3WUlGMlpuOG5zOHp6MTZndVA5MC1mTHI2c0hURU1R?oc=5": 1797378262.2193925
+},
 "fb_queue": [
 {
 "title": "د کوهلي په اړه د اشوین څرګندونې",
@@ -8094,7 +8097,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1567151.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-15T23:40:16.704530+00:00",
+"last_run": "2026-12-15T23:44:30.658052+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
