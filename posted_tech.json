@@ -707,7 +707,6 @@
 "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/"
 ],
 "first_seen": {
-"https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/": 1797255746.5980122,
 "https://9to5google.com/2026/12/14/the-first-xreal-aura-update-improves-hand-tracking-thermals-wired-mirror-quality-and-more/": 1797260319.0933225,
 "https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/": 1797260796.0602984,
 "https://arstechnica.com/science/2026/12/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/": 1797262974.7436378,
@@ -769,7 +768,8 @@
 "https://thenextweb.com/news/redsys-cyberattack-500000-bank-cards": 1797336463.2930026,
 "https://thenextweb.com/news/eu-vote-approves-tesla-assisted-driving": 1797337644.6367981,
 "https://9to5google.com/2026/12/15/googles-gemini-agent-will-win-because-its-already-everywhere/": 1797338122.6752493,
-"https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/": 1797338606.7517905
+"https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/": 1797338606.7517905,
+"https://thenextweb.com/news/pope-leo-ban-autonomous-weapons-ai-rules": 1797340499.9281895
 },
 "fb_queue": [
 {
@@ -4843,6 +4843,6 @@
 "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"
 }
 ],
-"last_run": "2026-12-15T13:11:05.941151+00:00",
+"last_run": "2026-12-15T13:14:59.929421+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
