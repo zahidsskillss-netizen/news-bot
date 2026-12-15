@@ -755,7 +755,6 @@
 "https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/": 1797282328.8908916,
 "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/": 1797283525.3242855,
 "https://www.gsmarena.com/ios_273_is_out_with_face_unlock_for_the_iphone_duo_and_a_new_health_app-news-75908.php": 1797296494.619525,
-"https://www.gsmarena.com/honor_magic9_lite_is_coming_alongside_the_lite_new_certifications_reveal-news-75905.php": 1797296494.619525,
 "https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power/": 1797332421.9824994,
 "https://www.gsmarena.com/entire_iphone_20_pro_lineup_tipped_to_be_esim_only-news-75913.php": 1797332421.9824994,
 "https://www.ariananews.af/ps/%d8%af-%d9%85%db%8c%d9%bc%d8%a7-%d8%a7%d9%88-%d9%85%d8%a7%db%8c%da%a9%d8%b1%d9%88%d8%b3%d8%a7%d9%81%d9%bc-%d8%a7%d8%b2%d9%88%d8%b1-%d8%aa%d8%ae%d9%86%db%8c%da%a9%d9%8a-%d8%b3%d8%aa%d9%88%d9%86%d8%b2/": 1797332890.2048683,
@@ -810,9 +809,10 @@
 "https://www.theverge.com/games/1056824/meta-muse-windows-app": 1797360558.5207806,
 "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/": 1797360806.5948503,
 "https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/": 1797361049.579394,
-"https://www.theverge.com/tech/1056331/dia-browser-splits-ai": 1797361999.3735266,
-"https://www.theverge.com/tech/1056353/apple-mac-mini-assembly-houston": 1797361999.3735266,
-"https://9to5google.com/2026/12/15/google-fi-networking-switching-pixel/": 1797361999.3735266
+"https://9to5google.com/2026/12/15/google-fi-networking-switching-pixel/": 1797361999.3735266,
+"https://www.theverge.com/gadgets/1056533/anker-soundcore-liberty-5-pro-silent-hill-townfall-deal-sale": 1797362247.6091301,
+"https://www.theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers": 1797362247.6091301,
+"https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research": 1797362247.6091301
 },
 "fb_queue": [
 {
@@ -5116,6 +5116,6 @@
 "link": "https://www.gsmarena.com/samsung_may_be_putting_its_paid_galaxy_ai_premium_plan_on_hold-news-75920.php"
 }
 ],
-"last_run": "2026-12-15T19:13:19.375018+00:00",
+"last_run": "2026-12-15T19:17:27.610649+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
