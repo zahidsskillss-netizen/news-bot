@@ -754,12 +754,11 @@
 "https://arstechnica.com/cars/2026/12/are-those-mods-california-compliant-ars-visits-semas-emissions-lab/",
 "https://www.theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers",
 "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-"https://www.engadget.com/2340453/cpu-spec-doesnt-matter-as-much-as-you-think/"
+"https://www.engadget.com/2340453/cpu-spec-doesnt-matter-as-much-as-you-think/",
+"https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/"
 ],
 "first_seen": {
-"https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/": 1797277228.4455144,
 "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/": 1797277716.7201746,
-"https://arstechnica.com/cars/2026/12/are-those-mods-california-compliant-ars-visits-semas-emissions-lab/": 1797277716.7201746,
 "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/": 1797279211.233106,
 "https://9to5google.com/2026/12/14/android-find-hub-wallet-statik-smartcard-incognito-tracker/": 1797280397.97622,
 "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/": 1797281103.9587567,
@@ -819,9 +818,7 @@
 "https://www.theverge.com/games/1056824/meta-muse-windows-app": 1797360558.5207806,
 "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/": 1797360806.5948503,
 "https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/": 1797361049.579394,
-"https://www.theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers": 1797362247.6091301,
-"https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research": 1797362247.6091301,
-"https://www.engadget.com/2340453/cpu-spec-doesnt-matter-as-much-as-you-think/": 1797363454.2499993
+"https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/": 1797364085.8533735
 },
 "fb_queue": [
 {
@@ -5158,6 +5155,6 @@
 "link": "https://www.engadget.com/2340453/cpu-spec-doesnt-matter-as-much-as-you-think/"
 }
 ],
-"last_run": "2026-12-15T19:44:13.365660+00:00",
+"last_run": "2026-12-15T19:48:05.854177+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
