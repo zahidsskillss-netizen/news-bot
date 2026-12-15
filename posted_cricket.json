@@ -1163,7 +1163,6 @@
 "https://www.cricinfo.com/ci/content/story/1567151.html?ex_cid=OTC-RSS"
 ],
 "first_seen": {
-"https://news.google.com/rss/articles/CBMitAFBVV95cUxOVWNGN1dDZm1ySU5rcnhTb1pQS3p2bkZRTkF3Q3VXeWJrVnI0cnJQSkRpQTlyYnVxcy1yNlpzbVpSTFRyZHdNR0ZWbFhJTzNKcEg1ODVxODZES2ZQWllYRmRtdVU1N2xFYmlzY2pHU0QxV2NDeEMyLXdfVnE1YUxfTEI1bnU5M2ExYWtUbUtJalFfakxqSkN4dms1UXE0TFpCM0NjbDAtTzJBSXVVeGNIRW5kckM?oc=5": 1797359019.9897997,
 "https://www.cricinfo.com/ci/content/story/1567150.html?ex_cid=OTC-RSS": 1797359019.9897997
 },
 "fb_queue": [
@@ -8083,7 +8082,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1567151.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-15T18:23:39.989999+00:00",
+"last_run": "2026-12-15T18:27:44.296370+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
