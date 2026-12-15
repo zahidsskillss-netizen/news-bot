@@ -772,7 +772,9 @@
 "https://9to5google.com/2026/12/15/the-fitbit-air-never-goes-on-sale-but-there-are-still-ways-to-save-a-few-bucks/",
 "https://9to5google.com/2026/12/15/the-meta-quest-3s-and-25-meta-quest-gift-cards-are-back-on-sale-again-one-last-time/",
 "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-"https://9to5google.com/2026/12/15/chrome-159-googlebook/"
+"https://9to5google.com/2026/12/15/chrome-159-googlebook/",
+"https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
+"https://www.engadget.com/2340467/why-motion-smoothing-causes-soap-opera-effect-how-to-turn-off/"
 ],
 "first_seen": {
 "https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power/": 1797332421.9824994,
@@ -834,15 +836,10 @@
 "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/": 1797370581.150403,
 "https://www.engadget.com/2347301/you-can-now-edit-your-bluesky-posts/": 1797370581.150403,
 "https://www.engadget.com/2347408/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027/": 1797375171.9943562,
-"https://www.engadget.com/2340467/why-motion-smoothing-causes-soap-opera-effect-how-to-turn-off/": 1797376143.8131015
+"https://www.engadget.com/2340467/why-motion-smoothing-causes-soap-opera-effect-how-to-turn-off/": 1797376143.8131015,
+"https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss": 1797376378.906527
 },
 "fb_queue": [
-{
-"title": "بټ‌ډانس د روبوټونو لپاره نوی ۳ ډي ماډل معرفي کړ",
-"summary": "▫️ د بټ‌ډانس (ByteDance) شرکت د «Seed3D 3.0» په نوم یو نوی مصنوعي ځیرکتیا ماډل راویستلی چې له انځورونو څخه درې‌بعدي (3D) شیان جوړوي او پر بېلابېلو برخو یې وېشلی شي.\n▫️ دا نوې ټکنالوژي د روبوټونو د روزنې لپاره جوړه شوې ده ترڅو وکړای شي په مصنوعي چاپېریال کې مختلف شیان لکه د مېکرووېف دروازه پرانیزي او اوبه وڅښي.\n▫️ دغه ماډل د یوه څخه تر شپږو انځورونو په کارولو سره د شي اړخونه او شا برخه په ډېر دقت سره جوړوي.\n▫️ د کارپوهانو په وینا، دا طریقه د روبوټونو د روزنې لپاره د درې‌بعدي محتوا جوړول ډېر چټک او ارزانه کوي.\n▫️ په پای کې باید وویل شي چې دا ماډل لا هم د مخونو، ګوتو او ډېرو باریکو شیانو په جوړولو کې ځینې ستونزې لري، خو د روبوټکس په برخه کې یو لوی پرمختګ دی.",
-"img": "https://media.thenextweb.com/2026/12/exploded-3d-camera-model-parts-grey-background.jpg",
-"source": "The Next Web"
-},
 {
 "title": "د وینډوز خطرناکې نیمګړتیا پر سر نوي بریدونه",
 "summary": "د څېړونکو د راپورونو له مخې، په تېرې اونۍ کې د وینډوز پر یوې ډېرې خطرناکې نیمګړتیا (NemesISS) د هیکرانو نوي بریدونه پیل شوي دي. \n\nدا نیمګړتیا چې د (CVE-2026-142748) په نوم یادېږي او د خطر کچه یې له لسو نه ۹.۸ ده، هیکرانو ته اجازه ورکوي چې د وینډوز په ویب سرور (IIS) کې خپل خطرناک کوډونه چل کړي. مایکروسافټ د دې ستونزې لپاره د سه شنبې په ورځ اپډېټ خپور کړی و، خو د څېړونکو په وینا، تر پنجشنبې پورې په زرګونو سرورونه ترې اغېزمن شوي وو. \n\n▫️ د روانې اونۍ په پای کې هیکرانو د امریکا پر شاوخوا ۹۰ دولتي او سلګونو نورو سوداګریزو، ښوونیزو او روغتیایی وېب‌پاڼو او سرورونو بریدونه وکړل.\n▫️ راپورونه ښيي چې بریدګرو د مصنوعي ځیرکتیا پر بنسټ جوړو شویو پرمختللو وسیلو (Artex) څخه په استفادې دا بریدونه په ډېر چټکۍ سره اتومات کړي وو.\n▫️ امنیتي کارپوهان وایي، هر هغه سرور چې د اپډېټ تر خپرېدو سمدستي وروسته یې خپله وسیله نه وه تازه کړې، ممکن هیک شوی وي.\n\nپه پای کې، که تاسو د وینډوز سرور کاروئ، ډاډ ترلاسه کړئ چې سمدستي یې خپل سیسټمونه اپډېټ کړي ترڅو د ورته خطرونو ښكار نشئ.",
@@ -1016,9 +1013,15 @@
 "summary": "ګوګل د خپلو بوکونو لپاره د کروم ۱۵۹ نسخه خپره کړې چې په کې ۳ نوې ځانګړتیاوې او ۸ پرمختګونه شامل دي. دا د کال وروستی لوی اپډېټ دی چې د پلی سټور له لارې ترلاسه کېږي.\n\n▫️ د پیل کولو بڼه: د تنظیماتو له لارې ټاکلی شئ چې کروم په نوي ټب یا پخوانیو پرانیستو پاڼو پیل شي.\n▫️ د ولاړو ټبونو لنډلار: د Ctrl + Shift + L په کلیمېدو سره ولاړ ټبونه ژر پرانیستل او تړل کېږي.\n▫️ د فایلونو د ساتلو ځای: د ډاونلوډ په برخه کې د پوښتنې کولو اختیار فعالولی شئ ترڅو د هغې ځای په خپله وټاکئ.\n▫️ د ویډیوګانو سکرین: متحرکې ویډیوګانې اوس سکرین راویښ ساتي، ایا ټب بدل کړئ او که کروم کوچنی کړئ.\n▫️ د کاسټ وسیلو لټون: د کاسټ تڼۍ په کلیمېدو سره نږدې وسایل په اسانۍ سره پیدا کېږي.\n▫️ د انځورونو وړل: اوس انځورونه په مستقیم ډول له یو ټب څخه بل ته کش کولای شئ.\n▫️ نورې اسانتیاوې: په ګوګل ډاکس کې د ټبونو ښه والی، د ډاونلوډونو پر مهال د کروم نه خرابېدل او د ډیسکټاپ نورې لنډلارې پدې نسخه کې اضافه شوي دي.\n\nپایله کې، دا نوې نسخه د کاروونکو لپاره ګڼې اسانتیاوې او د کار کولو ښه چاپیریال رامنځته کوي.",
 "img": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/Googlebook-Streaming-Video.jpg?quality=82&strip=all&resize=1200,628",
 "source": "9to5Google"
+},
+{
+"title": "د تلویزیون «موشن سُموتینګ» بندولو لار",
+"summary": "ډیری نوي تلویزیونونه یو خاص تنظیم لري چې د فلمونو حرکتونه غیرعادي روان او مصنوعي ښيي، چې دې ته د «سوپ اوپرا اغېزې» وايي. دا ځانګړتیا په اصل کې د دې لپاره جوړه شوې وه چې د چټکو انځورونو په تېرېدو سره د انځور روښانتیا وساتي، خو په فلمونو کې د اصلي حرکت توازن خرابوي. \n\n▫️ د تلویزیون په ترتیباتو کې د «Picture» یا «Display» برخې ته ورشئ.\n▫️ د «Motion» یا «Clarity» په نوم پرمختللو ترتیباتو ته ننوځئ.\n▫️ د دې ځانګړتیا نوم د شرکتونو په اساس توپیر لري؛ لکه سامسنګ کې «Auto Motion Plus» او سوني کې «Motionflow» بلل کېږي.\n▫️ دا اختیار په بشپړه توګه وتړئ یا یې «Off» کړئ.\n▫️ د اسانه حل لپاره، د فلم لیدلو پر مهال خپل تلویزیون پر «Filmmaker Mode» تنظیم کړئ تر څو فلمونه په اصلي کیفیت ووینئ.\n\nپایله: د دې تنظیم په بندولو سره به ستاسو د تلویزیون انځورونه د فلم جوړوونکو د اصلي نظر سره سم خپله سمه بڼه ومومي او د حرکت پر مهال به مصنوعي نه ښکاري.",
+"img": "https://www.engadget.com/img/gallery/why-your-tvs-motion-smoothing-is-causing-the-soap-opera-effect-and-how-to-fix-it/l-intro-1796795855.jpg",
+"source": "Engadget"
 }
 ],
-"last_post_ts": 1797373263.6770685,
+"last_post_ts": 1797376404.7530856,
 "titles": [
 [
 "AI",
@@ -3511,6 +3514,24 @@
 "کروم",
 "ګوګل",
 "۱۵۹"
+],
+[
+"TV",
+"Why",
+"causing",
+"effect",
+"fix",
+"motion",
+"opera",
+"smoothing",
+"soap"
+],
+[
+"بندولو",
+"تلویزیون",
+"لار",
+"موتینګ",
+"موشن"
 ]
 ],
 "log": [
@@ -5273,8 +5294,22 @@
 "source": "9to5Google",
 "cat": "ټکنالوژي",
 "link": "https://9to5google.com/2026/12/15/chrome-159-googlebook/"
+},
+{
+"t": "2026-12-15T23:13:24.753129+00:00",
+"title": "د تلویزیون «موشن سُموتینګ» بندولو لار",
+"summary": "ډیری نوي تلویزیونونه یو خاص تنظیم لري چې د فلمونو حرکتونه غیرعادي روان او مصنوعي ښيي، چې دې ته د «سوپ اوپرا اغېزې» وايي. دا ځانګړتیا په اصل کې د دې لپاره جوړه شوې وه چې د چټکو انځورونو په تېرېدو سره د انځور روښانتیا وساتي، خو په فلمونو کې د اصلي حرکت توازن خرابوي. \n\n▫️ د تلویزیون په ترتیباتو کې د «Picture» یا «Display» برخې ته ورشئ.\n▫️ د «Motion» یا «Clarity» په نوم پرمختللو ترتیباتو ته ننوځئ.\n▫️ د دې ځانګړتیا نوم د شرکتونو په اساس توپیر لري؛ لکه سامسنګ کې «Auto Motion Plus» او سوني کې «Motionflow» بلل کېږي.\n▫️ دا اختیار په بشپړه توګه وتړئ یا یې «Off» کړئ.\n▫️ د اسانه حل لپاره، د فلم لیدلو پر مهال خپل تلویزیون پر «Filmmaker Mode» تنظیم کړئ تر څو فلمونه په اصلي کیفیت ووینئ.\n\nپایله: د دې تنظیم په بندولو سره به ستاسو د تلویزیون انځورونه د فلم جوړوونکو د اصلي نظر سره سم خپله سمه بڼه ومومي او د حرکت پر مهال به مصنوعي نه ښکاري.",
+"img": "https://www.engadget.com/img/gallery/why-your-tvs-motion-smoothing-is-causing-the-soap-opera-effect-and-how-to-fix-it/l-intro-1796795855.jpg",
+"imgs": [
+"https://www.engadget.com/img/gallery/why-your-tvs-motion-smoothing-is-causing-the-soap-opera-effect-and-how-to-fix-it/l-intro-1796795855.jpg",
+"https://www.engadget.com/img/gallery/why-your-tvs-motion-smoothing-is-causing-the-soap-opera-effect-and-how-to-fix-it/intro-1796795855.jpg",
+"https://www.engadget.com/img/gallery/why-your-tvs-motion-smoothing-is-causing-the-soap-opera-effect-and-how-to-fix-it/how-to-turn-off-motion-smoothing-on-your-tv-1796795856.jpg"
+],
+"source": "Engadget",
+"cat": "ټکنالوژي",
+"link": "https://www.engadget.com/2340467/why-motion-smoothing-causes-soap-opera-effect-how-to-turn-off/"
 }
 ],
-"last_run": "2026-12-15T23:09:03.814443+00:00",
+"last_run": "2026-12-15T23:13:24.757988+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
