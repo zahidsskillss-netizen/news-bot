@@ -741,7 +741,9 @@
 "https://9to5toys.com/2026/12/15/today-google-play-deals-frogboy-paper-mayhem/",
 "https://www.gsmarena.com/samsung_may_be_putting_its_paid_galaxy_ai_premium_plan_on_hold-news-75920.php",
 "https://www.gsmarena.com/honor_magic9_lite_is_coming_alongside_the_lite_new_certifications_reveal-news-75905.php",
-"https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/"
+"https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+"https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+"https://9to5toys.com/2026/12/14/todays-highlight-google-play-deals-61/"
 ],
 "first_seen": {
 "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/": 1797276989.118714,
@@ -812,7 +814,8 @@
 "https://www.theverge.com/gadgets/1056533/anker-soundcore-liberty-5-pro-silent-hill-townfall-deal-sale": 1797362247.6091301,
 "https://www.theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers": 1797362247.6091301,
 "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research": 1797362247.6091301,
-"https://www.theverge.com/tech/1056900/bluesky-post-edit-button": 1797362492.7994285
+"https://www.theverge.com/tech/1056900/bluesky-post-edit-button": 1797362492.7994285,
+"https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale": 1797363217.5181646
 },
 "fb_queue": [
 {
@@ -5116,6 +5119,6 @@
 "link": "https://www.gsmarena.com/samsung_may_be_putting_its_paid_galaxy_ai_premium_plan_on_hold-news-75920.php"
 }
 ],
-"last_run": "2026-12-15T19:29:40.005822+00:00",
+"last_run": "2026-12-15T19:33:37.519090+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
