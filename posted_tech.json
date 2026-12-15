@@ -727,7 +727,6 @@
 "https://www.engadget.com/2345768/apple-is-delaing-siri-recap-and-live-rewind-audio-intelligence-apple-watch-features/": 1797278737.0476544,
 "https://9to5toys.com/2026/12/14/todays-highlight-google-play-deals-61/": 1797278737.0476544,
 "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/": 1797279211.233106,
-"https://thenextweb.com/news/cma-orders-meta-whatsapp-rival-ai-agents-interim-measures": 1797279923.922357,
 "https://9to5google.com/2026/12/14/android-find-hub-wallet-statik-smartcard-incognito-tracker/": 1797280397.97622,
 "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok": 1797280869.4414413,
 "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/": 1797281103.9587567,
@@ -737,10 +736,7 @@
 "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/": 1797283525.3242855,
 "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/": 1797283994.5072691,
 "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/": 1797284233.7171957,
-"https://9to5google.com/2026/12/14/lumines-arise-has-absolutely-entranced-me-on-quest-and-its-just-the-beginning-for-camouflaj/": 1797285689.782393,
 "https://thenextweb.com/news/un-panel-10-ai-risks-children-rights": 1797285929.384502,
-"https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas": 1797286172.1512916,
-"https://thenextweb.com/news/jensen-huang-pulls-out-trump-g20-dinner": 1797286412.7539284,
 "https://thenextweb.com/news/ai-hacks-nasa-us-agencies-microsoft-iis": 1797287610.7717867,
 "https://www.gsmarena.com/ios_273_is_out_with_face_unlock_for_the_iphone_duo_and_a_new_health_app-news-75908.php": 1797296494.619525,
 "https://www.gsmarena.com/honor_magic9_lite_is_coming_alongside_the_lite_new_certifications_reveal-news-75905.php": 1797296494.619525,
@@ -748,7 +744,7 @@
 "https://www.gsmarena.com/samsung_reportedly_moves_hbm4e_mass_production_up_to_march-news-75906.php": 1797296494.619525,
 "https://www.gsmarena.com/this_is_what_samsungs_rollable_slidable_display_phone_will_probably_be_called-news-75902.php": 1797296494.619525,
 "https://www.gsmarena.com/realme_17_ultra_design_and_color_options_revealed-news-75899.php": 1797296494.619525,
-"https://www.gsmarena.com/motorola_razr_flex_27_set_for_ces_2027_debut_new_leaked_images_compare_it_with_iphone_duo-news-75912.php": 1797316550.8559117
+"https://thenextweb.com/news/360learning-acquires-simbel-training-management": 1797319435.1928246
 },
 "fb_queue": [
 {
@@ -4616,6 +4612,6 @@
 "link": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas"
 }
 ],
-"last_run": "2026-12-15T07:19:49.198236+00:00",
+"last_run": "2026-12-15T07:23:55.193607+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
