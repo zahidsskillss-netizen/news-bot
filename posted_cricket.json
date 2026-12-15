@@ -1075,9 +1075,12 @@
 "https://www.cricinfo.com/ci/content/story/1567079.html?ex_cid=OTC-RSS",
 "https://www.crictracker.com/cricket-appeal/ipl-2027-auction-3-reasons-why-mi-might-bid-for-ben-stokes-8849/",
 "https://www.crictracker.com/cricket-news/trott-takes-charge-as-bangladesh-head-coach-after-simmons-exit-5630/",
-"https://www.crictracker.com/cricket-appeal/3-players-who-could-break-records-at-ipl-2027-auction-3554/"
+"https://www.crictracker.com/cricket-appeal/3-players-who-could-break-records-at-ipl-2027-auction-3554/",
+"https://www.wisden.com/series/south-africa-vs-england-m-2026/cricket-news/south-africa-vs-england-tests-schedule-squads-venues"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.wisden.com/series/south-africa-vs-england-m-2026/cricket-news/south-africa-vs-england-tests-schedule-squads-venues": 1797329431.7653754
+},
 "fb_queue": [
 {
 "title": "د آی پي اېل په کمو معاوضو د بهرنیو ستورو نارضایتي",
@@ -7915,7 +7918,7 @@
 "link": "https://www.crictracker.com/cricket-appeal/ipl-2027-auction-3-reasons-why-mi-might-bid-for-ben-stokes-8849/"
 }
 ],
-"last_run": "2026-12-15T10:06:26.178487+00:00",
+"last_run": "2026-12-15T10:11:33.811230+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
