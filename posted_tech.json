@@ -725,7 +725,9 @@
 "https://9to5google.com/2026/12/15/deals-pixel-watch-5-sony-1000xm4c-amazon-bee-ai/",
 "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/",
 "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
-"https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch"
+"https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+"https://9to5google.com/2026/12/14/gemini-app-agent/",
+"https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/"
 ],
 "first_seen": {
 "https://9to5google.com/2026/12/14/gemini-app-agent/": 1797267767.6310418,
@@ -795,10 +797,6 @@
 "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/": 1797351013.7983274,
 "https://9to5google.com/2026/12/15/a-new-nvidia-shield-tv-could-be-coming-soon/": 1797351013.7983274,
 "https://www.engadget.com/2340242/android-17-privacy-feature-only-for-some-users-ai-seal/": 1797351726.509517,
-"https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch": 1797352431.7226071,
-"https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots": 1797353381.0215018,
-"https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/": 1797353616.823196,
-"https://9to5google.com/2026/12/15/deals-pixel-watch-5-sony-1000xm4c-amazon-bee-ai/": 1797353616.823196,
 "https://thenextweb.com/news/qualcomm-completes-aimotive-acquisition-stellantis": 1797353854.9977376
 },
 "fb_queue": [
@@ -5029,6 +5027,6 @@
 "link": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch"
 }
 ],
-"last_run": "2026-12-15T16:59:10.857272+00:00",
+"last_run": "2026-12-15T17:03:07.233200+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
