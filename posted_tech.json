@@ -809,7 +809,6 @@
 "https://www.engadget.com/2340276/mac-new-purpose-as-home-server/": 1797355395.2897675,
 "https://www.engadget.com/2339734/why-you-should-never-point-laser-pointer-at-smartphone-camera/": 1797355395.2897675,
 "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/": 1797355632.8837516,
-"https://www.theverge.com/gadgets/1050034/nintendo-switch-2-pro-controller-deal-woot-holiday-sale-2026": 1797356342.5566978,
 "https://thenextweb.com/news/urun-ltx-2-5-steerable-real-time-video-preview": 1797357399.152664,
 "https://www.engadget.com/2340330/why-you-should-never-ignore-updates-ios-devices/": 1797357895.9791424,
 "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss": 1797357895.9791424,
@@ -831,7 +830,8 @@
 "https://www.gsmarena.com/motorola_signature_27-review-3017.php": 1797370344.1034074,
 "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/": 1797370581.150403,
 "https://www.engadget.com/2347301/you-can-now-edit-your-bluesky-posts/": 1797370581.150403,
-"https://9to5google.com/2026/12/15/chrome-159-googlebook/": 1797370581.150403
+"https://9to5google.com/2026/12/15/chrome-159-googlebook/": 1797370581.150403,
+"https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free": 1797371287.378331
 },
 "fb_queue": [
 {
@@ -5240,6 +5240,6 @@
 "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
 }
 ],
-"last_run": "2026-12-15T21:44:13.703615+00:00",
+"last_run": "2026-12-15T21:48:07.379607+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
