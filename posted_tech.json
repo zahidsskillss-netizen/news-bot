@@ -705,7 +705,9 @@
 "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
 "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
 "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
-"https://www.sciencedaily.com/releases/2026/12/261213004652.htm"
+"https://www.sciencedaily.com/releases/2026/12/261213004652.htm",
+"https://www.theverge.com/tech/1056252/spotify-premium-subscription-audiobooks-plus-30-hours-extra-listening",
+"https://www.engadget.com/2340195/what-gmail-icons-and-buttons-mean/"
 ],
 "first_seen": {
 "https://9to5google.com/2026/12/14/the-first-xreal-aura-update-improves-hand-tracking-thermals-wired-mirror-quality-and-more/": 1797260319.0933225,
@@ -725,11 +727,9 @@
 "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/": 1797270697.246858,
 "https://arstechnica.com/gaming/2026/12/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement/": 1797271182.5474577,
 "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/": 1797272396.5919442,
-"https://www.theverge.com/gadgets/1055700/beats-360-apple-watch-se-amazon-deal-sale": 1797272396.5919442,
 "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability": 1797273818.1725464,
 "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use": 1797275041.5733297,
 "https://www.engadget.com/2339591/how-much-512-gb-ssd-cost-2016-vs-2026/": 1797275041.5733297,
-"https://www.engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/": 1797275041.5733297,
 "https://9to5google.com/2026/12/14/libernovo-omni-pro-review/": 1797275041.5733297,
 "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/": 1797275780.185929,
 "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/": 1797276271.5611994,
@@ -779,15 +779,11 @@
 "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/": 1797343422.7222588,
 "https://www.engadget.com/2346239/apple-home-collection-available/": 1797343660.0959778,
 "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss": 1797343660.0959778,
-"https://thenextweb.com/news/act-security-pickbucket-vulnerability-storage": 1797343660.0959778
+"https://thenextweb.com/news/act-security-pickbucket-vulnerability-storage": 1797343660.0959778,
+"https://www.theverge.com/tech/1056252/spotify-premium-subscription-audiobooks-plus-30-hours-extra-listening": 1797344388.3026586,
+"https://www.engadget.com/2340195/what-gmail-icons-and-buttons-mean/": 1797344388.3026586
 },
 "fb_queue": [
-{
-"title": "د مصنوعي ځیرکتیا روزلو لپاره د افلاس شوو شرکتونو د کارکوونکو مالومات پلورل کېږي",
-"summary": "د ټکنالوژۍ لوی شرکتونه د مصنوعي ځیرکتیا (AI) ماډلونو د روزنې لپاره د هغو کمپنو ډېټا او مالومات پېري چې افلاس شوې دي. \n\nکله چې د «سپرېټ ایرلاینز» هوايي شرکت له مالي ماتې سره مخ شو، ګوګل د دغه شرکت د کارکوونکو د برېښنالیکونو، پیغامونو او ریکارډونو د ترلاسه کولو لپاره ۱۰ میلیونه ډالره وړاندیز وکړ. په دې ټولګه کې شاوخوا ۸۰ زره د کارکوونکو اکاونټونه، ۱۰۰ میلیونه برېښنالیکونه او ۵۰۰ میلیونه د چیټ پیغامونه شامل وو چې شخصي روغتیايي او کاري مالومات هم په‌کې وو. \n\nد محرمیت د خوندیتوب لپاره محکمې پرېکړه وکړه چې یوه درېیمګړې اداره (Tonic.ai) به د کارکوونکو نومونه او پېژندنه له متنونو لرې کوي (Anonymize)، خو ماهرین وايي تراوسه دا روښانه نه ده چې ایا وروسته به د مصنوعي ځیرکتیا له لارې د دغو کسانو بېرته پېژندل شوني وي که نه.\n\nد مصنوعي ځیرکتیا او ډیجیټل پالیسۍ مرکز (CAIDP) او نورو فعالانو د امریکا له سوداګریز کمېسیون (FTC) څخه غوښتي چې په دې چاره کې مداخله وکړي او د کارکوونکو له خوښې پرته د هغوی د ډېټا پېر او پلور ودروي. د راپورونو له مخې، دا مهال نورې نوې کمپنۍ هم د هغو شرکتونو فایلونه، د ګوګل او مایکروسافټ داخلي ډرایوونه، او کاري کوډونه په لکونو ډالرو پېري چې تړل شوي دي.\n\nد ډیجیټل حقونو مدافعین خبرداری ورکوي چې افلاس د خلکو د محرمیت حق نه ختموي او د مصنوعي ځیرکتیا د روزنې لپاره د کارکوونکو له اجازې پرته د کاري معلوماتو پلورل د هغوی شخصي حریم ته جدي ګواښ دی.",
-"img": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/personal-data-vulture-1152x648.jpg",
-"source": "Ars Technica"
-},
 {
 "title": "د ۲۰۲۷ په لومړیو کې د اپل نوي محصولات",
 "summary": "د اپل شرکت پلان لري چې د ۲۰۲۷ کال په لومړیو دریو میاشتو کې خپل یو شمېر نوي وسایل بازار ته راوباسي. په دې تازه شویو او نویو وسیلو کې موبایلونه، آیپډ او لپټاپونه شامل دي چې د مارچ تر میاشتې پورې به ټول معرفي شي. \n\n▫️ د آی‌فون ۱۸ او ۱۸اي موبایلونه: دا به د ۲۰۲۷ په سر کې راووځي، چې د اې۲۰ پیاوړی پروسېسر، ۹ جيګابایټ رم، او ۶.۳ انچه سکرین به ولري. د ۱۸اي ماډل به یوې کامرې او پخواني سکرین نرخ سره وي، خو اصلي ۱۸ ماډل به دوه کامرې او پرمختللی ۱۲۸ هرتزه سکرین ولري.\n▫️ نوی اساسي آیپډ: د تېر کال له آپډېټ وروسته، اوس به نوی آیپډ د اې۱۹ پروسېسر او ۸ جيګابایټ رم سره راشي.\n▫️ نوي مک‌بوک ایر او نیو لپټاپونه: د مک‌بوک ایر ۱۳ او ۱۵ انچه ماډلونه به په ایم‌سیکس (M6) چپټې سمبال شي، او د نیو ماډل به د اې۱۹ پرو پروسېسر او په نوو رنګونو کې وړاندې شي.\n\nپه پای کې، اپل غواړي د ۲۰۲۷ کال په پيل کې په پرله پسې توګه خپل دا مهم او کارېدونکي وسایل خپلو مینه والو ته وړاندې کړي.",
@@ -961,9 +957,15 @@
 "summary": "د کولوراډو انشوتز پوهنتون څېړونکي وايي چې مصنوعي ځیرکتیا (AI) کولای شي د مفصلونو د غوښن ناروغۍ یا «روماتیزم» پټې نښې تر درد مخکې وپېژني.\n▫️ د دې ناروغۍ بدلونونه د مفصلونو له درد او پړسوب کلونه مخکې په بدن کې پیل کېږي.\n▫️ ساینس پوهان هڅه کوي چې د جینونو، ژونديو حجرو، پوتینونو او چاپېریالي اغېزو مالومات سره یوځای کړي.\n▫️ د ماشین زده‌کړې او پرمختللي وسایل کولای شي دا پټې نښې او نمونې په ډېر دقت سره معلومې کړي.\n▫️ د دې څېړنو اصلي موخه دا ده چې ډاکټران وکولای شي مخکې له دې چې مفصلونو ته مستقل زیان ورسېږي، د ناروغۍ مخه ونیسي.\nپه پایله کې، که دا لارې چارې بريالۍ شي، نو د روماتیزم په څېر خودایمني ناروغیو د درملنې پر ځای به د هغو د مخنیوي لپاره یوه نوې لاره پرانیستل شي.",
 "img": "https://www.sciencedaily.com/images/1920/rheumatoid-arthritis-wrist-joint-pain.webp",
 "source": "ScienceDaily"
+},
+{
+"title": "د جمیل د تولبار تڼۍ",
+"summary": "د ګوګل جمیل (Gmail) په تولبار کې ډېرې داسې وړې نښې او تڼۍ شته چې ډېری خلک یې په کارولو نه پوهېږي، خو د بریښنالیکونو په چټک مدیریت کې ډېرې مرسته کوي. دلته د مهمو تڼیو لنډه لارښوونه ده:\n▫️ ارشیف (Archive): دا تڼۍ بریښنالیک له ان باکس څخه وباسي خو نه یې باسي، بلکې په ټولیزو بریښنالیکونو کې یې ساتي ترڅو په لټون کې پیدا شي.\n▫️ سپام راپور (Report spam): ناغوښتل شوي یا شکمن بریښنالیکونه د سپام فولډر ته استوي او ګوګل ته خبرداری ورکوي.\n▫️ ډیلټ (Delete): بریښنالیک کثافت دانۍ ته لیږي چې تر دېرشو ورځو وروسته په خپله پاکېږي.\n▫️ نالوستی بلل (Mark as unread): پرانستل شوی بریښنالیک بېرته د نالوستي په توګه په تور رنګ ښيي ترڅو وروسته ورته ځواب ورکړئ.\n▫️ فولډر ته لېږل او ټګ لګول (Move to and Label): لومړی یو بریښنالیک بلې برخې ته استوي، او دویم پرې ځانګړی نوم یا نښه لګوي.\n▫️ ځنډول (Snooze): بریښنالیک د یوې ځانګړې مودې لپاره پټوي او په ټاکلي وخت یې بېرته ان باکس ته راوړي.\n▫️ د دندو اضافه کول (Add to Tasks): بریښنالیک په مستقیم ډول د ګوګل په کارونو (Google Tasks) کې د یو یادښت په توګه ثبتوي.\nکه د دې نښو په مانا نه پوهېږئ، د جمیل په تنظیماتو (Settings) کې د تڼیو نومونه په متن بدلولی شئ.",
+"img": "https://www.engadget.com/img/gallery/what-do-the-icons-and-buttons-in-your-gmail-toolbar-actually-mean/l-intro-1796755467.jpg",
+"source": "Engadget"
 }
 ],
-"last_post_ts": 1797341274.9580169,
+"last_post_ts": 1797344413.0789976,
 "titles": [
 [
 "AI",
@@ -3264,6 +3266,21 @@
 "مصنوعي",
 "مفصلونو",
 "ځیرکتیا"
+],
+[
+"Gmail",
+"What",
+"actually",
+"buttons",
+"do",
+"icons",
+"mean",
+"toolbar"
+],
+[
+"تولبار",
+"تڼۍ",
+"جمیل"
 ]
 ],
 "log": [
@@ -4881,8 +4898,20 @@
 "source": "ScienceDaily",
 "cat": "روغتیا",
 "link": "https://www.sciencedaily.com/releases/2026/12/261213004652.htm"
+},
+{
+"t": "2026-12-15T14:20:13.079034+00:00",
+"title": "د جمیل د تولبار تڼۍ",
+"summary": "د ګوګل جمیل (Gmail) په تولبار کې ډېرې داسې وړې نښې او تڼۍ شته چې ډېری خلک یې په کارولو نه پوهېږي، خو د بریښنالیکونو په چټک مدیریت کې ډېرې مرسته کوي. دلته د مهمو تڼیو لنډه لارښوونه ده:\n▫️ ارشیف (Archive): دا تڼۍ بریښنالیک له ان باکس څخه وباسي خو نه یې باسي، بلکې په ټولیزو بریښنالیکونو کې یې ساتي ترڅو په لټون کې پیدا شي.\n▫️ سپام راپور (Report spam): ناغوښتل شوي یا شکمن بریښنالیکونه د سپام فولډر ته استوي او ګوګل ته خبرداری ورکوي.\n▫️ ډیلټ (Delete): بریښنالیک کثافت دانۍ ته لیږي چې تر دېرشو ورځو وروسته په خپله پاکېږي.\n▫️ نالوستی بلل (Mark as unread): پرانستل شوی بریښنالیک بېرته د نالوستي په توګه په تور رنګ ښيي ترڅو وروسته ورته ځواب ورکړئ.\n▫️ فولډر ته لېږل او ټګ لګول (Move to and Label): لومړی یو بریښنالیک بلې برخې ته استوي، او دویم پرې ځانګړی نوم یا نښه لګوي.\n▫️ ځنډول (Snooze): بریښنالیک د یوې ځانګړې مودې لپاره پټوي او په ټاکلي وخت یې بېرته ان باکس ته راوړي.\n▫️ د دندو اضافه کول (Add to Tasks): بریښنالیک په مستقیم ډول د ګوګل په کارونو (Google Tasks) کې د یو یادښت په توګه ثبتوي.\nکه د دې نښو په مانا نه پوهېږئ، د جمیل په تنظیماتو (Settings) کې د تڼیو نومونه په متن بدلولی شئ.",
+"img": "https://www.engadget.com/img/gallery/what-do-the-icons-and-buttons-in-your-gmail-toolbar-actually-mean/l-intro-1796755467.jpg",
+"imgs": [
+"https://www.engadget.com/img/gallery/what-do-the-icons-and-buttons-in-your-gmail-toolbar-actually-mean/l-intro-1796755467.jpg"
+],
+"source": "Engadget",
+"cat": "ټکنالوژي",
+"link": "https://www.engadget.com/2340195/what-gmail-icons-and-buttons-mean/"
 }
 ],
-"last_run": "2026-12-15T14:15:48.377519+00:00",
+"last_run": "2026-12-15T14:20:13.084322+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
