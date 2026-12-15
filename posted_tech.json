@@ -719,7 +719,6 @@
 ],
 "first_seen": {
 "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss": 1797263920.4483275,
-"https://9to5google.com/2026/12/14/aawireless-nano-android-auto-carplay-review/": 1797265118.8288252,
 "https://9to5google.com/2026/12/14/deals-galaxy-watch-9-ultra-2-kindle-airfly-drive/": 1797267051.0102298,
 "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/": 1797267767.6310418,
 "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/": 1797267767.6310418,
@@ -788,7 +787,9 @@
 "https://thenextweb.com/news/quantum-export-controls-helium-cooling-backside-power-chips": 1797348284.5654335,
 "https://www.theverge.com/tech/1056331/dia-browser-splits-ai": 1797348764.5414398,
 "https://9to5google.com/2026/12/15/lumines-arise-has-absolutely-entranced-me-on-quest-and-its-just-the-beginning-for-camouflaj/": 1797349000.364177,
-"https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/": 1797349000.364177
+"https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/": 1797349000.364177,
+"https://www.engadget.com/2340238/move-android-auto-taskbar-anywhere-simple-guide/": 1797349949.9427977,
+"https://www.gsmarena.com/apple_rumored_to_start_mass_production_of_iphone_18_18e_and_air_2_by_the_end_of_march-news-75918.php": 1797349949.9427977
 },
 "fb_queue": [
 {
@@ -4949,6 +4950,6 @@
 "link": "https://www.theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout"
 }
 ],
-"last_run": "2026-12-15T15:48:31.456255+00:00",
+"last_run": "2026-12-15T15:52:29.943743+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
