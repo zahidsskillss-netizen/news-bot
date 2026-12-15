@@ -869,9 +869,10 @@
 "https://shamshadnews.com/%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d9%be%d9%87-%d8%a7%da%93%d9%87-%d8%af-%d8%aa%d9%85%d8%a7%d8%b3-%da%89%d9%84%db%90-%da%85%d9%84%d9%88%d8%b1%d9%85%d9%87-%d9%86%d8%a7%d8%b3/",
 "https://www.bbc.com/pashto/articles/ck62pyjgpz1zo?at_medium=RSS&at_campaign=rss",
 "https://shamshadnews.com/%d8%af-%d9%bc%d8%b1%d8%a7%d9%86%d8%b3%d9%be%d9%88%d8%b1%d9%bc-%d8%a7%d9%88-%d9%87%d9%88%d8%a7%d9%8a%d9%8a-%da%86%d9%84%d9%86%d8%af-%d9%88%d8%b2%d8%a7%d8%b1%d8%aa-%d8%af-%d8%b9%d9%88%d8%a7%db%8c%d8%af/",
-"https://www.bbc.com/pashto/articles/ckedq39pqg33o?at_medium=RSS&at_campaign=rss"
+"https://www.bbc.com/pashto/articles/ckedq39pqg33o?at_medium=RSS&at_campaign=rss",
+"https://www.ariananews.af/ps/%d9%85%d9%84%d9%84-%d9%85%d8%aa%d8%ad%d8%af-%d8%a7%d8%b2-%da%a9%d8%a7%d9%87%d8%b4-%d8%b4%d9%85%d8%a7%d8%b1-%d9%86%db%8c%d8%a7%d8%b2%d9%85%d9%86%d8%af%d8%a7%d9%86-%da%a9%d9%85%da%a9%d9%87/"
 ],
-"last_run": "2026-12-15T08:23:04.220532+00:00",
+"last_run": "2026-12-15T08:28:04.400911+00:00",
 "titles": [
 [
 "اندېښ",
@@ -4967,18 +4968,37 @@
 "ښه",
 "کوم",
 "ګوتېرېش"
+],
+[
+"از",
+"افغانستان",
+"بشردوستانه",
+"خبر",
+"داد",
+"در",
+"سال",
+"شمار",
+"متحد",
+"ملل",
+"نیازمندان",
+"های",
+"کاهش",
+"کمک",
+"۲۰۲۷"
+],
+[
+"اړمنو",
+"به",
+"شمېر",
+"شي",
+"متحد",
+"ملل",
+"کسانو",
+"کم",
+"۲۰۲۷"
 ]
 ],
 "log": [
-{
-"t": "2026-11-26T06:38:01.731865+00:00",
-"title": "منځنۍ اسیا ته د افغان صادراتو کچه دوه برابره شوه",
-"summary": "د رسمي شمېرو له مخې، منځنۍ اسیا هېوادونو ته د افغانستان د صادراتو کچه د پام وړ زیاتوالی موندلی دی. په دې برخه کې شته ارقام ښيي چې صادرات دوه برابره لوړ شوي دي.",
-"img": "https://shamshadnews.com/wp-content/uploads/2026/11/افغان-ازبک-تجارت.jpg",
-"source": "شمشاد نیوز",
-"cat": "اقتصاد",
-"link": "https://shamshadnews.com/%d9%85%d9%86%da%81%d9%86%db%8d-%d8%a7%d8%b3%db%8c%d8%a7-%d8%aa%d9%87-%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d8%b5%d8%a7%d8%af%d8%b1%d8%a7%d8%aa%d9%88-%da%a9%da%86%d9%87/"
-},
 {
 "t": "2026-11-26T06:46:27.489297+00:00",
 "title": "ملګري ملتونه: راستانه شوي کډوال له سختو ستونزو سره مخ دي",
@@ -6967,11 +6987,31 @@
 "source": "بي بي سي پښتو",
 "cat": "نړۍ",
 "link": "https://www.bbc.com/pashto/articles/ckedq39pqg33o?at_medium=RSS&at_campaign=rss"
+},
+{
+"t": "2026-12-15T08:28:04.395587+00:00",
+"title": "ملل متحد: په ۲۰۲۷ کې به د اړمنو کسانو شمېر کم شي",
+"summary": "ملګرو ملتونو ویلي چې په افغانستان کې به په ۲۰۲۷ کال کې د بشري مرستو اړمنو کسانو ټولټال شمېر کم شي. خو د سازمان په خبره، د بحران کچه پیاوړې شوې او په دې ترڅ کې ۷.۵ میلیونه کسان له سختو اړتیاوو سره مخ دي، چې دا شمېره د تېر کال په پرتله ۳۰ سلنه زیاتوالی ښيي.",
+"img": "https://www.ariananews.af/wp-content/uploads/2025/10/Afghanistan-aid-cut.jpg",
+"imgs": [
+"https://www.ariananews.af/wp-content/uploads/2025/10/Afghanistan-aid-cut.jpg"
+],
+"source": "اریانا نیوز پښتو",
+"cat": "ټولنه",
+"link": "https://www.ariananews.af/ps/%d9%85%d9%84%d9%84-%d9%85%d8%aa%d8%ad%d8%af-%d8%a7%d8%b2-%da%a9%d8%a7%d9%87%d8%b4-%d8%b4%d9%85%d8%a7%d8%b1-%d9%86%db%8c%d8%a7%d8%b2%d9%85%d9%86%d8%af%d8%a7%d9%86-%da%a9%d9%85%da%a9%d9%87/"
 }
 ],
 "first_seen": {
 "https://www.ariananews.af/ps/%d9%be%d9%88%d8%aa%db%8c%d9%86-%d8%af%db%90-%d8%af-%d8%a7%d9%88%da%a9%d8%b1%d8%a7%db%8c%d9%86-%d8%ac%da%ab%da%93%d9%87-%d9%be%d8%a7%db%8c-%d8%aa%d9%87-%d9%88%d8%b1%d8%b3%d9%88%d9%8a-%d9%84%d9%88/": 1797321509.3025663,
 "https://www.ariananews.af/ps/%d9%85%d9%84%d9%84-%d9%85%d8%aa%d8%ad%d8%af-%d8%a7%d8%b2-%da%a9%d8%a7%d9%87%d8%b4-%d8%b4%d9%85%d8%a7%d8%b1-%d9%86%db%8c%d8%a7%d8%b2%d9%85%d9%86%d8%af%d8%a7%d9%86-%da%a9%d9%85%da%a9%d9%87/": 1797321753.1241608
 },
-"last_post_ts": 1797322011.7976725
+"last_post_ts": 1797323284.3955426,
+"fb_queue": [
+{
+"title": "ملل متحد: په ۲۰۲۷ کې به د اړمنو کسانو شمېر کم شي",
+"summary": "ملګرو ملتونو ویلي چې په افغانستان کې به په ۲۰۲۷ کال کې د بشري مرستو اړمنو کسانو ټولټال شمېر کم شي. خو د سازمان په خبره، د بحران کچه پیاوړې شوې او په دې ترڅ کې ۷.۵ میلیونه کسان له سختو اړتیاوو سره مخ دي، چې دا شمېره د تېر کال په پرتله ۳۰ سلنه زیاتوالی ښيي.",
+"img": "https://www.ariananews.af/wp-content/uploads/2025/10/Afghanistan-aid-cut.jpg",
+"source": "اریانا نیوز پښتو"
+}
+]
 }
