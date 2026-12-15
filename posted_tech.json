@@ -761,7 +761,6 @@
 "https://www.engadget.com/2346308/meta-fined-295-million-for-boxing-out-french-ad-company/": 1797336463.2930026,
 "https://9to5google.com/2026/12/15/googles-gemini-agent-will-win-because-its-already-everywhere/": 1797338122.6752493,
 "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/": 1797338606.7517905,
-"https://thenextweb.com/news/pope-leo-ban-autonomous-weapons-ai-rules": 1797340499.9281895,
 "https://www.engadget.com/2340190/how-to-schedule-texts-iphone-android/": 1797340738.5743334,
 "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/": 1797340738.5743334,
 "https://thenextweb.com/news/italy-backs-iceye-avio-bid-leonardo-stake": 1797341212.2672935,
@@ -785,7 +784,8 @@
 "https://thenextweb.com/news/irregular-ai-testing-lab-200m-series-b-1-5bn-valuation": 1797346540.2331789,
 "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/": 1797346781.4902544,
 "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/": 1797347497.7575736,
-"https://9to5google.com/2026/12/15/three-garmin-watches-are-now-under-200-for-a-limited-time-and-several-more-are-just-250/": 1797347802.3398383
+"https://9to5google.com/2026/12/15/three-garmin-watches-are-now-under-200-for-a-limited-time-and-several-more-are-just-250/": 1797347802.3398383,
+"https://thenextweb.com/news/quantum-export-controls-helium-cooling-backside-power-chips": 1797348284.5654335
 },
 "fb_queue": [
 {
@@ -4946,6 +4946,6 @@
 "link": "https://www.theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout"
 }
 ],
-"last_run": "2026-12-15T15:20:42.524253+00:00",
+"last_run": "2026-12-15T15:24:44.566495+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
