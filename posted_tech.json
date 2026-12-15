@@ -724,8 +724,6 @@
 "https://9to5google.com/2026/12/14/deals-galaxy-watch-9-ultra-2-kindle-airfly-drive/"
 ],
 "first_seen": {
-"https://9to5google.com/2026/12/14/deals-galaxy-watch-9-ultra-2-kindle-airfly-drive/": 1797267051.0102298,
-"https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/": 1797267767.6310418,
 "https://9to5google.com/2026/12/14/gemini-app-agent/": 1797267767.6310418,
 "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/": 1797268001.3086913,
 "https://arstechnica.com/cars/2026/12/thought-regular-cars-were-extinct-the-nissan-sentra-says-otherwise/": 1797269251.6079662,
@@ -795,7 +793,9 @@
 "https://9to5google.com/2026/12/15/a-new-nvidia-shield-tv-could-be-coming-soon/": 1797351013.7983274,
 "https://www.engadget.com/2340242/android-17-privacy-feature-only-for-some-users-ai-seal/": 1797351726.509517,
 "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch": 1797352431.7226071,
-"https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots": 1797353381.0215018
+"https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots": 1797353381.0215018,
+"https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/": 1797353616.823196,
+"https://9to5google.com/2026/12/15/deals-pixel-watch-5-sony-1000xm4c-amazon-bee-ai/": 1797353616.823196
 },
 "fb_queue": [
 {
@@ -4993,6 +4993,6 @@
 "link": "https://www.gsmarena.com/apple_rumored_to_start_mass_production_of_iphone_18_18e_and_air_2_by_the_end_of_march-news-75918.php"
 }
 ],
-"last_run": "2026-12-15T16:49:41.022675+00:00",
+"last_run": "2026-12-15T16:53:36.824596+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
