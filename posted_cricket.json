@@ -1159,16 +1159,13 @@
 "https://news.google.com/rss/articles/CBMieEFVX3lxTE4yZFNfRUprV2t3bnRZd3lLTlhCOXdxbnRuR3hYNmprTV9GNkZWQ2FURFhFSjZqaE5jY3NudUMwZEFfM0kyWFhkOUVqeTNTZWF3b0VoR2NUVHZacTlPQXo0Ylc4RGR6U3NVS0ZmUnRpcHY2LTVYaHNVVw?oc=5",
 "https://news.google.com/rss/articles/CBMickFVX3lxTE5mcFFOVnlXdXNmcC16YzFNNDJra3BWUlhVZjQzdmFQOC10Q0hneERIaG1uU3RtN3ZlekpsSk5XT19SbVdDUC1ROG42WmFYYmpOSzRVaGxuYkNIYVNENU9qeTV0N1B5MmtFMjBPUS1RdzEyZw?oc=5",
 "https://www.bbc.co.uk/sport/cricket/articles/cmd71qg7yj8vo?at_medium=RSS&at_campaign=rss",
-"https://news.google.com/rss/articles/CBMiT0FVX3lxTE52ei16N19kZllYcGstZjJUaVZGUTlYVEtHRXVKeWdOazFjR2lsTUd0N0dlMm5pdEEydVZkNElOZ1diQVJ2OHJvYW1nVDhxV00?oc=5"
+"https://news.google.com/rss/articles/CBMiT0FVX3lxTE52ei16N19kZllYcGstZjJUaVZGUTlYVEtHRXVKeWdOazFjR2lsTUd0N0dlMm5pdEEydVZkNElOZ1diQVJ2OHJvYW1nVDhxV00?oc=5",
+"https://www.cricinfo.com/ci/content/story/1567151.html?ex_cid=OTC-RSS"
 ],
-"first_seen": {},
-"fb_queue": [
-{
-"title": "د سیډني تندر او اډلایډ سټرایکرز یوه ورځنۍ لوبه",
-"summary": "د کرکټ په روانو سیالیو کې د سیډني تندر او اډلایډ سټرایکرز ترمنځ مهمه لوبه تر سره کېږي. د دواړو لوبډلو ترمنځ دا سیالي په کینبرا کې په مینوکا اوول لوبغالي کې ترسره کېږي. ټاکل شوې ده چې دواړه لوري د بریا لپاره خپله بشپړه چمتووالی وښيي. کرکټ مینه وال د دې لوبې په پایلو او د لوبغاړو په شخصي کارکردګۍ ډېر تمرکز لري. د دې میدان او پچ شرایطو ته په ککتوس سره، لوبډلې هڅه کوي چې خپله تګلاره په سمه توګه پلي کړي. د لوبې وروستۍ پایله به د دواړو لوبډلو پر راتلونکي دریځ اغېز وکړي.",
-"img": "https://media.crictracker.com/media/attachments/1767592258308_FotoJet---2026-01-05T112033.jpeg",
-"source": "CricTracker"
+"first_seen": {
+"https://www.cricinfo.com/ci/content/story/1567151.html?ex_cid=OTC-RSS": 1797358762.0148036
 },
+"fb_queue": [
 {
 "title": "د کوهلي په اړه د اشوین څرګندونې",
 "summary": "د هند کرکټ ټوبډلې پخواني او وتلي لوبغاړي ویرات کوهلي د سریلانکا پر وړاندې په لومړۍ یو ورځنۍ لوبه کې په زړه پورې سلیزه ووهله او د پام وړ لوبه یې نندارې ته وړاندې کړه. د دې په غبرګون کې، د هند بل وتلي سپنر رویچندرن اشوین د کوهلي د لوبې ستاینه وکړه. اشوین څرګنده کړه چې ویرات اوس مهال یوازې له کرکټ څخه خوند اخلي او په میدان کې د ښې لوبې کولو له لارې هڅه کوي یو ځانګړی ټکی ثابت کړي. د یادونې وړ ده چې د کوهلي دا په زړه پورې سلیزه د کرکټ په نړۍ کې د ګڼو پخوانیو لوبغاړو او مینه والو لخوا په پرله پسې توګه ستایل کیږي.",
@@ -1342,34 +1339,16 @@
 "summary": "د انګلستان ټېسټ لوبډلې پخواني کپتان جو روټ د خپل نیکه ډون د مړینې په غبرګون کې خپله ژوره خواشیني څرګنده کړې ده. نوموړي ویلي چې د خپل کرکټ په پرمختګ او بریاوو کې د خپل نیکه له سترې اغېزې او ملاتړه ډېر منندوی دی. دغه پېښه د روانې اونۍ په ترڅ کې شوې ده. روټ زیاته کړې چې نیکه یې د هغه په شخصي او ورزشي ژوند کې خورا مهم رول درلود. د انګلستان د کرکټ ټولنې او مینه والو هم د نوموړي په مړینه خواشیني څرګنده کړې ده.",
 "img": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/a5cd/live/298627f0-f8ab-11f1-94a5-a7bbb50a8a75.jpg",
 "source": "BBC Sport"
+},
+{
+"title": "لیام لېوینګسټون د آی پي اېل پرېښودو په درشل کې",
+"summary": "د انګلستان نامتو آل راونډر لیام لېوینګسټون ښايي د کراچۍ کینګز لوبډلې سره د یو تر لاسه شوي غټ او څو کلن مالي قرارداد له امله د هند غوره لیګ (آی پي اېل) پریږدي. د راپورونو له مخې، نوموړی به د پاکستان سوپر لیګ (پي ایس ایل) په راتلونکو سیالیو کې د یوې مستقیمې او لوړې معاوضې په بدل کې د کراچۍ کینګز استازیتوب وکړي. د انګلیسي دې ستوري پرېکړه د کرکټ په نړۍ کې د ځینو لوبغاړو لېوالتیا د پي ایس ایل لوري ته په ډاګه کوي. دغه غټ قرارداد به د لېوینګسټون په ورزشي ژوند کې یو مهم بدلون وګڼل شي. کراچۍ کینګز تمه لري چې د نوموړي په پاتې کېدو او راتګ سره به خپله لوبډله نوره هم پیاوړې کړي.",
+"img": "http://p.imgci.com/db/PICTURES/CMS/398500/398515.jpg",
+"source": "ESPNcricinfo"
 }
 ],
-"last_post_ts": 1797356789.7813663,
+"last_post_ts": 1797358779.839736,
 "titles": [
-[
-"Australia",
-"New",
-"Zealand",
-"all",
-"but",
-"done",
-"for",
-"have",
-"make",
-"not",
-"selections",
-"sense"
-],
-[
-"استرالیا",
-"شاملېدل",
-"غوره",
-"لوبغاړو",
-"لوبډله",
-"نیوزیلینډ",
-"وړاندې",
-"ځینو"
-],
 [
 "Cheteshwar",
 "Cummins",
@@ -6005,24 +5984,29 @@
 "روټ",
 "مننه",
 "نیکه"
+],
+[
+"IPL",
+"Karachi",
+"Kings",
+"Liam",
+"Livingstone",
+"contract",
+"leaving",
+"offer",
+"verge"
+],
+[
+"آی",
+"اېل",
+"درشل",
+"لیام",
+"لېوینګسټون",
+"پرېښودو",
+"پي"
 ]
 ],
 "log": [
-{
-"t": "2026-12-06T11:45:42.557979+00:00",
-"title": "د سنګو پر ځای د ابهیشک ساتل؛ د اکاش نظر",
-"summary": "اکاش چوپړا څرګنده کړې چې د سریلانکا پر وړاندې د شل اوریزو لوبو لپاره د هند په لوبډله کې ولې سنګو ته ځای نه دی ورکړل شوی. د نوموړي په باور، د ابهیشک شرما اوسنی فارم او د ځوانو لوبغاړو راتګ د دې لامل شو چې سنګو له دغه نوملړه پاتې شي.",
-"img": "https://media.crictracker.com/media/attachments/1782970009371_Untitled-design---2026-07-02T105612.jpeg",
-"imgs": [
-"https://media.crictracker.com/media/attachments/1782970009371_Untitled-design---2026-07-02T105612.jpeg",
-"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fverified_badge.d38dfdcb.png&amp;w=40&amp;q=75",
-"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75",
-"https://media.crictracker.com/web/small/media/attachments/1774527890853_FotoJet-(2)-(1).webp"
-],
-"source": "CricTracker",
-"cat": "کرکټ",
-"link": "https://www.crictracker.com/cricket-news/india-could-have-dropped-abhishek-for-sanju-but-aakash-chopras-stunning-take-on-samsons-t20i-omission/"
-},
 {
 "t": "2026-12-06T11:58:08.435465+00:00",
 "title": "د پاکستان ځوان لوبغاړی په عجیبه توګه وسوځېد",
@@ -8084,9 +8068,21 @@
 "source": "BBC Sport",
 "cat": "کرکټ",
 "link": "https://www.bbc.co.uk/sport/cricket/articles/cmd71qg7yj8vo?at_medium=RSS&at_campaign=rss"
+},
+{
+"t": "2026-12-15T18:19:39.839774+00:00",
+"title": "لیام لېوینګسټون د آی پي اېل پرېښودو په درشل کې",
+"summary": "د انګلستان نامتو آل راونډر لیام لېوینګسټون ښايي د کراچۍ کینګز لوبډلې سره د یو تر لاسه شوي غټ او څو کلن مالي قرارداد له امله د هند غوره لیګ (آی پي اېل) پریږدي. د راپورونو له مخې، نوموړی به د پاکستان سوپر لیګ (پي ایس ایل) په راتلونکو سیالیو کې د یوې مستقیمې او لوړې معاوضې په بدل کې د کراچۍ کینګز استازیتوب وکړي. د انګلیسي دې ستوري پرېکړه د کرکټ په نړۍ کې د ځینو لوبغاړو لېوالتیا د پي ایس ایل لوري ته په ډاګه کوي. دغه غټ قرارداد به د لېوینګسټون په ورزشي ژوند کې یو مهم بدلون وګڼل شي. کراچۍ کینګز تمه لري چې د نوموړي په پاتې کېدو او راتګ سره به خپله لوبډله نوره هم پیاوړې کړي.",
+"img": "http://p.imgci.com/db/PICTURES/CMS/398500/398515.jpg",
+"imgs": [
+"http://p.imgci.com/db/PICTURES/CMS/398500/398515.jpg"
+],
+"source": "ESPNcricinfo",
+"cat": "کرکټ",
+"link": "https://www.cricinfo.com/ci/content/story/1567151.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-15T18:15:19.345407+00:00",
+"last_run": "2026-12-15T18:19:39.845261+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
