@@ -875,9 +875,10 @@
 "https://shamshadnews.com/%d9%bc%d9%88%d9%84%da%ab%d9%bc%d9%88-%d9%88%d8%b2%d8%a7%d8%b1%d8%aa-%d8%af-%db%b2%db%b0-%d9%85%db%8c%d9%84%db%8c%d8%a7%d8%b1%d8%af%d9%87-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%db%8c%d9%88-%d9%be%d9%87-%d8%a7/",
 "https://www.bbc.com/pashto/articles/cmz9d8x4d92eo?at_medium=RSS&at_campaign=rss",
 "https://shamshadnews.com/%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d8%a7%d9%88%d8%b2%d8%a8%db%90%da%a9-%d8%b3%d9%88%d8%af%d8%a7%da%ab%d8%b1%d9%88-%d8%af-%db%b4%db%b4-%d9%85%db%8c%d9%84%db%8c%d9%88%d9%86%d9%87-%da%89%d8%a7/",
-"https://shamshadnews.com/%db%b1%db%b9%db%b0-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d8%b4%d8%b1%da%a9%d8%aa%d9%88%d9%86%d9%87-%d9%84%d9%87-%d8%aa%d8%b1%da%a9%d9%85%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%da%ab%d8%a7%d8%b2%d9%88-%d9%be/"
+"https://shamshadnews.com/%db%b1%db%b9%db%b0-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d8%b4%d8%b1%da%a9%d8%aa%d9%88%d9%86%d9%87-%d9%84%d9%87-%d8%aa%d8%b1%da%a9%d9%85%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%da%ab%d8%a7%d8%b2%d9%88-%d9%be/",
+"https://www.bbc.com/pashto/articles/cm4gn1z403vyo?at_medium=RSS&at_campaign=rss"
 ],
-"last_run": "2026-12-15T10:52:17.609277+00:00",
+"last_run": "2026-12-15T10:56:38.418275+00:00",
 "titles": [
 [
 "اندېښ",
@@ -5083,18 +5084,28 @@
 "سوداګرو",
 "لویه",
 "پانګونه"
+],
+[
+"افغان",
+"انګلیسي",
+"شي",
+"لوبغاړي",
+"لوبېدو",
+"منع",
+"ښايي",
+"کرېکټ"
+],
+[
+"افغان",
+"انګلستان",
+"شي",
+"لوبغاړي",
+"محروم",
+"ښايي",
+"کرېکټ"
 ]
 ],
 "log": [
-{
-"t": "2026-11-26T10:42:13.253714+00:00",
-"title": "نړۍ کې پر هرو درېیو ښځو یوې تاوتریخوالی لیدلی",
-"summary": "د نومبر ۲۵مه د ښځو پر وړاندې د تاوتریخوالي د مخنیوي نړیواله ورځ ده. د ملګرو ملتونو د معلوماتو له مخې، په نړیواله کچه له هرو درېیو ښځو او نجونو یوې یې جنسیتي تاوتریخوالی تجربه کړی دی. دغه ورځ هر کال د یوې ۱۶ ورځني کمپاین په ترڅ کې د ښځو د حقونو د خوندي کولو لپاره نمانځل کېږي.",
-"img": "https://shamshadnews.com/wp-content/uploads/2026/11/د-ښځو-پر-وړاندې-تاوتریخوالی.jpg",
-"source": "شمشاد نیوز",
-"cat": "ټولنه",
-"link": "https://shamshadnews.com/%d9%86%da%93%db%8d-%da%a9%db%90-%d9%84%d9%87-%d9%87%d8%b1%d9%88-%d8%af%d8%b1%db%90%db%8c%d9%88-%da%9a%da%81%d9%88-%d8%a7%d9%88-%d9%86%d8%ac%d9%88%d9%86%d9%88%d8%8c-%db%8c%d9%88%db%90-%db%8c%db%90/"
-},
 {
 "t": "2026-11-26T11:10:22.122113+00:00",
 "title": "مولانا فضل الرحمان په ټول هېواد کې د لاریونونو غوښتنه وکړه",
@@ -7098,11 +7109,35 @@
 "source": "شمشاد نیوز",
 "cat": "اقتصاد",
 "link": "https://shamshadnews.com/%db%b1%db%b9%db%b0-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d8%b4%d8%b1%da%a9%d8%aa%d9%88%d9%86%d9%87-%d9%84%d9%87-%d8%aa%d8%b1%da%a9%d9%85%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%da%ab%d8%a7%d8%b2%d9%88-%d9%be/"
+},
+{
+"t": "2026-12-15T10:56:38.414903+00:00",
+"title": "افغان کرېکټ لوبغاړي ښايي په انګلستان کې محروم شي",
+"summary": "د انګلستان او وېلز کرېکټ بورډ ښايي افغان لوبغاړو ته په کورنیو سیالیو کې د ګډون اجازه ورنکړي. د راپورونو له مخې، دا پرېکړه به د هغو لسو افغان لوبغاړو پر لوبو اغېز وکړي چې په انګلیسي لیګونو کې اخیستل شوي دي.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/4d92/live/42e93d80-f875-11f1-a177-cdd300155b36.jpg",
+"imgs": [
+"https://ichef.bbci.co.uk/news/1200/branded_pashto/4d92/live/42e93d80-f875-11f1-a177-cdd300155b36.jpg",
+"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/1c70/live/55717ed0-f7c7-11f1-9602-df1e2a6c7f07.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1d8c/live/054674b0-f858-11f1-8532-635291c868b6.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/d1c1/live/11ed36d0-f7eb-11f1-bed7-af006d689428.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/46c6/live/dc7b7350-f80c-11f1-9dcf-49b55003954b.jpg.webp"
+],
+"source": "بي بي سي پښتو",
+"cat": "کرکټ",
+"link": "https://www.bbc.com/pashto/articles/cm4gn1z403vyo?at_medium=RSS&at_campaign=rss"
 }
 ],
 "first_seen": {
 "https://www.ariananews.af/ps/%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%da%a9%d8%b1%da%a9%d9%bc%d9%84%d9%88%d8%a8%d8%ba%d8%a7%da%93%d9%8a-%da%9a%d8%a7%d9%8a%d9%8a-%d8%af-%d8%a7%d9%86%da%ab%d9%84%d8%b3%d8%aa%d8%a7%d9%86-%d9%be%d9%87/": 1797331455.9656217,
 "https://www.bbc.com/pashto/articles/cm4gn1z403vyo?at_medium=RSS&at_campaign=rss": 1797331692.273365
 },
-"last_post_ts": 1797330980.0821319
+"last_post_ts": 1797332198.4148645,
+"fb_queue": [
+{
+"title": "افغان کرېکټ لوبغاړي ښايي په انګلستان کې محروم شي",
+"summary": "د انګلستان او وېلز کرېکټ بورډ ښايي افغان لوبغاړو ته په کورنیو سیالیو کې د ګډون اجازه ورنکړي. د راپورونو له مخې، دا پرېکړه به د هغو لسو افغان لوبغاړو پر لوبو اغېز وکړي چې په انګلیسي لیګونو کې اخیستل شوي دي.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/4d92/live/42e93d80-f875-11f1-a177-cdd300155b36.jpg",
+"source": "بي بي سي پښتو"
+}
+]
 }
