@@ -1164,10 +1164,7 @@
 "https://www.cricinfo.com/ci/content/story/1567150.html?ex_cid=OTC-RSS",
 "https://news.google.com/rss/articles/CBMid0FVX3lxTE55M0VpbjluU1d3Q05hdmRRSEtEVG9lMkN3Yk41MHJSMnlKV0hyNFlxQ0VBV2l2UGdFLVg2b1V5OTFTZ200U3dLanF3YVo5TGRWMUt3eXdoZDd3T2lmYTFOeUxaYjJkNHFpdU85emU4TjRDYlFwNHZn?oc=5"
 ],
-"first_seen": {
-"https://www.cricinfo.com/ci/content/story/1567150.html?ex_cid=OTC-RSS": 1797359019.9897997,
-"https://news.google.com/rss/articles/CBMid0FVX3lxTE55M0VpbjluU1d3Q05hdmRRSEtEVG9lMkN3Yk41MHJSMnlKV0hyNFlxQ0VBV2l2UGdFLVg2b1V5OTFTZ200U3dLanF3YVo5TGRWMUt3eXdoZDd3T2lmYTFOeUxaYjJkNHFpdU85emU4TjRDYlFwNHZn?oc=5": 1797359510.4982255
-},
+"first_seen": {},
 "fb_queue": [
 {
 "title": "د کوهلي په اړه د اشوین څرګندونې",
@@ -8085,7 +8082,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1567151.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-15T18:31:58.703960+00:00",
+"last_run": "2026-12-15T18:36:16.417976+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
