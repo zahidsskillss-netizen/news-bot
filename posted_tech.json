@@ -802,7 +802,6 @@
 "https://www.engadget.com/2340242/android-17-privacy-feature-only-for-some-users-ai-seal/": 1797351726.509517,
 "https://thenextweb.com/news/qualcomm-completes-aimotive-acquisition-stellantis": 1797353854.9977376,
 "https://www.gsmarena.com/mingchi_kuo_openais_first_hardware_device_delayed_to_q2-news-75919.php": 1797354427.5778248,
-"https://www.theverge.com/tech/1056241/apple-home-collection-lg-indoor-camera-hands-on": 1797354670.1303372,
 "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/": 1797354670.1303372,
 "https://thenextweb.com/news/ibm-research-nvidia-kumo-missing-data-rad-tfm": 1797354909.6661766,
 "https://www.engadget.com/2340276/mac-new-purpose-as-home-server/": 1797355395.2897675,
@@ -826,7 +825,8 @@
 "https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal": 1797367244.036421,
 "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/": 1797367945.505216,
 "https://9to5google.com/2026/12/15/android-canary-2612/": 1797368422.0460558,
-"https://www.engadget.com/2340487/why-you-should-never-throw-old-power-banks-in-trash/": 1797368909.4892635
+"https://www.engadget.com/2340487/why-you-should-never-throw-old-power-banks-in-trash/": 1797368909.4892635,
+"https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal": 1797369149.110774
 },
 "fb_queue": [
 {
@@ -5202,6 +5202,6 @@
 "link": "https://www.gsmarena.com/iphone_20_pro_may_get_a_titanium_camera_plateau_with_ceramic_used_only_on_the_inside-news-75921.php"
 }
 ],
-"last_run": "2026-12-15T21:08:29.490161+00:00",
+"last_run": "2026-12-15T21:12:29.111840+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
