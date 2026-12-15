@@ -728,7 +728,6 @@
 "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/": 1797270697.246858,
 "https://arstechnica.com/gaming/2026/12/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement/": 1797271182.5474577,
 "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/": 1797272396.5919442,
-"https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability": 1797273818.1725464,
 "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use": 1797275041.5733297,
 "https://www.engadget.com/2339591/how-much-512-gb-ssd-cost-2016-vs-2026/": 1797275041.5733297,
 "https://9to5google.com/2026/12/14/libernovo-omni-pro-review/": 1797275041.5733297,
@@ -754,7 +753,6 @@
 "https://www.gsmarena.com/honor_magic9_lite_is_coming_alongside_the_lite_new_certifications_reveal-news-75905.php": 1797296494.619525,
 "https://www.gsmarena.com/deals_sony_wireless_headphones_overear_and_tws_are_on_sale_at_amazon_us-news-75901.php": 1797296494.619525,
 "https://www.gsmarena.com/samsung_reportedly_moves_hbm4e_mass_production_up_to_march-news-75906.php": 1797296494.619525,
-"https://www.gsmarena.com/this_is_what_samsungs_rollable_slidable_display_phone_will_probably_be_called-news-75902.php": 1797296494.619525,
 "https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power/": 1797332421.9824994,
 "https://www.gsmarena.com/entire_iphone_20_pro_lineup_tipped_to_be_esim_only-news-75913.php": 1797332421.9824994,
 "https://www.ariananews.af/ps/%d8%af-%d9%85%db%8c%d9%bc%d8%a7-%d8%a7%d9%88-%d9%85%d8%a7%db%8c%da%a9%d8%b1%d9%88%d8%b3%d8%a7%d9%81%d9%bc-%d8%a7%d8%b2%d9%88%d8%b1-%d8%aa%d8%ae%d9%86%db%8c%da%a9%d9%8a-%d8%b3%d8%aa%d9%88%d9%86%d8%b2/": 1797332890.2048683,
@@ -780,7 +778,9 @@
 "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/": 1797343422.7222588,
 "https://www.engadget.com/2346239/apple-home-collection-available/": 1797343660.0959778,
 "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss": 1797343660.0959778,
-"https://thenextweb.com/news/act-security-pickbucket-vulnerability-storage": 1797343660.0959778
+"https://thenextweb.com/news/act-security-pickbucket-vulnerability-storage": 1797343660.0959778,
+"https://www.theverge.com/tech/1056353/apple-mac-mini-assembly-houston": 1797344885.7523043,
+"https://thenextweb.com/news/antares-465m-series-d-4bn-valuation-nuclear-reactors": 1797344885.7523043
 },
 "fb_queue": [
 {
@@ -4911,6 +4911,6 @@
 "link": "https://www.engadget.com/2340195/what-gmail-icons-and-buttons-mean/"
 }
 ],
-"last_run": "2026-12-15T14:24:06.094951+00:00",
+"last_run": "2026-12-15T14:28:05.753568+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
