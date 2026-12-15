@@ -1175,16 +1175,13 @@
 "https://news.google.com/rss/articles/CBMiekFVX3lxTFB4SlNaVnhBLVZDbXZRYUpLbTYwcEZwYlVlRmM3WDlnLUhVdWdLTE9XOFZkR0Raa1ZSYXhmaHM4cXJzV3NITkQtTGFFa0RmQ0tTakNYM2RVUS12Q3dlN3UyQkxyN2tqNmdaNjVSeEoydFhocWZrSWNyTHln?oc=5",
 "https://news.google.com/rss/articles/CBMiX0FVX3lxTE94Rnp3NWxPRHBualNHV0l1d2FKUXBieFNSRkttVU1pWUVIcFpqc3Rxd2dDYVpnRVF6STJ6OTZYQV9rSHlreDRNaVN4ZGJyTzZRTzBBdkdtQVFEd25EYXJ3?oc=5",
 "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FTktyRk9jNFlMMktxWk1CNkQta0FsNllUV1R3SDllUV85NEVOeDdPV0R6QndZaUpFdjBTNkYtdzhUeVNMLVlCX1BoRjNoclpUSXpTVFQtQWJBS0piMkpINUt6VDRidTBzN2ZIRTV4NHBMaTBwNmhCRFN3?oc=5",
-"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQend0TFdhSnEwcXhrNWUzZFJLNlM5Q0JGamlhZDhpTFd3VHEzUWttUXlHOEE4VURyTnB0NlhmXzlDNlhZRmdiZzRkNEtJMEg2SlNBb2IwSTNYSzBjWkt2NFZSV1JNNmVtY1haNzJtN19uUFNVNTZtM3RENXdwVExZbFdGT1NNMWFGNjBpQW1ucm5xLVRVOFpHR2lJYVp3WUlGMlpuOG5zOHp6MTZndVA5MC1mTHI2c0hURU1R?oc=5"
+"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQend0TFdhSnEwcXhrNWUzZFJLNlM5Q0JGamlhZDhpTFd3VHEzUWttUXlHOEE4VURyTnB0NlhmXzlDNlhZRmdiZzRkNEtJMEg2SlNBb2IwSTNYSzBjWkt2NFZSV1JNNmVtY1haNzJtN19uUFNVNTZtM3RENXdwVExZbFdGT1NNMWFGNjBpQW1ucm5xLVRVOFpHR2lJYVp3WUlGMlpuOG5zOHp6MTZndVA5MC1mTHI2c0hURU1R?oc=5",
+"https://www.bbc.co.uk/sport/cricket/articles/c6kg7lkv77mpo?at_medium=RSS&at_campaign=rss"
 ],
-"first_seen": {},
-"fb_queue": [
-{
-"title": "د کوهلي په اړه د اشوین څرګندونې",
-"summary": "د هند کرکټ ټوبډلې پخواني او وتلي لوبغاړي ویرات کوهلي د سریلانکا پر وړاندې په لومړۍ یو ورځنۍ لوبه کې په زړه پورې سلیزه ووهله او د پام وړ لوبه یې نندارې ته وړاندې کړه. د دې په غبرګون کې، د هند بل وتلي سپنر رویچندرن اشوین د کوهلي د لوبې ستاینه وکړه. اشوین څرګنده کړه چې ویرات اوس مهال یوازې له کرکټ څخه خوند اخلي او په میدان کې د ښې لوبې کولو له لارې هڅه کوي یو ځانګړی ټکی ثابت کړي. د یادونې وړ ده چې د کوهلي دا په زړه پورې سلیزه د کرکټ په نړۍ کې د ګڼو پخوانیو لوبغاړو او مینه والو لخوا په پرله پسې توګه ستایل کیږي.",
-"img": "https://media.crictracker.com/media/attachments/1797159405082_FotoJet-(1).jpeg",
-"source": "CricTracker"
+"first_seen": {
+"https://www.bbc.co.uk/sport/cricket/articles/c6kg7lkv77mpo?at_medium=RSS&at_campaign=rss": 1797379000.236264
 },
+"fb_queue": [
 {
 "title": "نوي زیلینډ د بنګله‌دېش پر وړاندې شل اوریزه لړۍ وګټله",
 "summary": "نوي زیلینډ کرکټ لوبډلې په وروستۍ شل اوریزه لوبه کې د بنګله‌دېش پر وړاندې په زړه پورې بریا خپله کړه. کوربه لوبډلې په ټاکلو شلو اورونو کې د ۱۷۷ منډو هدف وټاکه. بنګله‌دېش لوبډله د یاد هدف په ځواب کې پاتې راغله او لوبه یې د ۶۰ منډو په توپیر بایلوده. د دې بریا په ترڅ کې نوي زیلینډ په بشپړ ډول د شل اوریزو لوبو لړۍ خپله کړه. بنګله‌دېشي لوبغاړي ونه توانېدل چې د سیالې لوبډلې پر وړاندې کومه ځانګړې ننداره وړاندې کړي. د نوي زیلینډ توپ اچوونکو او توپ وهونکو په دې بریا کې مهم رول ولوباوه. په دې توګه کوربه لوبډلې په روانه لړۍ کې خپله بشپړه برتری ثابته کړه.",
@@ -1358,35 +1355,16 @@
 "summary": "د انګلستان نامتو آل راونډر لیام لېوینګسټون ښايي د کراچۍ کینګز لوبډلې سره د یو تر لاسه شوي غټ او څو کلن مالي قرارداد له امله د هند غوره لیګ (آی پي اېل) پریږدي. د راپورونو له مخې، نوموړی به د پاکستان سوپر لیګ (پي ایس ایل) په راتلونکو سیالیو کې د یوې مستقیمې او لوړې معاوضې په بدل کې د کراچۍ کینګز استازیتوب وکړي. د انګلیسي دې ستوري پرېکړه د کرکټ په نړۍ کې د ځینو لوبغاړو لېوالتیا د پي ایس ایل لوري ته په ډاګه کوي. دغه غټ قرارداد به د لېوینګسټون په ورزشي ژوند کې یو مهم بدلون وګڼل شي. کراچۍ کینګز تمه لري چې د نوموړي په پاتې کېدو او راتګ سره به خپله لوبډله نوره هم پیاوړې کړي.",
 "img": "http://p.imgci.com/db/PICTURES/CMS/398500/398515.jpg",
 "source": "ESPNcricinfo"
+},
+{
+"title": "پات کېمنس د اوږې د ټپ له امله له دویم ټېسټ پاتې شو",
+"summary": "د اسټرالیا کرکټ ملي لوبډلې لوبډلمشر پات کېمنس د اوږې د پام وړ ټپ په تر لاسه کولو سره د نوي زیلینډ پر وړاندې په دویمه ټېسټ لوبه کې د ګډون جوګه نه دی پاتې شوی. نوموړی به د دې ټپ له امله د یادې مهمې لړۍ له پاتې پړاو څخه محروم وي چې دا د اسټرالیا لپاره یو لوی تشه بلل کېږي. کرکټ بورډ لا تر اوسه د هغه د ځای ناستي په اړه په رسمي توګه څه نه دي ویلي، خو ټپ یې د اسټرالیا لوبډلمشرۍ ته جدي اندېښنې پېښې کړې دي. د نوي زیلینډ پر وړاندې دا ټېسټ لوبه د اسټرالیا لپاره خورا حیاتي ارزښت لري او د لوبډلمشر نشتوالی به پر لوبډله اغېز وکړي. تمه کېږي چې کرکټ بورډ ژر تر ژره د نوموړي د بدیل په اړه وروستۍ پرېکړه وکړي ترڅو د سیالۍ لپاره پوره چمتووالی ونیول شي.",
+"img": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/4f53/live/4f83b370-f8e0-11f1-8195-9b194497d3ab.jpg",
+"source": "BBC Sport"
 }
 ],
-"last_post_ts": 1797358779.839736,
+"last_post_ts": 1797379021.7289221,
 "titles": [
-[
-"Cheteshwar",
-"Cummins",
-"Never",
-"Pat",
-"Pujara",
-"attention",
-"from",
-"his",
-"paid",
-"reaction",
-"reveals",
-"sledging",
-"to"
-],
-[
-"توندو",
-"خبرو",
-"غبرګون",
-"وښود",
-"پوجارا",
-"پیټ",
-"چیتشور",
-"کمنز"
-],
 [
 "Completely",
 "Law",
@@ -6017,25 +5995,28 @@
 "لېوینګسټون",
 "پرېښودو",
 "پي"
+],
+[
+"Cummins",
+"NZ",
+"Test",
+"injury",
+"miss",
+"second",
+"through"
+],
+[
+"امله",
+"اوږې",
+"دویم",
+"ټپ",
+"ټېسټ",
+"پات",
+"پاتې",
+"کېمنس"
 ]
 ],
 "log": [
-{
-"t": "2026-12-06T11:58:08.435465+00:00",
-"title": "د پاکستان ځوان لوبغاړی په عجیبه توګه وسوځېد",
-"summary": "د پاکستان د ۱۹ کلنو کرکټ لوبډلې کپتان فرحان یوسف د انګلستان پر وړاندې په لوبه کې په داسې حال کې وسوځېد چې د بالر له ملا څخه دستمال غورځېدلی و او د ده پام یې ورشاوه. خو بیا هم د آوټ پرېکړه پرې وشوه.",
-"img": "https://www.wisden.com/static-assets/waf-images/c3/a6/f5/16-9/UmzlkmmohU.jpg",
-"imgs": [
-"https://www.wisden.com/static-assets/waf-images/c3/a6/f5/16-9/UmzlkmmohU.jpg",
-"https://www.wisden.com/static-assets/waf-images/c3/a6/f5/16-9/UmzlkmmohU.jpg?v=23.07&amp;w=1200",
-"https://www.wisden.com/static-assets/waf-images/2f/87/e1/4-3/3uXtFdLcLc.jpg?v=23.07&amp;w=600",
-"https://www.wisden.com/static-assets/waf-images/b6/92/1d/4-3/yxEF0Vp12F.jpg?v=23.07&amp;w=600",
-"https://www.wisden.com/static-assets/waf-images/e5/05/ce/4-3/9pEzo82Jwa.png?v=23.07&amp;w=600"
-],
-"source": "Wisden",
-"cat": "کرکټ",
-"link": "https://www.wisden.com/cricket-news/out-or-not-out-pakistan-u19-captain-farhan-yousaf-given-out-despite-being-distracted-by-bowlers-falling-handkerchief"
-},
 {
 "t": "2026-12-06T12:10:28.844097+00:00",
 "title": "ګجرات ټایټنز ته د لوبغاړو په بدلولو کې ګټه رسېږي",
@@ -8093,9 +8074,25 @@
 "source": "ESPNcricinfo",
 "cat": "کرکټ",
 "link": "https://www.cricinfo.com/ci/content/story/1567151.html?ex_cid=OTC-RSS"
+},
+{
+"t": "2026-12-15T23:57:01.728962+00:00",
+"title": "پات کېمنس د اوږې د ټپ له امله له دویم ټېسټ پاتې شو",
+"summary": "د اسټرالیا کرکټ ملي لوبډلې لوبډلمشر پات کېمنس د اوږې د پام وړ ټپ په تر لاسه کولو سره د نوي زیلینډ پر وړاندې په دویمه ټېسټ لوبه کې د ګډون جوګه نه دی پاتې شوی. نوموړی به د دې ټپ له امله د یادې مهمې لړۍ له پاتې پړاو څخه محروم وي چې دا د اسټرالیا لپاره یو لوی تشه بلل کېږي. کرکټ بورډ لا تر اوسه د هغه د ځای ناستي په اړه په رسمي توګه څه نه دي ویلي، خو ټپ یې د اسټرالیا لوبډلمشرۍ ته جدي اندېښنې پېښې کړې دي. د نوي زیلینډ پر وړاندې دا ټېسټ لوبه د اسټرالیا لپاره خورا حیاتي ارزښت لري او د لوبډلمشر نشتوالی به پر لوبډله اغېز وکړي. تمه کېږي چې کرکټ بورډ ژر تر ژره د نوموړي د بدیل په اړه وروستۍ پرېکړه وکړي ترڅو د سیالۍ لپاره پوره چمتووالی ونیول شي.",
+"img": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/4f53/live/4f83b370-f8e0-11f1-8195-9b194497d3ab.jpg",
+"imgs": [
+"https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/4f53/live/4f83b370-f8e0-11f1-8195-9b194497d3ab.jpg",
+"https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/4f53/live/4f83b370-f8e0-11f1-8195-9b194497d3ab.jpg",
+"https://ichef.bbci.co.uk/ace/standard/2048/cpsprodpb/753b/live/86004b40-f6d1-11f1-b596-b340dbda2e57.jpg",
+"https://ichef.bbci.co.uk/ace/standard/815/cpsprodpb/b2c7/live/922d6170-544c-11ef-aebc-6de4d31bf5cd.jpg",
+"https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/ca28/live/392319f0-efca-11f1-99b6-a35a62fa4264.jpg"
+],
+"source": "BBC Sport",
+"cat": "کرکټ",
+"link": "https://www.bbc.co.uk/sport/cricket/articles/c6kg7lkv77mpo?at_medium=RSS&at_campaign=rss"
 }
 ],
-"last_run": "2026-12-15T23:52:36.476478+00:00",
+"last_run": "2026-12-15T23:57:01.735487+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
