@@ -870,7 +870,7 @@
 "https://www.bbc.com/pashto/articles/ck62pyjgpz1zo?at_medium=RSS&at_campaign=rss",
 "https://shamshadnews.com/%d8%af-%d9%bc%d8%b1%d8%a7%d9%86%d8%b3%d9%be%d9%88%d8%b1%d9%bc-%d8%a7%d9%88-%d9%87%d9%88%d8%a7%d9%8a%d9%8a-%da%86%d9%84%d9%86%d8%af-%d9%88%d8%b2%d8%a7%d8%b1%d8%aa-%d8%af-%d8%b9%d9%88%d8%a7%db%8c%d8%af/"
 ],
-"last_run": "2026-12-15T07:42:36.522004+00:00",
+"last_run": "2026-12-15T07:46:37.622309+00:00",
 "titles": [
 [
 "اندېښ",
@@ -6937,16 +6937,6 @@
 "link": "https://shamshadnews.com/%d8%af-%d9%bc%d8%b1%d8%a7%d9%86%d8%b3%d9%be%d9%88%d8%b1%d9%bc-%d8%a7%d9%88-%d9%87%d9%88%d8%a7%d9%8a%d9%8a-%da%86%d9%84%d9%86%d8%af-%d9%88%d8%b2%d8%a7%d8%b1%d8%aa-%d8%af-%d8%b9%d9%88%d8%a7%db%8c%d8%af/"
 }
 ],
-"first_seen": {
-"https://shamshadnews.com/%d8%af-%d9%bc%d8%b1%d8%a7%d9%86%d8%b3%d9%be%d9%88%d8%b1%d9%bc-%d8%a7%d9%88-%d9%87%d9%88%d8%a7%d9%8a%d9%8a-%da%86%d9%84%d9%86%d8%af-%d9%88%d8%b2%d8%a7%d8%b1%d8%aa-%d8%af-%d8%b9%d9%88%d8%a7%db%8c%d8%af/": 1797320541.7414067
-},
-"last_post_ts": 1797320556.5168533,
-"fb_queue": [
-{
-"title": "د ټرانسپورټ وزارت د عوایدو برېښنايي سیسټم فعال شو",
-"summary": "د افغانستان د ټرانسپورټ او هوايي چلند وزارت اعلان کړی چې د عوایدو راټولولو لپاره یې برېښنايي سیسټم په کار پیل کړی دی. د چارواکو په خبره، په دې سره به په چارو کې روڼتیا رامنځته شي.",
-"img": "https://shamshadnews.com/wp-content/uploads/2026/12/ټرانسپورټ-وزارت.jpg",
-"source": "شمشاد نیوز"
-}
-]
+"first_seen": {},
+"last_post_ts": 1797320556.5168533
 }
