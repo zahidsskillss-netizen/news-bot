@@ -1161,9 +1161,7 @@
 "https://www.bbc.co.uk/sport/cricket/articles/cmd71qg7yj8vo?at_medium=RSS&at_campaign=rss",
 "https://news.google.com/rss/articles/CBMiT0FVX3lxTE52ei16N19kZllYcGstZjJUaVZGUTlYVEtHRXVKeWdOazFjR2lsTUd0N0dlMm5pdEEydVZkNElOZ1diQVJ2OHJvYW1nVDhxV00?oc=5"
 ],
-"first_seen": {
-"https://news.google.com/rss/articles/CBMiT0FVX3lxTE52ei16N19kZllYcGstZjJUaVZGUTlYVEtHRXVKeWdOazFjR2lsTUd0N0dlMm5pdEEydVZkNElOZ1diQVJ2OHJvYW1nVDhxV00?oc=5": 1797358007.0016122
-},
+"first_seen": {},
 "fb_queue": [
 {
 "title": "د سیډني تندر او اډلایډ سټرایکرز یوه ورځنۍ لوبه",
@@ -8088,7 +8086,7 @@
 "link": "https://www.bbc.co.uk/sport/cricket/articles/cmd71qg7yj8vo?at_medium=RSS&at_campaign=rss"
 }
 ],
-"last_run": "2026-12-15T18:07:09.724994+00:00",
+"last_run": "2026-12-15T18:11:16.022513+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
