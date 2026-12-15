@@ -721,7 +721,11 @@
 "https://www.engadget.com/2346689/apple-starts-shipping-mac-minis-assembled-at-its-houston-campus/",
 "https://www.gsmarena.com/apple_rumored_to_start_mass_production_of_iphone_18_18e_and_air_2_by_the_end_of_march-news-75918.php",
 "https://www.gsmarena.com/samsung_reportedly_moves_hbm4e_mass_production_up_to_march-news-75906.php",
-"https://9to5google.com/2026/12/14/deals-galaxy-watch-9-ultra-2-kindle-airfly-drive/"
+"https://9to5google.com/2026/12/14/deals-galaxy-watch-9-ultra-2-kindle-airfly-drive/",
+"https://9to5google.com/2026/12/15/deals-pixel-watch-5-sony-1000xm4c-amazon-bee-ai/",
+"https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/",
+"https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+"https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch"
 ],
 "first_seen": {
 "https://9to5google.com/2026/12/14/gemini-app-agent/": 1797267767.6310418,
@@ -762,7 +766,6 @@
 "https://www.engadget.com/2340190/how-to-schedule-texts-iphone-android/": 1797340738.5743334,
 "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/": 1797340738.5743334,
 "https://thenextweb.com/news/italy-backs-iceye-avio-bid-leonardo-stake": 1797341212.2672935,
-"https://thenextweb.com/news/anthropic-ai-agents-43000-outnumber-employees": 1797341212.2672935,
 "https://www.sciencedaily.com/releases/2026/12/261211205618.htm": 1797341212.2672935,
 "https://thenextweb.com/news/anthropic-terawulf-bond-interest-subsidy-kentucky": 1797341752.406159,
 "https://www.gsmarena.com/the_iphone_duo_is_now_available_for_immediate_instore_pickup-news-75916.php": 1797342473.2637618,
@@ -795,15 +798,10 @@
 "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch": 1797352431.7226071,
 "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots": 1797353381.0215018,
 "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/": 1797353616.823196,
-"https://9to5google.com/2026/12/15/deals-pixel-watch-5-sony-1000xm4c-amazon-bee-ai/": 1797353616.823196
+"https://9to5google.com/2026/12/15/deals-pixel-watch-5-sony-1000xm4c-amazon-bee-ai/": 1797353616.823196,
+"https://thenextweb.com/news/qualcomm-completes-aimotive-acquisition-stellantis": 1797353854.9977376
 },
 "fb_queue": [
-{
-"title": "د ګلکسۍ ایس ۲۶ پلس موبایل بیه کمه شوه",
-"summary": "د سامسنګ شرکت لوی سکرین لرونکی او پرمختللی ګلکسۍ ایس ۲۶ پلس موبایل اوس په امازون کې په ډېره کمه بیه پلورل کېږي. \n\n▫️ د دې موبایل ۲۵۶ جيګابایټه نسخه اوس ۷۹۲ ډالرو ته راټیټه شوې ده، چې د اصلي بیې پرتله یې نږدې ۲۵ سلنه تخفیف خوړلی دی.\n▫️ دا وسیله د هغو کسانو لپاره خورا مناسبه ده چې یو پاک، باکیفیته او روزمره کارېدونکی موبایل غواړي او غواړي په مناسبه بیه ترې کار واخلي.\n▫️ د دې ترڅنګ، که څوک د کارول شویو خو ډېرو جوړو وسایلو خوښونکی وي، د الټرا ماډل هم په نسبتاً ښه بیه پیدا کېږي، خو نوی موبایل بیا خپل جلا خوند او ډاډ لري.\n\nپه پای کې، که تاسو غواړئ یو نوی، باوري او اسانه موبایل واخلئ چې ښه حافظه او نرم افزار ولري، د ګلکسۍ ایس ۲۶ پلس اوسنی تخفیف يو ښه فرصت دی.",
-"img": "https://9to5google.com/wp-content/themes/ninetofive/dist/images/google-preferred-source-badge-dark.png",
-"source": "9to5Google"
-},
 {
 "title": "د موټرولا ریزر ۲۷ موبایل نوم تایید شو",
 "summary": "▫️ موټرولا شرکت پلان لري چې د خپل راتلونکي تاش کیدونکي موبایل نوم «رایزر ۲۷» (Razr 27) وټاکي، کوم چې په متحده عربي اماراتو کې د ټډرا (TDRA) په تصدیق پاڼه کې په څرګند ډول یاد شوی دی.\n▫️ تر دې مخکې شرکت د کال شمیره یوازې د شمالي امریکا لپاره کاروله او په نورو سیمو کې به یې ورته موبایلونو ته بل نوم ورکاوه، خو اوس ښکاري چې دا نوم به په ټولو سیمو کې یو شان وي.\n▫️ د دې موبایل د ماډل نمبر XT2765 دی او د ۵جي (5G)، وای فای، بلوتوث، این ایف سي او بې سیم چارج کولو په څیر اسانتیاوې به ولري.\n▫️ د ځینو راپورونو له مخې، دا موبایل به ۶.۹ انچه اصلي تاش کیدونکی سکرین د ۱۴۴ هيرتز په کچه، ۴ انچه بهرنی سکرین، د میډیاټیک ډیمینسي ۷۵۵۰ایکس پروسسر، ۸ جیګابایټ رم او ۲۵۶ جیګابایټ د ذخیره کولو ځای ولري.\n▫️ همدارنګه د دې ۵۰۰۰ ملي امپیره بټۍ به د ۴۵ واټه مزي او ۱۵ واټه بې سیم چارج ملاتړ وکړي.\nپه پای کې، موټرولا به د دې موبایل تر څو نورې نوې نسخې لکه د «رایزر فلیکس ۲۷» او «رایزر فولډ ۲۷» هم بازار ته راوباسي.",
@@ -977,9 +975,15 @@
 "summary": "اپل شرکت پلان لري چې د ۲۰۲۷ کال په پسرلي کې د آیفون ۱۸، آیفون ۱۸اي او آیفون ایر ۲ نوي موبایلونه بازار ته وړاندې کړي. د راپورونو له مخې، د دې وسایلو ازمایښتي جوړونه ژر پیلېږي او په مارچ میاشت کې به یې په لویه کچه تولید په سمه توګه پیل شي. \n\n▫️ د فاکسکان (Foxconn) شرکت به آیفون ۱۸ او آیفون ایر ۲ جوړوي، او پيګاټران (Pegatron) به د آیفون ۱۸اي ماډل تولید په غاړه ولري.\n▫️ د دې موبایلونو لپاره به ټي‌اېس‌اېم‌سي (TSMC) شرکت په ۲ نانومېټر ټکنالوژۍ سره پروسسرونه جوړوي، چې د ۱۸ او ۱۸اي لپاره به A20 او د ایر ۲ لپاره به احتمالا A20 Pro پروسسر کارول کېږي.\n▫️ د اټکل له مخې، آیفون ۱۸ او ۱۸اي به ۹ جیګابایټه رم (RAM) ولري، چې د پخوانیو ماډلونو په پرتله لږ زیاتوالی ښيي.\n▫️ د نویو معلوماتو پر بنسټ، د آیفون ایر ۲ په وروستي ماډل کې به دوه ګونې کامرې ځای پر ځای شي.\n\nپه پای کې، د یادو موبایلونو پرزې او وسایل اوسمهال د تولید لپاره چمتو کېږي او تمه ده چې په نږدې راتلونکي کې به د اپل شرکت دا نوي او پرمختللي سمارټ فونونه په رسمي توګه پرمخ ولاړ شي.",
 "img": "https://fdn.gsmarena.com/imgroot/news/26/12/apple-iphone-18-18e-air2-mass-production-in-march/-952x498w6/gsmarena_000.jpg",
 "source": "GSMArena"
+},
+{
+"title": "د ګالیلیو په نوم نوی مصنوعي ځیرکتیا اپلیکېشن راغی",
+"summary": "د مایکروسافټ پخواني مشر جو بلفیور او زوی یې الکساندر د ګالیلیو په نوم یو نوی مصنوعي ځیرکتیا اپلیکېشن جوړ کړی چې موخه یې د مختلفو پروګرامونو لکه چټ‌جي‌پي‌ټي، کللاوډ او جمینای خبرو اترو تنظیمول دي.\n\n▫️ د دې اپلیکېشن په مرسته کاروونکي کولی شي په بېلابېلو پلتفورمونو کې خپبې شوې خبرې یو ځای او په منظم ډول وساتي.\n▫️ د ګالیلیو اپلیکېشن په کارولو سره ستاسو د خبرو اترو موضوعات په اتوماتیک ډول په ټوپک یا موضوعي پاڼو ویشل کېږي.\n▫️ د دې پروګرام له لارې تاسو کولی شئ د خپلو خبرو مهم معلومات په نښه کړئ او د پوښتنو ځوابونه په اسانۍ سره ومومئ.\n▫️ په دې اپلیکېشن کې د انتراتیک ماډلونه لکه کللاوډ کارول شوي چې ستاسو د پخوانیو معلوماتو پر بنسټ نوې مشورې او وړاندیزونه وړاندې کوي.\n▫️ دا اپلیکېشن اوسمهال د وینډوز، مک، انډرایډ او آی‌اواس لپاره په ازمایښتي بڼه د کارولو لپاره خپور شوی دی.\n\nپه پای کې، دا اپلیکېشن د مصنوعي ځیرکتیا په برخه کې یو نوښت دی چې د کاروونکو لپاره د خبرو اترو او مالوماتو په موندلو کې اسانتیاوې رامنځته کوي.",
+"img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Galileo_03_Knowledge-Pages.png?quality=90&strip=all&crop=0%2C0%2C100%2C93.077370564282&w=1200",
+"source": "The Verge"
 }
 ],
-"last_post_ts": 1797350773.6003852,
+"last_post_ts": 1797353950.852941,
 "titles": [
 [
 "AI",
@@ -3333,6 +3337,25 @@
 "لړۍ",
 "مارچ",
 "۱۸"
+],
+[
+"AI",
+"Belfiore",
+"Former",
+"Joe",
+"Microsoft",
+"app",
+"back",
+"exec"
+],
+[
+"اپلیکېشن",
+"راغی",
+"مصنوعي",
+"نوم",
+"نوی",
+"ځیرکتیا",
+"ګالیلیو"
 ]
 ],
 "log": [
@@ -4991,8 +5014,21 @@
 "source": "GSMArena",
 "cat": "ټکنالوژي",
 "link": "https://www.gsmarena.com/apple_rumored_to_start_mass_production_of_iphone_18_18e_and_air_2_by_the_end_of_march-news-75918.php"
+},
+{
+"t": "2026-12-15T16:59:10.852975+00:00",
+"title": "د ګالیلیو په نوم نوی مصنوعي ځیرکتیا اپلیکېشن راغی",
+"summary": "د مایکروسافټ پخواني مشر جو بلفیور او زوی یې الکساندر د ګالیلیو په نوم یو نوی مصنوعي ځیرکتیا اپلیکېشن جوړ کړی چې موخه یې د مختلفو پروګرامونو لکه چټ‌جي‌پي‌ټي، کللاوډ او جمینای خبرو اترو تنظیمول دي.\n\n▫️ د دې اپلیکېشن په مرسته کاروونکي کولی شي په بېلابېلو پلتفورمونو کې خپبې شوې خبرې یو ځای او په منظم ډول وساتي.\n▫️ د ګالیلیو اپلیکېشن په کارولو سره ستاسو د خبرو اترو موضوعات په اتوماتیک ډول په ټوپک یا موضوعي پاڼو ویشل کېږي.\n▫️ د دې پروګرام له لارې تاسو کولی شئ د خپلو خبرو مهم معلومات په نښه کړئ او د پوښتنو ځوابونه په اسانۍ سره ومومئ.\n▫️ په دې اپلیکېشن کې د انتراتیک ماډلونه لکه کللاوډ کارول شوي چې ستاسو د پخوانیو معلوماتو پر بنسټ نوې مشورې او وړاندیزونه وړاندې کوي.\n▫️ دا اپلیکېشن اوسمهال د وینډوز، مک، انډرایډ او آی‌اواس لپاره په ازمایښتي بڼه د کارولو لپاره خپور شوی دی.\n\nپه پای کې، دا اپلیکېشن د مصنوعي ځیرکتیا په برخه کې یو نوښت دی چې د کاروونکو لپاره د خبرو اترو او مالوماتو په موندلو کې اسانتیاوې رامنځته کوي.",
+"img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Galileo_03_Knowledge-Pages.png?quality=90&strip=all&crop=0%2C0%2C100%2C93.077370564282&w=1200",
+"imgs": [
+"https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Galileo_03_Knowledge-Pages.png?quality=90&strip=all&crop=0%2C0%2C100%2C93.077370564282&w=1200",
+"https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Galileo_03_Knowledge-Pages.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+],
+"source": "The Verge",
+"cat": "ټکنالوژي",
+"link": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch"
 }
 ],
-"last_run": "2026-12-15T16:53:36.824596+00:00",
+"last_run": "2026-12-15T16:59:10.857272+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
