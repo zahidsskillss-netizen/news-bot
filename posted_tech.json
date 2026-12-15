@@ -710,13 +710,15 @@
 "https://www.engadget.com/2340195/what-gmail-icons-and-buttons-mean/",
 "https://www.gsmarena.com/this_is_what_samsungs_rollable_slidable_display_phone_will_probably_be_called-news-75902.php",
 "https://9to5google.com/2026/12/14/the-first-xreal-aura-update-improves-hand-tracking-thermals-wired-mirror-quality-and-more/",
-"https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/"
+"https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/",
+"https://thenextweb.com/news/oracle-results-q2-cash-30-8bn-capex-abilene-microsoft-gpus",
+"https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/",
+"https://www.theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout"
 ],
 "first_seen": {
 "https://arstechnica.com/science/2026/12/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/": 1797262974.7436378,
 "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss": 1797263920.4483275,
 "https://9to5google.com/2026/12/14/aawireless-nano-android-auto-carplay-review/": 1797265118.8288252,
-"https://techcrunch.com/2026/12/14/vay-is-bringing-its-remotely-driven-cars-to-robotaxi-country/": 1797266811.4964929,
 "https://9to5google.com/2026/12/14/deals-galaxy-watch-9-ultra-2-kindle-airfly-drive/": 1797267051.0102298,
 "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/": 1797267767.6310418,
 "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/": 1797267767.6310418,
@@ -784,15 +786,10 @@
 "https://www.theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout": 1797346781.4902544,
 "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/": 1797346781.4902544,
 "https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/": 1797347017.6558468,
-"https://thenextweb.com/news/oracle-results-q2-cash-30-8bn-capex-abilene-microsoft-gpus": 1797347258.342718
+"https://thenextweb.com/news/oracle-results-q2-cash-30-8bn-capex-abilene-microsoft-gpus": 1797347258.342718,
+"https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/": 1797347497.7575736
 },
 "fb_queue": [
-{
-"title": "د ۲۰۲۷ په لومړیو کې د اپل نوي محصولات",
-"summary": "د اپل شرکت پلان لري چې د ۲۰۲۷ کال په لومړیو دریو میاشتو کې خپل یو شمېر نوي وسایل بازار ته راوباسي. په دې تازه شویو او نویو وسیلو کې موبایلونه، آیپډ او لپټاپونه شامل دي چې د مارچ تر میاشتې پورې به ټول معرفي شي. \n\n▫️ د آی‌فون ۱۸ او ۱۸اي موبایلونه: دا به د ۲۰۲۷ په سر کې راووځي، چې د اې۲۰ پیاوړی پروسېسر، ۹ جيګابایټ رم، او ۶.۳ انچه سکرین به ولري. د ۱۸اي ماډل به یوې کامرې او پخواني سکرین نرخ سره وي، خو اصلي ۱۸ ماډل به دوه کامرې او پرمختللی ۱۲۸ هرتزه سکرین ولري.\n▫️ نوی اساسي آیپډ: د تېر کال له آپډېټ وروسته، اوس به نوی آیپډ د اې۱۹ پروسېسر او ۸ جيګابایټ رم سره راشي.\n▫️ نوي مک‌بوک ایر او نیو لپټاپونه: د مک‌بوک ایر ۱۳ او ۱۵ انچه ماډلونه به په ایم‌سیکس (M6) چپټې سمبال شي، او د نیو ماډل به د اې۱۹ پرو پروسېسر او په نوو رنګونو کې وړاندې شي.\n\nپه پای کې، اپل غواړي د ۲۰۲۷ کال په پيل کې په پرله پسې توګه خپل دا مهم او کارېدونکي وسایل خپلو مینه والو ته وړاندې کړي.",
-"img": "https://fdn.gsmarena.com/imgroot/news/26/12/apple-q1-2027-device-lineup/-952x498w6/gsmarena_000.jpg",
-"source": "GSMArena"
-},
 {
 "title": "د یوليفون ارمر ۳۵ پرو موبایل معرفي شو",
 "summary": "یوليفون خپل نوی سخت او مقاوم موبایل «ارمر ۳۵ پرو» (Ulefone Armor 35 Pro) بازار ته وویست، چې په پیل کې په ۴۲۹.۹۹ ډالرو پلورل کېږي. دا موبایل په زړه پورې ځانګړتیاوې لري چې د ځانګړو کارونو لپاره خورا ګټور دی.\n\n▫️ په‌کې یو جوړ شوی لیزري واټن‌تلوونکی (Laser Rangefinder) شته، چې تر ۱۲۰۰ مترو پورې واټن اندازه کولی شي او ۱۳ بیلابیل حالتونه لري.\n▫️ د دقیقې نښې نیولو لپاره ورسره ۳۰ برابره زوم کیمره او د ټریپاډ کیټ (Tripod Kit) هم شته.\n▫️ لویه ۱۱۰۰۰ ملي امپیره بېټري لري، چې ۳۳ واټه چټک چارج او په نورو وسیلو د چارج ورکولو ملاتړ کوي.\n▫️ ششا ته یې ځلیدونکی ۸۰۰ لومنه د کمپ څراغ او لوړ غږ لرونکي های فای (Hi-Fi) سپیکرې نصب دي.\n▫️ کیمرې يې ۵۰ مګاپکسله اصلي، ۱۶ مګاپکسله پراخه او د ۲۰ مګاپکسله شپې لید (Night Vision) کیمرې دي.\n▫️ سکرین یې ۶.۷۸ انچه دی، ۱۲۰ هرتزه چټکتیا لري او د میډیاټیک هیلیو جي ۲۰۰ پروسسر پر بنسټ کار کوي.\n▫️ دا موبایل ۱۲ جیبایټ رم او ۲۵۶ جیبایټ حافظه لري، او د مصنوعي ځیرکتیا ځانګړتیاوې هم په‌کې شته.\n\nپه پای کې، دا موبایل د هغو کسانو لپاره یو غوره انتخاب دی چې په سختو سیمو او بهرنیو سفرونو کې پیاوړي او څو کاره وسیلې ته اړتیا لري.",
@@ -966,9 +963,15 @@
 "summary": "د ګوګل جمیل (Gmail) په تولبار کې ډېرې داسې وړې نښې او تڼۍ شته چې ډېری خلک یې په کارولو نه پوهېږي، خو د بریښنالیکونو په چټک مدیریت کې ډېرې مرسته کوي. دلته د مهمو تڼیو لنډه لارښوونه ده:\n▫️ ارشیف (Archive): دا تڼۍ بریښنالیک له ان باکس څخه وباسي خو نه یې باسي، بلکې په ټولیزو بریښنالیکونو کې یې ساتي ترڅو په لټون کې پیدا شي.\n▫️ سپام راپور (Report spam): ناغوښتل شوي یا شکمن بریښنالیکونه د سپام فولډر ته استوي او ګوګل ته خبرداری ورکوي.\n▫️ ډیلټ (Delete): بریښنالیک کثافت دانۍ ته لیږي چې تر دېرشو ورځو وروسته په خپله پاکېږي.\n▫️ نالوستی بلل (Mark as unread): پرانستل شوی بریښنالیک بېرته د نالوستي په توګه په تور رنګ ښيي ترڅو وروسته ورته ځواب ورکړئ.\n▫️ فولډر ته لېږل او ټګ لګول (Move to and Label): لومړی یو بریښنالیک بلې برخې ته استوي، او دویم پرې ځانګړی نوم یا نښه لګوي.\n▫️ ځنډول (Snooze): بریښنالیک د یوې ځانګړې مودې لپاره پټوي او په ټاکلي وخت یې بېرته ان باکس ته راوړي.\n▫️ د دندو اضافه کول (Add to Tasks): بریښنالیک په مستقیم ډول د ګوګل په کارونو (Google Tasks) کې د یو یادښت په توګه ثبتوي.\nکه د دې نښو په مانا نه پوهېږئ، د جمیل په تنظیماتو (Settings) کې د تڼیو نومونه په متن بدلولی شئ.",
 "img": "https://www.engadget.com/img/gallery/what-do-the-icons-and-buttons-in-your-gmail-toolbar-actually-mean/l-intro-1796755467.jpg",
 "source": "Engadget"
+},
+{
+"title": "په اروپا کې د ټیسلا خودکار چلولو سیستم ته اجازه",
+"summary": "▫️ د ټیسلا شرکت د موټر چلولو مرستندویه سیستم (FSD) په اروپا کې د اروپايي ټولنې رسمي تایید ترلاسه کړ.\n▫️ د دې سیستم نوم مخکې «بشپړ خودکار چلړ» و، خو په اروپا کې د قانوني اندېښنو له امله «مرستندویه چلړ» (Assisted Driving) ته بدل شو تر څو خلک تېروتنه ونه کړي.\n▫️ دا سیستم خپله سرعت زیاتوي، بریک کوي، لاین بدلوي او د خنډونو مخنیوی کوي، خو بیا هم د چلوونکي پام او نظارت ته اړتیا لري.\n▫️ ټیسلا په پام کې لري چې په اروپا کې د رسمي خپرېدو وروسته دا خدمت پیل کړي، چې دا د هغې د پلور د زیاتولو لپاره خورا مهم دی.\n▫️ په اروپا کې د دې سیستم میاشتنۍ کرایه ۹۹ یورو ټاکل شوې ده.\nپه پایله کې، د دې جواز په ترلاسه کولو سره به ټیسلا وکولای شي په اروپا کې خپل سافټویري خدمتونه پراخ کړي او نوي پیرودونکي ځان ته راجلب کړي.",
+"img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/gettyimages-2233586805.jpg?quality=90&strip=all&crop=0%2C10.730717013576%2C100%2C78.538565972849&w=1200",
+"source": "The Verge"
 }
 ],
-"last_post_ts": 1797344413.0789976,
+"last_post_ts": 1797347564.2355223,
 "titles": [
 [
 "AI",
@@ -3284,6 +3287,23 @@
 "تولبار",
 "تڼۍ",
 "جمیل"
+],
+[
+"Europe",
+"FSD",
+"Tesla",
+"gets",
+"green",
+"light",
+"rollout"
+],
+[
+"اجازه",
+"اروپا",
+"خودکار",
+"سیستم",
+"ټیسلا",
+"چلولو"
 ]
 ],
 "log": [
@@ -4913,8 +4933,21 @@
 "source": "Engadget",
 "cat": "ټکنالوژي",
 "link": "https://www.engadget.com/2340195/what-gmail-icons-and-buttons-mean/"
+},
+{
+"t": "2026-12-15T15:12:44.235561+00:00",
+"title": "په اروپا کې د ټیسلا خودکار چلولو سیستم ته اجازه",
+"summary": "▫️ د ټیسلا شرکت د موټر چلولو مرستندویه سیستم (FSD) په اروپا کې د اروپايي ټولنې رسمي تایید ترلاسه کړ.\n▫️ د دې سیستم نوم مخکې «بشپړ خودکار چلړ» و، خو په اروپا کې د قانوني اندېښنو له امله «مرستندویه چلړ» (Assisted Driving) ته بدل شو تر څو خلک تېروتنه ونه کړي.\n▫️ دا سیستم خپله سرعت زیاتوي، بریک کوي، لاین بدلوي او د خنډونو مخنیوی کوي، خو بیا هم د چلوونکي پام او نظارت ته اړتیا لري.\n▫️ ټیسلا په پام کې لري چې په اروپا کې د رسمي خپرېدو وروسته دا خدمت پیل کړي، چې دا د هغې د پلور د زیاتولو لپاره خورا مهم دی.\n▫️ په اروپا کې د دې سیستم میاشتنۍ کرایه ۹۹ یورو ټاکل شوې ده.\nپه پایله کې، د دې جواز په ترلاسه کولو سره به ټیسلا وکولای شي په اروپا کې خپل سافټویري خدمتونه پراخ کړي او نوي پیرودونکي ځان ته راجلب کړي.",
+"img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/gettyimages-2233586805.jpg?quality=90&strip=all&crop=0%2C10.730717013576%2C100%2C78.538565972849&w=1200",
+"imgs": [
+"https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/gettyimages-2233586805.jpg?quality=90&strip=all&crop=0%2C10.730717013576%2C100%2C78.538565972849&w=1200",
+"https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/gettyimages-2233586805.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+],
+"source": "The Verge",
+"cat": "ټکنالوژي",
+"link": "https://www.theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout"
 }
 ],
-"last_run": "2026-12-15T15:07:38.343789+00:00",
+"last_run": "2026-12-15T15:12:44.240895+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
