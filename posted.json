@@ -878,31 +878,11 @@
 "https://shamshadnews.com/%db%b1%db%b9%db%b0-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d8%b4%d8%b1%da%a9%d8%aa%d9%88%d9%86%d9%87-%d9%84%d9%87-%d8%aa%d8%b1%da%a9%d9%85%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%da%ab%d8%a7%d8%b2%d9%88-%d9%be/",
 "https://www.bbc.com/pashto/articles/cm4gn1z403vyo?at_medium=RSS&at_campaign=rss",
 "https://www.ariananews.af/ps/%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%da%a9%d8%b1%da%a9%d9%bc%d9%84%d9%88%d8%a8%d8%ba%d8%a7%da%93%d9%8a-%da%9a%d8%a7%d9%8a%d9%8a-%d8%af-%d8%a7%d9%86%da%ab%d9%84%d8%b3%d8%aa%d8%a7%d9%86-%d9%be%d9%87/",
-"https://www.ariananews.af/ps/%d8%af-%d9%85%db%8c%d9%bc%d8%a7-%d8%a7%d9%88-%d9%85%d8%a7%db%8c%da%a9%d8%b1%d9%88%d8%b3%d8%a7%d9%81%d9%bc-%d8%a7%d8%b2%d9%88%d8%b1-%d8%aa%d8%ae%d9%86%db%8c%da%a9%d9%8a-%d8%b3%d8%aa%d9%88%d9%86%d8%b2/"
+"https://www.ariananews.af/ps/%d8%af-%d9%85%db%8c%d9%bc%d8%a7-%d8%a7%d9%88-%d9%85%d8%a7%db%8c%da%a9%d8%b1%d9%88%d8%b3%d8%a7%d9%81%d9%bc-%d8%a7%d8%b2%d9%88%d8%b1-%d8%aa%d8%ae%d9%86%db%8c%da%a9%d9%8a-%d8%b3%d8%aa%d9%88%d9%86%d8%b2/",
+"https://www.bbc.com/pashto/articles/c6kgr50971gvo?at_medium=RSS&at_campaign=rss"
 ],
-"last_run": "2026-12-15T12:17:38.416863+00:00",
+"last_run": "2026-12-15T12:21:48.330718+00:00",
 "titles": [
-[
-"اندېښ",
-"دي",
-"را",
-"راستانه",
-"روان",
-"من",
-"ژمي",
-"کندهار",
-"کډوال"
-],
-[
-"اندېښمن",
-"دي",
-"راتګ",
-"ستونزو",
-"سختو",
-"ژمي",
-"کندهار",
-"کډوال"
-],
 [
 "افغانستان",
 "ترمنځ",
@@ -5105,18 +5085,25 @@
 "محروم",
 "ښايي",
 "کرېکټ"
+],
+[
+"ادارو",
+"حکومت",
+"طالبانو",
+"لا",
+"ښځې",
+"کار",
+"کومو"
+],
+[
+"ادارو",
+"دولتي",
+"زرګونو",
+"ښځو",
+"کار"
 ]
 ],
 "log": [
-{
-"t": "2026-11-26T11:10:22.122113+00:00",
-"title": "مولانا فضل الرحمان په ټول هېواد کې د لاریونونو غوښتنه وکړه",
-"summary": "د پاکستان جمعیت علمای اسلام مشر مولانا فضل الرحمان تور لګولی چې حکومت یې د سرګودا ښار د غونډې د مخنیوي هڅه کوي. نوموړي پر خپلو پلویانو غږ کړی چې د حکومت د دغو اقدام پر وړاندې په ټول هېواد کې سړکونه وتړي او احتجاجونه وکړي.",
-"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/436b/live/46e30000-e985-11f1-99b6-a35a62fa4264.jpg",
-"source": "بي بي سي پښتو",
-"cat": "سیاست",
-"link": "https://www.bbc.com/pashto/articles/cv36gjp1kngjo?at_medium=RSS&at_campaign=rss"
-},
 {
 "t": "2026-11-26T13:30:23.636572+00:00",
 "title": "د قوش‌تېپې کانال ته د اوبو خوشې کېدو ته چمتووالی",
@@ -7127,8 +7114,34 @@
 "source": "بي بي سي پښتو",
 "cat": "کرکټ",
 "link": "https://www.bbc.com/pashto/articles/cm4gn1z403vyo?at_medium=RSS&at_campaign=rss"
+},
+{
+"t": "2026-12-15T12:21:48.325614+00:00",
+"title": "په دولتي ادارو کې د زرګونو ښځو کار",
+"summary": "رسمي معلومات ښيي چې لا هم شاوخوا ۸۰ زره ښځې د افغانستان په دولتي ادارو کې بوختې دي. د کارکوونکو د کچې د کمولو په لړ کې په وروستي پړاو کې نږدې ۱۳ زره ښځینه کارکوونکې له دندو ګوښه شوې دي. د تېر یو کال په ترڅ کې د نارینه وو په ګډون د ۳۱ زرو څخه زیاتو ملکي کارکوونکو دندې له لاسه ورکړې دي.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/928e/live/d1b05560-f881-11f1-a177-cdd300155b36.png",
+"imgs": [
+"https://ichef.bbci.co.uk/news/1200/branded_pashto/928e/live/d1b05560-f881-11f1-a177-cdd300155b36.png",
+"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/6b63/live/ebbcbac0-f881-11f1-8195-9b194497d3ab.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/4d92/live/42e93d80-f875-11f1-a177-cdd300155b36.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1d8c/live/054674b0-f858-11f1-8532-635291c868b6.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/46c6/live/dc7b7350-f80c-11f1-9dcf-49b55003954b.jpg.webp"
+],
+"source": "بي بي سي پښتو",
+"cat": "ټولنه",
+"link": "https://www.bbc.com/pashto/articles/c6kgr50971gvo?at_medium=RSS&at_campaign=rss"
 }
 ],
-"first_seen": {},
-"last_post_ts": 1797332198.4148645
+"first_seen": {
+"https://www.bbc.com/pashto/articles/c6kgr50971gvo?at_medium=RSS&at_campaign=rss": 1797337296.0464807
+},
+"last_post_ts": 1797337308.3255663,
+"fb_queue": [
+{
+"title": "په دولتي ادارو کې د زرګونو ښځو کار",
+"summary": "رسمي معلومات ښيي چې لا هم شاوخوا ۸۰ زره ښځې د افغانستان په دولتي ادارو کې بوختې دي. د کارکوونکو د کچې د کمولو په لړ کې په وروستي پړاو کې نږدې ۱۳ زره ښځینه کارکوونکې له دندو ګوښه شوې دي. د تېر یو کال په ترڅ کې د نارینه وو په ګډون د ۳۱ زرو څخه زیاتو ملکي کارکوونکو دندې له لاسه ورکړې دي.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/928e/live/d1b05560-f881-11f1-a177-cdd300155b36.png",
+"source": "بي بي سي پښتو"
+}
+]
 }
