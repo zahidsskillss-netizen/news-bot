@@ -1297,19 +1297,14 @@
 "https://www.cricinfo.com/ci/content/story/1567340.html?ex_cid=OTC-RSS",
 "https://www.cricinfo.com/ci/content/story/1567338.html?ex_cid=OTC-RSS",
 "https://acb.af/en-US/post/wazir-mohammad-akbar-khan-grade-two-provincial-tournament-concludes",
-"https://www.bbc.co.uk/sport/cricket/articles/cmpdwg01yn68o?at_medium=RSS&at_campaign=rss"
+"https://www.bbc.co.uk/sport/cricket/articles/cmpdwg01yn68o?at_medium=RSS&at_campaign=rss",
+"https://www.crictracker.com/cricket-news/south-africa-to-tour-sri-lanka-for-two-test-series-in-march-2027-full-schedule-5665/"
 ],
 "first_seen": {
-"https://acb.af/en-US/post/wazir-mohammad-akbar-khan-grade-two-provincial-tournament-concludes": 1797436483.9779692,
-"https://www.bbc.co.uk/sport/cricket/articles/cmpdwg01yn68o?at_medium=RSS&at_campaign=rss": 1797436483.9779692
+"https://www.cricinfo.com/ci/content/story/1567339.html?ex_cid=OTC-RSS": 1797436743.6176023,
+"https://www.crictracker.com/cricket-news/south-africa-to-tour-sri-lanka-for-two-test-series-in-march-2027-full-schedule-5665/": 1797436743.6176023
 },
 "fb_queue": [
-{
-"title": "مورکل: ګورنور برار ته پوره ډاډ ورکوو",
-"summary": "د هند کرکټ ملي لوبډلې د توپ اچونې روزونکي مورنې مورکل په بنګلور کې د سریلانکا پر وړاندې د دویمې یو ورځنۍ لوبې په آستانه کې پر ځوان چټک توپ اچونکي ګورنور برار بشپړ باور څرګند کړی دی. هغه زیاته کړې چې نوموړی د لوبډلې لپاره یو اغېزمن او کلیدي توپ اچونکی دی او هڅه کوي ترڅو هغه ته اړین ملاتړ او ډاډ ورکړي. د هند روزنیز بنسټ موخه دا ده چې د دې ځوان لوبغاړي وړتیاوې نورې هم پیاوړې کړي او په راتلونکو سیالیو کې ورڅخه ګټه پورته کړي. مورکل د برار پر کاري ژمنتیا او د لوبې پر مهال پر تمرکز هم خوښي ښودلې ده. دا څرګندونې په داسې حال کې کېږي چې د هند لوبډله د یادې لړۍ د بریا لپاره خپلو چمتووالي ته دوام ورکوي.",
-"img": "https://media.crictracker.com/media/attachments/1790323686549_Gurnoor-brar.jpeg",
-"source": "CricTracker"
-},
 {
 "title": "د جو روټ مننه له خپل نیکه څخه",
 "summary": "د انګلستان ټېسټ لوبډلې پخواني کپتان جو روټ د خپل نیکه ډون د مړینې په غبرګون کې خپله ژوره خواشیني څرګنده کړې ده. نوموړي ویلي چې د خپل کرکټ په پرمختګ او بریاوو کې د خپل نیکه له سترې اغېزې او ملاتړه ډېر منندوی دی. دغه پېښه د روانې اونۍ په ترڅ کې شوې ده. روټ زیاته کړې چې نیکه یې د هغه په شخصي او ورزشي ژوند کې خورا مهم رول درلود. د انګلستان د کرکټ ټولنې او مینه والو هم د نوموړي په مړینه خواشیني څرګنده کړې ده.",
@@ -1483,39 +1478,16 @@
 "summary": "د انګلستان کرکټ لوبډلې ځوان توپوهونکی بین مک‌کني د ګوتې د ماتېدو له امله د سویلي افریقا پر وړاندې له روان سفر او سیالیو څخه په بشپړه توګه بهر شو. د نوموړي پر ځای د انګلستان په ۳۵ کسیزه لوبډله کې اسا ټرایب ته د ګډون چانس ورکړل شو. مک‌کني به د خپلو روغتیايي چارو او درملنې په موخه ځینې مهمې لوبې له لاسه ورکړي. د انګلستان کرکټ بورډ په وینا، ټرایب یو تکړه ځوان لوبغاړی دی چې کولای شي د یادې تشې په ډکولو کې مهم رول ولوبوي. دا بدلون د انګلستان لپاره په دغه سفر کې یو لوی خنډ بلل کېږي. تمه کېږي چې دغه سیالۍ به د راتلونکې اونۍ په ترڅ کې په سویلي افریقا کې په پام کې نیول شوي مهال ویش سره سمې پيل شي.",
 "img": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/d0f2/live/741ad4b0-f963-11f1-86f1-6bc2a33d8627.jpg",
 "source": "BBC Sport"
+},
+{
+"title": "سویلي افریقا له سریلانکا سره ټېسټ لړۍ لوبوي",
+"summary": "د سویلي افریقا کرکټ ملي لوبډله به د ۲۰۲۷ کال په فبروري او مارچ میاشتو کې سریلانکا ته سفر وکړي. د دې سفر په ترڅ کې به دواړه لوبډلې د ICC نړیوال ټېسټ اتلولۍ د ۲۰۲۵-۲۷ دورې په لړ کې له یو بل سره دوه ټېسټ لوبې ترسره کړي. یادې سیالۍ به د دواړو لوبډلو لپاره په نويو پړاوونو کې ډېرې مهمې وي. د دې لړۍ بشپړ مهال ویش به د راتلونکو تیاریو پر مهال په رسمي توګه اعلان شي. د سویلي افریقا او سریلانکا ترمنځ دا سیالۍ به د ټېسټ اتلولۍ نمرو ته په پام سره خورا په زړه پورې وي.",
+"img": "https://media.crictracker.com/media/attachments/1792680259271_South-Africa-Team.jpeg",
+"source": "CricTracker"
 }
 ],
-"last_post_ts": 1797435484.32462,
+"last_post_ts": 1797436828.8357854,
 "titles": [
-[
-"Azharuddin",
-"Gambhir",
-"Gautam",
-"Gavaskar",
-"Mohammad",
-"Sunil",
-"avoided",
-"be",
-"best",
-"can",
-"in",
-"is",
-"outburst",
-"player",
-"reacts",
-"the",
-"these",
-"things",
-"to",
-"world"
-],
-[
-"ازهرالدین",
-"شخړه",
-"غبرګون",
-"ګمبھیر",
-"ګواسکر"
-],
 [
 "ابدالي",
 "اتلولي",
@@ -6059,25 +6031,31 @@
 "مک",
 "پاتې",
 "کني"
+],
+[
+"2027",
+"Africa",
+"Full",
+"Lanka",
+"March",
+"South",
+"Sri",
+"Test",
+"schedule",
+"series",
+"tour",
+"two"
+],
+[
+"افریقا",
+"سریلانکا",
+"سویلي",
+"لوبوي",
+"لړۍ",
+"ټېسټ"
 ]
 ],
 "log": [
-{
-"t": "2026-12-07T08:46:24.985278+00:00",
-"title": "د سریلانکا د کرکټ نوی قانون منظور شو",
-"summary": "د سریلانکا پارلمان د ۲۰۲۶ کال د ډسمبر په پنځمه نېټه د دغه هېواد د کرکټ نوی قانون له کوم بدلون پرته په تصویب کړ. د یاد قانون په پلي کېدو سره به د کرکټ بورډ په جوړښت، د رایې ورکولو په حقونو او پر ورزش باندې د دولتي څارنې په برخو کې بنسټیز بدلونونه رامنځته شي. دغه پرېکړه د سریلانکا په کرکټ کې د اداري او حکومتي چارو د ښه والي په موخه شوې ده. نوی قانون به د کرکټ بورډ پر راتلونکو پرېکړو او اداري تګلارو ژوره اغېزه وکړي. د دې قانون موخه په ورزشي ادارو کې د روڼتیا رامنځته کول او د کرکټ چارې لا منظمې کول دي. په دې توګه به د سریلانکا د کرکټ بورډ ټولې چارې د نوي جوړښت له مخې مخکې ځي.",
-"img": "https://media.crictracker.com/media/attachments/1787551671174_Untitled-design---2026-08-24T113747.jpeg",
-"imgs": [
-"https://media.crictracker.com/media/attachments/1787551671174_Untitled-design---2026-08-24T113747.jpeg",
-"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fverified_badge.d38dfdcb.png&amp;w=40&amp;q=75",
-"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75",
-"https://media.crictracker.com/web/small/media/attachments/1782970351404_Untitled-design---2026-07-02T110200.webp",
-"https://media.crictracker.com/web/small/media/attachments/1745588255093_Tamim-Iqbal.webp"
-],
-"source": "CricTracker",
-"cat": "کرکټ",
-"link": "https://www.crictracker.com/cricket-news/sri-lanka-cricket-bill-passed-in-parliament-bringing-major-governance-changes-1570/"
-},
 {
 "t": "2026-12-07T09:13:06.838934+00:00",
 "title": "کیرتي ازاد د هند د کرکټ روزونکي ګمبھیر څرګندونې وپارولې",
@@ -8124,9 +8102,24 @@
 "source": "BBC Sport",
 "cat": "کرکټ",
 "link": "https://www.bbc.co.uk/sport/cricket/articles/cm9q8zzwpg18o?at_medium=RSS&at_campaign=rss"
+},
+{
+"t": "2026-12-16T16:00:28.835818+00:00",
+"title": "سویلي افریقا له سریلانکا سره ټېسټ لړۍ لوبوي",
+"summary": "د سویلي افریقا کرکټ ملي لوبډله به د ۲۰۲۷ کال په فبروري او مارچ میاشتو کې سریلانکا ته سفر وکړي. د دې سفر په ترڅ کې به دواړه لوبډلې د ICC نړیوال ټېسټ اتلولۍ د ۲۰۲۵-۲۷ دورې په لړ کې له یو بل سره دوه ټېسټ لوبې ترسره کړي. یادې سیالۍ به د دواړو لوبډلو لپاره په نويو پړاوونو کې ډېرې مهمې وي. د دې لړۍ بشپړ مهال ویش به د راتلونکو تیاریو پر مهال په رسمي توګه اعلان شي. د سویلي افریقا او سریلانکا ترمنځ دا سیالۍ به د ټېسټ اتلولۍ نمرو ته په پام سره خورا په زړه پورې وي.",
+"img": "https://media.crictracker.com/media/attachments/1792680259271_South-Africa-Team.jpeg",
+"imgs": [
+"https://media.crictracker.com/media/attachments/1792680259271_South-Africa-Team.jpeg",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fverified_badge.d38dfdcb.png&amp;w=40&amp;q=75",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75",
+"https://media.crictracker.com/web/small/media/attachments/1766410455092_Lhuan-dre-Pretorius.webp"
+],
+"source": "CricTracker",
+"cat": "کرکټ",
+"link": "https://www.crictracker.com/cricket-news/south-africa-to-tour-sri-lanka-for-two-test-series-in-march-2027-full-schedule-5665/"
 }
 ],
-"last_run": "2026-12-16T15:55:01.450634+00:00",
+"last_run": "2026-12-16T16:00:28.840044+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
