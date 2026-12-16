@@ -814,7 +814,6 @@
 "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/": 1797346781.4902544,
 "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/": 1797347497.7575736,
 "https://9to5google.com/2026/12/15/three-garmin-watches-are-now-under-200-for-a-limited-time-and-several-more-are-just-250/": 1797347802.3398383,
-"https://thenextweb.com/news/quantum-export-controls-helium-cooling-backside-power-chips": 1797348284.5654335,
 "https://9to5google.com/2026/12/15/lumines-arise-has-absolutely-entranced-me-on-quest-and-its-just-the-beginning-for-camouflaj/": 1797349000.364177,
 "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/": 1797349000.364177,
 "https://www.engadget.com/2340238/move-android-auto-taskbar-anywhere-simple-guide/": 1797349949.9427977,
@@ -849,7 +848,8 @@
 "https://www.gsmarena.com/the_iphone_duo_is_now_available_for_immediate_instore_pickup-news-75916.php": 1797379477.7958446,
 "https://www.gsmarena.com/samsung_galaxy_tab_active_6_emerges_in_listing_-news-75914.php": 1797379477.7958446,
 "https://www.gsmarena.com/entire_iphone_20_pro_lineup_tipped_to_be_esim_only-news-75913.php": 1797379477.7958446,
-"https://thenextweb.com/news/eu-court-nvidia-runai-merger-review-annulled": 1797414462.2330291
+"https://thenextweb.com/news/eu-court-nvidia-runai-merger-review-annulled": 1797414462.2330291,
+"https://thenextweb.com/news/australia-cyberattacks-criminal-groups": 1797415179.86666
 },
 "fb_queue": [
 {
@@ -5718,6 +5718,6 @@
 "link": "https://www.engadget.com/2340487/why-you-should-never-throw-old-power-banks-in-trash/"
 }
 ],
-"last_run": "2026-12-16T09:55:45.976442+00:00",
+"last_run": "2026-12-16T09:59:39.867367+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
