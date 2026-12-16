@@ -893,30 +893,11 @@
 "https://www.ariananews.af/ps/%d8%b2%d9%84%d9%86%d8%b3%da%a9%db%8c-%d8%af%d8%b1-%d8%b5%d9%88%d8%b1%d8%aa-%d9%be%d8%a7%db%8c%d8%a7%d9%86-%d8%ac%d9%86%da%af-%d8%a7%d8%b2-%d8%b3%d9%88%db%8c-%d8%b1%d9%88%d8%b3%db%8c%d9%87%d8%8c/",
 "https://www.ariananews.af/ps/%d8%af%d9%81%d8%a7%d8%b9-%d9%88%d8%b2%d8%a7%d8%b1%d8%aa-%d9%be%d8%b1-%db%b9%db%b3-%db%b8-%da%85%d9%be%d9%88-%d8%af-%d8%b5%d8%af%d8%a7%db%8c-%d9%85%d8%ac%d8%a7%d9%87%d8%af-%d8%b1%d8%a7/",
 "https://www.ariananews.af/ps/%da%a9%d9%87-%d8%b1%d9%88%d8%b3%db%8c%d9%87-%d8%ac%da%ab%da%93%d9%87-%d9%be%d8%a7%db%8c-%d8%aa%d9%87-%d9%88%d8%b1%d8%b3%d9%88%d9%8a-%d9%84%d9%87-%d9%88%d8%a7%da%a9%d9%87-%d8%a8%d9%87-%da%ab%d9%88/",
-"https://shamshadnews.com/%db%8c%d9%88%d8%b4%db%8c%d8%a7%d9%88%db%8c%d9%88%d9%86%da%ab-%d8%af-%d8%aa%d9%85%d8%a7%d8%b3-%da%89%d9%84%db%90-%da%85%d9%84%d9%88%d8%b1-%d8%a7%da%93%d8%ae%db%8c%d8%b2%d9%87-%d9%86%d8%a7%d8%b3%d8%aa/"
+"https://shamshadnews.com/%db%8c%d9%88%d8%b4%db%8c%d8%a7%d9%88%db%8c%d9%88%d9%86%da%ab-%d8%af-%d8%aa%d9%85%d8%a7%d8%b3-%da%89%d9%84%db%90-%da%85%d9%84%d9%88%d8%b1-%d8%a7%da%93%d8%ae%db%8c%d8%b2%d9%87-%d9%86%d8%a7%d8%b3%d8%aa/",
+"https://www.bbc.com/pashto/articles/cmlyw077n7qdo?at_medium=RSS&at_campaign=rss"
 ],
-"last_run": "2026-12-16T07:17:03.023634+00:00",
+"last_run": "2026-12-16T07:21:23.773287+00:00",
 "titles": [
-[
-"آسیا",
-"افغانستان",
-"جام",
-"ساحلي",
-"فوټبال",
-"ماتې",
-"ملتونو",
-"ورکړه",
-"ویټنام"
-],
-[
-"افغانستان",
-"ساحلي",
-"سیالیو",
-"فوټبال",
-"ماتې",
-"ورکړه",
-"ویټنام"
-],
 [
 "Afghanistan",
 "Global",
@@ -5107,25 +5088,32 @@
 "ناسته",
 "څلور",
 "ډلې"
+],
+[
+"امنیتي",
+"برید",
+"بلوچستان",
+"شپږ",
+"والو",
+"وسله",
+"وژل",
+"ځواکونو",
+"کسان",
+"کمپ",
+"ګډون",
+"۱۸"
+],
+[
+"بریدونو",
+"بلوچستان",
+"والو",
+"وسله",
+"وژل",
+"کسان",
+"۱۲"
 ]
 ],
 "log": [
-{
-"t": "2026-11-27T14:03:58.084037+00:00",
-"title": "د هند په ټلویزیوني خپرونه کې یو افلاس ځوان ۱۰ میلیونه روپۍ وګټلې",
-"summary": "د هند د مهاراشټر ایالت ۲۸ کلن اوسېدونکي بوشن ټاکرې، چې د یوې غریبې کورنۍ غړی دی، د امیتاب بچن په مشهوره ټلویزیوني خپرونه کې لس میلیونه انعام وګاټه. د نوموړي پلار مزدوري کوي او مور یې په سختو ناروغیو اخته ده.",
-"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/fafe/live/44d5cba0-ea19-11f1-99b6-a35a62fa4264.png",
-"imgs": [
-"https://ichef.bbci.co.uk/news/1200/branded_pashto/fafe/live/44d5cba0-ea19-11f1-99b6-a35a62fa4264.png",
-"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/fafe/live/44d5cba0-ea19-11f1-99b6-a35a62fa4264.png.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1891/live/dc397f80-e77d-11f1-823e-6f2dbf55c7cd.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/637c/live/9471afb0-ea39-11f1-99a1-253766e7ad8b.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/3dfc/live/68cad6e0-e8e3-11f1-a3b9-79c60ec9ab33.jpg.webp"
-],
-"source": "بي بي سي پښتو",
-"cat": "نور",
-"link": "https://www.bbc.com/pashto/articles/cjkgklpgg150o?at_medium=RSS&at_campaign=rss"
-},
 {
 "t": "2026-11-27T14:28:41.665906+00:00",
 "title": "په بدخشان کې یوه واورین پړانګ ۲۲ څاروي وژلي",
@@ -7134,10 +7122,34 @@
 "source": "شمشاد نیوز",
 "cat": "نړۍ",
 "link": "https://shamshadnews.com/%db%8c%d9%88%d8%b4%db%8c%d8%a7%d9%88%db%8c%d9%88%d9%86%da%ab-%d8%af-%d8%aa%d9%85%d8%a7%d8%b3-%da%89%d9%84%db%90-%da%85%d9%84%d9%88%d8%b1-%d8%a7%da%93%d8%ae%db%8c%d8%b2%d9%87-%d9%86%d8%a7%d8%b3%d8%aa/"
+},
+{
+"t": "2026-12-16T07:21:23.769851+00:00",
+"title": "بلوچستان کې د وسله‌والو په بریدونو کې ۱۲ کسان وژل شوي",
+"summary": "د بلوچستان په ګوادر ولسوالۍ کې د وسله‌والو په بریدونو کې ۱۰ ملکي وګړي او دوه سرتېري وژل شوي او درې تنه نور ټپیان دي. د پاکستان لومړي وزیر شهباز شریف دا بریدونه غندلي دي.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/1595/live/5730d830-f91e-11f1-8195-9b194497d3ab.jpg",
+"imgs": [
+"https://ichef.bbci.co.uk/news/1200/branded_pashto/1595/live/5730d830-f91e-11f1-8195-9b194497d3ab.jpg",
+"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/1595/live/5730d830-f91e-11f1-8195-9b194497d3ab.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/928e/live/d1b05560-f881-11f1-a177-cdd300155b36.png.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/4d92/live/42e93d80-f875-11f1-a177-cdd300155b36.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/46c6/live/dc7b7350-f80c-11f1-9dcf-49b55003954b.jpg.webp"
+],
+"source": "بي بي سي پښتو",
+"cat": "امنیت",
+"link": "https://www.bbc.com/pashto/articles/cmlyw077n7qdo?at_medium=RSS&at_campaign=rss"
 }
 ],
 "first_seen": {
 "https://www.bbc.com/pashto/articles/cmlyw077n7qdo?at_medium=RSS&at_campaign=rss": 1797404714.5087264
 },
-"last_post_ts": 1797404465.3807917
+"last_post_ts": 1797405683.7698045,
+"fb_queue": [
+{
+"title": "بلوچستان کې د وسله‌والو په بریدونو کې ۱۲ کسان وژل شوي",
+"summary": "د بلوچستان په ګوادر ولسوالۍ کې د وسله‌والو په بریدونو کې ۱۰ ملکي وګړي او دوه سرتېري وژل شوي او درې تنه نور ټپیان دي. د پاکستان لومړي وزیر شهباز شریف دا بریدونه غندلي دي.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/1595/live/5730d830-f91e-11f1-8195-9b194497d3ab.jpg",
+"source": "بي بي سي پښتو"
+}
+]
 }
