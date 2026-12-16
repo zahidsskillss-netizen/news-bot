@@ -1198,10 +1198,15 @@
 "https://www.wisden.com/series/south-africa-vs-england-m-2026/cricket-news/sa-vs-eng-tests-live-streaming-and-tv-channels",
 "https://www.crictracker.com/crictracker-explainers/why-was-start-of-ipl-2027-auction-delayed-reasons-explained-as-fans-mock-time-management/",
 "https://www.cricinfo.com/ci/content/story/1566693.html?ex_cid=OTC-RSS",
-"https://www.crictracker.com/cricket-news/twitter-reactions-ben-stokes-sold-at-14-crore-as-kkr-edge-out-rcb-at-ipl-2027-auction-3201/"
+"https://www.crictracker.com/cricket-news/twitter-reactions-ben-stokes-sold-at-14-crore-as-kkr-edge-out-rcb-at-ipl-2027-auction-3201/",
+"https://www.cricinfo.com/ci/content/story/1567177.html?ex_cid=OTC-RSS",
+"https://www.crictracker.com/cricket-news/srh-squad-2027-player-list-complete-sunrisers-hyderabad-squad-and-players-list-for-ipl-2027/",
+"https://www.crictracker.com/cricket-news/csk-squad-2027-player-list-complete-chennai-super-kings-squad-and-players-list-for-ipl-2027-6016/"
 ],
 "first_seen": {
-"https://www.crictracker.com/cricket-news/twitter-reactions-ben-stokes-sold-at-14-crore-as-kkr-edge-out-rcb-at-ipl-2027-auction-3201/": 1797403306.9638085
+"https://www.cricinfo.com/ci/content/story/1567177.html?ex_cid=OTC-RSS": 1797403831.2677746,
+"https://www.crictracker.com/cricket-news/srh-squad-2027-player-list-complete-sunrisers-hyderabad-squad-and-players-list-for-ipl-2027/": 1797403831.2677746,
+"https://www.crictracker.com/cricket-news/csk-squad-2027-player-list-complete-chennai-super-kings-squad-and-players-list-for-ipl-2027-6016/": 1797403831.2677746
 },
 "fb_queue": [
 {
@@ -8090,7 +8095,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1566693.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-16T06:46:30.766464+00:00",
+"last_run": "2026-12-16T06:50:58.565990+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
