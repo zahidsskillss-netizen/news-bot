@@ -901,32 +901,11 @@
 "https://www.ariananews.af/ps/%d9%85%d9%82%d8%a7%d9%85-%d9%85%d9%84%d9%84-%d9%85%d8%aa%d8%ad%d8%af-%d8%b2%d9%86%d8%a7%d9%86-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a8%d8%a7-%d9%88%d8%ac%d9%88%d8%af-%d9%85%d8%ad/",
 "https://shamshadnews.com/%d8%a8%d9%84%d8%ae-%d8%af-%db%b5%db%b0-%d9%85%db%8c%d9%84%db%8c%d9%88%d9%86-%da%89%d8%a7%d9%84%d8%b1%d9%88-%d9%be%d9%87-%d9%be%d8%a7%d9%86%da%ab%d9%88%d9%86%db%90%d8%8c-%d8%af-%da%ab%d9%88%d9%84/",
 "https://www.ariananews.af/ps/%d9%84%d9%87-%d9%85%d8%ad%d8%af%d9%88%d8%af%db%8c%d8%aa%d9%88%d9%86%d9%88-%d8%b3%d8%b1%d9%87-%d8%b3%d8%b1%d9%87-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%da%9a%da%81%db%90-%d8%b1%d8%a7%d8%aa%d9%84%d9%88%d9%86/",
-"https://shamshadnews.com/%d8%b9%d8%a7%d9%85%db%90-%d8%b1%d9%88%d8%ba%d8%aa%db%8c%d8%a7-%d9%88%d8%b2%d8%a7%d8%b1%d8%aa-%d9%87%d9%84%d9%85%d9%86%d8%af-%da%a9%db%90-%d8%af-%d8%b2%d8%b1%da%ab%d9%88%d9%86%d9%87-%da%a9%d8%b3%d8%a7/"
+"https://shamshadnews.com/%d8%b9%d8%a7%d9%85%db%90-%d8%b1%d9%88%d8%ba%d8%aa%db%8c%d8%a7-%d9%88%d8%b2%d8%a7%d8%b1%d8%aa-%d9%87%d9%84%d9%85%d9%86%d8%af-%da%a9%db%90-%d8%af-%d8%b2%d8%b1%da%ab%d9%88%d9%86%d9%87-%da%a9%d8%b3%d8%a7/",
+"https://www.ariananews.af/ps/%d8%aa%d8%b1%da%a9%d9%85%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d9%bc%d8%a7%d9%be%d9%8a-%d9%86%d9%84%d9%84%db%8c%da%a9%db%90-%d8%af-%d8%b3%d8%b1%d8%ad%d8%af%d8%a2%d8%a8%d8%a7%d8%af/"
 ],
-"last_run": "2026-12-16T10:55:04.402813+00:00",
+"last_run": "2026-12-16T10:59:18.495227+00:00",
 "titles": [
-[
-"افغانستان",
-"تړلو",
-"زیان",
-"لارو",
-"میلیارد",
-"هر",
-"پاکستان",
-"پایله",
-"ډالره",
-"۲۵"
-],
-[
-"تړل",
-"زیان",
-"لارو",
-"میلیارد",
-"پاکستان",
-"ډالره",
-"کېدل",
-"۲۵"
-],
 [
 "افغان",
 "امریکا",
@@ -5142,25 +5121,30 @@
 "هلمند",
 "وړیا",
 "پيل"
+],
+[
+"برخې",
+"بشپړېدا",
+"ترکمنستان",
+"خبر",
+"سرحدآباد",
+"لیکې",
+"نل",
+"هرات",
+"ورکړ",
+"ټاپي"
+],
+[
+"برخه",
+"بشپړه",
+"سرحدآباد",
+"شوه",
+"هرات",
+"ټاپي",
+"پروژې"
 ]
 ],
 "log": [
-{
-"t": "2026-11-28T12:37:37.628813+00:00",
-"title": "پاپ فرانسېس: شیطان مې لیدلی دی",
-"summary": "د واتیکان پخواني پاپ فرانسېس په خپلو تازه خپرو شویو خاطرو کې ادعا کړې، چې د خپل ژوند په ترڅ کې یې درې ځله شیطان او د دوزخ دروازې لیدلې دي. نوموړي دا څرګندوونې په خپل نوي کتاب کې کړې، چې په دې وروستیو کې خپور شوی دی.",
-"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/9d20/live/919fa380-e842-11f1-a094-5fdc692f3e33.jpg",
-"imgs": [
-"https://ichef.bbci.co.uk/news/1200/branded_pashto/9d20/live/919fa380-e842-11f1-a094-5fdc692f3e33.jpg",
-"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/9d20/live/919fa380-e842-11f1-a094-5fdc692f3e33.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/a43b/live/95519b70-eb15-11f1-90b9-a9d17de9c0bd.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1e00/live/47827700-eac7-11f1-99a1-253766e7ad8b.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6493/live/102a7850-ea2e-11f1-99b6-a35a62fa4264.jpg.webp"
-],
-"source": "بي بي سي پښتو",
-"cat": "نړۍ",
-"link": "https://www.bbc.com/pashto/articles/c5zjrvdxv1p4o?at_medium=RSS&at_campaign=rss"
-},
 {
 "t": "2026-11-29T07:17:50.007273+00:00",
 "title": "نتنیاهو د واک لنډمهاله پرېښودو ته چمتووالی ښودلی",
@@ -7149,10 +7133,30 @@
 "source": "شمشاد نیوز",
 "cat": "روغتیا",
 "link": "https://shamshadnews.com/%d8%b9%d8%a7%d9%85%db%90-%d8%b1%d9%88%d8%ba%d8%aa%db%8c%d8%a7-%d9%88%d8%b2%d8%a7%d8%b1%d8%aa-%d9%87%d9%84%d9%85%d9%86%d8%af-%da%a9%db%90-%d8%af-%d8%b2%d8%b1%da%ab%d9%88%d9%86%d9%87-%da%a9%d8%b3%d8%a7/"
+},
+{
+"t": "2026-12-16T10:59:18.491141+00:00",
+"title": "د ټاپي پروژې د سرحدآباد-هرات برخه بشپړه شوه",
+"summary": "ترکمنستان د ټاپي نل‌لیکې اړوند د «آرکاداغین آق یولي» په نوم د سرحدآباد-هرات برخې د بشپړېدو خبر ورکړی دی. دا مهمه لار د ترکمنستان سرحدآباد ښار د افغانستان له لویدیځ هرات ښار سره تړي.",
+"img": "https://www.ariananews.af/wp-content/uploads/2025/11/TAPI.jpg",
+"imgs": [
+"https://www.ariananews.af/wp-content/uploads/2025/11/TAPI.jpg"
+],
+"source": "اریانا نیوز پښتو",
+"cat": "اقتصاد",
+"link": "https://www.ariananews.af/ps/%d8%aa%d8%b1%da%a9%d9%85%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d9%bc%d8%a7%d9%be%d9%8a-%d9%86%d9%84%d9%84%db%8c%da%a9%db%90-%d8%af-%d8%b3%d8%b1%d8%ad%d8%af%d8%a2%d8%a8%d8%a7%d8%af/"
 }
 ],
 "first_seen": {
 "https://www.ariananews.af/ps/%d8%aa%d8%b1%da%a9%d9%85%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d9%bc%d8%a7%d9%be%d9%8a-%d9%86%d9%84%d9%84%db%8c%da%a9%db%90-%d8%af-%d8%b3%d8%b1%d8%ad%d8%af%d8%a2%d8%a8%d8%a7%d8%af/": 1797418024.724388
 },
-"last_post_ts": 1797417311.7097538
+"last_post_ts": 1797418758.491098,
+"fb_queue": [
+{
+"title": "د ټاپي پروژې د سرحدآباد-هرات برخه بشپړه شوه",
+"summary": "ترکمنستان د ټاپي نل‌لیکې اړوند د «آرکاداغین آق یولي» په نوم د سرحدآباد-هرات برخې د بشپړېدو خبر ورکړی دی. دا مهمه لار د ترکمنستان سرحدآباد ښار د افغانستان له لویدیځ هرات ښار سره تړي.",
+"img": "https://www.ariananews.af/wp-content/uploads/2025/11/TAPI.jpg",
+"source": "اریانا نیوز پښتو"
+}
+]
 }
