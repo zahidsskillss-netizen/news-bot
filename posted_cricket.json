@@ -1212,9 +1212,12 @@
 "https://www.crictracker.com/cricket-news/mi-squad-2027-player-list-complete-mumbai-indians-squad-and-players-list-for-ipl-2027-6156/",
 "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTERGRm14Mnp0cjNVeWFRcy1maVJDS3hUdFpKa3l3S291bDkwNUxramY1REh1Mm5wRTRlUTlvalJCU2p6NEc2SjNiQy1NRlR2SzhPQUoxOUU3YjFwMkJkRmlUVGhDVmR5RnE0QV9sT2lPT1pILUhtbllMYTB4OWUweTZNRWRTUkZtSlB4M2J3eDZDVHlkSUVkRExGekl1UngzOVpUMzRIMVNHaHBaaURDcThveklxV1BFNHhabHRyWWs1djgyUkZ6dVA5SlRDbUZyNnloc3FleDc?oc=5",
 "https://www.crictracker.com/social-tracker-cricket/watch-matheesha-pathirana-breaks-ipl-auction-records-as-mumbai-indians-make-mammoth-28-crore-bid-8943/",
-"https://www.wisden.com/cricket-videos/dead-ball-or-no-ball-what-do-the-laws-of-cricket-say"
+"https://www.wisden.com/cricket-videos/dead-ball-or-no-ball-what-do-the-laws-of-cricket-say",
+"https://www.cricinfo.com/ci/content/story/1567204.html?ex_cid=OTC-RSS"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.cricinfo.com/ci/content/story/1567204.html?ex_cid=OTC-RSS": 1797408374.8991091
+},
 "fb_queue": [
 {
 "title": "د سریلانکا پر وړاندې د هند په لوبډله کې د احتمالي بدلونونو اټکل",
@@ -8096,7 +8099,7 @@
 "link": "https://www.crictracker.com/cricket-news/twitter-reactions-fans-go-nuts-as-matheesha-pathirana-becomes-the-costliest-player-in-ipl-history-3704/"
 }
 ],
-"last_run": "2026-12-16T08:02:13.273226+00:00",
+"last_run": "2026-12-16T08:06:50.021743+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
