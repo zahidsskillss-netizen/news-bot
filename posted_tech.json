@@ -836,7 +836,8 @@
 "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
 "https://thenextweb.com/news/superdial-38-5m-series-b-ai-healthcare-revenue-cycle",
 "https://www.theverge.com/tech/1055833/homepod-mini-2-siri-ai-hands-on",
-"https://www.gsmarena.com/the_iphone_duo_is_now_available_for_immediate_instore_pickup-news-75916.php"
+"https://www.gsmarena.com/the_iphone_duo_is_now_available_for_immediate_instore_pickup-news-75916.php",
+"https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"
 ],
 "first_seen": {
 "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/": 1797343422.7222588,
@@ -872,7 +873,10 @@
 "https://www.engadget.com/2347433/meta-rolls-out-first-phase-of-new-safety-features-following-its-multibillion-dollar-legal-settlement/": 1797428834.7802322,
 "https://www.theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens": 1797429542.766431,
 "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/": 1797429542.766431,
-"https://thenextweb.com/news/oat-wongsajjathiti-monk-ai-engineer": 1797429542.766431
+"https://thenextweb.com/news/oat-wongsajjathiti-monk-ai-engineer": 1797429542.766431,
+"https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/": 1797429786.5279071,
+"https://www.theverge.com/transportation/1056424/avride-jersey-city-delivery-robots-citywide-expansion": 1797429786.5279071,
+"https://www.theverge.com/games/1057147/panic-playdate-price-cut": 1797429786.5279071
 },
 "fb_queue": [
 {
@@ -5877,6 +5881,6 @@
 "link": "https://www.theverge.com/tech/1055833/homepod-mini-2-siri-ai-hands-on"
 }
 ],
-"last_run": "2026-12-16T13:59:02.767296+00:00",
+"last_run": "2026-12-16T14:03:06.528513+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
