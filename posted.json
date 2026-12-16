@@ -894,28 +894,11 @@
 "https://www.ariananews.af/ps/%d8%af%d9%81%d8%a7%d8%b9-%d9%88%d8%b2%d8%a7%d8%b1%d8%aa-%d9%be%d8%b1-%db%b9%db%b3-%db%b8-%da%85%d9%be%d9%88-%d8%af-%d8%b5%d8%af%d8%a7%db%8c-%d9%85%d8%ac%d8%a7%d9%87%d8%af-%d8%b1%d8%a7/",
 "https://www.ariananews.af/ps/%da%a9%d9%87-%d8%b1%d9%88%d8%b3%db%8c%d9%87-%d8%ac%da%ab%da%93%d9%87-%d9%be%d8%a7%db%8c-%d8%aa%d9%87-%d9%88%d8%b1%d8%b3%d9%88%d9%8a-%d9%84%d9%87-%d9%88%d8%a7%da%a9%d9%87-%d8%a8%d9%87-%da%ab%d9%88/",
 "https://shamshadnews.com/%db%8c%d9%88%d8%b4%db%8c%d8%a7%d9%88%db%8c%d9%88%d9%86%da%ab-%d8%af-%d8%aa%d9%85%d8%a7%d8%b3-%da%89%d9%84%db%90-%da%85%d9%84%d9%88%d8%b1-%d8%a7%da%93%d8%ae%db%8c%d8%b2%d9%87-%d9%86%d8%a7%d8%b3%d8%aa/",
-"https://www.bbc.com/pashto/articles/cmlyw077n7qdo?at_medium=RSS&at_campaign=rss"
+"https://www.bbc.com/pashto/articles/cmlyw077n7qdo?at_medium=RSS&at_campaign=rss",
+"https://www.ariananews.af/ps/%d8%b3%d9%81%db%8c%d8%b1-%d8%a7%db%8c%d8%aa%d8%a7%d9%84%db%8c%d8%a7-%d8%a7%d8%b2-%d8%a8%d8%a7%d8%b2%da%af%d8%b4%d8%aa-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a8%d9%87-%d8%ac%d8%a7/"
 ],
-"last_run": "2026-12-16T07:38:25.108392+00:00",
+"last_run": "2026-12-16T07:42:30.833851+00:00",
 "titles": [
-[
-"Afghanistan",
-"Global",
-"environmental",
-"grants",
-"in",
-"programme",
-"resumes"
-],
-[
-"افغانستان",
-"بیا",
-"ساتنې",
-"مرستندویه",
-"پروګرام",
-"پیل",
-"چاپیریال"
-],
 [
 "حکومت",
 "خصوصي",
@@ -5111,25 +5094,32 @@
 "وژل",
 "کسان",
 "۱۲"
+],
+[
+"از",
+"افغانستان",
+"ایتالیا",
+"بازگشت",
+"به",
+"جامعه",
+"جهانی",
+"حمایت",
+"سفیر",
+"می",
+"کنیم"
+],
+[
+"افغانستان",
+"ایټالیا",
+"سفیر",
+"ملاتړ",
+"نړیوالې",
+"ټولنې",
+"پيوستون",
+"کوو"
 ]
 ],
 "log": [
-{
-"t": "2026-11-27T14:28:41.665906+00:00",
-"title": "په بدخشان کې یوه واورین پړانګ ۲۲ څاروي وژلي",
-"summary": "د بدخشان د کرنې ریاست خبر ورکړی چې د واخان ولسوالۍ په یوه کلي کې یوه واورین پړانګ پر څارویو برید کړی دی. په دغه پېښه کې یاد وحشي ځناور دوه‌ویشت پسونه او وزې داړلي او له منځه وړي دي.",
-"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/6493/live/102a7850-ea2e-11f1-99b6-a35a62fa4264.jpg",
-"imgs": [
-"https://ichef.bbci.co.uk/news/1200/branded_pashto/6493/live/102a7850-ea2e-11f1-99b6-a35a62fa4264.jpg",
-"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/6493/live/102a7850-ea2e-11f1-99b6-a35a62fa4264.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/bdcc/live/6f7d2130-ea2f-11f1-a094-5fdc692f3e33.png.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1891/live/dc397f80-e77d-11f1-823e-6f2dbf55c7cd.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/637c/live/9471afb0-ea39-11f1-99a1-253766e7ad8b.jpg.webp"
-],
-"source": "بي بي سي پښتو",
-"cat": "ټولنه",
-"link": "https://www.bbc.com/pashto/articles/cmewvyqzq2gro?at_medium=RSS&at_campaign=rss"
-},
 {
 "t": "2026-11-27T16:10:27.237106+00:00",
 "title": "د یمني کډوال ژوند په ریاض کې",
@@ -7138,10 +7128,30 @@
 "source": "بي بي سي پښتو",
 "cat": "امنیت",
 "link": "https://www.bbc.com/pashto/articles/cmlyw077n7qdo?at_medium=RSS&at_campaign=rss"
+},
+{
+"t": "2026-12-16T07:42:30.830638+00:00",
+"title": "د‌ایټالیا سفیر: له نړیوالې ټولنې سره د افغانستان د پيوستون ملاتړ کوو",
+"summary": "په کابل کې د‌ایټالیا سفیرې صبرینا اوگولینی ویلي، هېواد یې هڅه کوي چې افغانستان یو ځل بیا له نړیوالې ټولنې سره یوځای شي. هغې زیاته کړې چې په دې برخه کې د ملګرو ملتونو له دوحې پروسې سره همکاري دوام لري.",
+"img": "https://www.ariananews.af/wp-content/uploads/2026/12/Italy-envoy.jpg",
+"imgs": [
+"https://www.ariananews.af/wp-content/uploads/2026/12/Italy-envoy.jpg"
+],
+"source": "اریانا نیوز پښتو",
+"cat": "سیاست",
+"link": "https://www.ariananews.af/ps/%d8%b3%d9%81%db%8c%d8%b1-%d8%a7%db%8c%d8%aa%d8%a7%d9%84%db%8c%d8%a7-%d8%a7%d8%b2-%d8%a8%d8%a7%d8%b2%da%af%d8%b4%d8%aa-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a8%d9%87-%d8%ac%d8%a7/"
 }
 ],
 "first_seen": {
 "https://www.ariananews.af/ps/%d8%b3%d9%81%db%8c%d8%b1-%d8%a7%db%8c%d8%aa%d8%a7%d9%84%db%8c%d8%a7-%d8%a7%d8%b2-%d8%a8%d8%a7%d8%b2%da%af%d8%b4%d8%aa-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a8%d9%87-%d8%ac%d8%a7/": 1797406166.2156146
 },
-"last_post_ts": 1797405683.7698045
+"last_post_ts": 1797406950.8305953,
+"fb_queue": [
+{
+"title": "د‌ایټالیا سفیر: له نړیوالې ټولنې سره د افغانستان د پيوستون ملاتړ کوو",
+"summary": "په کابل کې د‌ایټالیا سفیرې صبرینا اوگولینی ویلي، هېواد یې هڅه کوي چې افغانستان یو ځل بیا له نړیوالې ټولنې سره یوځای شي. هغې زیاته کړې چې په دې برخه کې د ملګرو ملتونو له دوحې پروسې سره همکاري دوام لري.",
+"img": "https://www.ariananews.af/wp-content/uploads/2026/12/Italy-envoy.jpg",
+"source": "اریانا نیوز پښتو"
+}
+]
 }
