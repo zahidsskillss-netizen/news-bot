@@ -1199,7 +1199,9 @@
 "https://www.crictracker.com/crictracker-explainers/why-was-start-of-ipl-2027-auction-delayed-reasons-explained-as-fans-mock-time-management/",
 "https://www.cricinfo.com/ci/content/story/1566693.html?ex_cid=OTC-RSS"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.crictracker.com/cricket-news/twitter-reactions-ben-stokes-sold-at-14-crore-as-kkr-edge-out-rcb-at-ipl-2027-auction-3201/": 1797403306.9638085
+},
 "fb_queue": [
 {
 "title": "جوناتن ټراټ د بنګله‌دېش د کرکټ ملي لوبډلې نوی مشر روزونکی وټاکل شو",
@@ -8087,7 +8089,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1566693.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-16T06:37:39.116985+00:00",
+"last_run": "2026-12-16T06:41:46.964083+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
