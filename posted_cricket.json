@@ -1184,9 +1184,7 @@
 "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdnpYT29hbndISTdKVTFtUGFwbjV1bURYU2QxXzdsaG5pLWVyMlkydXpjcWNKOFppVkdqU0tvTURpN1Rja3FDUF9UY0pqZlVmWTl4bVJqQ253dmc1QUd4eFVON3BYVngwVWJXcmtMX2o5U2JRVWRwNXFKLTlUYnFWT2h4akN1dXhzMUFpRTItUEMwZ29Uel9xMzJ5Ym5mbWlLZlRTMm5YNnVEbHNZdE1qc2RUcUdrbXVkNW51TUFUVFp5R1hBUGtDQkdCYV85UdIB0wFBVV95cUxQQnRoNUZHU1VocklBNnNSQXlVc3lpWXoxUzh6eDdBbl9xeFEtZU9qRXprLVBXOW45R1daRHR6N3FaYVl0Q1ZhdnRtZGdRVzAwLVUyRHpreHFmSjJySDk0Y25wcVhOZkRNNjJRclJmUGh6ZUZqY0wybERKUE9XbzFiREtNVXhMT0dydE5qOWVhQjdXMF9ncjZudDNWQTdyVXFXYTloLVRGTDFnUy1yR29JRzM0cGw2allyRDJzYjNzYUc3VjlzS1RUc2V0X2xWZFVsb1VF?oc=5",
 "https://www.cricinfo.com/ci/content/story/1567174.html?ex_cid=OTC-RSS"
 ],
-"first_seen": {
-"https://www.cricinfo.com/ci/content/story/1567174.html?ex_cid=OTC-RSS": 1797395052.8390865
-},
+"first_seen": {},
 "fb_queue": [
 {
 "title": "میکسویل د آی پي‌اېل پر ځای د پي‌س‌ایېل انتخاب ننګه وکړه",
@@ -8094,7 +8092,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1567168.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-16T04:24:22.602217+00:00",
+"last_run": "2026-12-16T04:28:27.830508+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
