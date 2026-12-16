@@ -1191,9 +1191,12 @@
 "https://www.crictracker.com/cricket-news/cummins-ruled-out-of-adelaide-test-with-shoulder-strain-smith-to-captain-3079/",
 "https://www.crictracker.com/cricket-news/liam-livingstone-announces-ipl-retirement-csks-auction-purse-rises-to-inr-3405-crore/",
 "https://www.crictracker.com/cricket-news/will-orourke-ruled-out-of-australia-tour-with-hamstring-injury-henry-to-miss-adelaide-test-9481/",
-"https://news.google.com/rss/articles/CBMihwFBVV95cUxPMkNZZXRpN05mVXl5RmZCWFVZZzdtaXlwd25BOW12Q3cxR3FwZmhYZ3lRWTJxSTRDN092X3BxOWtjUV94Y2RTNTZUeDdxUjdCUGZDRkNhYm1xOWtqWnYtM2pFemVDdWd0Q1F6bnpPelFSYnphWkhMT0hrd1lWdVhuMFFvU3hocVE?oc=5"
+"https://news.google.com/rss/articles/CBMihwFBVV95cUxPMkNZZXRpN05mVXl5RmZCWFVZZzdtaXlwd25BOW12Q3cxR3FwZmhYZ3lRWTJxSTRDN092X3BxOWtjUV94Y2RTNTZUeDdxUjdCUGZDRkNhYm1xOWtqWnYtM2pFemVDdWd0Q1F6bnpPelFSYnphWkhMT0hrd1lWdVhuMFFvU3hocVE?oc=5",
+"https://www.cricinfo.com/ci/content/story/1567181.html?ex_cid=OTC-RSS"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.cricinfo.com/ci/content/story/1567181.html?ex_cid=OTC-RSS": 1797400051.7455332
+},
 "fb_queue": [
 {
 "title": "د آی پي اېل ۲۰۲۷؛ د لیرې شویو لوبغاړو لپاره د دللو سیالي",
@@ -8092,7 +8095,7 @@
 "link": "https://www.crictracker.com/cricket-news/ipl-2027-to-run-from-march-27-to-may-30-9457/"
 }
 ],
-"last_run": "2026-12-16T05:43:23.099069+00:00",
+"last_run": "2026-12-16T05:47:42.417417+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
