@@ -897,30 +897,11 @@
 "https://www.bbc.com/pashto/articles/cmlyw077n7qdo?at_medium=RSS&at_campaign=rss",
 "https://www.ariananews.af/ps/%d8%b3%d9%81%db%8c%d8%b1-%d8%a7%db%8c%d8%aa%d8%a7%d9%84%db%8c%d8%a7-%d8%a7%d8%b2-%d8%a8%d8%a7%d8%b2%da%af%d8%b4%d8%aa-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a8%d9%87-%d8%ac%d8%a7/",
 "https://shamshadnews.com/%d8%af-%d8%b3%d8%b1%d9%87-%d8%b5%d9%84%db%8c%d8%a8-%d8%a7%d9%88-%d8%b3%d8%b1%db%90-%d9%85%db%8c%d8%a7%d8%b4%d8%aa%db%90-%d9%86%da%93%db%8c%d9%88%d8%a7%d9%84-%d9%81%da%89%d8%b1%d8%a7%d8%b3%db%8c-2/",
-"https://www.ariananews.af/ps/%d9%86%da%93%db%8c%d9%88%d8%a7%d9%84%db%90-%d9%bc%d9%88%d9%84%d9%86%db%90-%d8%aa%d9%87-%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d9%84%d9%87-%d8%a8%db%90%d8%b1%d8%aa%d9%87-%d9%88/"
+"https://www.ariananews.af/ps/%d9%86%da%93%db%8c%d9%88%d8%a7%d9%84%db%90-%d9%bc%d9%88%d9%84%d9%86%db%90-%d8%aa%d9%87-%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d9%84%d9%87-%d8%a8%db%90%d8%b1%d8%aa%d9%87-%d9%88/",
+"https://www.ariananews.af/ps/%d9%85%d9%82%d8%a7%d9%85-%d9%85%d9%84%d9%84-%d9%85%d8%aa%d8%ad%d8%af-%d8%b2%d9%86%d8%a7%d9%86-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a8%d8%a7-%d9%88%d8%ac%d9%88%d8%af-%d9%85%d8%ad/"
 ],
-"last_run": "2026-12-16T09:14:41.119848+00:00",
+"last_run": "2026-12-16T09:18:44.035871+00:00",
 "titles": [
-[
-"افغانستان",
-"بدل",
-"بهير",
-"ثبت",
-"سټېکرونو",
-"لاس",
-"موټرو",
-"وېش",
-"پيل",
-"ځانګړو"
-],
-[
-"بدل",
-"بهیر",
-"ثبت",
-"لاس",
-"موټرو",
-"پیل"
-],
 [
 "اطلاعاتو",
 "ایران",
@@ -5128,25 +5109,34 @@
 "پاکستان",
 "ژوبله",
 "کړه"
+],
+[
+"آینده",
+"افغانستان",
+"امیدوارند",
+"با",
+"به",
+"زنان",
+"متحد",
+"محدودیت",
+"مقام",
+"ملل",
+"ها",
+"هنوز",
+"وجود"
+],
+[
+"افغان",
+"دي",
+"راتلونکې",
+"متحد",
+"ملل",
+"منې",
+"هیله",
+"ښځې"
 ]
 ],
 "log": [
-{
-"t": "2026-11-28T06:43:31.336575+00:00",
-"title": "د حماس د مشر زوی له صهیونیستي برید ژوندی ووت",
-"summary": "د حماس غورځنګ چارواکو تایید کړې چې د دې ډلې د سیاسي مشر خلیل الحیه زوی عزالدین الحیه د جمعې په ورځ په یوه هوایی برید کې له مرګه ژوندی پاتې شوی دی. د یادې ډقې په وینا، په دې برید کې د عزالدین مېرمنې په ګډون یو شمېر کسان ټپیان شوي دي.",
-"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/1e00/live/47827700-eac7-11f1-99a1-253766e7ad8b.jpg",
-"imgs": [
-"https://ichef.bbci.co.uk/news/1200/branded_pashto/1e00/live/47827700-eac7-11f1-99a1-253766e7ad8b.jpg",
-"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/1e00/live/47827700-eac7-11f1-99a1-253766e7ad8b.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6493/live/102a7850-ea2e-11f1-99b6-a35a62fa4264.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/803e/live/90a4b840-ea30-11f1-a094-5fdc692f3e33.png.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1891/live/dc397f80-e77d-11f1-823e-6f2dbf55c7cd.jpg.webp"
-],
-"source": "بي بي سي پښتو",
-"cat": "نړۍ",
-"link": "https://www.bbc.com/pashto/articles/c81dvq3y1pxzo?at_medium=RSS&at_campaign=rss"
-},
 {
 "t": "2026-11-28T07:41:35.703082+00:00",
 "title": "ملګري ملتونه: افغانستان د لوږې له جدي ګواښ سره مخ دی",
@@ -7147,8 +7137,30 @@
 "source": "شمشاد نیوز",
 "cat": "امنیت",
 "link": "https://shamshadnews.com/%d8%af-%d8%b3%d8%b1%d9%87-%d8%b5%d9%84%db%8c%d8%a8-%d8%a7%d9%88-%d8%b3%d8%b1%db%90-%d9%85%db%8c%d8%a7%d8%b4%d8%aa%db%90-%d9%86%da%93%db%8c%d9%88%d8%a7%d9%84-%d9%81%da%89%d8%b1%d8%a7%d8%b3%db%8c-2/"
+},
+{
+"t": "2026-12-16T09:18:44.032867+00:00",
+"title": "ملل متحد: افغان ښځې راتلونکې ته هیله‌منې دي",
+"summary": "د ملل متحد د ښځو برخې استازې سوزان فرگوسن ویلي، چې په افغانستان کې پر ښځو د محدودیتونو باوجود، دوی لا هم د ښې راتلونکې لپاره هڅې کوي او هیله‌منې دي. نوموړې دغه څرګندونې د ملل متحد په یوه پادکست کې کړې دي.",
+"img": "https://www.ariananews.af/wp-content/uploads/2026/12/UN-official.jpg",
+"imgs": [
+"https://www.ariananews.af/wp-content/uploads/2026/12/UN-official.jpg"
+],
+"source": "اریانا نیوز پښتو",
+"cat": "ټولنه",
+"link": "https://www.ariananews.af/ps/%d9%85%d9%82%d8%a7%d9%85-%d9%85%d9%84%d9%84-%d9%85%d8%aa%d8%ad%d8%af-%d8%b2%d9%86%d8%a7%d9%86-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a8%d8%a7-%d9%88%d8%ac%d9%88%d8%af-%d9%85%d8%ad/"
 }
 ],
-"first_seen": {},
-"last_post_ts": 1797408446.9655478
+"first_seen": {
+"https://www.ariananews.af/ps/%d9%85%d9%82%d8%a7%d9%85-%d9%85%d9%84%d9%84-%d9%85%d8%aa%d8%ad%d8%af-%d8%b2%d9%86%d8%a7%d9%86-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a8%d8%a7-%d9%88%d8%ac%d9%88%d8%af-%d9%85%d8%ad/": 1797412712.8575695
+},
+"last_post_ts": 1797412724.0328345,
+"fb_queue": [
+{
+"title": "ملل متحد: افغان ښځې راتلونکې ته هیله‌منې دي",
+"summary": "د ملل متحد د ښځو برخې استازې سوزان فرگوسن ویلي، چې په افغانستان کې پر ښځو د محدودیتونو باوجود، دوی لا هم د ښې راتلونکې لپاره هڅې کوي او هیله‌منې دي. نوموړې دغه څرګندونې د ملل متحد په یوه پادکست کې کړې دي.",
+"img": "https://www.ariananews.af/wp-content/uploads/2026/12/UN-official.jpg",
+"source": "اریانا نیوز پښتو"
+}
+]
 }
