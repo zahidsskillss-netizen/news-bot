@@ -859,7 +859,10 @@
 "https://9to5google.com/2026/12/16/youtube-brings-video-queues-to-tv-but-only-for-premium-users/",
 "https://thenextweb.com/news/magnific-seedance-studios-ai-video-mario-lopez",
 "https://thenextweb.com/news/kryptos-logic-predator-spyware-zero-days-amnesty",
-"https://www.gsmarena.com/mingchi_kuo_openais_first_hardware_device_delayed_to_q2-news-75919.php"
+"https://www.gsmarena.com/mingchi_kuo_openais_first_hardware_device_delayed_to_q2-news-75919.php",
+"https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/",
+"https://9to5google.com/2026/12/16/deals-pixel-buds-pro-2-galaxy-buds-4-pro-echo-show-16/",
+"https://thenextweb.com/news/anthropic-17b-debt-nvidia-chips-goldman-apollo-blackstone"
 ],
 "first_seen": {
 "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/": 1797354670.1303372,
@@ -867,7 +870,6 @@
 "https://www.engadget.com/2340330/why-you-should-never-ignore-updates-ios-devices/": 1797357895.9791424,
 "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/": 1797357895.9791424,
 "https://9to5google.com/2026/12/15/lyria-4-music/": 1797359551.4043689,
-"https://www.gsmarena.com/mingchi_kuo_openais_first_hardware_device_delayed_to_q2-news-75919.php": 1797379477.7958446,
 "https://www.engadget.com/2347503/trettitre-retro-ambient-audio-system-review/": 1797425192.1268134,
 "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/": 1797427559.824799,
 "https://www.engadget.com/2342169/samsung-galaxy-transcribe-phone-calls-where-data-goes/": 1797427880.0155923,
@@ -903,15 +905,10 @@
 "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview": 1797439755.5706832,
 "https://thenextweb.com/news/openai-chatgpt-agents-website-bot-blocking-halved": 1797439755.5706832,
 "https://thenextweb.com/news/anthropic-17b-debt-nvidia-chips-goldman-apollo-blackstone": 1797440236.7056005,
-"https://9to5google.com/2026/12/16/google-phone-contacts-tab/": 1797440473.723237
+"https://9to5google.com/2026/12/16/google-phone-contacts-tab/": 1797440473.723237,
+"https://9to5google.com/2026/12/16/deals-pixel-buds-pro-2-galaxy-buds-4-pro-echo-show-16/": 1797440713.6487496
 },
 "fb_queue": [
-{
-"title": "د جمیل د تولبار تڼۍ",
-"summary": "د ګوګل جمیل (Gmail) په تولبار کې ډېرې داسې وړې نښې او تڼۍ شته چې ډېری خلک یې په کارولو نه پوهېږي، خو د بریښنالیکونو په چټک مدیریت کې ډېرې مرسته کوي. دلته د مهمو تڼیو لنډه لارښوونه ده:\n▫️ ارشیف (Archive): دا تڼۍ بریښنالیک له ان باکس څخه وباسي خو نه یې باسي، بلکې په ټولیزو بریښنالیکونو کې یې ساتي ترڅو په لټون کې پیدا شي.\n▫️ سپام راپور (Report spam): ناغوښتل شوي یا شکمن بریښنالیکونه د سپام فولډر ته استوي او ګوګل ته خبرداری ورکوي.\n▫️ ډیلټ (Delete): بریښنالیک کثافت دانۍ ته لیږي چې تر دېرشو ورځو وروسته په خپله پاکېږي.\n▫️ نالوستی بلل (Mark as unread): پرانستل شوی بریښنالیک بېرته د نالوستي په توګه په تور رنګ ښيي ترڅو وروسته ورته ځواب ورکړئ.\n▫️ فولډر ته لېږل او ټګ لګول (Move to and Label): لومړی یو بریښنالیک بلې برخې ته استوي، او دویم پرې ځانګړی نوم یا نښه لګوي.\n▫️ ځنډول (Snooze): بریښنالیک د یوې ځانګړې مودې لپاره پټوي او په ټاکلي وخت یې بېرته ان باکس ته راوړي.\n▫️ د دندو اضافه کول (Add to Tasks): بریښنالیک په مستقیم ډول د ګوګل په کارونو (Google Tasks) کې د یو یادښت په توګه ثبتوي.\nکه د دې نښو په مانا نه پوهېږئ، د جمیل په تنظیماتو (Settings) کې د تڼیو نومونه په متن بدلولی شئ.",
-"img": "https://www.engadget.com/img/gallery/what-do-the-icons-and-buttons-in-your-gmail-toolbar-actually-mean/l-intro-1796755467.jpg",
-"source": "Engadget"
-},
 {
 "title": "په اروپا کې د ټیسلا خودکار چلولو سیستم ته اجازه",
 "summary": "▫️ د ټیسلا شرکت د موټر چلولو مرستندویه سیستم (FSD) په اروپا کې د اروپايي ټولنې رسمي تایید ترلاسه کړ.\n▫️ د دې سیستم نوم مخکې «بشپړ خودکار چلړ» و، خو په اروپا کې د قانوني اندېښنو له امله «مرستندویه چلړ» (Assisted Driving) ته بدل شو تر څو خلک تېروتنه ونه کړي.\n▫️ دا سیستم خپله سرعت زیاتوي، بریک کوي، لاین بدلوي او د خنډونو مخنیوی کوي، خو بیا هم د چلوونکي پام او نظارت ته اړتیا لري.\n▫️ ټیسلا په پام کې لري چې په اروپا کې د رسمي خپرېدو وروسته دا خدمت پیل کړي، چې دا د هغې د پلور د زیاتولو لپاره خورا مهم دی.\n▫️ په اروپا کې د دې سیستم میاشتنۍ کرایه ۹۹ یورو ټاکل شوې ده.\nپه پایله کې، د دې جواز په ترلاسه کولو سره به ټیسلا وکولای شي په اروپا کې خپل سافټویري خدمتونه پراخ کړي او نوي پیرودونکي ځان ته راجلب کړي.",
@@ -1085,9 +1082,15 @@
 "summary": "د املاکو او امنیت نړیوال سازمان (امنیتي ارګانونو) په تازه راپور کې ویلي چې د «کريپټوس لاجک» په نوم امریکايي امنیتي شرکت، چې په ۲۰۱۷ کال کې یې د «WannaCry» په نوم د خطرناک ویروس په مخنیوي کې نوم ګټلی و، د «پریډیټر» په نوم د پټو جاسوسي سافټویرونو لپاره د سافټویرونو پټې او نامعلومې نیمګړتیاوې پلورلې دي. \n\n▫️ د څېړنو له مخې، دې شرکت له ۲۰۲۱ تر ۲۰۲۴ کال پورې د انټلیکسا په نوم شرکت ته د موبایلونو د هیک کولو لپاره لارې برابرې کړې دي، چې له کبله یې په یونان، مصر او انګولا کې ځینې خبریالان او فعالان په نښه شوي دي.\n▫️ د دې شرکت پټ کوډونه د سړک پر سر د نشايي توکو په نومونو (لکه Smack او Crank) یادېدل، چې د ګوګل او امنیتي کارپوهانو په څېړنو کې هم په هیک شویو موبایلونو کې موندل شوي دي.\n▫️ که څه هم امریکايي چارواکو په ۲۰۲۳ او ۲۰۲۴ کلونو کې پر انټلیکسا شرکت بندیزونه ولګول، خو اسناد ښيي چې د یادو تخنیکي لارو کارول تر ۲۰۲۴ کال پورې هم دوام درلود.\n▫️ د کریپټوس لاجک شرکت بیا پر دې تورونو غبرګون ښودلی او ویلي یې دي چې دوی هېڅکله د هیک کولو وسایل نه دي پلورلي او د بندیزونو له لګېدو وروسته یې له یاد شرکت سره خپلې ټولې سوداګریزې اړیکې پای ته رسولې دي.\n\nپه پای کې، د امنیتي کارپوهانو په باور، د هغو شرکتونو پوښتنه او څارنه ډیره کمه شوې چې په مبایلونو او کمپیوټرونو کې پټې نیمګړتیاوې موندلی او نورو ته یې پلوري، په داسې حال کې چې د دغو تخنیکي لارو په نشتوالي سره به د نورو د شخصي معلوماتو غلا کول هم په بشپړ ډول بند شي.",
 "img": "https://media.thenextweb.com/2026/12/hand-holding-smartphone-lines-of-code-unsplash.jpg",
 "source": "The Next Web"
+},
+{
+"title": "انتروپیک د انویډیا چپونو پیرلو لپاره ۱۷ میلیارد ډالره پور اخلي",
+"summary": "د مصنوعي ځیرکتیا نامتو شرکت انتروپیک (Anthropic) هڅه کوي چې د انویډیا (Nvidia) شرکت د پرمختللو چپونو یا پروسېسرونو د پیرودلو لپاره شاوخوا ۱۷ میلیارد ډالره پور پورته کړي. \n\n▫️ د راپورونو له مخې، د ګولډمن ساچز (Goldman Sachs)، اپولو (Apollo) او بلک سټون (Blackstone) په ګډون یو شمېر لوی مالي بنسټونه د دې لوی پور په برابرولو بوخت دي، خو خبرې اترې لا تر اوسه په لومړنیو پړاوونو کې دي او ښايي د پیسو اندازه او جوړښت یې بدل شي.\n▫️ دا به د هغه لوی ۵۰۰ میلیارد ډالري ملګرتیا لومړنۍ سوداګریز هوکړه وي چې انویډیا تېر اګست میاشت کې د مصنوعي ځیرکتیا زیربناوو د پیاوړتیا لپاره اعلان کړې وه.\n▫️ انتروپیک مخکې هم ورته مالي تجربې لرلې او د ګوګل د ځانګړو چپونو د کارولو لپاره یې د پور اخیستلو لار کارولې وه. همدارنګه، انویډیا خپله هم د انتروپیک په نوملړ کې یوه لویه پانګواله ده او له دغه شرکت سره یې پراخې مالي او تخنیکي هوکړې کړې دي.\n\nپه پای کې، انتروپیک د مصنوعي ځیرکتیا د لویو سیسټمونو د پرمخ بولو لپاره خورا ډېرو پروسېسرونو او تخنیکي لګښتونو ته اړتیا لري، او دا نوې هڅه به د دوی د کمپیوټري ځواک په زیاتولو کې مهم رول ولوبوي.",
+"img": "https://media.thenextweb.com/2026/10/dario-amodei-anthropic-logo-phone-screen.jpg",
+"source": "The Next Web"
 }
 ],
-"last_post_ts": 1797437589.0485346,
+"last_post_ts": 1797440806.6548636,
 "titles": [
 [
 "AI",
@@ -3976,6 +3979,28 @@
 "شرکت",
 "مخنیوی",
 "وسایلو"
+],
+[
+"17B",
+"Anthropic",
+"Bloomberg",
+"Nvidia",
+"borrow",
+"buy",
+"chips",
+"says",
+"talks"
+],
+[
+"اخلي",
+"انتروپیک",
+"انویډیا",
+"میلیارد",
+"پور",
+"پیرلو",
+"چپونو",
+"ډالره",
+"۱۷"
 ]
 ],
 "log": [
@@ -6004,8 +6029,21 @@
 "source": "The Next Web",
 "cat": "ټکنالوژي",
 "link": "https://thenextweb.com/news/kryptos-logic-predator-spyware-zero-days-amnesty"
+},
+{
+"t": "2026-12-16T17:06:46.654908+00:00",
+"title": "انتروپیک د انویډیا چپونو پیرلو لپاره ۱۷ میلیارد ډالره پور اخلي",
+"summary": "د مصنوعي ځیرکتیا نامتو شرکت انتروپیک (Anthropic) هڅه کوي چې د انویډیا (Nvidia) شرکت د پرمختللو چپونو یا پروسېسرونو د پیرودلو لپاره شاوخوا ۱۷ میلیارد ډالره پور پورته کړي. \n\n▫️ د راپورونو له مخې، د ګولډمن ساچز (Goldman Sachs)، اپولو (Apollo) او بلک سټون (Blackstone) په ګډون یو شمېر لوی مالي بنسټونه د دې لوی پور په برابرولو بوخت دي، خو خبرې اترې لا تر اوسه په لومړنیو پړاوونو کې دي او ښايي د پیسو اندازه او جوړښت یې بدل شي.\n▫️ دا به د هغه لوی ۵۰۰ میلیارد ډالري ملګرتیا لومړنۍ سوداګریز هوکړه وي چې انویډیا تېر اګست میاشت کې د مصنوعي ځیرکتیا زیربناوو د پیاوړتیا لپاره اعلان کړې وه.\n▫️ انتروپیک مخکې هم ورته مالي تجربې لرلې او د ګوګل د ځانګړو چپونو د کارولو لپاره یې د پور اخیستلو لار کارولې وه. همدارنګه، انویډیا خپله هم د انتروپیک په نوملړ کې یوه لویه پانګواله ده او له دغه شرکت سره یې پراخې مالي او تخنیکي هوکړې کړې دي.\n\nپه پای کې، انتروپیک د مصنوعي ځیرکتیا د لویو سیسټمونو د پرمخ بولو لپاره خورا ډېرو پروسېسرونو او تخنیکي لګښتونو ته اړتیا لري، او دا نوې هڅه به د دوی د کمپیوټري ځواک په زیاتولو کې مهم رول ولوبوي.",
+"img": "https://media.thenextweb.com/2026/10/dario-amodei-anthropic-logo-phone-screen.jpg",
+"imgs": [
+"https://media.thenextweb.com/2026/10/dario-amodei-anthropic-logo-phone-screen.jpg",
+"https://media.thenextweb.com/2026/10/dario-amodei-anthropic-logo-phone-screen.avif"
+],
+"source": "The Next Web",
+"cat": "ټکنالوژي",
+"link": "https://thenextweb.com/news/anthropic-17b-debt-nvidia-chips-goldman-apollo-blackstone"
 }
 ],
-"last_run": "2026-12-16T17:01:13.723844+00:00",
+"last_run": "2026-12-16T17:06:46.661018+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
