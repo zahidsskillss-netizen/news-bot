@@ -1293,10 +1293,13 @@
 "https://www.cricinfo.com/ci/content/story/1567327.html?ex_cid=OTC-RSS",
 "https://www.bbc.co.uk/sport/cricket/articles/c54gn17nxj04o?at_medium=RSS&at_campaign=rss",
 "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVUNmNnY3TXRCT082S1dURHZBTjJXYjRjU1M0dF96NDQ3Y1M3cWp0QVVkVHN6aGpENEhjbEg2cGh3TkN5Y1ZZX0VmTmd4OXBqc3ZPb01fUWFfUXdFd0R3LW5XT2E1QjB1S1RzN3F0WkZJXzBBMjVjZnYtNkIzajlCTFN0eWRxZksxRl9NRU1SakZoY3FBTWZJUEVpQVgxVmdKRmhN0gGoAUFVX3lxTFBHMTdhdjhPVk5tRE9pUzc5SFQxQzB0VTlWV0RjMWFHU2hmSmxVbW11bjhJaUNvOU41cnFjM2dHcFR3NUFiT1pBN1hwMUFoN0tNWWZ5S2poLTZocGZfcUhDZy02OTR6ckxSZDFRa3FJRzZGSlNxd0hLQjBHdmJ6a3lSZVBHLVlYX3ZIMndHOERaZ1J4emJGckktTE9fRmo1ZFQ3Qk1XRnJDQQ?oc=5",
-"https://www.bbc.co.uk/sport/cricket/articles/cm9q8zzwpg18o?at_medium=RSS&at_campaign=rss"
+"https://www.bbc.co.uk/sport/cricket/articles/cm9q8zzwpg18o?at_medium=RSS&at_campaign=rss",
+"https://www.cricinfo.com/ci/content/story/1567340.html?ex_cid=OTC-RSS",
+"https://www.cricinfo.com/ci/content/story/1567338.html?ex_cid=OTC-RSS"
 ],
 "first_seen": {
-"https://www.cricinfo.com/ci/content/story/1567338.html?ex_cid=OTC-RSS": 1797435421.8174744
+"https://www.cricinfo.com/ci/content/story/1567338.html?ex_cid=OTC-RSS": 1797435421.8174744,
+"https://www.cricinfo.com/ci/content/story/1567340.html?ex_cid=OTC-RSS": 1797436221.3458934
 },
 "fb_queue": [
 {
@@ -8121,7 +8124,7 @@
 "link": "https://www.bbc.co.uk/sport/cricket/articles/cm9q8zzwpg18o?at_medium=RSS&at_campaign=rss"
 }
 ],
-"last_run": "2026-12-16T15:46:11.987329+00:00",
+"last_run": "2026-12-16T15:50:35.579298+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
