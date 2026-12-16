@@ -895,29 +895,11 @@
 "https://www.ariananews.af/ps/%da%a9%d9%87-%d8%b1%d9%88%d8%b3%db%8c%d9%87-%d8%ac%da%ab%da%93%d9%87-%d9%be%d8%a7%db%8c-%d8%aa%d9%87-%d9%88%d8%b1%d8%b3%d9%88%d9%8a-%d9%84%d9%87-%d9%88%d8%a7%da%a9%d9%87-%d8%a8%d9%87-%da%ab%d9%88/",
 "https://shamshadnews.com/%db%8c%d9%88%d8%b4%db%8c%d8%a7%d9%88%db%8c%d9%88%d9%86%da%ab-%d8%af-%d8%aa%d9%85%d8%a7%d8%b3-%da%89%d9%84%db%90-%da%85%d9%84%d9%88%d8%b1-%d8%a7%da%93%d8%ae%db%8c%d8%b2%d9%87-%d9%86%d8%a7%d8%b3%d8%aa/",
 "https://www.bbc.com/pashto/articles/cmlyw077n7qdo?at_medium=RSS&at_campaign=rss",
-"https://www.ariananews.af/ps/%d8%b3%d9%81%db%8c%d8%b1-%d8%a7%db%8c%d8%aa%d8%a7%d9%84%db%8c%d8%a7-%d8%a7%d8%b2-%d8%a8%d8%a7%d8%b2%da%af%d8%b4%d8%aa-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a8%d9%87-%d8%ac%d8%a7/"
+"https://www.ariananews.af/ps/%d8%b3%d9%81%db%8c%d8%b1-%d8%a7%db%8c%d8%aa%d8%a7%d9%84%db%8c%d8%a7-%d8%a7%d8%b2-%d8%a8%d8%a7%d8%b2%da%af%d8%b4%d8%aa-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a8%d9%87-%d8%ac%d8%a7/",
+"https://shamshadnews.com/%d8%af-%d8%b3%d8%b1%d9%87-%d8%b5%d9%84%db%8c%d8%a8-%d8%a7%d9%88-%d8%b3%d8%b1%db%90-%d9%85%db%8c%d8%a7%d8%b4%d8%aa%db%90-%d9%86%da%93%db%8c%d9%88%d8%a7%d9%84-%d9%81%da%89%d8%b1%d8%a7%d8%b3%db%8c-2/"
 ],
-"last_run": "2026-12-16T08:02:23.632299+00:00",
+"last_run": "2026-12-16T08:07:26.969695+00:00",
 "titles": [
-[
-"حکومت",
-"خصوصي",
-"روغتونونه",
-"طالبانو",
-"فعالیت",
-"معیارونه",
-"پوره",
-"ځنډول",
-"کېږي"
-],
-[
-"بنسټونه",
-"تړل",
-"روغتیايي",
-"لرونکي",
-"معیاري",
-"کېږي"
-],
 [
 "افغانستان",
 "بدل",
@@ -5117,25 +5099,37 @@
 "ټولنې",
 "پيوستون",
 "کوو"
+],
+[
+"افغانانو",
+"بریدونو",
+"تایید",
+"سرې",
+"سلګونه",
+"صلیب",
+"فډراسیون",
+"مرګ",
+"میاشتې",
+"نړیوال",
+"پاکستان",
+"ژوبله",
+"کړه"
+],
+[
+"افغانانو",
+"بریدونو",
+"تایید",
+"سرې",
+"فډراسیون",
+"مرګ",
+"میاشتې",
+"نړیوال",
+"پاکستان",
+"ژوبله",
+"کړه"
 ]
 ],
 "log": [
-{
-"t": "2026-11-27T16:10:27.237106+00:00",
-"title": "د یمني کډوال ژوند په ریاض کې",
-"summary": "ابو خلیل د یمن له جګړې څخه د تښتېدو وروسته د سعودي عرب پلازمېنې ریاض ته ځان رسولی او هلته په کوڅو کې جرابې پلوري. نوموړی وايي چې د یمن په جګړه کې ډېرې کورنۍ د خپلو ماشومانو د لومړنیو اړتیاوو پوره کولو توان نه لري.",
-"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/803e/live/90a4b840-ea30-11f1-a094-5fdc692f3e33.png",
-"imgs": [
-"https://ichef.bbci.co.uk/news/1200/branded_pashto/803e/live/90a4b840-ea30-11f1-a094-5fdc692f3e33.png",
-"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/803e/live/90a4b840-ea30-11f1-a094-5fdc692f3e33.png.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1891/live/dc397f80-e77d-11f1-823e-6f2dbf55c7cd.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/fafe/live/44d5cba0-ea19-11f1-99b6-a35a62fa4264.png.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/b58d/live/2ad80ce0-cc78-11f1-bc2e-018d645d8d21.jpg.webp"
-],
-"source": "بي بي سي پښتو",
-"cat": "نړۍ",
-"link": "https://www.bbc.com/pashto/articles/c65y1kz9n8jgo?at_medium=RSS&at_campaign=rss"
-},
 {
 "t": "2026-11-28T06:43:31.336575+00:00",
 "title": "د حماس د مشر زوی له صهیونیستي برید ژوندی ووت",
@@ -7140,11 +7134,31 @@
 "source": "اریانا نیوز پښتو",
 "cat": "سیاست",
 "link": "https://www.ariananews.af/ps/%d8%b3%d9%81%db%8c%d8%b1-%d8%a7%db%8c%d8%aa%d8%a7%d9%84%db%8c%d8%a7-%d8%a7%d8%b2-%d8%a8%d8%a7%d8%b2%da%af%d8%b4%d8%aa-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a8%d9%87-%d8%ac%d8%a7/"
+},
+{
+"t": "2026-12-16T08:07:26.965599+00:00",
+"title": "د سرې میاشتې نړیوال فډراسیون د پاکستان په بریدونو کې د افغانانو مرګ‌ژوبله تایید کړه",
+"summary": "د سره صلیب او سرې میاشتې نړیوال فډراسیون تایید کړې چې د پاکستاني ځواکونو په بریدونو کې سلګونه افغان ملکیان مریان او ټپیان شوي دي. په راپور کې پر افغانستان د دغو بریدونو له امله د اوښتو مرګ‌ژوبلې او امنیتي وضعیت په اړه اندېښنه ښودل شوې ده.",
+"img": "https://shamshadnews.com/wp-content/uploads/2026/12/د-پاکستان-بریدونه.jpg",
+"imgs": [
+"https://shamshadnews.com/wp-content/uploads/2026/12/د-پاکستان-بریدونه.jpg"
+],
+"source": "شمشاد نیوز",
+"cat": "امنیت",
+"link": "https://shamshadnews.com/%d8%af-%d8%b3%d8%b1%d9%87-%d8%b5%d9%84%db%8c%d8%a8-%d8%a7%d9%88-%d8%b3%d8%b1%db%90-%d9%85%db%8c%d8%a7%d8%b4%d8%aa%db%90-%d9%86%da%93%db%8c%d9%88%d8%a7%d9%84-%d9%81%da%89%d8%b1%d8%a7%d8%b3%db%8c-2/"
 }
 ],
 "first_seen": {
 "https://shamshadnews.com/%d8%af-%d8%b3%d8%b1%d9%87-%d8%b5%d9%84%db%8c%d8%a8-%d8%a7%d9%88-%d8%b3%d8%b1%db%90-%d9%85%db%8c%d8%a7%d8%b4%d8%aa%db%90-%d9%86%da%93%db%8c%d9%88%d8%a7%d9%84-%d9%81%da%89%d8%b1%d8%a7%d8%b3%db%8c-2/": 1797407192.8381045,
 "https://www.ariananews.af/ps/%d9%86%da%93%db%8c%d9%88%d8%a7%d9%84%db%90-%d9%bc%d9%88%d9%84%d9%86%db%90-%d8%aa%d9%87-%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d9%84%d9%87-%d8%a8%db%90%d8%b1%d8%aa%d9%87-%d9%88/": 1797407192.8381045
 },
-"last_post_ts": 1797406950.8305953
+"last_post_ts": 1797408446.9655478,
+"fb_queue": [
+{
+"title": "د سرې میاشتې نړیوال فډراسیون د پاکستان په بریدونو کې د افغانانو مرګ‌ژوبله تایید کړه",
+"summary": "د سره صلیب او سرې میاشتې نړیوال فډراسیون تایید کړې چې د پاکستاني ځواکونو په بریدونو کې سلګونه افغان ملکیان مریان او ټپیان شوي دي. په راپور کې پر افغانستان د دغو بریدونو له امله د اوښتو مرګ‌ژوبلې او امنیتي وضعیت په اړه اندېښنه ښودل شوې ده.",
+"img": "https://shamshadnews.com/wp-content/uploads/2026/12/د-پاکستان-بریدونه.jpg",
+"source": "شمشاد نیوز"
+}
+]
 }
