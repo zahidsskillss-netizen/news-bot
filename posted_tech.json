@@ -856,7 +856,6 @@
 "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/"
 ],
 "first_seen": {
-"https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/": 1797351013.7983274,
 "https://9to5google.com/2026/12/15/a-new-nvidia-shield-tv-could-be-coming-soon/": 1797351013.7983274,
 "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/": 1797354670.1303372,
 "https://www.engadget.com/2340276/mac-new-purpose-as-home-server/": 1797355395.2897675,
@@ -866,7 +865,6 @@
 "https://9to5google.com/2026/12/15/lyria-4-music/": 1797359551.4043689,
 "https://www.gsmarena.com/mingchi_kuo_openais_first_hardware_device_delayed_to_q2-news-75919.php": 1797379477.7958446,
 "https://www.engadget.com/2347503/trettitre-retro-ambient-audio-system-review/": 1797425192.1268134,
-"https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on": 1797426144.6682012,
 "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/": 1797427559.824799,
 "https://www.engadget.com/2342169/samsung-galaxy-transcribe-phone-calls-where-data-goes/": 1797427880.0155923,
 "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss": 1797428116.2263303,
@@ -897,7 +895,10 @@
 "https://thenextweb.com/news/anthropic-openai-and-meta-expose-russian-war-recruitment-scheme": 1797436097.0856063,
 "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/": 1797436585.1518917,
 "https://9to5google.com/2026/12/16/give-the-gift-that-finds-the-draft-thermal-masters-thermal-cameras-are-all-on-sale/": 1797436585.1518917,
-"https://9to5google.com/2026/12/16/gemini-titanium/": 1797436823.2938437
+"https://9to5google.com/2026/12/16/gemini-titanium/": 1797436823.2938437,
+"https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/": 1797437064.7692788,
+"https://www.theverge.com/tech/1056978/8bitdo-retro-68he-gaming-keyboard-magnetic-switch-machined-aluminum": 1797437064.7692788,
+"https://9to5google.com/2026/12/16/youtube-brings-video-queues-to-tv-but-only-for-premium-users/": 1797437064.7692788
 },
 "fb_queue": [
 {
@@ -5967,6 +5968,6 @@
 "link": "https://thenextweb.com/news/character-ai-sale-attorneys-general-privacy-ombudsman"
 }
 ],
-"last_run": "2026-12-16T16:00:23.294940+00:00",
+"last_run": "2026-12-16T16:04:24.770051+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
