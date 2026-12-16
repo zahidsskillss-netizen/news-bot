@@ -900,28 +900,11 @@
 "https://www.ariananews.af/ps/%d9%86%da%93%db%8c%d9%88%d8%a7%d9%84%db%90-%d9%bc%d9%88%d9%84%d9%86%db%90-%d8%aa%d9%87-%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d9%84%d9%87-%d8%a8%db%90%d8%b1%d8%aa%d9%87-%d9%88/",
 "https://www.ariananews.af/ps/%d9%85%d9%82%d8%a7%d9%85-%d9%85%d9%84%d9%84-%d9%85%d8%aa%d8%ad%d8%af-%d8%b2%d9%86%d8%a7%d9%86-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a8%d8%a7-%d9%88%d8%ac%d9%88%d8%af-%d9%85%d8%ad/",
 "https://shamshadnews.com/%d8%a8%d9%84%d8%ae-%d8%af-%db%b5%db%b0-%d9%85%db%8c%d9%84%db%8c%d9%88%d9%86-%da%89%d8%a7%d9%84%d8%b1%d9%88-%d9%be%d9%87-%d9%be%d8%a7%d9%86%da%ab%d9%88%d9%86%db%90%d8%8c-%d8%af-%da%ab%d9%88%d9%84/",
-"https://www.ariananews.af/ps/%d9%84%d9%87-%d9%85%d8%ad%d8%af%d9%88%d8%af%db%8c%d8%aa%d9%88%d9%86%d9%88-%d8%b3%d8%b1%d9%87-%d8%b3%d8%b1%d9%87-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%da%9a%da%81%db%90-%d8%b1%d8%a7%d8%aa%d9%84%d9%88%d9%86/"
+"https://www.ariananews.af/ps/%d9%84%d9%87-%d9%85%d8%ad%d8%af%d9%88%d8%af%db%8c%d8%aa%d9%88%d9%86%d9%88-%d8%b3%d8%b1%d9%87-%d8%b3%d8%b1%d9%87-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%da%9a%da%81%db%90-%d8%b1%d8%a7%d8%aa%d9%84%d9%88%d9%86/",
+"https://shamshadnews.com/%d8%b9%d8%a7%d9%85%db%90-%d8%b1%d9%88%d8%ba%d8%aa%db%8c%d8%a7-%d9%88%d8%b2%d8%a7%d8%b1%d8%aa-%d9%87%d9%84%d9%85%d9%86%d8%af-%da%a9%db%90-%d8%af-%d8%b2%d8%b1%da%ab%d9%88%d9%86%d9%87-%da%a9%d8%b3%d8%a7/"
 ],
-"last_run": "2026-12-16T10:27:00.347449+00:00",
+"last_run": "2026-12-16T10:35:11.713301+00:00",
 "titles": [
-[
-"افغان",
-"بازگشت",
-"به",
-"مهاجر",
-"میلیون",
-"ها",
-"څار",
-"کشور"
-],
-[
-"افغان",
-"بهیر",
-"ستنېدو",
-"میلیونونو",
-"هېواد",
-"کډوالو"
-],
 [
 "افغانستان",
 "تړلو",
@@ -5137,25 +5120,31 @@
 "ډالرو",
 "ګول",
 "۵۰"
+],
+[
+"درملنه",
+"روغتیا",
+"زرګونه",
+"سترګو",
+"عامې",
+"معاینات",
+"هلمند",
+"وزارت",
+"وړیا",
+"پيل",
+"کسانو",
+"کړه"
+],
+[
+"درملنه",
+"سترګو",
+"شوه",
+"هلمند",
+"وړیا",
+"پيل"
 ]
 ],
 "log": [
-{
-"t": "2026-11-28T08:06:17.631894+00:00",
-"title": "کونړ کې د ښوونځي چاودنې ماشومانو ته مرګ ژوبله واړوله",
-"summary": "د کونړ ولایت په مرکز اسداباد کې د اندرسیر سیمې پر یوه منځني ښوونځي چاودنه شوې ده. امنیتي سرچینې وايي چې پدې پېښه کې ماشومانو ته مرګ ژوبله اوښتې، خو د پېښې د دقیق لامل په اړه تر اوسه مالومات نه دي په ډک شوي.",
-"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/4809/live/c67de4b0-eb01-11f1-99a1-253766e7ad8b.jpg",
-"imgs": [
-"https://ichef.bbci.co.uk/news/1200/branded_pashto/4809/live/c67de4b0-eb01-11f1-99a1-253766e7ad8b.jpg",
-"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/4809/live/c67de4b0-eb01-11f1-99a1-253766e7ad8b.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/1024/galileo/p0pq8yhm.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/08c4/live/00bd9ac0-e9be-11f1-99b6-a35a62fa4264.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/9b05/live/2a241540-e9bb-11f1-99b6-a35a62fa4264.jpg.webp"
-],
-"source": "بي بي سي پښتو",
-"cat": "امنیت",
-"link": "https://www.bbc.com/pashto/articles/c3vg204nvdgjo?at_medium=RSS&at_campaign=rss"
-},
 {
 "t": "2026-11-28T12:37:37.628813+00:00",
 "title": "پاپ فرانسېس: شیطان مې لیدلی دی",
@@ -7148,8 +7137,30 @@
 "source": "شمشاد نیوز",
 "cat": "اقتصاد",
 "link": "https://shamshadnews.com/%d8%a8%d9%84%d8%ae-%d8%af-%db%b5%db%b0-%d9%85%db%8c%d9%84%db%8c%d9%88%d9%86-%da%89%d8%a7%d9%84%d8%b1%d9%88-%d9%be%d9%87-%d9%be%d8%a7%d9%86%da%ab%d9%88%d9%86%db%90%d8%8c-%d8%af-%da%ab%d9%88%d9%84/"
+},
+{
+"t": "2026-12-16T10:35:11.709794+00:00",
+"title": "هلمند کې د سترګو وړیا درملنه پيل شوه",
+"summary": "د عامې روغتیا وزارت لخوا په هلمند ولايت کې د زرګونو هېوادوالو لپاره د سترګو وړیا معاینات او درملني په موخه نوې لړۍ پیل شوې ده. په دې روغتیايي کمپاین کې به اړمنو کسانو ته وړیا درمل او اړین خدمات وړاندې شي.",
+"img": "https://shamshadnews.com/wp-content/uploads/2026/12/هلمند،-د-سترګو-عملیات.jpg",
+"imgs": [
+"https://shamshadnews.com/wp-content/uploads/2026/12/هلمند،-د-سترګو-عملیات.jpg"
+],
+"source": "شمشاد نیوز",
+"cat": "روغتیا",
+"link": "https://shamshadnews.com/%d8%b9%d8%a7%d9%85%db%90-%d8%b1%d9%88%d8%ba%d8%aa%db%8c%d8%a7-%d9%88%d8%b2%d8%a7%d8%b1%d8%aa-%d9%87%d9%84%d9%85%d9%86%d8%af-%da%a9%db%90-%d8%af-%d8%b2%d8%b1%da%ab%d9%88%d9%86%d9%87-%da%a9%d8%b3%d8%a7/"
 }
 ],
-"first_seen": {},
-"last_post_ts": 1797414174.0721447
+"first_seen": {
+"https://shamshadnews.com/%d8%b9%d8%a7%d9%85%db%90-%d8%b1%d9%88%d8%ba%d8%aa%db%8c%d8%a7-%d9%88%d8%b2%d8%a7%d8%b1%d8%aa-%d9%87%d9%84%d9%85%d9%86%d8%af-%da%a9%db%90-%d8%af-%d8%b2%d8%b1%da%ab%d9%88%d9%86%d9%87-%da%a9%d8%b3%d8%a7/": 1797417299.82997
+},
+"last_post_ts": 1797417311.7097538,
+"fb_queue": [
+{
+"title": "هلمند کې د سترګو وړیا درملنه پيل شوه",
+"summary": "د عامې روغتیا وزارت لخوا په هلمند ولايت کې د زرګونو هېوادوالو لپاره د سترګو وړیا معاینات او درملني په موخه نوې لړۍ پیل شوې ده. په دې روغتیايي کمپاین کې به اړمنو کسانو ته وړیا درمل او اړین خدمات وړاندې شي.",
+"img": "https://shamshadnews.com/wp-content/uploads/2026/12/هلمند،-د-سترګو-عملیات.jpg",
+"source": "شمشاد نیوز"
+}
+]
 }
