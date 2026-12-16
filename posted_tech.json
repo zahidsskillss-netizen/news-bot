@@ -862,7 +862,6 @@
 ],
 "first_seen": {
 "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/": 1797354670.1303372,
-"https://www.engadget.com/2340276/mac-new-purpose-as-home-server/": 1797355395.2897675,
 "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/": 1797355632.8837516,
 "https://www.engadget.com/2340330/why-you-should-never-ignore-updates-ios-devices/": 1797357895.9791424,
 "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/": 1797357895.9791424,
@@ -898,11 +897,8 @@
 "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/": 1797436585.1518917,
 "https://9to5google.com/2026/12/16/give-the-gift-that-finds-the-draft-thermal-masters-thermal-cameras-are-all-on-sale/": 1797436585.1518917,
 "https://9to5google.com/2026/12/16/gemini-titanium/": 1797436823.2938437,
-"https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/": 1797437064.7692788,
 "https://www.theverge.com/tech/1056978/8bitdo-retro-68he-gaming-keyboard-magnetic-switch-machined-aluminum": 1797437064.7692788,
-"https://9to5google.com/2026/12/16/youtube-brings-video-queues-to-tv-but-only-for-premium-users/": 1797437064.7692788,
-"https://thenextweb.com/news/magnific-seedance-studios-ai-video-mario-lopez": 1797437299.9734552,
-"https://thenextweb.com/news/kryptos-logic-predator-spyware-zero-days-amnesty": 1797437299.9734552
+"https://www.engadget.com/2348035/apple-tv-4k-tvos-27-3-best-change-video-podcasts/": 1797437828.968082
 },
 "fb_queue": [
 {
@@ -6005,6 +6001,6 @@
 "link": "https://thenextweb.com/news/kryptos-logic-predator-spyware-zero-days-amnesty"
 }
 ],
-"last_run": "2026-12-16T16:13:09.052870+00:00",
+"last_run": "2026-12-16T16:17:08.969020+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
