@@ -1202,9 +1202,14 @@
 "https://www.cricinfo.com/ci/content/story/1567177.html?ex_cid=OTC-RSS",
 "https://www.crictracker.com/cricket-news/srh-squad-2027-player-list-complete-sunrisers-hyderabad-squad-and-players-list-for-ipl-2027/",
 "https://www.crictracker.com/cricket-news/csk-squad-2027-player-list-complete-chennai-super-kings-squad-and-players-list-for-ipl-2027-6016/",
-"https://www.cricinfo.com/ci/content/story/1567194.html?ex_cid=OTC-RSS"
+"https://www.cricinfo.com/ci/content/story/1567194.html?ex_cid=OTC-RSS",
+"https://www.wisden.com/series/ipl-2027/cricket-news/the-scoop-is-the-ipl-in-crisis-south-africa-vs-england-indias-diktat-rule",
+"https://news.google.com/rss/articles/CBMihAFBVV95cUxPd0FhY0Z2MlZ0bW9iU1pJYXZnTjQtaHB4SU51LXk0U3Q5VFR5SVRtX3Z4T2pRX05UMmp3UmhaTWtvdGJvdHFTaUpaYlh3QXBQb2lrbmhmcW50dFY3M1FrRFFFQkRIa1kxVjhXVjdpUGVaaTFlOVVud0I2REF0MXRHZE1JbUc?oc=5"
 ],
-"first_seen": {},
+"first_seen": {
+"https://news.google.com/rss/articles/CBMihAFBVV95cUxPd0FhY0Z2MlZ0bW9iU1pJYXZnTjQtaHB4SU51LXk0U3Q5VFR5SVRtX3Z4T2pRX05UMmp3UmhaTWtvdGJvdHFTaUpaYlh3QXBQb2lrbmhmcW50dFY3M1FrRFFFQkRIa1kxVjhXVjdpUGVaaTFlOVVud0I2REF0MXRHZE1JbUc?oc=5": 1797405092.476323,
+"https://www.wisden.com/series/ipl-2027/cricket-news/the-scoop-is-the-ipl-in-crisis-south-africa-vs-england-indias-diktat-rule": 1797405092.476323
+},
 "fb_queue": [
 {
 "title": "جوناتن ټراټ د بنګله‌دېش د کرکټ ملي لوبډلې نوی مشر روزونکی وټاکل شو",
@@ -8092,7 +8097,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1566693.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-16T07:07:33.949307+00:00",
+"last_run": "2026-12-16T07:11:44.692350+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
