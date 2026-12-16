@@ -1182,9 +1182,12 @@
 "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOXllR214V0FfZ0lZYVRNU04zczJiWjhRNTd6V2xJbnpQdlU0Z0pEU0E1NmFBc2d6WExFd01rNEN3di1CVENDVE9JcDJ6eGF1MkhTQ0hZVnZFMkpqOGlaYkVGWVlORGUyWlowR0ZvdVhvdjZESjVJakJtSjhKWTNYY2tHcTBCY0x3WUxkbjVDank4WFdQNWRjSG9nWE5KdGktX1BBd3VsTE04eHBoQ1AtczBjcnFaZw?oc=5",
 "https://www.cricinfo.com/ci/content/story/1567168.html?ex_cid=OTC-RSS",
 "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdnpYT29hbndISTdKVTFtUGFwbjV1bURYU2QxXzdsaG5pLWVyMlkydXpjcWNKOFppVkdqU0tvTURpN1Rja3FDUF9UY0pqZlVmWTl4bVJqQ253dmc1QUd4eFVON3BYVngwVWJXcmtMX2o5U2JRVWRwNXFKLTlUYnFWT2h4akN1dXhzMUFpRTItUEMwZ29Uel9xMzJ5Ym5mbWlLZlRTMm5YNnVEbHNZdE1qc2RUcUdrbXVkNW51TUFUVFp5R1hBUGtDQkdCYV85UdIB0wFBVV95cUxQQnRoNUZHU1VocklBNnNSQXlVc3lpWXoxUzh6eDdBbl9xeFEtZU9qRXprLVBXOW45R1daRHR6N3FaYVl0Q1ZhdnRtZGdRVzAwLVUyRHpreHFmSjJySDk0Y25wcVhOZkRNNjJRclJmUGh6ZUZqY0wybERKUE9XbzFiREtNVXhMT0dydE5qOWVhQjdXMF9ncjZudDNWQTdyVXFXYTloLVRGTDFnUy1yR29JRzM0cGw2allyRDJzYjNzYUc3VjlzS1RUc2V0X2xWZFVsb1VF?oc=5",
-"https://www.cricinfo.com/ci/content/story/1567174.html?ex_cid=OTC-RSS"
+"https://www.cricinfo.com/ci/content/story/1567174.html?ex_cid=OTC-RSS",
+"https://www.crictracker.com/cricket-news/ipl-2027-auction-18-new-players-added-to-the-roster-ahead-of-goa-event/"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.crictracker.com/cricket-news/ipl-2027-auction-18-new-players-added-to-the-roster-ahead-of-goa-event/": 1797396289.9299417
+},
 "fb_queue": [
 {
 "title": "میکسویل د آی پي‌اېل پر ځای د پي‌س‌ایېل انتخاب ننګه وکړه",
@@ -8092,7 +8095,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1567168.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-16T04:40:44.163092+00:00",
+"last_run": "2026-12-16T04:45:00.870839+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
