@@ -1249,19 +1249,15 @@
 "https://news.google.com/rss/articles/CBMihwFBVV95cUxNX1dyUk1HUm1MTGE1UUdOaUttQ3R1dElvWnhTOHpWa2JxWHRrS1FMal9sVUkwVHc4eTh5U3NqMG9iXzh6YWJGakJwS1NlTG5IX3NkcHd6T0UxbktRSl9meTBjQ2N4ZUxTTFZ4TkJ5YlNfWU1DTGExRUx5Y2xuTF9jV2ZmNnhzWDA?oc=5",
 "https://www.crictracker.com/cricket-news/might-be-the-quickest-bidding-dc-bid-massive-inr-24-crore-for-sonny-baker-at-ipl-2027-auction-5597/",
 "https://www.crictracker.com/cricket-news/virat-kohli-pavan-rathnayake-and-kusal-mendis-moves-up-in-odi-batter-rankings-5777/",
-"https://www.wisden.com/series/ipl-2027/cricket-news/who-is-siddarth-joon-indian-opener-without-a-t20-fetched-214-usd-million"
+"https://www.wisden.com/series/ipl-2027/cricket-news/who-is-siddarth-joon-indian-opener-without-a-t20-fetched-214-usd-million",
+"https://www.crictracker.com/cricket-news/rohit-sharma-scores-150-against-sri-lanka-to-extend-his-own-odi-record-in-bengaluru-2119/"
 ],
 "first_seen": {
 "https://www.crictracker.com/cricket-news/hazlewood-ruled-out-of-adelaide-test-with-lower-back-pain-doggett-called-up-8573/": 1797419632.8275113,
-"https://www.crictracker.com/cricket-news/who-is-sonny-baker-delhi-capitals-sign-england-pacer-for-24-crore-at-ipl-2027-auction/": 1797419632.8275113
+"https://www.crictracker.com/cricket-news/who-is-sonny-baker-delhi-capitals-sign-england-pacer-for-24-crore-at-ipl-2027-auction/": 1797419632.8275113,
+"https://www.crictracker.com/cricket-news/rohit-sharma-scores-150-against-sri-lanka-to-extend-his-own-odi-record-in-bengaluru-2119/": 1797420115.4666545
 },
 "fb_queue": [
-{
-"title": "محمد کیف: ګمبیر د ګریګ چاپل په پرتله زیات سخت دی",
-"summary": "پخواني هندوستاني لوبغاړي محمد کیف د اوسني روزونکي ګوتم ګمبیر پر تګلاره سختې نیوکې کړې دي. هغه ویلي چې تر ګمبیر مخکې پخواني روزونکي ګریګ چاپل هم په ۲۰۰۵ او ۲۰۰۷ کلونو کې د لوبغاړو په اړه دومره په ښکاره او کلکه ژبه نه و غږېدلی. د کیف په خبره، د ګمبیر دا ډول څرګندونې او چلند د لوبغاړو پر مورال منفي اغېز کوي. نوموړي زیاته کړې چې روزونکی باید د لوبغاړو په عامه توګه د نیوکې پر ځای په خپله د هغو ملاتړ وکړي. دا څرګندونې په داسې وخت کې شوې چې هندوستان او سریلانکا ترمنځ د یو ورځنیو لوبو لړۍ روانه ده. د کرکټ څارونکي په دې باور دي چې د روزونکي او لوبغاړو ترمنځ دا ډول ترینګلتیاوې د لوبډلې په پرمختګ کې خنډ جوړولی شي.",
-"img": "https://media.crictracker.com/media/attachments/1780655930911_FotoJet-(2).jpeg",
-"source": "CricTracker"
-},
 {
 "title": "د وان پوښتنه: ایا د آی‌پي‌اېل بهرني لوبغاړي کممعاشه دي؟",
 "summary": "د انګلستان پخواني پاتې لوبډلمشر مایکل وان د هند غوره لیګ (آی‌پي‌اېل) د مالي عوایدو او لوبغاړو د تنخواوو په اړه جدي پوښتنې راپورته کړې دي. نوموړي په خپلو تازه څرګندونو کې ادعا کړې چې په یاد لیګ کې بهرنیو لوبغاړو ته د تورنمنټ د عوایدو په پرتله خورا کمه معاوضه ورکول کېږي. د وان په باور، د دې مسابقو لویه ګټه او عواید په پام کې نیولو سره باید د بهرنیو ستورو معاشونه هم زیات شي. د انګلستان پخواني کپتان دغه راز د پي‌اېس‌اېل د مالي تمویل سرچینو ته هم ن اشاره کړې او په دې برخه کې یې ځینې ابهامات یاد کړي دي. د یادونې وړ ده چې د آی‌پي‌اېل د مالي نظام او بهرنیو لوبغاړو د تنخواوو په اړه تر دې مخکې هم په کرکټ حلقو کې بحثونه شوي وو.",
@@ -1435,34 +1431,16 @@
 "summary": "د هند په ګوا ښار کې د ۲۰۲۷ کال د آی پي اېل د بولۍ په ترڅ کې، سیدهارت جون د لکنو سوپر جینټس لوبډلې لخوا په ۱۹.۷۵ کروړه هندي کلدارو (شاوخوا ۲.۱۴ میلیونه ډالرو) واخیستل شو. په زړه پورې خبره دا ده چې نوموړي تر دې دمه په هېڅ کومه شل اوریزه رسمي لوبه کې برخه نه ده اخیستې، خو بیا هم په دې لوړه بیه د یادې لوبډلې پام ځان ته راواړوه. دغه پېرودنه د سې شنبې په ورځ د ډسمبر په ۱۶مه ترسره شوه چې د کرکټ په نړۍ کې یې پراخ غبرګونونه راپارولي دي. سیدهارت جون د پټو او نویو څېرو په توګه په دې لوړ قیمت سره د ټولنیزو رسنیو او مینه والو سرخط جوړ شو. د لکنو لوبډلې په دې سره خپله لوبډله د راتلونکو سیالیو لپاره نوره هم پیاوړې کړه.",
 "img": "https://www.wisden.com/static-assets/waf-images/7e/9d/4f/16-9/kKduxRqTOw.png",
 "source": "Wisden"
+},
+{
+"title": "روهیت شرما د سریلانکا پر وړاندې ۱۵۰ منډې وکړې",
+"summary": "د هند کرکټ ملي لوبډلې وتلي بریدګر پیل‌ځای لوبغاړي روهیت شرما د دسمبر په ۱۶مه نېټه د بنګلور په چناسوامي لوبغالي کې د سریلانکا پر وړاندې په یوه بې‌ساري او په زړه پورې توپ‌وهنه سره خپله ۱۵۰ منډه پوره کړه. هغه دغه راز په یو ورځنیو نړيوالو سیالیو کې د نهم ځل لپاره د ۱۵۰ یا له هغه زیاتو منډو په کولو سره خپل سوانح ریکارډ نور هم پراخ کړ او په دې برخه کې په تاریخ کې یوازینی لوبغاړی شو. نوموړي دغه لویه لاسته راوړنه په یوازې ۱۰۷ توپونو ترلاسه کړه او د خپلې لوبډلې لپاره یې یوه پیاوړې نمره ثبت کړه. د هند او سریلانکا ترمنځ په دغه یوه ورځنۍ لوبه کې د روهیت شرما توپ‌وهنې د نندارچیانو پام ځان ته راواړاوه. د نوموړي دې په زړه پورې تاریخي ریکارډ د کرکټ په نړۍ کې تر ډېره بحثونه راپارولي دي.",
+"img": "https://media.crictracker.com/media/attachments/1797072696495_FotoJet-(1).jpeg",
+"source": "CricTracker"
 }
 ],
-"last_post_ts": 1797419390.9763927,
+"last_post_ts": 1797420127.3871634,
 "titles": [
-[
-"How",
-"Pakistan",
-"are",
-"cricket",
-"for",
-"harder",
-"it",
-"making",
-"progress",
-"to",
-"women"
-],
-[
-"ثنا",
-"قراردادونو",
-"لوبغاړو",
-"مرکزي",
-"میر",
-"نیوکه",
-"وکړه",
-"ښځینه",
-"کمېدو"
-],
 [
 "Badrinath",
 "Gambhir",
@@ -6041,24 +6019,33 @@
 "وپېره",
 "ډالرو",
 "۱۴"
+],
+[
+"150",
+"Bengaluru",
+"Lanka",
+"ODI",
+"Rohit",
+"Sharma",
+"Sri",
+"against",
+"extend",
+"his",
+"own",
+"record",
+"scores"
+],
+[
+"روهیت",
+"سریلانکا",
+"شرما",
+"منډې",
+"وړاندې",
+"وکړې",
+"۱۵۰"
 ]
 ],
 "log": [
-{
-"t": "2026-12-07T05:00:21.485222+00:00",
-"title": "د ګمبھیر پر تګلارې د اکاش چوپړا نیوکه",
-"summary": "پخواني هندي لوبغاړي اکاش چوپړا د سریلانکا پر وړاندې د یو ورځنۍ لړۍ لپاره د مرستیال کپتان په توګه د کلو راهول پر ټاکل کېدو او د شرییاس ایر پر لرې کولو د سر روزونکي ګوتم ګمبھیر په پرېکړه نیوکه کړې او هغه یې له پخوانیوریښتینو خبرو سره په ټکر کې بللی دی.",
-"img": "https://media.crictracker.com/media/attachments/1786618857185_Untitled-design---2026-08-13T163047.jpeg",
-"imgs": [
-"https://media.crictracker.com/media/attachments/1786618857185_Untitled-design---2026-08-13T163047.jpeg",
-"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fverified_badge.d38dfdcb.png&amp;w=40&amp;q=75",
-"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75",
-"https://media.crictracker.com/web/small/media/attachments/1784812131237_Untitled-design---2026-07-23T183846.webp"
-],
-"source": "CricTracker",
-"cat": "کرکټ",
-"link": "https://www.crictracker.com/cricket-news/aakash-chopra-questions-gautam-gambhirs-stance-on-vice-captaincy-removals-5365/"
-},
 {
 "t": "2026-12-07T05:12:54.960384+00:00",
 "title": "بومرا به په ۲۰۲۷ کې د بارډر ګواسکر ځینې ټېسټونه له لاسه ورکړي",
@@ -8109,9 +8096,23 @@
 "source": "Wisden",
 "cat": "کرکټ",
 "link": "https://www.wisden.com/series/ipl-2027/cricket-news/who-is-siddarth-joon-indian-opener-without-a-t20-fetched-214-usd-million"
+},
+{
+"t": "2026-12-16T11:22:07.387201+00:00",
+"title": "روهیت شرما د سریلانکا پر وړاندې ۱۵۰ منډې وکړې",
+"summary": "د هند کرکټ ملي لوبډلې وتلي بریدګر پیل‌ځای لوبغاړي روهیت شرما د دسمبر په ۱۶مه نېټه د بنګلور په چناسوامي لوبغالي کې د سریلانکا پر وړاندې په یوه بې‌ساري او په زړه پورې توپ‌وهنه سره خپله ۱۵۰ منډه پوره کړه. هغه دغه راز په یو ورځنیو نړيوالو سیالیو کې د نهم ځل لپاره د ۱۵۰ یا له هغه زیاتو منډو په کولو سره خپل سوانح ریکارډ نور هم پراخ کړ او په دې برخه کې په تاریخ کې یوازینی لوبغاړی شو. نوموړي دغه لویه لاسته راوړنه په یوازې ۱۰۷ توپونو ترلاسه کړه او د خپلې لوبډلې لپاره یې یوه پیاوړې نمره ثبت کړه. د هند او سریلانکا ترمنځ په دغه یوه ورځنۍ لوبه کې د روهیت شرما توپ‌وهنې د نندارچیانو پام ځان ته راواړاوه. د نوموړي دې په زړه پورې تاریخي ریکارډ د کرکټ په نړۍ کې تر ډېره بحثونه راپارولي دي.",
+"img": "https://media.crictracker.com/media/attachments/1797072696495_FotoJet-(1).jpeg",
+"imgs": [
+"https://media.crictracker.com/media/attachments/1797072696495_FotoJet-(1).jpeg",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75",
+"https://media.crictracker.com/web/small/media/attachments/1797415903106_Rohit-Sharma.webp"
+],
+"source": "CricTracker",
+"cat": "کرکټ",
+"link": "https://www.crictracker.com/cricket-news/rohit-sharma-scores-150-against-sri-lanka-to-extend-his-own-odi-record-in-bengaluru-2119/"
 }
 ],
-"last_run": "2026-12-16T11:17:51.153006+00:00",
+"last_run": "2026-12-16T11:22:07.392618+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
