@@ -862,7 +862,8 @@
 "https://www.gsmarena.com/mingchi_kuo_openais_first_hardware_device_delayed_to_q2-news-75919.php",
 "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/",
 "https://9to5google.com/2026/12/16/deals-pixel-buds-pro-2-galaxy-buds-4-pro-echo-show-16/",
-"https://thenextweb.com/news/anthropic-17b-debt-nvidia-chips-goldman-apollo-blackstone"
+"https://thenextweb.com/news/anthropic-17b-debt-nvidia-chips-goldman-apollo-blackstone",
+"https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/"
 ],
 "first_seen": {
 "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/": 1797355632.8837516,
@@ -906,7 +907,8 @@
 "https://9to5google.com/2026/12/16/google-phone-contacts-tab/": 1797440473.723237,
 "https://thenextweb.com/news/samsung-133b-us-chipmaking-taylor-texas-three-fabs": 1797441045.5202544,
 "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/": 1797441531.1646268,
-"https://www.engadget.com/2348144/adobe-photoshop-has-an-ai-killswitch/": 1797441766.8750074
+"https://www.engadget.com/2348144/adobe-photoshop-has-an-ai-killswitch/": 1797441766.8750074,
+"https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026": 1797442005.5402744
 },
 "fb_queue": [
 {
@@ -6044,6 +6046,6 @@
 "link": "https://thenextweb.com/news/anthropic-17b-debt-nvidia-chips-goldman-apollo-blackstone"
 }
 ],
-"last_run": "2026-12-16T17:22:46.875621+00:00",
+"last_run": "2026-12-16T17:26:45.541085+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
