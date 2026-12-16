@@ -1201,9 +1201,12 @@
 "https://www.crictracker.com/cricket-news/twitter-reactions-ben-stokes-sold-at-14-crore-as-kkr-edge-out-rcb-at-ipl-2027-auction-3201/",
 "https://www.cricinfo.com/ci/content/story/1567177.html?ex_cid=OTC-RSS",
 "https://www.crictracker.com/cricket-news/srh-squad-2027-player-list-complete-sunrisers-hyderabad-squad-and-players-list-for-ipl-2027/",
-"https://www.crictracker.com/cricket-news/csk-squad-2027-player-list-complete-chennai-super-kings-squad-and-players-list-for-ipl-2027-6016/"
+"https://www.crictracker.com/cricket-news/csk-squad-2027-player-list-complete-chennai-super-kings-squad-and-players-list-for-ipl-2027-6016/",
+"https://www.cricinfo.com/ci/content/story/1567194.html?ex_cid=OTC-RSS"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.cricinfo.com/ci/content/story/1567194.html?ex_cid=OTC-RSS": 1797404597.1293943
+},
 "fb_queue": [
 {
 "title": "جوناتن ټراټ د بنګله‌دېش د کرکټ ملي لوبډلې نوی مشر روزونکی وټاکل شو",
@@ -8091,7 +8094,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1566693.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-16T06:59:06.795382+00:00",
+"last_run": "2026-12-16T07:03:29.539644+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
