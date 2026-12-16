@@ -1185,11 +1185,11 @@
 "https://www.cricinfo.com/ci/content/story/1567174.html?ex_cid=OTC-RSS",
 "https://www.crictracker.com/cricket-news/ipl-2027-auction-18-new-players-added-to-the-roster-ahead-of-goa-event/",
 "https://www.cricinfo.com/ci/content/story/1567173.html?ex_cid=OTC-RSS",
-"https://www.wisden.com/series/ipl-2027/cricket-news/ipl-2027-auction-live-updates"
+"https://www.wisden.com/series/ipl-2027/cricket-news/ipl-2027-auction-live-updates",
+"https://news.google.com/rss/articles/CBMisgFBVV95cUxPSW50UEh2LVhwbW1nYTBGQlZKQUJlZEhYV3FuN2pON2lUVVVuOGtHcEpQYlVjN3NmWHpWR3BwZ1c4NTFKb0xSSTVYaktXTU4wS1lyT3FzaTU1Q2tVNlNPQ25YQVBuVHphNWcwTFZISFdnVTJwbVV0VzlnV2xzcU9CWjNoUl9WZl9aX0pFRjBYdXBNeGhodlRKVjhDUXJTblRiMVEwaDcwaU9QZkp0UVlSaHRB0gG6AUFVX3lxTE5sRkJ4a0txeF9ORmY2RXd2MlRBV29nNXBlVkRfckE1Z2M3VTB0eVB6WmpNMEV4MGNFTzktOGYtQVo5bC02WXNEcGZwTkxfNFRaSFFTSklDX1lqVEZVaEVKbzhKbjIxNmhoZVo5Y1A1Y2xzNDJ6am1LWnowekNNVkNobVFUVUJkbjV0NkJfX3FUcUREaUNnakh0N0JmRDk1Y2NkcXlrVUxKWklIMmdZYWRpdmVnVEFtdlBYdw?oc=5"
 ],
 "first_seen": {
-"https://www.cricinfo.com/ci/content/story/1567173.html?ex_cid=OTC-RSS": 1797396549.4880357,
-"https://www.wisden.com/series/ipl-2027/cricket-news/ipl-2027-auction-live-updates": 1797396549.4880357
+"https://news.google.com/rss/articles/CBMisgFBVV95cUxPSW50UEh2LVhwbW1nYTBGQlZKQUJlZEhYV3FuN2pON2lUVVVuOGtHcEpQYlVjN3NmWHpWR3BwZ1c4NTFKb0xSSTVYaktXTU4wS1lyT3FzaTU1Q2tVNlNPQ25YQVBuVHphNWcwTFZISFdnVTJwbVV0VzlnV2xzcU9CWjNoUl9WZl9aX0pFRjBYdXBNeGhodlRKVjhDUXJTblRiMVEwaDcwaU9QZkp0UVlSaHRB0gG6AUFVX3lxTE5sRkJ4a0txeF9ORmY2RXd2MlRBV29nNXBlVkRfckE1Z2M3VTB0eVB6WmpNMEV4MGNFTzktOGYtQVo5bC02WXNEcGZwTkxfNFRaSFFTSklDX1lqVEZVaEVKbzhKbjIxNmhoZVo5Y1A1Y2xzNDJ6am1LWnowekNNVkNobVFUVUJkbjV0NkJfX3FUcUREaUNnakh0N0JmRDk1Y2NkcXlrVUxKWklIMmdZYWRpdmVnVEFtdlBYdw?oc=5": 1797396825.2029219
 },
 "fb_queue": [
 {
@@ -8098,7 +8098,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1567168.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-16T04:49:41.189408+00:00",
+"last_run": "2026-12-16T04:53:55.963291+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
