@@ -1195,9 +1195,12 @@
 "https://www.cricinfo.com/ci/content/story/1567181.html?ex_cid=OTC-RSS",
 "https://www.crictracker.com/cricket-news/who-is-swedha-singh-bahal-the-ipl-2027-auction-presenter-who-caught-everyones-attention-6613/",
 "https://news.google.com/rss/articles/CBMiekFVX3lxTE5TRUxNS2xZbk9DaXNuWV9DdHJ1czFhRFN6cjB0SlptSnhIVV9IN29ZX1lUZ3R6UHVwTi1zSmttRDlmSVRKTXluOFRnTnN0QWwzaFpLZUc1STdTSjItTVhjMmhBeHUzcS00T1BiOTF3S3ZUSXVPOHNlRVlR?oc=5",
-"https://www.wisden.com/series/south-africa-vs-england-m-2026/cricket-news/sa-vs-eng-tests-live-streaming-and-tv-channels"
+"https://www.wisden.com/series/south-africa-vs-england-m-2026/cricket-news/sa-vs-eng-tests-live-streaming-and-tv-channels",
+"https://www.crictracker.com/crictracker-explainers/why-was-start-of-ipl-2027-auction-delayed-reasons-explained-as-fans-mock-time-management/"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.crictracker.com/crictracker-explainers/why-was-start-of-ipl-2027-auction-delayed-reasons-explained-as-fans-mock-time-management/": 1797402294.882851
+},
 "fb_queue": [
 {
 "title": "د افغانستان پرېمیر لیګ؛ انګلستان د انکار ځواب ورکړ",
@@ -8089,7 +8092,7 @@
 "link": "https://www.crictracker.com/cricket-news/who-is-swedha-singh-bahal-the-ipl-2027-auction-presenter-who-caught-everyones-attention-6613/"
 }
 ],
-"last_run": "2026-12-16T06:20:50.242373+00:00",
+"last_run": "2026-12-16T06:25:15.361152+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
