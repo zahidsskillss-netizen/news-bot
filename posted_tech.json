@@ -841,7 +841,6 @@
 "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss"
 ],
 "first_seen": {
-"https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss": 1797343660.0959778,
 "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/": 1797345121.3955128,
 "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/": 1797345365.2498221,
 "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/": 1797346781.4902544,
@@ -874,7 +873,9 @@
 "https://www.theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens": 1797429542.766431,
 "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/": 1797429542.766431,
 "https://thenextweb.com/news/oat-wongsajjathiti-monk-ai-engineer": 1797429542.766431,
-"https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/": 1797429786.5279071
+"https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/": 1797429786.5279071,
+"https://www.theverge.com/transportation/1056424/avride-jersey-city-delivery-robots-citywide-expansion": 1797430261.7348273,
+"https://www.theverge.com/games/1057147/panic-playdate-price-cut": 1797430261.7348273
 },
 "fb_queue": [
 {
@@ -5879,6 +5880,6 @@
 "link": "https://www.theverge.com/tech/1055833/homepod-mini-2-siri-ai-hands-on"
 }
 ],
-"last_run": "2026-12-16T14:07:10.427008+00:00",
+"last_run": "2026-12-16T14:11:01.735352+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
