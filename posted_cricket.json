@@ -1434,10 +1434,7 @@
 "https://www.cricinfo.com/ci/content/story/1567491.html?ex_cid=OTC-RSS",
 "https://www.cricinfo.com/ci/content/story/1567490.html?ex_cid=OTC-RSS"
 ],
-"first_seen": {
-"https://www.cricinfo.com/ci/content/story/1567490.html?ex_cid=OTC-RSS": 1797528007.6905036,
-"https://www.cricinfo.com/ci/content/story/1567491.html?ex_cid=OTC-RSS": 1797528271.2038043
-},
+"first_seen": {},
 "fb_queue": [
 {
 "title": "نور احمد د سي پي ایل ۲۰۲۶ څخه بهر شو",
@@ -8093,7 +8090,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1567490.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-17T17:28:43.911545+00:00",
+"last_run": "2026-12-17T17:32:49.367870+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
