@@ -1411,9 +1411,12 @@
 "https://www.cricinfo.com/ci/content/story/1567473.html?ex_cid=OTC-RSS",
 "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdlR3OVlVWmhPTURJa0lsaHkwODZ6dUZ2dlN4aXdrUWZxS1dOS0plRjlRbUFtNGNrODV6ZnJLZU1ONEFRcG5WLS14V0lLWURmZWdyQ3VZRVNkYmxZMUN2Q0gyMXFJWkYySDJ1MTNWbkJvUXpqcHBmSVk0cTk3U2txb01PaW53dWFlWGEySFpuVTR4TFNFWGlpd19HQmZOWFRlb3Vz?oc=5",
 "https://www.crictracker.com/cricket-appeal/how-much-money-did-each-franchise-spend-at-ipl-2027-auction-9770/",
-"https://www.crictracker.com/cricket-news/the-situation-is-very-pleasant-now-bcci-on-bangladesh-players-after-nahid-ranas-deal-3271/"
+"https://www.crictracker.com/cricket-news/the-situation-is-very-pleasant-now-bcci-on-bangladesh-players-after-nahid-ranas-deal-3271/",
+"https://www.crictracker.com/cricket-analysis/ipl-2027-kkrs-predicted-playing-xi-after-the-auction/"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.crictracker.com/cricket-analysis/ipl-2027-kkrs-predicted-playing-xi-after-the-auction/": 1797516778.5932148
+},
 "fb_queue": [
 {
 "title": "جو مورس تر ۲۰۲۸ پورې له لانکشایر سره پاتې کېږي",
@@ -8104,7 +8107,7 @@
 "link": "https://www.crictracker.com/cricket-news/marnus-labuschagne-shines-as-brisbane-heat-beat-hobart-hurricanes-by-five-wickets-7497/"
 }
 ],
-"last_run": "2026-12-17T14:08:43.862041+00:00",
+"last_run": "2026-12-17T14:12:58.593741+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
