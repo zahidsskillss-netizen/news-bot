@@ -918,7 +918,7 @@
 "https://www.ariananews.af/ps/iran-sees-investment-opportunities-in-afghanistans-mining-food-and-healthcare-sectors/",
 "https://www.bbc.com/pashto/articles/cq8e0047n119o?at_medium=RSS&at_campaign=rss"
 ],
-"last_run": "2026-12-17T12:16:48.313500+00:00",
+"last_run": "2026-12-17T12:20:51.228218+00:00",
 "titles": [
 [
 "ازبکستان",
@@ -7142,16 +7142,8 @@
 }
 ],
 "first_seen": {
-"https://www.bbc.com/pashto/articles/cq8e0047n119o?at_medium=RSS&at_campaign=rss": 1797508835.106694,
-"https://www.ariananews.af/ps/%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d9%be%d9%87-%da%a9%d8%a7%d9%86%d9%88%d9%86%d9%88%d8%8c-%d8%ae%d9%88%d8%b1%d8%a7%da%a9%d9%8a-%d8%aa%d9%88/": 1797508835.106694
+"https://www.ariananews.af/ps/%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d9%be%d9%87-%da%a9%d8%a7%d9%86%d9%88%d9%86%d9%88%d8%8c-%d8%ae%d9%88%d8%b1%d8%a7%da%a9%d9%8a-%d8%aa%d9%88/": 1797508835.106694,
+"https://www.ariananews.af/ps/%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d9%88-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%da%a9%da%93%da%a9%db%90%da%86-%d8%af-%d8%ad%d9%84-%d9%84%d9%be%d8%a7%d8%b1/": 1797510051.2278535
 },
-"last_post_ts": 1797509808.310074,
-"fb_queue": [
-{
-"title": "د کانونو وزارت لپاره د زر مینځلو نوی طرزالعمل منظور شو",
-"summary": "د طالبانو حکومت د عدلیې وزارت له لوري د زرمینځلو اړوند چارو د تنظیم نوی طرزالعمل په رسمي جریده کې خپور شو. د دغه طرزالعمل پر بنسټ، زر مینځونکي به مکلف وي چې د استخراج شویو سرو پنځمه برخه حکومت ته وسپاري. دا کړنلاره د مشرتابه په هدایت د کانونو وزارت لپاره جوړه شوې ده.",
-"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/9f5d/live/f33bee00-f9f9-11f1-8fa1-a54610e984de.jpg",
-"source": "بي بي سي پښتو"
-}
-]
+"last_post_ts": 1797509808.310074
 }
