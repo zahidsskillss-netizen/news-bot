@@ -919,35 +919,12 @@
 "https://www.bbc.com/pashto/articles/cq8e0047n119o?at_medium=RSS&at_campaign=rss",
 "https://www.bbc.com/pashto/articles/cmgreex0y5zgo?at_medium=RSS&at_campaign=rss",
 "https://www.ariananews.af/ps/%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d9%be%d9%87-%da%a9%d8%a7%d9%86%d9%88%d9%86%d9%88%d8%8c-%d8%ae%d9%88%d8%b1%d8%a7%da%a9%d9%8a-%d8%aa%d9%88/",
-"https://www.ariananews.af/ps/israeli-strike-kills-at-least-four-nepalese-peacekeepers-at-un-facility-in-syria/"
+"https://www.ariananews.af/ps/israeli-strike-kills-at-least-four-nepalese-peacekeepers-at-un-facility-in-syria/",
+"https://www.ariananews.af/ps/%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d9%88-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%da%a9%da%93%da%a9%db%90%da%86-%d8%af-%d8%ad%d9%84-%d9%84%d9%be%d8%a7%d8%b1/",
+"https://www.ariananews.af/ps/%d8%af-%d9%87%d9%86%d8%af-%d8%af-%d8%a8%d9%86%da%ab%d8%a7%d9%84-%d9%be%d9%87-%da%89%d8%a8%d8%b1%d9%88-%d8%b3%da%a9%d8%b1%d9%88-%da%a9%d8%a7%d9%86-%da%a9%db%90-%d8%af-%d8%a8%d9%86%d8%af-%d9%be%d8%a7/"
 ],
-"last_run": "2026-12-17T13:17:53.215167+00:00",
+"last_run": "2026-12-17T13:22:23.418825+00:00",
 "titles": [
-[
-"ازبکستان",
-"افغانستان",
-"خبرې",
-"دواړه",
-"سوداګرۍ",
-"میلیارډ",
-"همکاریو",
-"هېوادونه",
-"ورسېده",
-"پراختیا",
-"ډالرو",
-"کچه",
-"۳۸"
-],
-[
-"ازبک",
-"افغان",
-"سوداګرۍ",
-"میلیارډ",
-"ورسېده",
-"ډالرو",
-"کچه",
-"۳۸"
-],
 [
 "انعام",
 "دی",
@@ -5150,21 +5127,33 @@
 "ملتونه",
 "ملګري",
 "وژل"
+],
+[
+"بند",
+"بنګال",
+"سکرو",
+"مړه",
+"هند",
+"هڅې",
+"پاتې",
+"ډبرو",
+"ژغورنې",
+"کارګرو",
+"کان",
+"کسان",
+"۱۸"
+],
+[
+"سکرو",
+"مړه",
+"هند",
+"پېښه",
+"کارګر",
+"کان",
+"۱۸"
 ]
 ],
 "log": [
-{
-"t": "2026-12-01T04:25:20.687660+00:00",
-"title": "د ابونصر فراهي بندر له لارې د تېلو واردات پیل شول",
-"summary": "د ابونصر فراهي بندر څخه د تېلو واردات یو ځل بیا پیل شوي دي. همدارنګه، د دې بندر د فعالیتونو وخت هم ۲۴ ساعته ته لوړ شوی دی.",
-"img": "https://shamshadnews.com/wp-content/uploads/2026/12/مظلوم.jpg",
-"imgs": [
-"https://shamshadnews.com/wp-content/uploads/2026/12/مظلوم.jpg"
-],
-"source": "شمشاد نیوز",
-"cat": "اقتصاد",
-"link": "https://shamshadnews.com/%d9%84%d9%87-%d8%a7%d8%a8%d9%88%d9%86%d8%b5%d8%b1-%d9%81%d8%b1%d8%a7%d9%87%d9%8a-%d8%a8%d9%86%d8%af%d8%b1-%d8%af-%d8%aa%db%90%d9%84%d9%88-%d9%88%d8%a7%d8%b1%d8%af%d8%a7%d8%aa-%d8%a8%db%90%d8%b1%d8%aa/"
-},
 {
 "t": "2026-12-01T04:56:39.318806+00:00",
 "title": "په کابل کې د ملي بس نوي خدمتونه",
@@ -7139,11 +7128,31 @@
 "source": "اریانا نیوز پښتو",
 "cat": "نړۍ",
 "link": "https://www.ariananews.af/ps/israeli-strike-kills-at-least-four-nepalese-peacekeepers-at-un-facility-in-syria/"
+},
+{
+"t": "2026-12-17T13:22:23.413796+00:00",
+"title": "هند کې د سکرو کان پېښه؛ ۱۸ کارګر مړه شوي",
+"summary": "د هند په بنګال ایالت کې د کان د پخوانۍ چاودنې په پایله کې د ۸لسو کارګرو مړینه تایید شوې ده. لا هم د نورو بند پاتې کسانو د ژغورلو لپاره عملیات روان دي.",
+"img": "https://www.ariananews.af/wp-content/uploads/2026/12/India-blast-mine.jpg",
+"imgs": [
+"https://www.ariananews.af/wp-content/uploads/2026/12/India-blast-mine.jpg"
+],
+"source": "اریانا نیوز پښتو",
+"cat": "نړۍ",
+"link": "https://www.ariananews.af/ps/%d8%af-%d9%87%d9%86%d8%af-%d8%af-%d8%a8%d9%86%da%ab%d8%a7%d9%84-%d9%be%d9%87-%da%89%d8%a8%d8%b1%d9%88-%d8%b3%da%a9%d8%b1%d9%88-%da%a9%d8%a7%d9%86-%da%a9%db%90-%d8%af-%d8%a8%d9%86%d8%af-%d9%be%d8%a7/"
 }
 ],
 "first_seen": {
 "https://www.ariananews.af/ps/%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d9%88-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%da%a9%da%93%da%a9%db%90%da%86-%d8%af-%d8%ad%d9%84-%d9%84%d9%be%d8%a7%d8%b1/": 1797510051.2278535,
 "https://www.ariananews.af/ps/%d8%af-%d9%87%d9%86%d8%af-%d8%af-%d8%a8%d9%86%da%ab%d8%a7%d9%84-%d9%be%d9%87-%da%89%d8%a8%d8%b1%d9%88-%d8%b3%da%a9%d8%b1%d9%88-%da%a9%d8%a7%d9%86-%da%a9%db%90-%d8%af-%d8%a8%d9%86%d8%af-%d9%be%d8%a7/": 1797511747.7634683
 },
-"last_post_ts": 1797512512.287015
+"last_post_ts": 1797513743.4137478,
+"fb_queue": [
+{
+"title": "هند کې د سکرو کان پېښه؛ ۱۸ کارګر مړه شوي",
+"summary": "د هند په بنګال ایالت کې د کان د پخوانۍ چاودنې په پایله کې د ۸لسو کارګرو مړینه تایید شوې ده. لا هم د نورو بند پاتې کسانو د ژغورلو لپاره عملیات روان دي.",
+"img": "https://www.ariananews.af/wp-content/uploads/2026/12/India-blast-mine.jpg",
+"source": "اریانا نیوز پښتو"
+}
+]
 }
