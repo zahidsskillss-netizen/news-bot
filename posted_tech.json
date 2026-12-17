@@ -924,10 +924,10 @@
 "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
 "https://www.gsmarena.com/ufs_50_is_namedces_innovation_awards_honoree_samsung_details_what_makes_it_so_fast-news-75934.php",
 "https://9to5google.com/2026/12/16/samsung-galaxy-buds-on-review/",
-"https://9to5google.com/2026/12/16/discord-is-rolling-out-its-blazing-fast-new-client-to-nitro-users-today/"
+"https://9to5google.com/2026/12/16/discord-is-rolling-out-its-blazing-fast-new-client-to-nitro-users-today/",
+"https://www.engadget.com/2342190/how-to-disable-windows-11-smart-app-controls/"
 ],
 "first_seen": {
-"https://9to5google.com/2026/12/16/discord-is-rolling-out-its-blazing-fast-new-client-to-nitro-users-today/": 1797435854.562849,
 "https://www.engadget.com/2342190/how-to-disable-windows-11-smart-app-controls/": 1797436097.0856063,
 "https://9to5google.com/2026/12/16/give-the-gift-that-finds-the-draft-thermal-masters-thermal-cameras-are-all-on-sale/": 1797436585.1518917,
 "https://9to5google.com/2026/12/16/gemini-titanium/": 1797436823.2938437,
@@ -950,7 +950,6 @@
 "https://9to5google.com/2026/12/16/gemini-for-home-concise/": 1797452170.3878648,
 "https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder/": 1797452656.1843605,
 "https://9to5google.com/2026/12/16/youtube-music-finally-makes-it-possible-to-identify-ai-generated-music-but-we-really-just-want-to-remove-it-entirely/": 1797452891.5899723,
-"https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply": 1797453129.7309787,
 "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/": 1797453641.976612,
 "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/": 1797453641.976612,
 "https://9to5google.com/2026/12/16/gemini-live-duplex-1/": 1797453879.2592683,
@@ -1003,7 +1002,8 @@
 "https://www.gsmarena.com/internal_reports_suggest_apples_vision_pro_is_done_for-news-75950.php": 1797521630.7906456,
 "https://thenextweb.com/news/newsweek-openai-class-action-ai-training": 1797521630.7906456,
 "https://thenextweb.com/news/stop-csam-act-encryption-ndaa-stalls": 1797521630.7906456,
-"https://thenextweb.com/news/ios-27-3-private-relay-ip-leak-hotd0g-zero-day": 1797521630.7906456
+"https://thenextweb.com/news/ios-27-3-private-relay-ip-leak-hotd0g-zero-day": 1797521630.7906456,
+"https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing": 1797522352.679129
 },
 "fb_queue": [
 {
@@ -6722,6 +6722,6 @@
 "link": "https://thenextweb.com/news/burnham-10-year-plan-ai-chips-hassabis-defence"
 }
 ],
-"last_run": "2026-12-17T15:41:49.141633+00:00",
+"last_run": "2026-12-17T15:45:52.680286+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
