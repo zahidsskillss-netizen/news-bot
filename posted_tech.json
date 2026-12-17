@@ -911,7 +911,8 @@
 "https://www.engadget.com/2342169/samsung-galaxy-transcribe-phone-calls-where-data-goes/",
 "https://www.engadget.com/2347433/meta-rolls-out-first-phase-of-new-safety-features-following-its-multibillion-dollar-legal-settlement/",
 "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-"https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss"
+"https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
+"https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
 ],
 "first_seen": {
 "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/": 1797431019.2844648,
@@ -995,7 +996,8 @@
 "https://thenextweb.com/news/eu-tiktok-dsa-fine-addictive-design": 1797514274.4469032,
 "https://techcrunch.com/2026/12/17/cybersecurity-leaders-are-not-alright/": 1797515260.4045975,
 "https://9to5google.com/2026/12/17/first-fitbit-air-edge-discounts/": 1797515260.4045975,
-"https://thenextweb.com/news/orlen-cyberattack-plock-refinery-gas-trading": 1797515974.2038453
+"https://thenextweb.com/news/orlen-cyberattack-plock-refinery-gas-trading": 1797515974.2038453,
+"https://www.theverge.com/entertainment/1056276/gta-6-photography-photo-mode": 1797516225.6167634
 },
 "fb_queue": [
 {
@@ -6681,6 +6683,6 @@
 "link": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features"
 }
 ],
-"last_run": "2026-12-17T13:59:34.205280+00:00",
+"last_run": "2026-12-17T14:03:45.617992+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
