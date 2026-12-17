@@ -1002,7 +1002,8 @@
 "https://thenextweb.com/news/newsweek-openai-class-action-ai-training": 1797521630.7906456,
 "https://thenextweb.com/news/stop-csam-act-encryption-ndaa-stalls": 1797521630.7906456,
 "https://thenextweb.com/news/ios-27-3-private-relay-ip-leak-hotd0g-zero-day": 1797521630.7906456,
-"https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing": 1797522352.679129
+"https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing": 1797522352.679129,
+"https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora": 1797522841.4400272
 },
 "fb_queue": [
 {
@@ -6721,6 +6722,6 @@
 "link": "https://thenextweb.com/news/burnham-10-year-plan-ai-chips-hassabis-defence"
 }
 ],
-"last_run": "2026-12-17T15:49:57.277723+00:00",
+"last_run": "2026-12-17T15:54:01.441356+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
