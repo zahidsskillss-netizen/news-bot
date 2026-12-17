@@ -1423,16 +1423,15 @@
 "https://www.crictracker.com/cricket-news/gambhir-accused-of-running-pr-campaign-to-repair-his-image-9067/",
 "https://www.crictracker.com/cricket-news/psl-confident-of-financial-sustainability-after-record-deals-8446/",
 "https://www.bbc.co.uk/sport/cricket/articles/crvg22qz6ey0o?at_medium=RSS&at_campaign=rss",
-"https://www.bbc.co.uk/sport/cricket/articles/ckd6112259v1o?at_medium=RSS&at_campaign=rss"
+"https://www.bbc.co.uk/sport/cricket/articles/ckd6112259v1o?at_medium=RSS&at_campaign=rss",
+"https://news.google.com/rss/articles/CBMivgFBVV95cUxQQ0ZTYTBycFJhSS1MSmt0aVFLRGFJbllXMkxpeUZBMk04OFRMS0xRaUpMdkJCa0xZSm9yZTg4Y1NPN0s1N19sUjBkVFZ2cEJIZG5zZDdfdllDdlBHamdTZFR0OTJORXNEWEpoZVFpRUdCcDN2VExzTTRDWXlpbWtDQkV5cTNJUTR0aHprMWpETVZVd3JjVUdUQldhT2JwcG4wbnc4WHl0N2VtbFNyN3BaX3hJMm1XaFBNZXZzVUln?oc=5",
+"https://www.bbc.co.uk/sport/cricket/articles/cwm2mm815m3zo?at_medium=RSS&at_campaign=rss"
 ],
-"first_seen": {},
-"fb_queue": [
-{
-"title": "بین مک‌کني د سویلي افریقا له سفره پاتې شو",
-"summary": "د انګلستان کرکټ لوبډلې ځوان توپوهونکی بین مک‌کني د ګوتې د ماتېدو له امله د سویلي افریقا پر وړاندې له روان سفر او سیالیو څخه په بشپړه توګه بهر شو. د نوموړي پر ځای د انګلستان په ۳۵ کسیزه لوبډله کې اسا ټرایب ته د ګډون چانس ورکړل شو. مک‌کني به د خپلو روغتیايي چارو او درملنې په موخه ځینې مهمې لوبې له لاسه ورکړي. د انګلستان کرکټ بورډ په وینا، ټرایب یو تکړه ځوان لوبغاړی دی چې کولای شي د یادې تشې په ډکولو کې مهم رول ولوبوي. دا بدلون د انګلستان لپاره په دغه سفر کې یو لوی خنډ بلل کېږي. تمه کېږي چې دغه سیالۍ به د راتلونکې اونۍ په ترڅ کې په سویلي افریقا کې په پام کې نیول شوي مهال ویش سره سمې پيل شي.",
-"img": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/d0f2/live/741ad4b0-f963-11f1-86f1-6bc2a33d8627.jpg",
-"source": "BBC Sport"
+"first_seen": {
+"https://news.google.com/rss/articles/CBMivgFBVV95cUxQQ0ZTYTBycFJhSS1MSmt0aVFLRGFJbllXMkxpeUZBMk04OFRMS0xRaUpMdkJCa0xZSm9yZTg4Y1NPN0s1N19sUjBkVFZ2cEJIZG5zZDdfdllDdlBHamdTZFR0OTJORXNEWEpoZVFpRUdCcDN2VExzTTRDWXlpbWtDQkV5cTNJUTR0aHprMWpETVZVd3JjVUdUQldhT2JwcG4wbnc4WHl0N2VtbFNyN3BaX3hJMm1XaFBNZXZzVUln?oc=5": 1797523404.3284245,
+"https://www.bbc.co.uk/sport/cricket/articles/cwm2mm815m3zo?at_medium=RSS&at_campaign=rss": 1797523404.3284245
 },
+"fb_queue": [
 {
 "title": "سویلي افریقا له سریلانکا سره ټېسټ لړۍ لوبوي",
 "summary": "د سویلي افریقا کرکټ ملي لوبډله به د ۲۰۲۷ کال په فبروري او مارچ میاشتو کې سریلانکا ته سفر وکړي. د دې سفر په ترڅ کې به دواړه لوبډلې د ICC نړیوال ټېسټ اتلولۍ د ۲۰۲۵-۲۷ دورې په لړ کې له یو بل سره دوه ټېسټ لوبې ترسره کړي. یادې سیالۍ به د دواړو لوبډلو لپاره په نويو پړاوونو کې ډېرې مهمې وي. د دې لړۍ بشپړ مهال ویش به د راتلونکو تیاریو پر مهال په رسمي توګه اعلان شي. د سویلي افریقا او سریلانکا ترمنځ دا سیالۍ به د ټېسټ اتلولۍ نمرو ته په پام سره خورا په زړه پورې وي.",
@@ -1606,28 +1605,16 @@
 "summary": "د پنجاب کینګز لوبډلې مالک نس وادیا تایید کړه چې د دوی فرنچایز به د مارکو جانسن پر ضد قانوني ګامونه پورته کړي. جانسن د شخصي لاملونو له امله د آی پي اېل له سیالیو د وتلو پرېکړه وکړه. د نوموړي دغه ناڅاپي پرېکړه د دې لامل شوه چې د پنجاب لوبډله له خپله ساتل شوي لوبغاړي بې برخې شي. د لوبډلې مدیریت اوس پر دې مسله په جدي توګه کار کوي. د پنجاب چارواکي په دې باور دي چې د جانسن پرېکړې د لوبډلې پر ستراتیژیو منفي اغېز کړی دی. د همدې لپاره، فرنچایز پریکړه کړې چې موضوع په قانوني بڼه تعقیب کړي ترڅو خپل حقوق ترلاسه کړي.",
 "img": "https://media.crictracker.com/media/attachments/1796046437180_FotoJet-(15)-(1).jpeg",
 "source": "CricTracker"
+},
+{
+"title": "بالډرسن؛ د لانکشایر بریاوو ته ستنېدل",
+"summary": "د لانکشایر نوي ټاکل شوي لوبډلمشر جورج بالډرسن هوډ کړی چې د دغه ټیم پخوانۍ بریاوې او مبارزه یو ځل بیا راژوندۍ کړي. نوموړی غواړي د لانکشایر سرې ګلاب لوبډلې ته په ۲۰۲۷ کال کې نوی ژوند وبښي او پخواني ویاړونه تکرار کړي. بالډرسن په خپلو تازه څرګندونو کې ټینګار کړی چې د ټیم د پخوانیو بریاوو تجربې به د راتلونکو لوبو لپاره د یوې قوي تګلارې په توګه وکاروي. د لانکشایر کرکټ کلب مشران تمه لري چې د نومورې په رهبرۍ به لوبډله په راتلونکو سیالیو کې ښه وځلېږي او د پخوا په څیر به خپلو مینه والو ته بریاوې وپیري. د دې لوبډلې مینه وال هم په ۲۰۲۷ فصل کې له خپل نوي کپتان څخه د لا زیاتو بریاوو تمه لري.",
+"img": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/d3d7/live/f55c3b80-fa31-11f1-b7e9-fba478f7680d.jpg",
+"source": "BBC Sport"
 }
 ],
-"last_post_ts": 1797517793.6931186,
+"last_post_ts": 1797523438.2584574,
 "titles": [
-[
-"Bangladesh",
-"Deflated",
-"board",
-"desperate",
-"get",
-"on",
-"the",
-"to"
-],
-[
-"افریقا",
-"بریا",
-"بنګله",
-"دېش",
-"سویلي",
-"لټه"
-],
 [
 "Faf",
 "IPL",
@@ -6044,21 +6031,23 @@
 "ورکړ",
 "پرېکړه",
 "پنجاب"
+],
+[
+"Balderson",
+"Captain",
+"Lancashire",
+"grit",
+"out",
+"restore"
+],
+[
+"بالډرسن",
+"بریاوو",
+"ستنېدل",
+"لانکشایر"
 ]
 ],
 "log": [
-{
-"t": "2026-12-13T08:45:18.804447+00:00",
-"title": "د هند پر وړاندې سریلانکا لومړی د توپ اچونې پرېکړه وکړه",
-"summary": "سریلانکا د هند په وړاندې لوبه کې پچه وګټله او لومړی یې د توپ اچونې پرېکړه وکړه. د سریلانکا په ملي لوبډله کې پتوم نیسانکا بېرته ځای ترلاسه کړی دی. نوموړی په داسې حال کې لوبډلې ته راستون شوی چې کمیندو مینډیس له دې وړاندې پخپله وروستۍ یو ورځنۍ لوبه کې سلیزه هم وهلې وه. بل لور ته د هند ملي لوبډلې په خپلو یوولسو لوبغاړو کې رویندرا جدیجا، نتیش کمار ریډي او کلدیپ یادوف شامل کړي دي. دغو دواړو اسیایي لوبډلو خپلو منځونو کې د مخامخ کېدو لپاره په تشکیلاتو کې مهم بدلونونه راوستي دي. دواړه خواوې په دې هڅه کې دي چې په دغه مهمه لوبه کې غوره لوبه نندارې ته وړاندې کړي.",
-"img": "http://p.imgci.com/db/PICTURES/CMS/423200/423245.jpg",
-"imgs": [
-"http://p.imgci.com/db/PICTURES/CMS/423200/423245.jpg"
-],
-"source": "ESPNcricinfo",
-"cat": "کرکټ",
-"link": "https://www.cricinfo.com/ci/content/story/1566812.html?ex_cid=OTC-RSS"
-},
 {
 "t": "2026-12-13T08:57:37.903637+00:00",
 "title": "پټ کمېنس په هند کې د تاریخي ټسټ بریا په لټه کې دی",
@@ -8116,9 +8105,25 @@
 "source": "CricTracker",
 "cat": "کرکټ",
 "link": "https://www.crictracker.com/cricket-news/pbks-to-pursue-legal-action-against-marco-jansen-over-ipl-withdrawal-3229/"
+},
+{
+"t": "2026-12-17T16:03:58.258500+00:00",
+"title": "بالډرسن؛ د لانکشایر بریاوو ته ستنېدل",
+"summary": "د لانکشایر نوي ټاکل شوي لوبډلمشر جورج بالډرسن هوډ کړی چې د دغه ټیم پخوانۍ بریاوې او مبارزه یو ځل بیا راژوندۍ کړي. نوموړی غواړي د لانکشایر سرې ګلاب لوبډلې ته په ۲۰۲۷ کال کې نوی ژوند وبښي او پخواني ویاړونه تکرار کړي. بالډرسن په خپلو تازه څرګندونو کې ټینګار کړی چې د ټیم د پخوانیو بریاوو تجربې به د راتلونکو لوبو لپاره د یوې قوي تګلارې په توګه وکاروي. د لانکشایر کرکټ کلب مشران تمه لري چې د نومورې په رهبرۍ به لوبډله په راتلونکو سیالیو کې ښه وځلېږي او د پخوا په څیر به خپلو مینه والو ته بریاوې وپیري. د دې لوبډلې مینه وال هم په ۲۰۲۷ فصل کې له خپل نوي کپتان څخه د لا زیاتو بریاوو تمه لري.",
+"img": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/d3d7/live/f55c3b80-fa31-11f1-b7e9-fba478f7680d.jpg",
+"imgs": [
+"https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/d3d7/live/f55c3b80-fa31-11f1-b7e9-fba478f7680d.jpg",
+"https://ichef.bbci.co.uk/ace/standard/1104/cpsprodpb/d3d7/live/f55c3b80-fa31-11f1-b7e9-fba478f7680d.jpg",
+"https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/5c10/live/65638070-fa30-11f1-857b-116d6e26972c.jpg",
+"https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/721a/live/ec75b1f0-fa2b-11f1-857b-116d6e26972c.jpg",
+"https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/58f4/live/0506f490-fa22-11f1-b462-6bbda1ac84cb.jpg"
+],
+"source": "BBC Sport",
+"cat": "کرکټ",
+"link": "https://www.bbc.co.uk/sport/cricket/articles/cwm2mm815m3zo?at_medium=RSS&at_campaign=rss"
 }
 ],
-"last_run": "2026-12-17T15:59:22.686939+00:00",
+"last_run": "2026-12-17T16:03:58.263733+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
