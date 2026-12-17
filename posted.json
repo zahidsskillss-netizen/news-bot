@@ -909,30 +909,11 @@
 "https://www.ariananews.af/ps/%d9%be%d9%87-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%da%a9%db%90-%d8%af-%d9%88%d8%b3%d9%84%d9%87%d9%88%d8%a7%d9%84-%d8%a8%d8%b1%db%8c%d8%af-%d9%84%d9%87-%da%a9%d8%a8%d9%84%d9%87-%db%b1/",
 "https://shamshadnews.com/%d8%aa%d8%ad%d8%b1%db%8c%da%a9-%d8%b7%d8%a7%d9%84%d8%a8%d8%a7%d9%86-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86%d9%bc%d9%8a%d9%bc%d9%8a%d9%be%d9%8a-%da%85%d9%86%da%ab%d9%87-%d8%a7/",
 "https://shamshadnews.com/%d8%af-%d9%bc%d8%a7%d9%be%d9%8a-%da%ab%d8%a7%d8%b2%d9%88-%d9%86%d9%84%d9%84%db%8c%da%a9%db%90-%d8%af-%d8%b1%d8%ba%d9%86%db%8c%d8%b2%d9%88-%da%86%d8%a7%d8%b1%d9%88-%d9%84%d9%88%d9%85%da%93/",
-"https://shamshadnews.com/%da%a9%d8%a7%d8%a8%d9%84-%da%9a%d8%a7%d8%b1%d9%88%d8%a7%d9%84%db%8d-%d9%be%d8%b1-%d8%b9%d8%a7%d9%85%d9%87-%d8%aa%d8%a3%d8%b3%db%8c%d8%b3%d8%a7%d8%aa%d9%88-%d8%a7%d8%b9%d9%84%d8%a7%d9%86-%d9%84%da%ab/"
+"https://shamshadnews.com/%da%a9%d8%a7%d8%a8%d9%84-%da%9a%d8%a7%d8%b1%d9%88%d8%a7%d9%84%db%8d-%d9%be%d8%b1-%d8%b9%d8%a7%d9%85%d9%87-%d8%aa%d8%a3%d8%b3%db%8c%d8%b3%d8%a7%d8%aa%d9%88-%d8%a7%d8%b9%d9%84%d8%a7%d9%86-%d9%84%da%ab/",
+"https://shamshadnews.com/%d8%a7%d8%b3%d9%84%d8%a7%d9%85%d9%8a-%d8%a7%d9%85%d8%a7%d8%b1%d8%aa-%d8%af-%da%89%db%8c%d9%88%d8%b1%d9%86%da%89-%d9%81%d8%b1%d8%b6%d9%8a-%da%a9%d8%b1%da%9a%db%90-%d8%a7%d9%88-%d8%b3%d8%b1%d8%ad%d8%af/"
 ],
-"last_run": "2026-12-17T07:32:37.740065+00:00",
+"last_run": "2026-12-17T07:37:10.893598+00:00",
 "titles": [
-[
-"افغان",
-"تېرو",
-"درېیو",
-"راستانه",
-"میلیونه",
-"هېواد",
-"څه",
-"کلونو",
-"کډوال"
-],
-[
-"افغان",
-"تېرو",
-"درېیو",
-"راستانه",
-"میلیونه",
-"کلونو",
-"کډوال"
-],
 [
 "آینده",
 "اوکراین",
@@ -5143,25 +5124,31 @@
 "ځایونو",
 "ښاروالۍ",
 "کابل"
+],
+[
+"اختلافونو",
+"اسلامي",
+"امارت",
+"سرحدي",
+"سوله",
+"فرضي",
+"ټینګار",
+"ډیورنډ",
+"کرښې",
+"کړی",
+"ییزحل"
+],
+[
+"حل",
+"ستونزو",
+"سوله",
+"ټینګار",
+"ډیورنډ",
+"کرښې",
+"ییز"
 ]
 ],
 "log": [
-{
-"t": "2026-11-29T17:36:33.142488+00:00",
-"title": "د کونړ چاودنې په تړاو د ملګرو ملتونو غبرګون",
-"summary": "په افغانستان کې د ملګرو ملتونو سياسي استازولۍ (یونا) په کونړ ولایت کې پر یوې ښوونځي نژدې شوې مرګونې چاودنې ته غبرګون ښودلی دی. یاد سازمان د ماشومانو په مرګ‌ژوبله ژوره خواشيني څرګنده کړې او زیاته کړې یې ده چې پېښه په دقت سره څاري.",
-"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/f280/live/4755a6b0-ebf0-11f1-a13d-afbe46c7013a.jpg",
-"imgs": [
-"https://ichef.bbci.co.uk/news/1200/branded_pashto/f280/live/4755a6b0-ebf0-11f1-a13d-afbe46c7013a.jpg",
-"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/f280/live/4755a6b0-ebf0-11f1-a13d-afbe46c7013a.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/44a9/live/1cbc6180-eb43-11f1-a094-5fdc692f3e33.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/851d/live/8e61d6f0-ec0e-11f1-99a1-253766e7ad8b.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/074d/live/17155a30-ebfb-11f1-99a1-253766e7ad8b.jpg.webp"
-],
-"source": "بي بي سي پښتو",
-"cat": "امنیت",
-"link": "https://www.bbc.com/pashto/articles/cxyvd6vd2675o?at_medium=RSS&at_campaign=rss"
-},
 {
 "t": "2026-11-30T06:48:17.287428+00:00",
 "title": "د انډونیزیا ولسمشر د پولیسو پر رییس د کودتا او ترور تور ولګاوه",
@@ -7142,8 +7129,30 @@
 "source": "شمشاد نیوز",
 "cat": "ټولنه",
 "link": "https://shamshadnews.com/%da%a9%d8%a7%d8%a8%d9%84-%da%9a%d8%a7%d8%b1%d9%88%d8%a7%d9%84%db%8d-%d9%be%d8%b1-%d8%b9%d8%a7%d9%85%d9%87-%d8%aa%d8%a3%d8%b3%db%8c%d8%b3%d8%a7%d8%aa%d9%88-%d8%a7%d8%b9%d9%84%d8%a7%d9%86-%d9%84%da%ab/"
+},
+{
+"t": "2026-12-17T07:37:10.890169+00:00",
+"title": "د ډیورنډ کرښې د ستونزو پر سوله ییز حل ټینګار شوی",
+"summary": "د افغانستان دفاع وزارت څرګنده کړې چې د ډیورنډ فرضي کرښه د استعمار پاتې شوني دي. یاد وزارت زیاته کړې چې د سرحدي ستونزو او د دې کرښې د مسایلو د سوله ییز هواري لپاره په یوه غونډه کې ځانګړې پرېکړې شوې دي.",
+"img": "https://shamshadnews.com/wp-content/uploads/2026/12/ډیورنډ-کرښه.jpg",
+"imgs": [
+"https://shamshadnews.com/wp-content/uploads/2026/12/ډیورنډ-کرښه.jpg"
+],
+"source": "شمشاد نیوز",
+"cat": "امنیت",
+"link": "https://shamshadnews.com/%d8%a7%d8%b3%d9%84%d8%a7%d9%85%d9%8a-%d8%a7%d9%85%d8%a7%d8%b1%d8%aa-%d8%af-%da%89%db%8c%d9%88%d8%b1%d9%86%da%89-%d9%81%d8%b1%d8%b6%d9%8a-%da%a9%d8%b1%da%9a%db%90-%d8%a7%d9%88-%d8%b3%d8%b1%d8%ad%d8%af/"
 }
 ],
-"first_seen": {},
-"last_post_ts": 1797491064.387173
+"first_seen": {
+"https://shamshadnews.com/%d8%a7%d8%b3%d9%84%d8%a7%d9%85%d9%8a-%d8%a7%d9%85%d8%a7%d8%b1%d8%aa-%d8%af-%da%89%db%8c%d9%88%d8%b1%d9%86%da%89-%d9%81%d8%b1%d8%b6%d9%8a-%da%a9%d8%b1%da%9a%db%90-%d8%a7%d9%88-%d8%b3%d8%b1%d8%ad%d8%af/": 1797493016.3197825
+},
+"last_post_ts": 1797493030.8901193,
+"fb_queue": [
+{
+"title": "د ډیورنډ کرښې د ستونزو پر سوله ییز حل ټینګار شوی",
+"summary": "د افغانستان دفاع وزارت څرګنده کړې چې د ډیورنډ فرضي کرښه د استعمار پاتې شوني دي. یاد وزارت زیاته کړې چې د سرحدي ستونزو او د دې کرښې د مسایلو د سوله ییز هواري لپاره په یوه غونډه کې ځانګړې پرېکړې شوې دي.",
+"img": "https://shamshadnews.com/wp-content/uploads/2026/12/ډیورنډ-کرښه.jpg",
+"source": "شمشاد نیوز"
+}
+]
 }
