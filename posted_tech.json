@@ -896,7 +896,10 @@
 "https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos/",
 "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
 "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
-"https://www.gsmarena.com/youtube_premium_adds_custom_app_icons_tv_queues_and_more_new_features-news-75942.php"
+"https://www.gsmarena.com/youtube_premium_adds_custom_app_icons_tv_queues_and_more_new_features-news-75942.php",
+"https://thenextweb.com/news/musk-spacex-shares-trump-accounts-lockup-waiver",
+"https://thenextweb.com/news/denmark-fsa-banks-quantum-safe-encryption-warning",
+"https://thenextweb.com/news/quantum-logic-1-1m-pre-seed-cryogenic-demultiplexer-delft"
 ],
 "first_seen": {
 "https://www.engadget.com/2347503/trettitre-retro-ambient-audio-system-review/": 1797425192.1268134,
@@ -922,7 +925,6 @@
 "https://www.engadget.com/2348144/adobe-photoshop-has-an-ai-killswitch/": 1797441766.8750074,
 "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026": 1797442005.5402744,
 "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/": 1797442964.1796641,
-"https://thenextweb.com/news/google-1b-ftc-coppa-settlement-schools-ai-search-gemini": 1797443445.3042524,
 "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/": 1797443683.9783177,
 "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/": 1797444171.6669433,
 "https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app": 1797444171.6669433,
@@ -966,15 +968,10 @@
 "https://www.gsmarena.com/lg_caught_cheating_in_rtings_tv_testing_by_applying_test_specific_optimizations-news-75938.php": 1797494736.7346475,
 "https://www.gsmarena.com/ufs_50_is_namedces_innovation_awards_honoree_samsung_details_what_makes_it_so_fast-news-75934.php": 1797494736.7346475,
 "https://thenextweb.com/news/quantum-logic-1-1m-pre-seed-cryogenic-demultiplexer-delft": 1797495687.5241392,
-"https://thenextweb.com/news/denmark-fsa-banks-quantum-safe-encryption-warning": 1797499811.692128
+"https://thenextweb.com/news/denmark-fsa-banks-quantum-safe-encryption-warning": 1797499811.692128,
+"https://thenextweb.com/news/musk-spacex-shares-trump-accounts-lockup-waiver": 1797500528.9712157
 },
 "fb_queue": [
-{
-"title": "د لوړې تودوخې پر وړاندې مقاومت لرونکی ټرانزیسټر جوړ شو",
-"summary": "د جاپان کیوتو پوهنتون څېړونکو یو داسې نوی ټرانزیسټر جوړ کړی چې په ډېره لوړه تودوخه کې هم په سمه توګه کار کولی شي. دا نوښت د برښنايي وسایلو په برخه کې یو لوی پرمختګ دی.\n\n▫️ څېړونکو د سیلیکون کاربایډ (SiC) په نوم موادو څخه په استفادې سره دغه ټرانزیسټر ډیزاین کړی دی.\n▫️ مخکې تر دې، په سختو او ګرمو چاپېریالونو کې د برښنايي وسایلو کارول ستونزمن وو او زیات ګرمېدل، خو دغه نوې ټکنالوژۍ دغه ستونزه تر ډېره حل کړه.\n▫️ د کار کولو لپاره یې د پخوانیو لارو پر ځای نوې لاره خپله کړه او د ټرانزیسټر ډیزاین یې بدل کړ ترڅو د برښنا د ضایع کېدو مخه ونیول شي.\n▫️ په ازموینو کې معلومه شوه چې دغه وسیله تر ۶۰۰ سانتي ګراد یا ۱۱۱۲ فارنهایټ پورې په لوړه تودوخه کې په بریالیتوب سره کار کولی شي.\n\nپه پایله کې، دا نوښت به په راتلونکي کې د داسې پرمختګونو لار هواره کړي چې په ډېرو ګرمو او سختو ځایونو کې هم د کمپیوټرونو او نورو وسایلو کارول ممکن کړي.",
-"img": "https://www.sciencedaily.com/images/1920/sic-transistor.webp",
-"source": "ScienceDaily"
-},
 {
 "title": "شیاومي ۱۸ټي موبایل هندوستان ته راځي",
 "summary": "د شیاومي شرکت نوی موبایل چې شیاومي ۱۸ټي نومېږي، په هندوستان کې د پلور لپاره چمتو کېږي او په دې وروستیو کې یې د دغه هېواد د تصدیق ادارې څخه اړین سند ترلاسه کړی دی. که څه هم د سند په پاڼه کې د موبایل نوم په څرګند ډول نه دی لیکل شوی، خو د هغه شمیرې له مخې معلومه شوې چې دا د شیاومي ۱۸ټي ماډل دی. د راپورونو له مخې، تمه ده چې دغه موبایل به په لاندې ځانګړتیاوو سمبال وي:\n\n▫️ فلیټ یا هوار ۱.۵ کیلو پکسل امولید سکرین چې د لوړ عکس تازه کولو سرعت لري.\n▫️ د میډیاټیک ډیمینسي ۸۶۰۰ پروسيسر.\n▫️ د لایک شرکت په همکارۍ درې پرمختللې کیمرې، چې اصلي کیمره یې ۲۰۰ میګاپکسله ده.\n▫️ د ۳۲ میګاپکسله په مخکنۍ کامرې سره د انځورونو اخیستلو وړتیا.\n▫️ د اوبو او دوړو پر وړاندې د لوړې درجې مقاومت (IP69).\n▫️ د ګوتې نښان لوستلو پرمختللی حسگر چې د سکرین لاندې ځای پر ځای شوی دی.\n\nپه پای کې، که څه هم د دې موبایل ډېرې ځانګړتیاوې مخکې هم په رسنیو کې خپرې شوې وې، خو تر اوسه د شرکت لخوا په رسمي توګه نه دي تایید شوي او تر ډېره اټکلونه دي.",
@@ -1148,9 +1145,15 @@
 "summary": "یوټیوب خپلو پریمیم غړو ته یو لړ نوي او په زړه پورې خدمتونه او ځانګړتیاوې ور اضافه کړې دي، ترڅو کاروونکي پر خپلو لیدنو او اورېدنو بشپړ کنټرول ولري. دا نوي اپډېټونه په ټوله نړۍ کې خپرېږي.\n\n▫️ د موبایل سکرین لپاره ځانګړي نښانونه (App Icons): په انډرایډ او آی او اېس (iOS) دواړو کې پریمیم غړي اوس کولی شي د خپل سکرین لپاره د یوټیوب ځانګړي او ښکلي نښانونه وټاکي.\n▫️ په تلویزیون کې د ویډیوګانو صف (Queues): د تلویزیون په یوټیوب اپلیکېشن کې اوس پریمیم غړي کولی شي ویډیوګانې په صف کې واچوي، لکه څنګه چې مخکې په موبایل کې دا سهولت موجود و.\n▫️ د تګ پر مهال حالت (On-the-go mode): دا ځانګړتیا چې مخکې یوازې په انډرایډ کې وه، اوس آی او اېس (iOS) ته هم راغلې ده، ترڅو په لارو او سفر کې د غږ اورېدو پر مهال تمرکز زیات شي.\n▫️ ځانګړي فیدونه (Custom Feeds): پریمیم غړي اوس کولی شي تر ۸ پورې خپل خوښې فیدونه جوړ کړي، په داسې حال کې چې عادي کاروونکي یوازې ۳ جوړولی شي.\n▫️ د سرعت اتومات تنظیم: د ویډیو د سرعت اتوماتیک بدلون اوس نورو ژبو ته هم پراخ شوی دی.\n▫️ د مصنوعي ځیرکتیا مرستیال (Ask Music): په یوټیوب میوزیک کې د دې نوي AI وسیلې په مرسته غړي کولی شي په عادي خبرو سره د خوښې پلې لیستونه جوړ کړي، نوي هنرمندان ومومي او د سندرو په اړه معلومات ترلاسه کړي.\n\nپه پای کې، دا ټولې نوي ځانګړتیاوې په ټوله نړۍ کې هغو کسانو ته ورکول کېږي چې د یوټیوب پریمیم غړیتوب لري.",
 "img": "https://fdn.gsmarena.com/imgroot/news/26/12/youtube-premium-new-features/-952x498w6/gsmarena_000.jpg",
 "source": "GSMArena"
+},
+{
+"title": "د کوانټم کمپیوټرونو د کیبلونو ستونزې هوارولو لپاره ۱.۱ میلیون یورو پانګه راټوله شوه",
+"summary": "د «کوانټم لاجک» په نوم یوې نوې پیل شوې کمپنۍ توانیدلې چې د کوانټم کمپیوټرونو لپاره د یخولو برقیاتو جوړولو په موخه د ۱.۱ میلیون یورو (۱۲ لکه ډالرو) په ارزښت لومړنۍ پانګه راټوله کړي. دا کمپنۍ غواړي د ډېرو کیبلونو او تودوخې ستونزه هواره کړي، ځکه چې اوسني کوانټم کمپیوټرونه ډېرو کیبلونو ته اړتیا لري چې یخچالونو ته تودوخه وربښي.\n\n▫️ د کوانټم لاجک لومړنی محصول یو داسې تخنیک دی چې د ډېرو کیبلونو پر ځای یو واحد کیبل د لسګونو کیبلونو کار کولو ته جوړوي.\n▫️ دا نوې تګلاره به د دې لامل شي چې د کیبلونو شمېر کم شي او دننه تودوخه تر سلو او زرګونو ځله راټیټه کړي.\n▫️ د دې کمپنۍ موخه دا ده چې په ۲۰۲۷ کال کې خپله لومړنۍ هڅه او نمونه خلکو ته وښيي او د کوانټم کمپیوټرونو لګښتونه راکم کړي.\n\nپه پای کې، د دې نوښت په بریا سره به په راتلونکي کې د کوانټم کمپیوټرونو جوړولو لګښتونه ټیټ شي او د کیبلونو او تودوخې لویه ستونزه به هواره شي.",
+"img": "https://media.thenextweb.com/2026/12/artem-nikitin-quantum-logic-lab-bluefors.jpg",
+"source": "The Next Web"
 }
 ],
-"last_post_ts": 1797497412.5565453,
+"last_post_ts": 1797500684.909059,
 "titles": [
 [
 "AI",
@@ -4418,25 +4421,33 @@
 "پریمیم",
 "پورې",
 "یوټیوب"
+],
+[
+"1M",
+"Delft",
+"Logic",
+"Quantum",
+"cables",
+"cut",
+"fridges",
+"inside",
+"quantum",
+"raises"
+],
+[
+"راټوله",
+"ستونزې",
+"شوه",
+"میلیون",
+"هوارولو",
+"پانګه",
+"کمپیوټرونو",
+"کوانټم",
+"کیبلونو",
+"یورو"
 ]
 ],
 "log": [
-{
-"t": "2026-12-06T19:33:59.691144+00:00",
-"title": "هغه زاړه تخنیکي عادتونه چې باید پرېښودل شي",
-"summary": "ځینې پخواني او عام عادتونه د دې لامل کېږي چې ستاسو ډیجیټل وسایل په سمه توګه کار ونه‌کړي. د دغو عادتونو په پریښودو سره کولای شئ د خپلو وسیلو فعالیت چټک او اسانه کړئ.",
-"img": "https://www.engadget.com/img/gallery/6-old-tech-habits-you-can-finally-let-go-of/l-intro-1796247240.jpg",
-"imgs": [
-"https://www.engadget.com/img/gallery/6-old-tech-habits-you-can-finally-let-go-of/l-intro-1796247240.jpg",
-"https://www.engadget.com/img/gallery/6-old-tech-habits-you-can-finally-let-go-of/intro-1796247240.jpg",
-"https://www.engadget.com/img/gallery/6-old-tech-habits-you-can-finally-let-go-of/shutting-down-your-computer-every-day-1796247241.jpg",
-"https://www.engadget.com/img/gallery/6-old-tech-habits-you-can-finally-let-go-of/calibrating-a-battery-1796247242.jpg",
-"https://www.engadget.com/img/gallery/6-old-tech-habits-you-can-finally-let-go-of/writing-down-passwords-or-using-the-same-one-everywhere-1796247244.jpg"
-],
-"source": "Engadget",
-"cat": "ټکنالوژي",
-"link": "https://www.engadget.com/2334273/old-tech-habits-you-can-let-go-of/"
-},
 {
 "t": "2026-12-06T19:49:45.478895+00:00",
 "title": "په مک کمپیوټر کې د کلاوډ نښو معنی",
@@ -6550,8 +6561,21 @@
 "source": "GSMArena",
 "cat": "ټکنالوژي",
 "link": "https://www.gsmarena.com/youtube_premium_adds_custom_app_icons_tv_queues_and_more_new_features-news-75942.php"
+},
+{
+"t": "2026-12-17T09:44:44.909135+00:00",
+"title": "د کوانټم کمپیوټرونو د کیبلونو ستونزې هوارولو لپاره ۱.۱ میلیون یورو پانګه راټوله شوه",
+"summary": "د «کوانټم لاجک» په نوم یوې نوې پیل شوې کمپنۍ توانیدلې چې د کوانټم کمپیوټرونو لپاره د یخولو برقیاتو جوړولو په موخه د ۱.۱ میلیون یورو (۱۲ لکه ډالرو) په ارزښت لومړنۍ پانګه راټوله کړي. دا کمپنۍ غواړي د ډېرو کیبلونو او تودوخې ستونزه هواره کړي، ځکه چې اوسني کوانټم کمپیوټرونه ډېرو کیبلونو ته اړتیا لري چې یخچالونو ته تودوخه وربښي.\n\n▫️ د کوانټم لاجک لومړنی محصول یو داسې تخنیک دی چې د ډېرو کیبلونو پر ځای یو واحد کیبل د لسګونو کیبلونو کار کولو ته جوړوي.\n▫️ دا نوې تګلاره به د دې لامل شي چې د کیبلونو شمېر کم شي او دننه تودوخه تر سلو او زرګونو ځله راټیټه کړي.\n▫️ د دې کمپنۍ موخه دا ده چې په ۲۰۲۷ کال کې خپله لومړنۍ هڅه او نمونه خلکو ته وښيي او د کوانټم کمپیوټرونو لګښتونه راکم کړي.\n\nپه پای کې، د دې نوښت په بریا سره به په راتلونکي کې د کوانټم کمپیوټرونو جوړولو لګښتونه ټیټ شي او د کیبلونو او تودوخې لویه ستونزه به هواره شي.",
+"img": "https://media.thenextweb.com/2026/12/artem-nikitin-quantum-logic-lab-bluefors.jpg",
+"imgs": [
+"https://media.thenextweb.com/2026/12/artem-nikitin-quantum-logic-lab-bluefors.jpg",
+"https://media.thenextweb.com/2026/12/artem-nikitin-quantum-logic-lab-bluefors.avif"
+],
+"source": "The Next Web",
+"cat": "ټکنالوژي",
+"link": "https://thenextweb.com/news/quantum-logic-1-1m-pre-seed-cryogenic-demultiplexer-delft"
 }
 ],
-"last_run": "2026-12-17T09:38:08.713872+00:00",
+"last_run": "2026-12-17T09:44:44.917992+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
