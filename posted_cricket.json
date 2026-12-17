@@ -1438,9 +1438,7 @@
 "https://www.cricinfo.com/ci/content/story/1567492.html?ex_cid=OTC-RSS",
 "https://www.cricinfo.com/ci/content/story/1567493.html?ex_cid=OTC-RSS"
 ],
-"first_seen": {
-"https://www.cricinfo.com/ci/content/story/1567493.html?ex_cid=OTC-RSS": 1797531042.6975038
-},
+"first_seen": {},
 "fb_queue": [
 {
 "title": "ډیوون کانوای او ټام لاتهام په اډلایډ کې لومړۍ بریا خپله کړه",
@@ -8072,7 +8070,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1567492.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-17T18:23:15.843105+00:00",
+"last_run": "2026-12-17T18:27:17.416581+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
