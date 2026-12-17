@@ -1320,9 +1320,7 @@
 "https://www.cricinfo.com/ci/content/story/1567383.html?ex_cid=OTC-RSS",
 "https://www.cricinfo.com/ci/content/story/1567380.html?ex_cid=OTC-RSS"
 ],
-"first_seen": {
-"https://www.cricinfo.com/ci/content/story/1567380.html?ex_cid=OTC-RSS": 1797468725.4701662
-},
+"first_seen": {},
 "fb_queue": [
 {
 "title": "د ۲۰۲۷ کال آی پي ایل نېټه اعلان شوه",
@@ -8106,7 +8104,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1567380.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-17T00:52:17.671768+00:00",
+"last_run": "2026-12-17T00:56:20.881115+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
