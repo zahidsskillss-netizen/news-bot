@@ -1319,9 +1319,7 @@
 "https://www.bbc.co.uk/sport/cricket/scorecard/e-237190?at_medium=RSS&at_campaign=rss",
 "https://www.cricinfo.com/ci/content/story/1567383.html?ex_cid=OTC-RSS"
 ],
-"first_seen": {
-"https://www.cricinfo.com/ci/content/story/1567383.html?ex_cid=OTC-RSS": 1797467218.7504559
-},
+"first_seen": {},
 "fb_queue": [
 {
 "title": "وېل اورورک د اسټرالیا پر وړاندې له ټېسټ لړۍ بهر شو",
@@ -8105,7 +8103,7 @@
 "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNS003WnFZalB2dW1UUHR0MGdQTUlqQ1JpXzhLcm5mSHdrTFhhYWlUN3JsYURsVEZ6R19XY2hPMFBTRHlzNUV3OHBQcWFzMDVqT1VaNWtZd0txNWVNZ3FIVTc3RGdYWWhJQkxybG9tYWhwTTFZZFJneEdkX2d4T182c0V6ZVVNU1g4QkQyZU1CdnJ1R3NNVS1MbTFraUxhWWhmZk52eEIzeE5CTUlwMnBWUDBtMklpS0hMM1VXY1pHY0w4cUxsVGNYLWVZSy1fN29uanJDOUhnaURHV0hDSzdCbnFtZ3dIZw?oc=5"
 }
 ],
-"last_run": "2026-12-17T00:27:06.608389+00:00",
+"last_run": "2026-12-17T00:31:11.180978+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
