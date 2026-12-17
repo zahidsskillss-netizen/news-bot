@@ -934,7 +934,6 @@
 "https://9to5google.com/2026/12/16/gemini-notebook-immersive-audio-overviews/": 1797444648.3861885,
 "https://thenextweb.com/news/google-gemini-titanium-cyber-model-fairwind-beacon": 1797445139.0452316,
 "https://thenextweb.com/news/adobe-photoshop-lightroom-turn-off-generative-ai-setting": 1797445139.0452316,
-"https://thenextweb.com/news/qmill-uk-london-fabriq-iqm-quantum-hannu-kauppinen": 1797445139.0452316,
 "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc": 1797445381.8582056,
 "https://9to5google.com/2026/12/16/gemini-for-home-fatigue-is-real/": 1797446589.4297366,
 "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/": 1797447357.2538652,
@@ -966,7 +965,9 @@
 "https://www.gsmarena.com/ultrahuman_releases_dune_part_three_themed_special_edition_of_the_ultrahuman_ring_pro-news-75932.php": 1797494736.7346475,
 "https://www.gsmarena.com/lg_caught_cheating_in_rtings_tv_testing_by_applying_test_specific_optimizations-news-75938.php": 1797494736.7346475,
 "https://www.gsmarena.com/ufs_50_is_namedces_innovation_awards_honoree_samsung_details_what_makes_it_so_fast-news-75934.php": 1797494736.7346475,
-"https://thenextweb.com/news/huang-house-intelligence-foreign-encounters": 1797501157.9978166
+"https://thenextweb.com/news/huang-house-intelligence-foreign-encounters": 1797501157.9978166,
+"https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/": 1797501632.2048056,
+"https://thenextweb.com/news/musk-denies-spacex-broadcom-ai-chip-report": 1797501632.2048056
 },
 "fb_queue": [
 {
@@ -6573,6 +6574,6 @@
 "link": "https://thenextweb.com/news/quantum-logic-1-1m-pre-seed-cryogenic-demultiplexer-delft"
 }
 ],
-"last_run": "2026-12-17T09:56:31.792632+00:00",
+"last_run": "2026-12-17T10:00:32.205831+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
