@@ -1428,16 +1428,15 @@
 "https://www.bbc.co.uk/sport/cricket/articles/cwm2mm815m3zo?at_medium=RSS&at_campaign=rss",
 "https://www.crictracker.com/cricket-news/new-lancashire-cgeorge-balderson-vows-to-restore-grit-and-identity-0915/",
 "https://www.cricinfo.com/ci/content/story/1567489.html?ex_cid=OTC-RSS",
-"https://www.crictracker.com/cricket-news/ireland-name-15-player-squad-for-historic-first-tour-of-pakistan-0509/"
+"https://www.crictracker.com/cricket-news/ireland-name-15-player-squad-for-historic-first-tour-of-pakistan-0509/",
+"https://www.crictracker.com/cricket-news/danny-briggs-named-sussex-t20-blast-captain-1063/",
+"https://www.bbc.co.uk/sport/cricket/articles/c60qjjpp8elxo?at_medium=RSS&at_campaign=rss"
 ],
-"first_seen": {},
-"fb_queue": [
-{
-"title": "روهیت شرما هند ته بریا ورسوله",
-"summary": "د هند کرکټ ملي لوبډلې په وروستۍ لوبه کې د سریلانکا پر وړاندې د روهیت شرما د ۱۷۹ منډو پر مټ پیاوړې نمرې ثبت کړې. هند په خپلو ټاکلو اورونو کې د لوی هدف په ټاکلو سره په سر کې و، که څه هم د وروستیو ۱۶ اورونو په ترڅ کې یې یوازې ۱۲۵ منډې وکړې. د سریلانکا لپاره ویلالاګ په زړه پورې لوبه وکړه او ۹۴ منډې یې جوړې کړې، خو د هغه هڅې د لوبډلې په بریا کې مرسته ونه کړه. د هند ټولیز ۳۹۷ منډو هدف د دې لامل شو چې هندي لوبډله په دې سیالۍ کې بریا خپله کړي او په لړۍ کې پایله ۱-۱ کړي. په دې بریا سره د هند لوبډلې په مسابقاتو کې خپل دریځ یو ځل بیا پیاوړی کړ.",
-"img": "http://p.imgci.com/db/PICTURES/CMS/426700/426710.jpg",
-"source": "ESPNcricinfo"
+"first_seen": {
+"https://www.bbc.co.uk/sport/cricket/articles/c60qjjpp8elxo?at_medium=RSS&at_campaign=rss": 1797527737.24975,
+"https://www.crictracker.com/cricket-news/danny-briggs-named-sussex-t20-blast-captain-1063/": 1797527737.24975
 },
+"fb_queue": [
 {
 "title": "شاداب خان ته په بېګ باش کې د لوبېدو اجازه ورنه کړل شوه",
 "summary": "د پاکستان کرکټ بورډ (PCB) پرېکړه کړې چې ملي لوبغاړي شاداب خان ته د اسټرالیا په بېګ باش لیګ کې د مالبورن سټارز لوبډلې لپاره د لوبېدو په موخه د بې‌تعهده تګ پاڼې (NOC) اجازه ونه کړي. د راپورونو له مخې، یاد پاکستانی توپ اچوونکی په روان کال کې د هغو بهرنیو شل اوریزو لیګونو حد بشپړ کړی دی چې د یو مسلکي لوبغاړي په توګه یې د ګډون اجازه لري. د پاکستان کرکټ بورډ د همدې قانون له مخې د هغه غوښتنه رد کړې ده. شاداب خان په دې وروستیو کې په بېلابېلو نړیوالو او سیمه ایزو ټي‌ټوېټي سیالیو کې بوخت وو. د دې اجازې نه ورکول به د مالبورن سټارز لپاره د پام وړ تشه رامنځته کړي. د پاکستان کرکټ بورډ تل هڅه کوي چې د خپلو لوبغاړو د بوختیاوو او فټنس ترمنځ توازن وساتي.",
@@ -1611,33 +1610,16 @@
 "summary": "د سسېکس کرکټ کلب تجربه لرونکی سپن بالر ډېني برېګز د ټي‌ټوټي بلاست سیالیو لپاره د نوي لوبډلمشر په توګه وټاکل شو. نوموړی دا مسؤلیت وروسته له هغه پر غاړه اخلي چې پخواني لوبډلمشر ټایمل میلز پریکړه وکړه چې نور په دې دنده پاتې نه شي. برېګز د خپلو اوږدمهاله لوبو او تجربې له مخې د سسېکس د لوبډلې د رهبرۍ لپاره غوره شوی دی. د دې کلب چارواکي هیله من دي چې د هغه تر رهبرۍ لاندې به لوبډله په راتلونکو سیالیو کې ښه وځلېږي. د ټي‌ټوټي بلاست د سیالیو لپاره د لوبډلې چمتووالی په چټکۍ سره روان دی.",
 "img": "http://p.imgci.com/db/PICTURES/CMS/312100/312138.jpg",
 "source": "ESPNcricinfo"
+},
+{
+"title": "د ایرلنډ کرکټ ټیم پاکستان ته د سفر لپاره اعلان شو",
+"summary": "د ایرلنډ کرکټ بورډ د راتلونکي جنوري میاشتې لپاره خپله ۱۵ کسيزه لوبډله اعلان کړه، چې د پاکستان تاریخي سفر به ترسره کړي. په دې نوې اعلان شوې لوبډله کې تیم ټېکټر او سټیفن ډوهني هم ځای پر ځای شوي دي. ایرلنډ به په دې تاریخي سفر کې د پاکستان پر وړاندې په زړه پورې سیالۍ ترسره کړي. د دې ۱۵ کسیزې لوبډلې موخه په سیمه کې د ښو لوبو ننداره وړاندې کول دي. لوبغاړي د یاد سفر لپاره په پوره چمتووالي بوخت دي.",
+"img": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/86f1/live/5e308a90-fa3b-11f1-9bf3-3358e77b22d3.jpg",
+"source": "BBC Sport"
 }
 ],
-"last_post_ts": 1797526454.389685,
+"last_post_ts": 1797527754.655021,
 "titles": [
-[
-"90",
-"BCB",
-"Bangladesh",
-"League",
-"NOCs",
-"Super",
-"cancels",
-"for",
-"nine",
-"players"
-],
-[
-"اجازه",
-"بنګله",
-"بورډ",
-"تګ",
-"دېش",
-"لغوه",
-"لوبغاړو",
-"کرکټ",
-"کړه"
-],
 [
 "Ponting",
 "Ricky",
@@ -6031,23 +6013,25 @@
 "سسېکس",
 "لوبډلمشر",
 "ډېني"
+],
+[
+"Ireland",
+"Pakistan",
+"historic",
+"name",
+"squad",
+"tour"
+],
+[
+"اعلان",
+"ایرلنډ",
+"سفر",
+"ټیم",
+"پاکستان",
+"کرکټ"
 ]
 ],
 "log": [
-{
-"t": "2026-12-13T09:16:02.843738+00:00",
-"title": "ایشوین د لوبغاړو وتلو پر وړاندې په ای پي اېل کې د جرمانې غوښتنه وکړه",
-"summary": "د هند نامتو ورو توپ اچوونکي، رویچندرن ایشوین، د ای پي اېل په قراردادونو کې د یوې ځانګړې او لازمي مالي جرمانې د زیاتېدو غوښتنه کړې ده. نوموړی دا غبرګون وروسته له هغې ښيي چې اسټرالیاوي لوبغاړي، مېچل مارش، له یاد لیګ څخه د وتلو پرېکړه وکړه. مارش دویم بهرنی لوبغاړی دی چې د ۲۰۲۷ کال تر ای پي اېل وړاندې، سره له دې چې لوبډلې له ځان سره ساتلی و، له ګډون کولو په شا کېږي. ایشوین ټینګار کوي هغه لوبغاړي چې له تړون سرغړونه کوي باید تاوان ورکړي تر څو د لوبډلو مالي او تکتیکي زیانونه جبران شي. د نوموړي په باور دا بدلون به د دې لامل شي چې بهرني لوبغاړي خپلو ژمنو ته تر پایه وفادار پاتې شي.",
-"img": "https://media.crictracker.com/media/attachments/1783616665630_ash-wnnn.jpeg",
-"imgs": [
-"https://media.crictracker.com/media/attachments/1783616665630_ash-wnnn.jpeg",
-"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75",
-"https://media.crictracker.com/web/small/media/attachments/1777910089741_Mitchel-Marsh-.webp"
-],
-"source": "CricTracker",
-"cat": "کرکټ",
-"link": "https://www.crictracker.com/social-tracker-cricket/players-must-pay-compensation-ashwin-seeks-ipl-rule-change-after-marshs-exit-7429/"
-},
 {
 "t": "2026-12-13T09:29:14.133897+00:00",
 "title": "ټوم ټېلر تر ۲۰۲۹ پورې له ورسیسټرشایر سره تړون غځولی",
@@ -8104,9 +8088,25 @@
 "source": "ESPNcricinfo",
 "cat": "کرکټ",
 "link": "https://www.cricinfo.com/ci/content/story/1567489.html?ex_cid=OTC-RSS"
+},
+{
+"t": "2026-12-17T17:15:54.655061+00:00",
+"title": "د ایرلنډ کرکټ ټیم پاکستان ته د سفر لپاره اعلان شو",
+"summary": "د ایرلنډ کرکټ بورډ د راتلونکي جنوري میاشتې لپاره خپله ۱۵ کسيزه لوبډله اعلان کړه، چې د پاکستان تاریخي سفر به ترسره کړي. په دې نوې اعلان شوې لوبډله کې تیم ټېکټر او سټیفن ډوهني هم ځای پر ځای شوي دي. ایرلنډ به په دې تاریخي سفر کې د پاکستان پر وړاندې په زړه پورې سیالۍ ترسره کړي. د دې ۱۵ کسیزې لوبډلې موخه په سیمه کې د ښو لوبو ننداره وړاندې کول دي. لوبغاړي د یاد سفر لپاره په پوره چمتووالي بوخت دي.",
+"img": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/86f1/live/5e308a90-fa3b-11f1-9bf3-3358e77b22d3.jpg",
+"imgs": [
+"https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/86f1/live/5e308a90-fa3b-11f1-9bf3-3358e77b22d3.jpg",
+"https://ichef.bbci.co.uk/ace/standard/2048/cpsprodpb/86f1/live/5e308a90-fa3b-11f1-9bf3-3358e77b22d3.jpg",
+"https://ichef.bbci.co.uk/ace/standard/815/cpsprodpb/b2c7/live/922d6170-544c-11ef-aebc-6de4d31bf5cd.jpg",
+"https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f263/live/5cd500f0-fa35-11f1-b462-6bbda1ac84cb.jpg",
+"https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/5c10/live/65638070-fa30-11f1-857b-116d6e26972c.jpg"
+],
+"source": "BBC Sport",
+"cat": "کرکټ",
+"link": "https://www.bbc.co.uk/sport/cricket/articles/c60qjjpp8elxo?at_medium=RSS&at_campaign=rss"
 }
 ],
-"last_run": "2026-12-17T17:11:34.512455+00:00",
+"last_run": "2026-12-17T17:15:54.660873+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
