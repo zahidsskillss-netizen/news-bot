@@ -940,7 +940,8 @@
 "https://thenextweb.com/news/gta-vi-zelda-record-us-game-spending-november-circana",
 "https://thenextweb.com/news/physical-intelligence-1-5bn-20-6bn-valuation-pi1",
 "https://thenextweb.com/news/ferc-approves-green-chile-pipeline-oracle-openai-project-jupiter",
-"https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/"
+"https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/",
+"https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/"
 ],
 "first_seen": {
 "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/": 1797443683.9783177,
@@ -985,7 +986,6 @@
 "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/": 1797517901.125282,
 "https://9to5google.com/2026/12/17/motorola-ma2-review-wireless-android-auto-adapter/": 1797517901.125282,
 "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/": 1797518371.1947987,
-"https://thenextweb.com/news/senators-lutnick-nvidia-chip-smuggling-hearing": 1797518609.3601792,
 "https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us": 1797519333.533059,
 "https://www.engadget.com/2349157/google-restricts-how-many-search-results-logged-out-users-can-see-on-desktop/": 1797520187.8573365,
 "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/": 1797520665.7388813,
@@ -1013,7 +1013,9 @@
 "https://www.gsmarena.com/galaxy_s27_ultras_camera_bump_now_has_its_exact_measurements_outed-news-75935.php": 1797526991.9568448,
 "https://www.gsmarena.com/ultrahuman_releases_dune_part_three_themed_special_edition_of_the_ultrahuman_ring_pro-news-75932.php": 1797526991.9568448,
 "https://thenextweb.com/news/glean-task-agents-assistant-scheduled-content-triggers": 1797526991.9568448,
-"https://thenextweb.com/news/databricks-valuation-236bn-4bn-tpg-revenue-8bn": 1797526991.9568448
+"https://thenextweb.com/news/databricks-valuation-236bn-4bn-tpg-revenue-8bn": 1797526991.9568448,
+"https://www.gsmarena.com/oneplus_turbo_7_is_official_with_a_10000mah_battery-news-75960.php": 1797529951.3920088,
+"https://thenextweb.com/news/salesforce-agentic-ai-sellers-11-products-36-hours-slack": 1797529951.3920088
 },
 "fb_queue": [
 {
@@ -6788,6 +6790,6 @@
 "link": "https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/"
 }
 ],
-"last_run": "2026-12-17T17:48:38.019656+00:00",
+"last_run": "2026-12-17T17:52:31.393195+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
