@@ -1322,7 +1322,8 @@
 "https://www.cricinfo.com/ci/content/story/1567400.html?ex_cid=OTC-RSS",
 "https://www.cricinfo.com/ci/content/story/1567406.html?ex_cid=OTC-RSS",
 "https://news.google.com/rss/articles/CBMieEFVX3lxTE5JTF9YeUxLcEdJc0o4WFh4Uk5GUkFrOUpONUlRT0hjVEhpX1RrS3lIb2Z4SnpmTXlzWV9MN0pDdGUtZS1qT2x0aGlqWlR4SkFwSFhlc28tS191cUhvdmlKdkI2X0R6Q1lTQjRpbXAwTUNVVlVtYXZUUw?oc=5",
-"https://www.cricinfo.com/ci/content/story/1567408.html?ex_cid=OTC-RSS"
+"https://www.cricinfo.com/ci/content/story/1567408.html?ex_cid=OTC-RSS",
+"https://www.crictracker.com/cricket-news/ben-mckinney-ruled-out-of-south-africa-tour-asa-tribe-earns-maiden-test-call-up-6626/"
 ],
 "first_seen": {
 "https://www.crictracker.com/cricket-news/ben-mckinney-ruled-out-of-south-africa-tour-asa-tribe-earns-maiden-test-call-up-6626/": 1797483287.0872278
@@ -8096,7 +8097,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1567408.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-17T05:03:10.283178+00:00",
+"last_run": "2026-12-17T05:07:16.483223+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
