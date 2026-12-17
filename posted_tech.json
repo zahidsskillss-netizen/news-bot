@@ -962,9 +962,7 @@
 "https://9to5google.com/2026/12/16/youtube-music-finally-makes-it-possible-to-identify-ai-generated-music-but-we-really-just-want-to-remove-it-entirely/"
 ],
 "first_seen": {
-"https://9to5google.com/2026/12/16/youtube-music-finally-makes-it-possible-to-identify-ai-generated-music-but-we-really-just-want-to-remove-it-entirely/": 1797452891.5899723,
 "https://9to5google.com/2026/12/16/gemini-live-duplex-1/": 1797453879.2592683,
-"https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses/": 1797454594.6604674,
 "https://www.engadget.com/2348384/risks-giving-chatgpt-computer-access/": 1797455302.6927922,
 "https://9to5google.com/2026/12/16/android-17-qpr3-beta-6-pixel/": 1797455778.5999193,
 "https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/": 1797457964.4384868,
@@ -1035,7 +1033,8 @@
 "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/": 1797537308.8160393,
 "https://thenextweb.com/news/openai-election-report-10000-bans-cartoonified-images": 1797537308.8160393,
 "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/": 1797537547.6203475,
-"https://9to5google.com/2026/12/17/google-will-soon-let-parents-and-schools-block-ai-in-search/": 1797539265.228441
+"https://9to5google.com/2026/12/17/google-will-soon-let-parents-and-schools-block-ai-in-search/": 1797539265.228441,
+"https://www.engadget.com/2349820/faraday-future-is-selling-its-ev-business-to-focus-on-physical-ai/": 1797539509.0486755
 },
 "fb_queue": [
 {
@@ -6866,6 +6865,6 @@
 "link": "https://thenextweb.com/news/anthropic-zero-data-retention-efs-customers-products"
 }
 ],
-"last_run": "2026-12-17T20:27:45.229673+00:00",
+"last_run": "2026-12-17T20:31:49.050188+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
