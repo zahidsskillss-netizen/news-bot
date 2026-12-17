@@ -1389,9 +1389,14 @@
 "https://www.bbc.co.uk/sport/cricket/articles/crn4kkjgej1xo?at_medium=RSS&at_campaign=rss",
 "https://www.crictracker.com/cricket-news/when-i-lost-my-captaincy-rohit-sharmas-candid-admission-after-smashing-179/",
 "https://www.crictracker.com/cricket-match-predictions/bbl-2026-27-match-5-sta-vs-str-match-prediction-who-will-win-todays-bbl-match-between-melbourne-stars-vs-adelaide-strikers-5084/",
-"https://news.google.com/rss/articles/CBMisgFBVV95cUxQVGpEYngzMU9NME5SQmNJNmtkMWVOVlBuTHJXSm9LV3B5bUhrNmIySGFENG5zUTdiQ25TM3c3QnBhUHpNck92ZFJzTDJCTFJESWFCeTRCaGk5Skd5dHlxbHpXNkJzRGM1Z01WNHFsUFlwbzZNOUlHU1dqTFlRWC1wcEVsWlJERmN5TzdUX3AwZWpMTVJwT3QzenJvTFRpWUgwT282U1VKTVZzVG1UOVZVdV9n?oc=5"
+"https://news.google.com/rss/articles/CBMisgFBVV95cUxQVGpEYngzMU9NME5SQmNJNmtkMWVOVlBuTHJXSm9LV3B5bUhrNmIySGFENG5zUTdiQ25TM3c3QnBhUHpNck92ZFJzTDJCTFJESWFCeTRCaGk5Skd5dHlxbHpXNkJzRGM1Z01WNHFsUFlwbzZNOUlHU1dqTFlRWC1wcEVsWlJERmN5TzdUX3AwZWpMTVJwT3QzenJvTFRpWUgwT282U1VKTVZzVG1UOVZVdV9n?oc=5",
+"https://www.wisden.com/cricket-news/wisden-cricket-monthly-issue-103-jofra-archer",
+"https://www.bbc.co.uk/sport/cricket/scorecard/e-243251?at_medium=RSS&at_campaign=rss"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.bbc.co.uk/sport/cricket/scorecard/e-243251?at_medium=RSS&at_campaign=rss": 1797508553.856124,
+"https://www.wisden.com/cricket-news/wisden-cricket-monthly-issue-103-jofra-archer": 1797508553.856124
+},
 "fb_queue": [
 {
 "title": "د ګجرات ټایټنز لوبډله د آی پي اېل ۲۰۲۷ لپاره چمتووالی نیسي",
@@ -8084,7 +8089,7 @@
 "link": "https://www.crictracker.com/cricket-news/the-worst-ive-bowled-for-a-while-mitch-swepsons-brutal-test-admission-after-baggy-green-drama-6722/"
 }
 ],
-"last_run": "2026-12-17T11:51:51.594200+00:00",
+"last_run": "2026-12-17T11:56:22.141614+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
