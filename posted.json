@@ -915,35 +915,11 @@
 "https://www.bbc.com/pashto/articles/c6rrg8r1lkpvo?at_medium=RSS&at_campaign=rss",
 "https://shamshadnews.com/%d8%a7%db%8c%d9%bc%d8%a7%d9%84%db%8c%d8%a7-%d9%be%d9%87-%d9%86%da%93%db%8c%d9%88%d8%a7%d9%84%d9%87-%d9%bc%d9%88%d9%84%d9%86%d9%87-%da%a9%db%90-%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7/",
 "https://shamshadnews.com/%d8%ae%d9%88%d8%a7%d8%ac%d9%87-%d8%b9%d8%a8%d8%af%d8%a7%d9%84%d9%84%d9%87-%d8%a7%d9%86%d8%b5%d8%a7%d8%b1%d9%8a-%d9%87%d9%88%d8%a7%d9%8a%d9%8a-%da%89%da%ab%d8%b1-%da%a9%db%90-%d8%b1%d8%ba%d9%86%db%8c/",
-"https://www.ariananews.af/ps/iran-sees-investment-opportunities-in-afghanistans-mining-food-and-healthcare-sectors/"
+"https://www.ariananews.af/ps/iran-sees-investment-opportunities-in-afghanistans-mining-food-and-healthcare-sectors/",
+"https://www.bbc.com/pashto/articles/cq8e0047n119o?at_medium=RSS&at_campaign=rss"
 ],
-"last_run": "2026-12-17T12:12:39.604372+00:00",
+"last_run": "2026-12-17T12:16:48.313500+00:00",
 "titles": [
-[
-"امریکا",
-"ایران",
-"تشدید",
-"تنش",
-"توان",
-"خاورمیانه",
-"دوباره",
-"را",
-"قطر",
-"میان",
-"ندارد",
-"ها"
-],
-[
-"امریکا",
-"ایران",
-"ختیځ",
-"زغم",
-"قطر",
-"لري",
-"منځنی",
-"نویو",
-"نښتو"
-],
 [
 "ازبکستان",
 "افغانستان",
@@ -5149,25 +5125,34 @@
 "دی",
 "لیواله",
 "پانګونې"
+],
+[
+"استخراج",
+"افغانستان",
+"برخه",
+"به",
+"حکومت",
+"زر",
+"سرو",
+"شویو",
+"طرزالعمل",
+"مینځلو",
+"نوی",
+"ورکول",
+"پنځمه",
+"کېږي"
+],
+[
+"زر",
+"طرزالعمل",
+"منظور",
+"مینځلو",
+"نوی",
+"وزارت",
+"کانونو"
 ]
 ],
 "log": [
-{
-"t": "2026-11-30T10:16:46.859705+00:00",
-"title": "عراق اوه فرانسوي داعشیان په عمري بند محکوم کړل",
-"summary": "عراقي محکمې د دوشنبې په ورځ اوه فرانسوي وګړي د داعش ډلې سره د همکارۍ او غړیتوب په تور په ابدي بند محکوم کړل. په دغو کسانو کې یو هغه تن هم شامل دی چې په ۲۰۱۶ کال کې یې په فرانسې کې د نیس ښار د خونړي برید پړه منلې وه.",
-"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/079c/live/3bf95bc0-eca6-11f1-99a1-253766e7ad8b.jpg",
-"imgs": [
-"https://ichef.bbci.co.uk/news/1200/branded_pashto/079c/live/3bf95bc0-eca6-11f1-99a1-253766e7ad8b.jpg",
-"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/e943/live/4a7ae3d0-eca6-11f1-a094-5fdc692f3e33.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/27df/live/c409c890-ec8f-11f1-bf89-5bbb1169d5f9.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/d118/live/30363590-ec94-11f1-99a1-253766e7ad8b.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/f280/live/4755a6b0-ebf0-11f1-a13d-afbe46c7013a.jpg.webp"
-],
-"source": "بي بي سي پښتو",
-"cat": "نړۍ",
-"link": "https://www.bbc.com/pashto/articles/c9rkglz8ln23o?at_medium=RSS&at_campaign=rss"
-},
 {
 "t": "2026-11-30T10:56:02.695883+00:00",
 "title": "د ټولیز امنیت تړون: افغانستان ته د څارونکي غړیتوب نه ورکوو",
@@ -7138,11 +7123,35 @@
 "source": "اریانا نیوز پښتو",
 "cat": "اقتصاد",
 "link": "https://www.ariananews.af/ps/iran-sees-investment-opportunities-in-afghanistans-mining-food-and-healthcare-sectors/"
+},
+{
+"t": "2026-12-17T12:16:48.310115+00:00",
+"title": "د کانونو وزارت لپاره د زر مینځلو نوی طرزالعمل منظور شو",
+"summary": "د طالبانو حکومت د عدلیې وزارت له لوري د زرمینځلو اړوند چارو د تنظیم نوی طرزالعمل په رسمي جریده کې خپور شو. د دغه طرزالعمل پر بنسټ، زر مینځونکي به مکلف وي چې د استخراج شویو سرو پنځمه برخه حکومت ته وسپاري. دا کړنلاره د مشرتابه په هدایت د کانونو وزارت لپاره جوړه شوې ده.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/9f5d/live/f33bee00-f9f9-11f1-8fa1-a54610e984de.jpg",
+"imgs": [
+"https://ichef.bbci.co.uk/news/1200/branded_pashto/9f5d/live/f33bee00-f9f9-11f1-8fa1-a54610e984de.jpg",
+"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/9f5d/live/f33bee00-f9f9-11f1-8fa1-a54610e984de.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/65b8/live/48de60b0-f48f-11f1-95e4-7551c3b45a6e.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/9f50/live/77f0abb0-f9ee-11f1-b462-6bbda1ac84cb.png.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1595/live/5730d830-f91e-11f1-8195-9b194497d3ab.jpg.webp"
+],
+"source": "بي بي سي پښتو",
+"cat": "اقتصاد",
+"link": "https://www.bbc.com/pashto/articles/cq8e0047n119o?at_medium=RSS&at_campaign=rss"
 }
 ],
 "first_seen": {
 "https://www.bbc.com/pashto/articles/cq8e0047n119o?at_medium=RSS&at_campaign=rss": 1797508835.106694,
 "https://www.ariananews.af/ps/%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d9%be%d9%87-%da%a9%d8%a7%d9%86%d9%88%d9%86%d9%88%d8%8c-%d8%ae%d9%88%d8%b1%d8%a7%da%a9%d9%8a-%d8%aa%d9%88/": 1797508835.106694
 },
-"last_post_ts": 1797508594.8827174
+"last_post_ts": 1797509808.310074,
+"fb_queue": [
+{
+"title": "د کانونو وزارت لپاره د زر مینځلو نوی طرزالعمل منظور شو",
+"summary": "د طالبانو حکومت د عدلیې وزارت له لوري د زرمینځلو اړوند چارو د تنظیم نوی طرزالعمل په رسمي جریده کې خپور شو. د دغه طرزالعمل پر بنسټ، زر مینځونکي به مکلف وي چې د استخراج شویو سرو پنځمه برخه حکومت ته وسپاري. دا کړنلاره د مشرتابه په هدایت د کانونو وزارت لپاره جوړه شوې ده.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/9f5d/live/f33bee00-f9f9-11f1-8fa1-a54610e984de.jpg",
+"source": "بي بي سي پښتو"
+}
+]
 }
