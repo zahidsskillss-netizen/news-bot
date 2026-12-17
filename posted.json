@@ -917,28 +917,12 @@
 "https://shamshadnews.com/%d8%ae%d9%88%d8%a7%d8%ac%d9%87-%d8%b9%d8%a8%d8%af%d8%a7%d9%84%d9%84%d9%87-%d8%a7%d9%86%d8%b5%d8%a7%d8%b1%d9%8a-%d9%87%d9%88%d8%a7%d9%8a%d9%8a-%da%89%da%ab%d8%b1-%da%a9%db%90-%d8%b1%d8%ba%d9%86%db%8c/",
 "https://www.ariananews.af/ps/iran-sees-investment-opportunities-in-afghanistans-mining-food-and-healthcare-sectors/",
 "https://www.bbc.com/pashto/articles/cq8e0047n119o?at_medium=RSS&at_campaign=rss",
-"https://www.bbc.com/pashto/articles/cmgreex0y5zgo?at_medium=RSS&at_campaign=rss"
+"https://www.bbc.com/pashto/articles/cmgreex0y5zgo?at_medium=RSS&at_campaign=rss",
+"https://www.ariananews.af/ps/%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d9%be%d9%87-%da%a9%d8%a7%d9%86%d9%88%d9%86%d9%88%d8%8c-%d8%ae%d9%88%d8%b1%d8%a7%da%a9%d9%8a-%d8%aa%d9%88/",
+"https://www.ariananews.af/ps/israeli-strike-kills-at-least-four-nepalese-peacekeepers-at-un-facility-in-syria/"
 ],
-"last_run": "2026-12-17T12:57:03.887717+00:00",
+"last_run": "2026-12-17T13:01:52.290477+00:00",
 "titles": [
-[
-"اخلي",
-"تاجکستان",
-"جرمونو",
-"غړیتوبه",
-"لاس",
-"محکمې",
-"نړیوالې"
-],
-[
-"تاجکستان",
-"جزا",
-"محکمې",
-"نړیوالې",
-"وکړه",
-"پرېښودو",
-"پرېکړه"
-],
 [
 "ازبکستان",
 "افغانستان",
@@ -5147,25 +5131,28 @@
 "ویټو",
 "ټرمپ",
 "کړه"
+],
+[
+"اسرائیلو",
+"برید",
+"ساتونکي",
+"سوله",
+"ملتونو",
+"ملګرو",
+"وژل",
+"څلور"
+],
+[
+"اسرائیلو",
+"برید",
+"ساتونکي",
+"سوله",
+"ملتونه",
+"ملګري",
+"وژل"
 ]
 ],
 "log": [
-{
-"t": "2026-11-30T12:29:20.595376+00:00",
-"title": "د اوسپنې پټلۍ له لارې د ۹۰۰ زره ټنو توکو واردات",
-"summary": "د ټولګټو چارو وزارت په خبرتیا کې راغلي چې په تېره یوه میاشت کې شاوخوا ۸۸۶ زره ټنه تېلي او غیر تېلي توکي هېواد ته راوړل شوي دي. دغه سوداګریز توکي د حیرتان، آقینې، تورغونډۍ او خواف-هرات پټلۍ له لارې افغانستان ته رارسېدلي دي.",
-"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/63f0/live/231bcde0-ecb0-11f1-8c26-c73f200610dd.jpg",
-"imgs": [
-"https://ichef.bbci.co.uk/news/1200/branded_pashto/63f0/live/231bcde0-ecb0-11f1-8c26-c73f200610dd.jpg",
-"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/63f0/live/231bcde0-ecb0-11f1-8c26-c73f200610dd.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/d22d/live/8ad30340-ecb0-11f1-8c26-c73f200610dd.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/d118/live/30363590-ec94-11f1-99a1-253766e7ad8b.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/27df/live/c409c890-ec8f-11f1-bf89-5bbb1169d5f9.jpg.webp"
-],
-"source": "بي بي سي پښتو",
-"cat": "اقتصاد",
-"link": "https://www.bbc.com/pashto/articles/c52e8mj0d4vpo?at_medium=RSS&at_campaign=rss"
-},
 {
 "t": "2026-12-01T04:25:20.687660+00:00",
 "title": "د ابونصر فراهي بندر له لارې د تېلو واردات پیل شول",
@@ -7140,6 +7127,18 @@
 "source": "بي بي سي پښتو",
 "cat": "نړۍ",
 "link": "https://www.bbc.com/pashto/articles/cmgreex0y5zgo?at_medium=RSS&at_campaign=rss"
+},
+{
+"t": "2026-12-17T13:01:52.287057+00:00",
+"title": "د اسرائیلو په برید کې ۴ ملګري ملتونه سوله‌ساتونکي وژل شوي",
+"summary": "د ملګرو ملتونو د سوله‌ساتونکو چارو مشر ژان‌پیر لاکروا ویلي، چې د جولان په لوړو کې د اسرائیلو په برید کې د دې سازمان څلور تنه څارونکي ځواکونه وژل شوي دي. د «بصرام ټي وي» خبري څانګې د راپور له مخې، یاد کسان په سیمه کې د دندې پر مهال په نښه شوي دي.",
+"img": "https://www.ariananews.af/wp-content/uploads/2026/12/Syria.jpg",
+"imgs": [
+"https://www.ariananews.af/wp-content/uploads/2026/12/Syria.jpg"
+],
+"source": "اریانا نیوز پښتو",
+"cat": "نړۍ",
+"link": "https://www.ariananews.af/ps/israeli-strike-kills-at-least-four-nepalese-peacekeepers-at-un-facility-in-syria/"
 }
 ],
 "first_seen": {
@@ -7148,5 +7147,13 @@
 "https://www.ariananews.af/ps/israeli-strike-kills-at-least-four-nepalese-peacekeepers-at-un-facility-in-syria/": 1797511235.8796198,
 "https://www.ariananews.af/ps/%d8%af-%d9%87%d9%86%d8%af-%d8%af-%d8%a8%d9%86%da%ab%d8%a7%d9%84-%d9%be%d9%87-%da%89%d8%a8%d8%b1%d9%88-%d8%b3%da%a9%d8%b1%d9%88-%da%a9%d8%a7%d9%86-%da%a9%db%90-%d8%af-%d8%a8%d9%86%d8%af-%d9%be%d8%a7/": 1797511747.7634683
 },
-"last_post_ts": 1797511247.4197924
+"last_post_ts": 1797512512.287015,
+"fb_queue": [
+{
+"title": "د اسرائیلو په برید کې ۴ ملګري ملتونه سوله‌ساتونکي وژل شوي",
+"summary": "د ملګرو ملتونو د سوله‌ساتونکو چارو مشر ژان‌پیر لاکروا ویلي، چې د جولان په لوړو کې د اسرائیلو په برید کې د دې سازمان څلور تنه څارونکي ځواکونه وژل شوي دي. د «بصرام ټي وي» خبري څانګې د راپور له مخې، یاد کسان په سیمه کې د دندې پر مهال په نښه شوي دي.",
+"img": "https://www.ariananews.af/wp-content/uploads/2026/12/Syria.jpg",
+"source": "اریانا نیوز پښتو"
+}
+]
 }
