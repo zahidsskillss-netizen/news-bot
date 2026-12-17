@@ -917,7 +917,7 @@
 "https://shamshadnews.com/%d8%ae%d9%88%d8%a7%d8%ac%d9%87-%d8%b9%d8%a8%d8%af%d8%a7%d9%84%d9%84%d9%87-%d8%a7%d9%86%d8%b5%d8%a7%d8%b1%d9%8a-%d9%87%d9%88%d8%a7%d9%8a%d9%8a-%da%89%da%ab%d8%b1-%da%a9%db%90-%d8%b1%d8%ba%d9%86%db%8c/",
 "https://www.ariananews.af/ps/iran-sees-investment-opportunities-in-afghanistans-mining-food-and-healthcare-sectors/"
 ],
-"last_run": "2026-12-17T11:56:34.887996+00:00",
+"last_run": "2026-12-17T12:00:35.106996+00:00",
 "titles": [
 [
 "امریکا",
@@ -7141,15 +7141,8 @@
 }
 ],
 "first_seen": {
-"https://www.ariananews.af/ps/iran-sees-investment-opportunities-in-afghanistans-mining-food-and-healthcare-sectors/": 1797508585.0300364
+"https://www.bbc.com/pashto/articles/cq8e0047n119o?at_medium=RSS&at_campaign=rss": 1797508835.106694,
+"https://www.ariananews.af/ps/%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d9%be%d9%87-%da%a9%d8%a7%d9%86%d9%88%d9%86%d9%88%d8%8c-%d8%ae%d9%88%d8%b1%d8%a7%da%a9%d9%8a-%d8%aa%d9%88/": 1797508835.106694
 },
-"last_post_ts": 1797508594.8827174,
-"fb_queue": [
-{
-"title": "ایران په افغانستان کې پانګونې ته لیواله دی",
-"summary": "ایراني چارواکو ویلي چې هېواد یې په افغانستان کې د کانونو، خوړو او روغتیا په برخو کې د پانګونې ښه فرصتونه ویني. د دوی په خبره, سږ کال افغانستان ایران ته نږدې ۸ زره ټنه پنبه صادره کړې ده او د سوداګرۍ د پراختیا نور ظرفیتونه هم شته.",
-"img": null,
-"source": "اریانا نیوز پښتو"
-}
-]
+"last_post_ts": 1797508594.8827174
 }
