@@ -908,31 +908,11 @@
 "https://shamshadnews.com/%d8%af-%d8%a7%d8%b3%d9%84%d8%a7%d9%85%d9%8a-%d8%a7%d9%85%d8%a7%d8%b1%d8%aa-%d9%85%d8%b4%d8%b1%d8%aa%d8%a7%d8%a8%d9%87%d8%8c-%d8%b3%d9%84-%d8%b2%d8%b1%d9%87-%da%a9%d9%88%d8%b1%d9%86%db%8c%d9%88-%d8%aa/",
 "https://www.ariananews.af/ps/%d9%be%d9%87-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%da%a9%db%90-%d8%af-%d9%88%d8%b3%d9%84%d9%87%d9%88%d8%a7%d9%84-%d8%a8%d8%b1%db%8c%d8%af-%d9%84%d9%87-%da%a9%d8%a8%d9%84%d9%87-%db%b1/",
 "https://shamshadnews.com/%d8%aa%d8%ad%d8%b1%db%8c%da%a9-%d8%b7%d8%a7%d9%84%d8%a8%d8%a7%d9%86-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86%d9%bc%d9%8a%d9%bc%d9%8a%d9%be%d9%8a-%da%85%d9%86%da%ab%d9%87-%d8%a7/",
-"https://shamshadnews.com/%d8%af-%d9%bc%d8%a7%d9%be%d9%8a-%da%ab%d8%a7%d8%b2%d9%88-%d9%86%d9%84%d9%84%db%8c%da%a9%db%90-%d8%af-%d8%b1%d8%ba%d9%86%db%8c%d8%b2%d9%88-%da%86%d8%a7%d8%b1%d9%88-%d9%84%d9%88%d9%85%da%93/"
+"https://shamshadnews.com/%d8%af-%d9%bc%d8%a7%d9%be%d9%8a-%da%ab%d8%a7%d8%b2%d9%88-%d9%86%d9%84%d9%84%db%8c%da%a9%db%90-%d8%af-%d8%b1%d8%ba%d9%86%db%8c%d8%b2%d9%88-%da%86%d8%a7%d8%b1%d9%88-%d9%84%d9%88%d9%85%da%93/",
+"https://shamshadnews.com/%da%a9%d8%a7%d8%a8%d9%84-%da%9a%d8%a7%d8%b1%d9%88%d8%a7%d9%84%db%8d-%d9%be%d8%b1-%d8%b9%d8%a7%d9%85%d9%87-%d8%aa%d8%a3%d8%b3%db%8c%d8%b3%d8%a7%d8%aa%d9%88-%d8%a7%d8%b9%d9%84%d8%a7%d9%86-%d9%84%da%ab/"
 ],
-"last_run": "2026-12-17T07:00:04.552960+00:00",
+"last_run": "2026-12-17T07:04:24.390764+00:00",
 "titles": [
-[
-"افغان",
-"الف",
-"اووه",
-"توپیر",
-"لوبډلې",
-"ماتې",
-"هانګ",
-"ورکړه",
-"ویکټو",
-"کانګ"
-],
-[
-"افغان",
-"الف",
-"لوبډلې",
-"ماتې",
-"هانګ",
-"ورکړه",
-"کانګ"
-],
 [
 "افغان",
 "تېرو",
@@ -5142,25 +5122,30 @@
 "وشوه",
 "ژمنیو",
 "کورنیو"
+],
+[
+"اعلان",
+"تأسیساتو",
+"خبرداری",
+"عامه",
+"قانوني",
+"لګوونکو",
+"ورکړ",
+"چلن",
+"ښاروالۍ",
+"کابل"
+],
+[
+"اعلانونو",
+"خبرداری",
+"عامه",
+"لګولو",
+"ځایونو",
+"ښاروالۍ",
+"کابل"
 ]
 ],
 "log": [
-{
-"t": "2026-11-29T13:50:19.808426+00:00",
-"title": "بلوچستان کې د ۷ افغانانو په ګډون ۱۱ کسان وژل شوي",
-"summary": "د بلوچستان په کوهلو ولسوالۍ کې ناپېژاندو وسله‌والو پر کارګرانو ډزې کړې دي. د ځایي چارواکو په خبره، په دغه بريد کې د اووه افغانانو په ګډون ۱۱ تنه وژل شوي دي.",
-"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/074d/live/17155a30-ebfb-11f1-99a1-253766e7ad8b.jpg",
-"imgs": [
-"https://ichef.bbci.co.uk/news/1200/branded_pashto/074d/live/17155a30-ebfb-11f1-99a1-253766e7ad8b.jpg",
-"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/074d/live/17155a30-ebfb-11f1-99a1-253766e7ad8b.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/01a0/live/063ed050-ebd4-11f1-99a1-253766e7ad8b.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/9d20/live/919fa380-e842-11f1-a094-5fdc692f3e33.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/8e80/live/71d14490-e825-11f1-a094-5fdc692f3e33.jpg.webp"
-],
-"source": "بي بي سي پښتو",
-"cat": "امنیت",
-"link": "https://www.bbc.com/pashto/articles/c64gn7nxjpvyo?at_medium=RSS&at_campaign=rss"
-},
 {
 "t": "2026-11-29T17:36:33.142488+00:00",
 "title": "د کونړ چاودنې په تړاو د ملګرو ملتونو غبرګون",
@@ -7145,8 +7130,30 @@
 "source": "شمشاد نیوز",
 "cat": "ټولنه",
 "link": "https://shamshadnews.com/%d8%af-%d8%a7%d8%b3%d9%84%d8%a7%d9%85%d9%8a-%d8%a7%d9%85%d8%a7%d8%b1%d8%aa-%d9%85%d8%b4%d8%b1%d8%aa%d8%a7%d8%a8%d9%87%d8%8c-%d8%b3%d9%84-%d8%b2%d8%b1%d9%87-%da%a9%d9%88%d8%b1%d9%86%db%8c%d9%88-%d8%aa/"
+},
+{
+"t": "2026-12-17T07:04:24.387215+00:00",
+"title": "کابل ښاروالۍ کې پر عامه ځایونو د اعلانونو لګولو خبرداری",
+"summary": "کابل ښاروالۍ خبرداری ورکړی چې پر عامه تأسیساتو او دیوالونو د اعلانونو او پስተونو لګوونکو سره به قانوني چلند وشي. په دغه ۷ میلیوني ښار کې د ښاري نظم او پاکۍ ساتلو په موخه دا پرېکړه شوې ده.",
+"img": "https://shamshadnews.com/wp-content/uploads/2026/12/کابل-ښاروالي.jpg",
+"imgs": [
+"https://shamshadnews.com/wp-content/uploads/2026/12/کابل-ښاروالي.jpg"
+],
+"source": "شمشاد نیوز",
+"cat": "ټولنه",
+"link": "https://shamshadnews.com/%da%a9%d8%a7%d8%a8%d9%84-%da%9a%d8%a7%d8%b1%d9%88%d8%a7%d9%84%db%8d-%d9%be%d8%b1-%d8%b9%d8%a7%d9%85%d9%87-%d8%aa%d8%a3%d8%b3%db%8c%d8%b3%d8%a7%d8%aa%d9%88-%d8%a7%d8%b9%d9%84%d8%a7%d9%86-%d9%84%da%ab/"
 }
 ],
-"first_seen": {},
-"last_post_ts": 1797483152.9136953
+"first_seen": {
+"https://shamshadnews.com/%da%a9%d8%a7%d8%a8%d9%84-%da%9a%d8%a7%d8%b1%d9%88%d8%a7%d9%84%db%8d-%d9%be%d8%b1-%d8%b9%d8%a7%d9%85%d9%87-%d8%aa%d8%a3%d8%b3%db%8c%d8%b3%d8%a7%d8%aa%d9%88-%d8%a7%d8%b9%d9%84%d8%a7%d9%86-%d9%84%da%ab/": 1797491053.0178432
+},
+"last_post_ts": 1797491064.387173,
+"fb_queue": [
+{
+"title": "کابل ښاروالۍ کې پر عامه ځایونو د اعلانونو لګولو خبرداری",
+"summary": "کابل ښاروالۍ خبرداری ورکړی چې پر عامه تأسیساتو او دیوالونو د اعلانونو او پስተونو لګوونکو سره به قانوني چلند وشي. په دغه ۷ میلیوني ښار کې د ښاري نظم او پاکۍ ساتلو په موخه دا پرېکړه شوې ده.",
+"img": "https://shamshadnews.com/wp-content/uploads/2026/12/کابل-ښاروالي.jpg",
+"source": "شمشاد نیوز"
+}
+]
 }
