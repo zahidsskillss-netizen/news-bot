@@ -907,7 +907,7 @@
 "https://www.ariananews.af/ps/militants-kill-10-civilians-soldier-in-pakistan-days-after-barrick-mine-attack/",
 "https://shamshadnews.com/%d8%af-%d8%a7%d8%b3%d9%84%d8%a7%d9%85%d9%8a-%d8%a7%d9%85%d8%a7%d8%b1%d8%aa-%d9%85%d8%b4%d8%b1%d8%aa%d8%a7%d8%a8%d9%87%d8%8c-%d8%b3%d9%84-%d8%b2%d8%b1%d9%87-%da%a9%d9%88%d8%b1%d9%86%db%8c%d9%88-%d8%aa/"
 ],
-"last_run": "2026-12-17T04:52:32.917210+00:00",
+"last_run": "2026-12-17T04:56:35.683180+00:00",
 "titles": [
 [
 "افغان",
@@ -7144,16 +7144,6 @@
 "link": "https://shamshadnews.com/%d8%af-%d8%a7%d8%b3%d9%84%d8%a7%d9%85%d9%8a-%d8%a7%d9%85%d8%a7%d8%b1%d8%aa-%d9%85%d8%b4%d8%b1%d8%aa%d8%a7%d8%a8%d9%87%d8%8c-%d8%b3%d9%84-%d8%b2%d8%b1%d9%87-%da%a9%d9%88%d8%b1%d9%86%db%8c%d9%88-%d8%aa/"
 }
 ],
-"first_seen": {
-"https://shamshadnews.com/%d8%af-%d8%a7%d8%b3%d9%84%d8%a7%d9%85%d9%8a-%d8%a7%d9%85%d8%a7%d8%b1%d8%aa-%d9%85%d8%b4%d8%b1%d8%aa%d8%a7%d8%a8%d9%87%d8%8c-%d8%b3%d9%84-%d8%b2%d8%b1%d9%87-%da%a9%d9%88%d8%b1%d9%86%db%8c%d9%88-%d8%aa/": 1797483141.3883448
-},
-"last_post_ts": 1797483152.9136953,
-"fb_queue": [
-{
-"title": "سل زره اړمنو کورنیو ته د ژمنیو مرستو لارښوونه وشوه",
-"summary": "د اسلامي امارت مشرتابه د هېواد په کچه سل زره بې‌وزلو کورنیو ته د ژمنیو مرستو د رسولو امر کړی دی. دا مرستې به په سړو سیمو کې پر مستحقو کورنیو و وېشل شي ترڅو د ژمي په سړه هوا کې ورته اسانتیاوې برابرې شي.",
-"img": "https://shamshadnews.com/wp-content/uploads/2026/12/تورخم-کمپ.jpg",
-"source": "شمشاد نیوز"
-}
-]
+"first_seen": {},
+"last_post_ts": 1797483152.9136953
 }
