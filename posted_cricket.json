@@ -1405,11 +1405,13 @@
 "https://www.crictracker.com/cricket-news/marnus-labuschagne-shines-as-brisbane-heat-beat-hobart-hurricanes-by-five-wickets-7497/",
 "https://www.crictracker.com/cricket-news/ipl-2027-auction-complete-list-of-players-who-went-unsold-9832/",
 "https://www.wisden.com/series/ipl-2027/cricket-news/best-playing-xis-for-each-team-after-ipl-2027-auction",
-"https://www.crictracker.com/cricket-news/pcb-denies-shadab-khan-noc-to-play-in-bbl-for-melbourne-stars-7688/"
+"https://www.crictracker.com/cricket-news/pcb-denies-shadab-khan-noc-to-play-in-bbl-for-melbourne-stars-7688/",
+"https://www.crictracker.com/cricket-news/liam-livingstone-announces-ipl-retirement-cites-changing-family-circumstances-0018/",
+"https://www.bbc.co.uk/sport/cricket/articles/c9m2jjklrxe6o?at_medium=RSS&at_campaign=rss"
 ],
 "first_seen": {
-"https://www.wisden.com/series/ipl-2027/cricket-news/best-playing-xis-for-each-team-after-ipl-2027-auction": 1797513448.7628047,
-"https://www.crictracker.com/cricket-news/pcb-denies-shadab-khan-noc-to-play-in-bbl-for-melbourne-stars-7688/": 1797513448.7628047
+"https://www.bbc.co.uk/sport/cricket/articles/c9m2jjklrxe6o?at_medium=RSS&at_campaign=rss": 1797513700.3920593,
+"https://www.crictracker.com/cricket-news/liam-livingstone-announces-ipl-retirement-cites-changing-family-circumstances-0018/": 1797513700.3920593
 },
 "fb_queue": [
 {
@@ -8101,7 +8103,7 @@
 "link": "https://www.crictracker.com/cricket-news/marnus-labuschagne-shines-as-brisbane-heat-beat-hobart-hurricanes-by-five-wickets-7497/"
 }
 ],
-"last_run": "2026-12-17T13:17:28.763534+00:00",
+"last_run": "2026-12-17T13:22:12.235727+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
