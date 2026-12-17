@@ -972,7 +972,6 @@
 "https://thenextweb.com/news/heyopen-brings-200-ai-models-and-privacy-by-choice-to-one-platform"
 ],
 "first_seen": {
-"https://9to5google.com/2026/12/16/android-17-qpr3-beta-6-pixel/": 1797455778.5999193,
 "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/": 1797501632.2048056,
 "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss": 1797502104.5248537,
 "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss": 1797505821.0361433,
@@ -1041,13 +1040,8 @@
 "https://www.gsmarena.com/leak_reveals_clock_speed_of_galaxy_s27_series_custom_snapdragon_chipset-news-75948.php": 1797539997.8775082,
 "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/": 1797540986.0987647,
 "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/": 1797540986.0987647,
-"https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/": 1797541243.8065047,
-"https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/": 1797541480.491992,
-"https://www.engadget.com/2348907/apple-top-free-iphone-apps-2026/": 1797541480.491992,
 "https://www.engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia/": 1797541480.491992,
-"https://9to5google.com/2026/12/17/this-20-nothing-anc-earbuds-deal-is-the-perfect-stocking-stuffer/": 1797541480.491992,
-"https://thenextweb.com/news/heyopen-brings-200-ai-models-and-privacy-by-choice-to-one-platform": 1797541480.491992,
-"https://www.theverge.com/tech/791574/best-switch-2-controllers": 1797541964.8463101
+"https://9to5google.com/2026/12/17/android-18-beta-2-pixel/": 1797542515.8219824
 },
 "fb_queue": [
 {
@@ -6899,6 +6893,6 @@
 "link": "https://thenextweb.com/news/heyopen-brings-200-ai-models-and-privacy-by-choice-to-one-platform"
 }
 ],
-"last_run": "2026-12-17T21:17:57.154653+00:00",
+"last_run": "2026-12-17T21:21:55.822930+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
