@@ -986,7 +986,6 @@
 "https://www.engadget.com/2349157/google-restricts-how-many-search-results-logged-out-users-can-see-on-desktop/": 1797520187.8573365,
 "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/": 1797520665.7388813,
 "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/": 1797520912.750337,
-"https://thenextweb.com/news/stop-csam-act-encryption-ndaa-stalls": 1797521630.7906456,
 "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/": 1797523367.9596364,
 "https://www.engadget.com/2349248/lg-45-inch-5k2k-oled-gaming-monitor-has-an-ai-assistant-for-some-reason/": 1797523367.9596364,
 "https://thenextweb.com/news/uk-guidance-parents-smartphones-under-11s": 1797523367.9596364,
@@ -1012,7 +1011,8 @@
 "https://thenextweb.com/news/glean-task-agents-assistant-scheduled-content-triggers": 1797526991.9568448,
 "https://thenextweb.com/news/databricks-valuation-236bn-4bn-tpg-revenue-8bn": 1797526991.9568448,
 "https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/": 1797527235.0796094,
-"https://thenextweb.com/news/ferc-approves-green-chile-pipeline-oracle-openai-project-jupiter": 1797527481.9108813
+"https://thenextweb.com/news/ferc-approves-green-chile-pipeline-oracle-openai-project-jupiter": 1797527481.9108813,
+"https://thenextweb.com/news/physical-intelligence-1-5bn-20-6bn-valuation-pi1": 1797528203.6578631
 },
 "fb_queue": [
 {
@@ -6771,6 +6771,6 @@
 "link": "https://www.engadget.com/2349346/police-found-200-million-worth-of-nvidia-chips-in-stolen-tractor-trailers/"
 }
 ],
-"last_run": "2026-12-17T17:19:20.425092+00:00",
+"last_run": "2026-12-17T17:23:23.659141+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
