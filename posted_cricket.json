@@ -1325,7 +1325,6 @@
 "https://www.cricinfo.com/ci/content/story/1567408.html?ex_cid=OTC-RSS"
 ],
 "first_seen": {
-"https://www.cricinfo.com/ci/content/story/1567408.html?ex_cid=OTC-RSS": 1797483287.0872278,
 "https://www.crictracker.com/cricket-news/ben-mckinney-ruled-out-of-south-africa-tour-asa-tribe-earns-maiden-test-call-up-6626/": 1797483287.0872278
 },
 "fb_queue": [
@@ -8097,7 +8096,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1567408.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-17T04:54:58.166517+00:00",
+"last_run": "2026-12-17T04:59:04.406574+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
