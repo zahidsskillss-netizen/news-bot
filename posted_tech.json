@@ -879,7 +879,11 @@
 "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
 "https://9to5google.com/2026/12/16/android-17-qpr3-proactive-assistance/",
 "https://9to5google.com/2026/12/16/gemini-agent-rollout/",
-"https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+"https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+"https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+"https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+"https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+"https://www.gsmarena.com/huaweis_nova_17_se_tipped_to_pack_a_massive_10000mah_battery-news-75939.php"
 ],
 "first_seen": {
 "https://www.engadget.com/2347503/trettitre-retro-ambient-audio-system-review/": 1797425192.1268134,
@@ -960,12 +964,6 @@
 "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/": 1797470779.7730746
 },
 "fb_queue": [
-{
-"title": "د تلویزیون «موشن سُموتینګ» بندولو لار",
-"summary": "ډیری نوي تلویزیونونه یو خاص تنظیم لري چې د فلمونو حرکتونه غیرعادي روان او مصنوعي ښيي، چې دې ته د «سوپ اوپرا اغېزې» وايي. دا ځانګړتیا په اصل کې د دې لپاره جوړه شوې وه چې د چټکو انځورونو په تېرېدو سره د انځور روښانتیا وساتي، خو په فلمونو کې د اصلي حرکت توازن خرابوي. \n\n▫️ د تلویزیون په ترتیباتو کې د «Picture» یا «Display» برخې ته ورشئ.\n▫️ د «Motion» یا «Clarity» په نوم پرمختللو ترتیباتو ته ننوځئ.\n▫️ د دې ځانګړتیا نوم د شرکتونو په اساس توپیر لري؛ لکه سامسنګ کې «Auto Motion Plus» او سوني کې «Motionflow» بلل کېږي.\n▫️ دا اختیار په بشپړه توګه وتړئ یا یې «Off» کړئ.\n▫️ د اسانه حل لپاره، د فلم لیدلو پر مهال خپل تلویزیون پر «Filmmaker Mode» تنظیم کړئ تر څو فلمونه په اصلي کیفیت ووینئ.\n\nپایله: د دې تنظیم په بندولو سره به ستاسو د تلویزیون انځورونه د فلم جوړوونکو د اصلي نظر سره سم خپله سمه بڼه ومومي او د حرکت پر مهال به مصنوعي نه ښکاري.",
-"img": "https://www.engadget.com/img/gallery/why-your-tvs-motion-smoothing-is-causing-the-soap-opera-effect-and-how-to-fix-it/l-intro-1796795855.jpg",
-"source": "Engadget"
-},
 {
 "title": "د ګوډفایر مصنوعي ځیرکتیا شرکت ۲۰۰ میلیون ډالره پانګه واوخوسته",
 "summary": "د ګوډفایر په نوم د مصنوعي ځیرکتیا یو خوندیتوب شرکت په خپله نوې مالي پړاو کې د ۲۰۰ میلیون ډالرو پانګونې په راټولولو سره د ۲.۱ میلیارده ډالرو په ارزښت وپېژندل شو. دا شرکت په ۲۰۲۴ کال کې جوړ شوی او موخه یې د مصنوعي ځیرکتیا د ماډلونو د کړنو څارنه او د هغو د تګلارو روښانه کول دي.\n\n▫️ د دې شرکت اصلي کار دا دی چې د مصنوعي ځیرکتیا په لابراتوارونو کې دننه کار وکړي او وڅېړي چې ولې یو روبوټ یا ځیرک پروګرام ځینې ځانګړي چلندونه کوي.\n▫️ د دوی د دې کار موخه دا ده چې د مصنوعي ځیرکتیا ماډلونه د انسانانو له غوښتنو او خوندیتوب لارښوونو سره په سمه توګه برابر شي.\n▫️ دغه شرکت د نومبر په میاشت کې اعلان وکړ چې د اوپن‌ای (OpenAI) لخوا د هغې د نویو خوندیتوب پلانونو لپاره ګمارل شوی دی.\n▫️ د دې پانګونې په راټولو کې د این‌ای‌ای (NEA) په ګډون ګڼو نورو پانګوالو او پخوانیو ملاتړو شرکتونو برخه اخیستې ده.\n\nپه پای کې، د دې شرکت مسؤلین وایي چې د دوی څېړنې به په راتلونکي کې د دې سبب شي چې د مصنوعي ځیرکتیا ناسم چلندونه په اسانۍ سره وڅارل شي او د هغو د جوړولو پر مهال سمون په کې راشي.",
@@ -1139,9 +1137,15 @@
 "summary": "د «اوپن‌ای‌اي» او «انتروپیک» په نومونو د مصنوعي ځیرکتیا لویو شرکتونو پخوانیو څېړونکو په خپلو سوګند لیکونو کې ویلي چې دغه شرکتونو د سیالۍ ګټلو لپاره خپل خوندیتوب او امنیتي معیارونه له پامه غورځولي دي. د دغو کارمندانو په خبره، یادو شرکتونو د خپلو نویو ماډلونو د ژر خپرولو په خاطر د امنیت اصول بدل کړي او پر څېړونکو یې فشار راوړی چې د مصنوعي ځیرکتیا نیمګړتیاوې پټې کړي یا په مثبت ډول وښيي. \n▫️ د انتروپیک پخواني څېړونکي مرینانک شرما ویلي چې د دغه شرکت مشرانو د «کلاوډ اوپس ۴» د خپرېدو په درشل کې د امنیتي ساتنې شرطونه نرم کړل، ترڅو د ماډل د بازار ته راتګ مخه ونه نیسي.\n▫️ د اوپن‌ای‌اي پخوانۍ کارمندې جاسمین وانګ او بل څېړونکي ټومیک کورباک ویلي چې په دې شرکت کې د خوندیتوب ارزونې یوازې یو تشریفاتي کار دی او د ماډلونو د خپرولو ټیمونه خپله د خپلو پروژو امنیت تاییدوي.\n▫️ د یادو څېړونکو په وینا، پر امنیتي څېړونکو داسې فشارونه وو چې د خطرناکو چلندونو په اړه د څېړنو پایلې په ډېر مثبت ډول بیان کړي او بهرنیو څارونکو ته هم کافي وخت ونه ورکول شو چې ماډلونه په سمه توګه وڅېړي.\n▫️ دغه راز، د کارمندانو مالي ګټې او د ونډو ارزښت هم د دې لامل شوی چې ځینې کارمندان د امنیتي ستونزو پر وړاندې چوپه خوله پاتې شي.\nدا څرګندونې د څلورو امریکايي ایالتونو د څارنوالانو لخوا په یوه شوې قضیه کې ثبت شوي، چې غواړي د مصنوعي ځیرکتیا پرمختګونه تر هغې وځنډول شي تر څو چې ازاد کارپوهان یې خوندیتوب په بشپړه توګه ونه ارزوي. په پای کې، دا راپور ښيي چې د مصنوعي ځیرکتیا په برخه کې د سوداګریزې سیالۍ فشارونه د دې لامل کېږي چې شرکتونه د کارونکو خوندیتوب په جدي توګه ونه نیسي.",
 "img": "https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=1021",
 "source": "TechCrunch"
+},
+{
+"title": "د هواوي نووا ۱۷ اس‌اي موبایل په لویه بېټۍ راځي",
+"summary": "د هواوي شرکت د راتلونکې نووا ۱۷ لړۍ په اړه نوي مالومات په ډاګه شوي دي. د یو تازه درز له مخې، دا لړۍ به په دریو مختلفو ماډلونو کې بازار ته راووځي چې په کې نورمال نووا ۱۷، نووا ۱۷ اس‌اي او یو پراخ سکرین لرونکی ماډل شامل دي. \n\n▫️ د راپورونو پر بنسټ، د هواوي نووا ۱۷ لړۍ به د ۲۰۲۷ کال په جنوري میاشت کې په چین کې پيل شي.\n▫️ د دې لړۍ په نوېو ورېښتو کې د «نووا ۱۷ ویو» په نوم یو پراخ سکرین لرونکی موبایل هم شامل دی چې دا په نووا لړۍ کې یو نوی نوښت دی.\n▫️ د نووا ۱۷ اس‌اي موبایل تر ټولو غټه ځانګړتیا به د ۱۰ زره میلی‌آمپیره لویه بېټۍ وي، چې د پخواني نووا ۱۶ اس‌اي د ۸ زره او ۵ سوه میلی‌آمپیره بېټۍ په پرتله ډېر پرمختګ ښيي.\n\nپه پای کې، تمه کېږي چې د هواوي دا نوې موبایلونه به د لوړ او پیاوړي بیټرۍ ژوند په لرلو سره د کاروونکو پام ځان ته راواړوي.",
+"img": "https://fdn.gsmarena.com/imgroot/news/26/12/huawei-nova-17-series-leak/-952x498w6/gsmarena_00.jpg",
+"source": "GSMArena"
 }
 ],
-"last_post_ts": 1797469117.661623,
+"last_post_ts": 1797472266.66535,
 "titles": [
 [
 "AI",
@@ -4226,25 +4230,32 @@
 "تورونه",
 "پخوانیو",
 "کارمندانو"
+],
+[
+"000mAh",
+"10",
+"17",
+"Huawei",
+"Nova",
+"SE",
+"battery",
+"massive",
+"pack",
+"tipped"
+],
+[
+"اس",
+"اي",
+"بېټۍ",
+"راځي",
+"لویه",
+"موبایل",
+"نووا",
+"هواوي",
+"۱۷"
 ]
 ],
 "log": [
-{
-"t": "2026-12-06T17:10:36.870511+00:00",
-"title": "د زړې کمپیوټر سکرین ګټوره کارونه",
-"summary": "تاسو کولی شئ پخوانی کمپیوټر مانیټر د دویمې سکرین په توګه وکاروئ. دا کار د برېښنايي کثافاتو مخنیوی کوي او ستاسو کاري وړتیا لوړوي.",
-"img": "https://www.engadget.com/img/gallery/3-ways-you-can-put-an-old-monitor-to-good-use/l-intro-1796233053.jpg",
-"imgs": [
-"https://www.engadget.com/img/gallery/3-ways-you-can-put-an-old-monitor-to-good-use/l-intro-1796233053.jpg",
-"https://www.engadget.com/img/gallery/3-ways-you-can-put-an-old-monitor-to-good-use/intro-1796233053.jpg",
-"https://www.engadget.com/img/gallery/3-ways-you-can-put-an-old-monitor-to-good-use/use-it-as-a-secondary-display-1796233055.jpg",
-"https://www.engadget.com/img/gallery/3-ways-you-can-put-an-old-monitor-to-good-use/gift-yourself-an-extra-tv-1796233056.jpg",
-"https://www.engadget.com/img/gallery/3-ways-you-can-put-an-old-monitor-to-good-use/build-a-retro-arcade-cabinet-1796233058.jpg"
-],
-"source": "Engadget",
-"cat": "ټکنالوژي",
-"link": "https://www.engadget.com/2333877/good-uses-for-old-monitor/"
-},
 {
 "t": "2026-12-06T17:26:40.296019+00:00",
 "title": "د سامسنګ ګالکسي ۱۰ ګټور حالتونه",
@@ -6351,8 +6362,24 @@
 "source": "TechCrunch",
 "cat": "ټکنالوژي",
 "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+},
+{
+"t": "2026-12-17T01:51:06.665437+00:00",
+"title": "د هواوي نووا ۱۷ اس‌اي موبایل په لویه بېټۍ راځي",
+"summary": "د هواوي شرکت د راتلونکې نووا ۱۷ لړۍ په اړه نوي مالومات په ډاګه شوي دي. د یو تازه درز له مخې، دا لړۍ به په دریو مختلفو ماډلونو کې بازار ته راووځي چې په کې نورمال نووا ۱۷، نووا ۱۷ اس‌اي او یو پراخ سکرین لرونکی ماډل شامل دي. \n\n▫️ د راپورونو پر بنسټ، د هواوي نووا ۱۷ لړۍ به د ۲۰۲۷ کال په جنوري میاشت کې په چین کې پيل شي.\n▫️ د دې لړۍ په نوېو ورېښتو کې د «نووا ۱۷ ویو» په نوم یو پراخ سکرین لرونکی موبایل هم شامل دی چې دا په نووا لړۍ کې یو نوی نوښت دی.\n▫️ د نووا ۱۷ اس‌اي موبایل تر ټولو غټه ځانګړتیا به د ۱۰ زره میلی‌آمپیره لویه بېټۍ وي، چې د پخواني نووا ۱۶ اس‌اي د ۸ زره او ۵ سوه میلی‌آمپیره بېټۍ په پرتله ډېر پرمختګ ښيي.\n\nپه پای کې، تمه کېږي چې د هواوي دا نوې موبایلونه به د لوړ او پیاوړي بیټرۍ ژوند په لرلو سره د کاروونکو پام ځان ته راواړوي.",
+"img": "https://fdn.gsmarena.com/imgroot/news/26/12/huawei-nova-17-series-leak/-952x498w6/gsmarena_00.jpg",
+"imgs": [
+"https://fdn.gsmarena.com/imgroot/news/26/12/huawei-nova-17-series-leak/-952x498w6/gsmarena_00.jpg",
+"https://fdn.gsmarena.com/imgroot/news/26/12/huawei-nova-17-series-leak/-728x314/gsmarena_00.jpg",
+"https://fdn.gsmarena.com/imgroot/news/26/12/huawei-nova-17-series-leak/-184x111/gsmarena_00.jpg",
+"https://fdn.gsmarena.com/imgroot/news/26/12/huawei-nova-17-series-leak/inline/-1200/gsmarena_001.jpg",
+"https://fdn.gsmarena.com/imgroot/news/26/08/huawei-nova-16-se-ofic/-184x111/gsmarena_00.jpg"
+],
+"source": "GSMArena",
+"cat": "ټکنالوژي",
+"link": "https://www.gsmarena.com/huaweis_nova_17_se_tipped_to_pack_a_massive_10000mah_battery-news-75939.php"
 }
 ],
-"last_run": "2026-12-17T01:46:26.595229+00:00",
+"last_run": "2026-12-17T01:51:06.672054+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
