@@ -981,7 +981,6 @@
 "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/": 1797512801.0792286,
 "https://www.engadget.com/2347863/honor-magic9-pro-max-review/": 1797513055.8182461,
 "https://www.engadget.com/2348055/what-to-expect-at-ces-2027/": 1797513055.8182461,
-"https://thenextweb.com/news/amlr-re-verification-shufti-shahid-hanif": 1797513055.8182461,
 "https://www.sciencedaily.com/releases/2026/12/261212075343.htm": 1797513055.8182461,
 "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks": 1797513295.9492733,
 "https://www.engadget.com/2348841/apple-new-products-services-2027/": 1797514032.7135925,
@@ -1000,7 +999,8 @@
 "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/": 1797518371.1947987,
 "https://thenextweb.com/news/senators-lutnick-nvidia-chip-smuggling-hearing": 1797518609.3601792,
 "https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us": 1797519333.533059,
-"https://www.engadget.com/2349157/google-restricts-how-many-search-results-logged-out-users-can-see-on-desktop/": 1797520187.8573365
+"https://www.engadget.com/2349157/google-restricts-how-many-search-results-logged-out-users-can-see-on-desktop/": 1797520187.8573365,
+"https://thenextweb.com/news/litai-ai-factory-lithuania-vilnius-university-130m": 1797520427.492841
 },
 "fb_queue": [
 {
@@ -6719,6 +6719,6 @@
 "link": "https://thenextweb.com/news/burnham-10-year-plan-ai-chips-hassabis-defence"
 }
 ],
-"last_run": "2026-12-17T15:09:47.858749+00:00",
+"last_run": "2026-12-17T15:13:47.494676+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
