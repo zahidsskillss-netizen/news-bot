@@ -904,33 +904,11 @@
 "https://shamshadnews.com/%d8%b9%d8%a7%d9%85%db%90-%d8%b1%d9%88%d8%ba%d8%aa%db%8c%d8%a7-%d9%88%d8%b2%d8%a7%d8%b1%d8%aa-%d9%87%d9%84%d9%85%d9%86%d8%af-%da%a9%db%90-%d8%af-%d8%b2%d8%b1%da%ab%d9%88%d9%86%d9%87-%da%a9%d8%b3%d8%a7/",
 "https://www.ariananews.af/ps/%d8%aa%d8%b1%da%a9%d9%85%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d9%bc%d8%a7%d9%be%d9%8a-%d9%86%d9%84%d9%84%db%8c%da%a9%db%90-%d8%af-%d8%b3%d8%b1%d8%ad%d8%af%d8%a2%d8%a8%d8%a7%d8%af/",
 "https://www.bbc.com/pashto/articles/cr62pyv8n1gno?at_medium=RSS&at_campaign=rss",
-"https://www.ariananews.af/ps/militants-kill-10-civilians-soldier-in-pakistan-days-after-barrick-mine-attack/"
+"https://www.ariananews.af/ps/militants-kill-10-civilians-soldier-in-pakistan-days-after-barrick-mine-attack/",
+"https://shamshadnews.com/%d8%af-%d8%a7%d8%b3%d9%84%d8%a7%d9%85%d9%8a-%d8%a7%d9%85%d8%a7%d8%b1%d8%aa-%d9%85%d8%b4%d8%b1%d8%aa%d8%a7%d8%a8%d9%87%d8%8c-%d8%b3%d9%84-%d8%b2%d8%b1%d9%87-%da%a9%d9%88%d8%b1%d9%86%db%8c%d9%88-%d8%aa/"
 ],
-"last_run": "2026-12-17T04:48:15.513066+00:00",
+"last_run": "2026-12-17T04:52:32.917210+00:00",
 "titles": [
-[
-"افغانستان",
-"اوبو",
-"بانک",
-"بشري",
-"خطر",
-"زیات",
-"زیاتېدونکي",
-"ناورین",
-"نړیوال",
-"کمښت",
-"کړی"
-],
-[
-"افغانستان",
-"اوبو",
-"بانک",
-"بشري",
-"مخ",
-"ناورین",
-"نړیوال",
-"کمښت"
-],
 [
 "افغان",
 "الف",
@@ -5138,25 +5116,32 @@
 "مخنیوی",
 "واردات",
 "کیفیته"
+],
+[
+"اسلامي",
+"امارت",
+"امر",
+"زره",
+"سل",
+"مرستو",
+"مشرتابه",
+"وېش",
+"ژمنیو",
+"کورنیو",
+"کړی"
+],
+[
+"اړمنو",
+"زره",
+"سل",
+"لارښوونه",
+"مرستو",
+"وشوه",
+"ژمنیو",
+"کورنیو"
 ]
 ],
 "log": [
-{
-"t": "2026-11-29T09:40:20.352522+00:00",
-"title": "پاکستان سعودي عرب ته پوځی سرتېري استوي",
-"summary": "د پاکستان پوځ اعلان کړی چې د سعودي عربستان د امنیت او ځمکنۍ بشپړتیا د ملاتړ په موخه به دغه هېواد ته خپل سرتېري واستوي. دغه پرېکړه په اسلام‌اباد کې د پاکستان، سعودي عربستان او ترکیې د بهرنیو چارو وزیرانو تر تر سره شوې غونډې وروسته شوې ده.",
-"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/01a0/live/063ed050-ebd4-11f1-99a1-253766e7ad8b.jpg",
-"imgs": [
-"https://ichef.bbci.co.uk/news/1200/branded_pashto/01a0/live/063ed050-ebd4-11f1-99a1-253766e7ad8b.jpg",
-"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/01a0/live/063ed050-ebd4-11f1-99a1-253766e7ad8b.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/9d20/live/919fa380-e842-11f1-a094-5fdc692f3e33.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/8e80/live/71d14490-e825-11f1-a094-5fdc692f3e33.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/2b9f/live/c35deac0-eb27-11f1-a094-5fdc692f3e33.jpg.webp"
-],
-"source": "بي بي سي پښتو",
-"cat": "نړۍ",
-"link": "https://www.bbc.com/pashto/articles/c6z0k85g3pgro?at_medium=RSS&at_campaign=rss"
-},
 {
 "t": "2026-11-29T13:50:19.808426+00:00",
 "title": "بلوچستان کې د ۷ افغانانو په ګډون ۱۱ کسان وژل شوي",
@@ -7145,8 +7130,30 @@
 "source": "بي بي سي پښتو",
 "cat": "اقتصاد",
 "link": "https://www.bbc.com/pashto/articles/cr62pyv8n1gno?at_medium=RSS&at_campaign=rss"
+},
+{
+"t": "2026-12-17T04:52:32.913737+00:00",
+"title": "سل زره اړمنو کورنیو ته د ژمنیو مرستو لارښوونه وشوه",
+"summary": "د اسلامي امارت مشرتابه د هېواد په کچه سل زره بې‌وزلو کورنیو ته د ژمنیو مرستو د رسولو امر کړی دی. دا مرستې به په سړو سیمو کې پر مستحقو کورنیو و وېشل شي ترڅو د ژمي په سړه هوا کې ورته اسانتیاوې برابرې شي.",
+"img": "https://shamshadnews.com/wp-content/uploads/2026/12/تورخم-کمپ.jpg",
+"imgs": [
+"https://shamshadnews.com/wp-content/uploads/2026/12/تورخم-کمپ.jpg"
+],
+"source": "شمشاد نیوز",
+"cat": "ټولنه",
+"link": "https://shamshadnews.com/%d8%af-%d8%a7%d8%b3%d9%84%d8%a7%d9%85%d9%8a-%d8%a7%d9%85%d8%a7%d8%b1%d8%aa-%d9%85%d8%b4%d8%b1%d8%aa%d8%a7%d8%a8%d9%87%d8%8c-%d8%b3%d9%84-%d8%b2%d8%b1%d9%87-%da%a9%d9%88%d8%b1%d9%86%db%8c%d9%88-%d8%aa/"
 }
 ],
-"first_seen": {},
-"last_post_ts": 1797423564.813906
+"first_seen": {
+"https://shamshadnews.com/%d8%af-%d8%a7%d8%b3%d9%84%d8%a7%d9%85%d9%8a-%d8%a7%d9%85%d8%a7%d8%b1%d8%aa-%d9%85%d8%b4%d8%b1%d8%aa%d8%a7%d8%a8%d9%87%d8%8c-%d8%b3%d9%84-%d8%b2%d8%b1%d9%87-%da%a9%d9%88%d8%b1%d9%86%db%8c%d9%88-%d8%aa/": 1797483141.3883448
+},
+"last_post_ts": 1797483152.9136953,
+"fb_queue": [
+{
+"title": "سل زره اړمنو کورنیو ته د ژمنیو مرستو لارښوونه وشوه",
+"summary": "د اسلامي امارت مشرتابه د هېواد په کچه سل زره بې‌وزلو کورنیو ته د ژمنیو مرستو د رسولو امر کړی دی. دا مرستې به په سړو سیمو کې پر مستحقو کورنیو و وېشل شي ترڅو د ژمي په سړه هوا کې ورته اسانتیاوې برابرې شي.",
+"img": "https://shamshadnews.com/wp-content/uploads/2026/12/تورخم-کمپ.jpg",
+"source": "شمشاد نیوز"
+}
+]
 }
