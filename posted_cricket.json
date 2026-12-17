@@ -1437,9 +1437,12 @@
 "https://news.google.com/rss/articles/CBMingFBVV95cUxNYnhqWWJRNm9ldm1rNE1HYXh0ek9sVVFkX2UtLVp4N2Y0Si02VTJGeW96NTJTbV9oRDg1bUkzeUtJb3ZMNE5NSHZFMUpUUW85dWFiQWptOURIVnJvVWRiZ0xoLTVpcTZLNTVXRk9XQzBvcG5KQlhmUXNRWXQ0M193VjdJZm1yRmx3Z1lnRkotZm9ERF93a21rUjBmTktkZw?oc=5",
 "https://www.cricinfo.com/ci/content/story/1567492.html?ex_cid=OTC-RSS",
 "https://www.cricinfo.com/ci/content/story/1567493.html?ex_cid=OTC-RSS",
-"https://www.bbc.co.uk/sport/cricket/articles/ck5y11q4x4z8o?at_medium=RSS&at_campaign=rss"
+"https://www.bbc.co.uk/sport/cricket/articles/ck5y11q4x4z8o?at_medium=RSS&at_campaign=rss",
+"https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaHBFVXd5SVFsbFZUWnI3cXZxLWxVOHpSLUNLVk5zcEJRbi1vekk5UW8tV1BDQjlFb0hkR083ckQ2MktfMlBYQmI4VmxIdHpEbjY2bzMtTng0SHNNbmFFWlNhbmctYlJUQ2x5YTlDWk9rVTVfVmJQTlNLdjVqVlJKZllfd25xSlBrcFBKYW9udTRLMl80MTZ1Zy1jSllzaUhxZ2RtU0dGMTRXdmdtZncyOVEzNTdUd25OUVBYOU4tLWpjSmlNSlBfRmhqT21xaW50SmNHdw?oc=5"
 ],
-"first_seen": {},
+"first_seen": {
+"https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaHBFVXd5SVFsbFZUWnI3cXZxLWxVOHpSLUNLVk5zcEJRbi1vekk5UW8tV1BDQjlFb0hkR083ckQ2MktfMlBYQmI4VmxIdHpEbjY2bzMtTng0SHNNbmFFWlNhbmctYlJUQ2x5YTlDWk9rVTVfVmJQTlNLdjVqVlJKZllfd25xSlBrcFBKYW9udTRLMl80MTZ1Zy1jSllzaUhxZ2RtU0dGMTRXdmdtZncyOVEzNTdUd25OUVBYOU4tLWpjSmlNSlBfRmhqT21xaW50SmNHdw?oc=5": 1797535532.5270996
+},
 "fb_queue": [
 {
 "title": "ډیوون کانوای او ټام لاتهام په اډلایډ کې لومړۍ بریا خپله کړه",
@@ -8071,7 +8074,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1567492.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-17T19:21:08.823620+00:00",
+"last_run": "2026-12-17T19:25:32.849114+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
