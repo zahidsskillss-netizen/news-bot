@@ -907,7 +907,6 @@
 "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/": 1797431019.2844648,
 "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/": 1797431019.2844648,
 "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/": 1797434316.3946,
-"https://www.gsmarena.com/ufs_50_is_namedces_innovation_awards_honoree_samsung_details_what_makes_it_so_fast-news-75934.php": 1797434667.1987827,
 "https://9to5google.com/2026/12/16/samsung-galaxy-buds-on-review/": 1797435612.6831644,
 "https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/": 1797435854.562849,
 "https://9to5google.com/2026/12/16/discord-is-rolling-out-its-blazing-fast-new-client-to-nitro-users-today/": 1797435854.562849,
@@ -916,7 +915,6 @@
 "https://9to5google.com/2026/12/16/give-the-gift-that-finds-the-draft-thermal-masters-thermal-cameras-are-all-on-sale/": 1797436585.1518917,
 "https://9to5google.com/2026/12/16/gemini-titanium/": 1797436823.2938437,
 "https://www.engadget.com/2348035/apple-tv-4k-tvos-27-3-best-change-video-podcasts/": 1797437828.968082,
-"https://www.gsmarena.com/lg_caught_cheating_in_rtings_tv_testing_by_applying_test_specific_optimizations-news-75938.php": 1797439262.2218094,
 "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview": 1797439755.5706832,
 "https://9to5google.com/2026/12/16/google-phone-contacts-tab/": 1797440473.723237,
 "https://thenextweb.com/news/samsung-133b-us-chipmaking-taylor-texas-three-fabs": 1797441045.5202544,
@@ -959,19 +957,11 @@
 "https://9to5google.com/2026/12/16/gemini-live-duplex-1/": 1797453879.2592683,
 "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/": 1797454122.6234019,
 "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/": 1797454360.8508263,
-"https://www.gsmarena.com/ultrahuman_releases_dune_part_three_themed_special_edition_of_the_ultrahuman_ring_pro-news-75932.php": 1797454360.8508263,
 "https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses/": 1797454594.6604674,
 "https://www.engadget.com/2348384/risks-giving-chatgpt-computer-access/": 1797455302.6927922,
 "https://9to5google.com/2026/12/16/android-17-qpr3-beta-6-pixel/": 1797455778.5999193,
 "https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/": 1797457964.4384868,
-"https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/": 1797457964.4384868,
-"https://www.gsmarena.com/galaxy_s27_ultras_camera_bump_now_has_its_exact_measurements_outed-news-75935.php": 1797460172.6628249,
-"https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/": 1797460414.187268,
-"https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/": 1797460922.3366945,
-"https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos/": 1797467177.0916243,
-"https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack/": 1797472508.0151744,
-"https://www.engadget.com/2348861/senate-approves-ban-on-cars-made-by-chinese-automakers/": 1797479785.7425137,
-"https://www.gsmarena.com/honor_confirms_and_teases_the_power3-news-75941.php": 1797491353.959211
+"https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/": 1797457964.4384868
 },
 "fb_queue": [
 {
@@ -6534,6 +6524,6 @@
 "link": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/"
 }
 ],
-"last_run": "2026-12-17T07:57:41.602816+00:00",
+"last_run": "2026-12-17T08:01:42.483164+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
