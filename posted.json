@@ -923,7 +923,7 @@
 "https://www.ariananews.af/ps/%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d9%88-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%da%a9%da%93%da%a9%db%90%da%86-%d8%af-%d8%ad%d9%84-%d9%84%d9%be%d8%a7%d8%b1/",
 "https://www.ariananews.af/ps/%d8%af-%d9%87%d9%86%d8%af-%d8%af-%d8%a8%d9%86%da%ab%d8%a7%d9%84-%d9%be%d9%87-%da%89%d8%a8%d8%b1%d9%88-%d8%b3%da%a9%d8%b1%d9%88-%da%a9%d8%a7%d9%86-%da%a9%db%90-%d8%af-%d8%a8%d9%86%d8%af-%d9%be%d8%a7/"
 ],
-"last_run": "2026-12-17T13:22:23.418825+00:00",
+"last_run": "2026-12-17T13:26:26.129497+00:00",
 "titles": [
 [
 "انعام",
@@ -7142,17 +7142,6 @@
 "link": "https://www.ariananews.af/ps/%d8%af-%d9%87%d9%86%d8%af-%d8%af-%d8%a8%d9%86%da%ab%d8%a7%d9%84-%d9%be%d9%87-%da%89%d8%a8%d8%b1%d9%88-%d8%b3%da%a9%d8%b1%d9%88-%da%a9%d8%a7%d9%86-%da%a9%db%90-%d8%af-%d8%a8%d9%86%d8%af-%d9%be%d8%a7/"
 }
 ],
-"first_seen": {
-"https://www.ariananews.af/ps/%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d9%88-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%da%a9%da%93%da%a9%db%90%da%86-%d8%af-%d8%ad%d9%84-%d9%84%d9%be%d8%a7%d8%b1/": 1797510051.2278535,
-"https://www.ariananews.af/ps/%d8%af-%d9%87%d9%86%d8%af-%d8%af-%d8%a8%d9%86%da%ab%d8%a7%d9%84-%d9%be%d9%87-%da%89%d8%a8%d8%b1%d9%88-%d8%b3%da%a9%d8%b1%d9%88-%da%a9%d8%a7%d9%86-%da%a9%db%90-%d8%af-%d8%a8%d9%86%d8%af-%d9%be%d8%a7/": 1797511747.7634683
-},
-"last_post_ts": 1797513743.4137478,
-"fb_queue": [
-{
-"title": "هند کې د سکرو کان پېښه؛ ۱۸ کارګر مړه شوي",
-"summary": "د هند په بنګال ایالت کې د کان د پخوانۍ چاودنې په پایله کې د ۸لسو کارګرو مړینه تایید شوې ده. لا هم د نورو بند پاتې کسانو د ژغورلو لپاره عملیات روان دي.",
-"img": "https://www.ariananews.af/wp-content/uploads/2026/12/India-blast-mine.jpg",
-"source": "اریانا نیوز پښتو"
-}
-]
+"first_seen": {},
+"last_post_ts": 1797513743.4137478
 }
