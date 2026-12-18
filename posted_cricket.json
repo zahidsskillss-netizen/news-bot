@@ -1530,10 +1530,11 @@
 "https://www.bbc.co.uk/sport/cricket/articles/c5y4j4d47dg9o?at_medium=RSS&at_campaign=rss",
 "https://www.cricinfo.com/ci/content/story/1567605.html?ex_cid=OTC-RSS",
 "https://www.wisden.com/series/ipl-2027/cricket-news/punjab-kings-unlikely-to-pursue-legal-action-against-marco-jansen",
-"https://www.bbc.co.uk/sounds/play/p0pv1m2y?at_medium=RSS&at_campaign=rss"
+"https://www.bbc.co.uk/sounds/play/p0pv1m2y?at_medium=RSS&at_campaign=rss",
+"https://www.cricinfo.com/ci/content/story/1567607.html?ex_cid=OTC-RSS"
 ],
 "first_seen": {
-"https://www.bbc.co.uk/sounds/play/p0pv1m2y?at_medium=RSS&at_campaign=rss": 1797618128.0669773
+"https://www.cricinfo.com/ci/content/story/1567607.html?ex_cid=OTC-RSS": 1797618380.938041
 },
 "fb_queue": [
 {
@@ -8121,7 +8122,7 @@
 "link": "https://www.crictracker.com/cricket-news/shai-hope-was-a-steal-varun-aaron-on-srhs-58-crore-hope-hetmyer-double/"
 }
 ],
-"last_run": "2026-12-18T18:22:16.180693+00:00",
+"last_run": "2026-12-18T18:26:33.255917+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
