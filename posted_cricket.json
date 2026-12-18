@@ -1501,14 +1501,17 @@
 "https://www.cricinfo.com/ci/content/story/1567569.html?ex_cid=OTC-RSS",
 "https://www.cricinfo.com/ci/content/story/1567575.html?ex_cid=OTC-RSS",
 "https://www.cricinfo.com/ci/content/story/1567579.html?ex_cid=OTC-RSS",
-"https://www.bbc.co.uk/iplayer/episode/m002p1mb?at_mid=UMAbG2lMNF&at_campaign=Jaws&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m002p1mb&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Jaws&at_bbc_team=BBC&at_creation=Film"
+"https://www.bbc.co.uk/iplayer/episode/m002p1mb?at_mid=UMAbG2lMNF&at_campaign=Jaws&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m002p1mb&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Jaws&at_bbc_team=BBC&at_creation=Film",
+"https://www.crictracker.com/cricket-analysis/ipl-2027-pbkss-predicted-playing-xi-after-the-auction-6315/",
+"https://www.crictracker.com/cricket-appeal/ipl-2027-lsgs-predicted-playing-xi-after-the-auction-4213/",
+"https://www.crictracker.com/cricket-appeal/top-10-youngest-players-in-ipl-2027/",
+"https://www.wisden.com/cricket-videos/andre-fletcher-t20-crickets-underrated-six-hitting-machine"
 ],
 "first_seen": {
 "https://www.wisden.com/cricket-videos/andre-fletcher-t20-crickets-underrated-six-hitting-machine": 1797595968.2176776,
 "https://www.crictracker.com/cricket-appeal/top-10-youngest-players-in-ipl-2027/": 1797596768.229838,
 "https://www.crictracker.com/cricket-appeal/ipl-2027-lsgs-predicted-playing-xi-after-the-auction-4213/": 1797597033.1913035,
-"https://www.crictracker.com/cricket-analysis/ipl-2027-pbkss-predicted-playing-xi-after-the-auction-6315/": 1797597280.9837148,
-"https://www.bbc.co.uk/iplayer/episode/m002p1mb?at_mid=UMAbG2lMNF&at_campaign=Jaws&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m002p1mb&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Jaws&at_bbc_team=BBC&at_creation=Film": 1797598088.8540344
+"https://www.crictracker.com/cricket-analysis/ipl-2027-pbkss-predicted-playing-xi-after-the-auction-6315/": 1797597280.9837148
 },
 "fb_queue": [
 {
@@ -8079,7 +8082,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1567579.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-18T12:48:08.854312+00:00",
+"last_run": "2026-12-18T12:52:33.204617+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
