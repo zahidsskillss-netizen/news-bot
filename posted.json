@@ -928,7 +928,7 @@
 "https://www.bbc.com/pashto/articles/cmjwjje66qqeo?at_medium=RSS&at_campaign=rss",
 "https://www.bbc.com/pashto/articles/cm4gnnne8eppo?at_medium=RSS&at_campaign=rss"
 ],
-"last_run": "2026-12-18T11:33:42.477637+00:00",
+"last_run": "2026-12-18T11:37:42.024841+00:00",
 "titles": [
 [
 "ایراني",
@@ -7165,15 +7165,7 @@
 }
 ],
 "first_seen": {
-"https://www.bbc.com/pashto/articles/cm4gnnne8eppo?at_medium=RSS&at_campaign=rss": 1797593561.327867
+"https://www.bbc.com/pashto/articles/cmn0dddj17p1o?at_medium=RSS&at_campaign=rss": 1797593862.0246382
 },
-"last_post_ts": 1797593622.4731128,
-"fb_queue": [
-{
-"title": "افغانستان کې د عربي ژبې د زده‌کړو او کارونې لېوالتیا ډېره شوې",
-"summary": "د لیندۍ ۲۷مه د عربي ژبې له نړیوالې ورځې سره سمون خوري، چې له ۲۰۱۲ راهیسې هر کال نمانځل کېږي. په افغانستان کې د دیني زده‌کړو ترڅنګ، په پوهنتونونو او دولتي ادارو کې هم د دې ژبې کارونه او پام زیات شوی دی.",
-"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/5916/live/ed1b5c00-fad4-11f1-b462-6bbda1ac84cb.jpg",
-"source": "بي بي سي پښتو"
-}
-]
+"last_post_ts": 1797593622.4731128
 }
