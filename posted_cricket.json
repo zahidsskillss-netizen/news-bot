@@ -1470,16 +1470,13 @@
 "https://www.crictracker.com/cricket-news/rcb-officially-changes-hands-as-aditya-birla-group-led-consortium-completes-takeover-2565/",
 "https://www.wisden.com/cricket-videos/is-faf-du-plessis-enjoying-the-best-t20-form-of-his-career-at-40-plus",
 "https://www.crictracker.com/cricket-news/mark-wood-and-ben-stokes-fire-warning-to-bcci-over-foreign-stars-exodus-from-ipl-9941/",
-"https://www.crictracker.com/cricket-match-predictions/india-vs-sri-lanka-match-prediction-3rd-odi-who-will-win-todays-match-between-ind-vs-sl/"
+"https://www.crictracker.com/cricket-match-predictions/india-vs-sri-lanka-match-prediction-3rd-odi-who-will-win-todays-match-between-ind-vs-sl/",
+"https://www.crictracker.com/cricket-news/this-behaviour-is-unacceptable-shoaib-akhtar-on-india-pakistan-u-19-players-on-field-conduct-1702/"
 ],
-"first_seen": {},
-"fb_queue": [
-{
-"title": "د تمیم اقبال غبرګون د ۲۰۲۷ آسیا جام په اړه",
-"summary": "د بنګله‌دېش کرکټ بورډ مشر تمیم اقبال د پاکستان کرکټ بورډ د مشر محسن نقفي هغه اندېښنې رد کړې، چې په ۲۰۲۷ کال کې د آسیا جام په سیالیو کې د هند د ګډون په اړه یې څرګندې کړې وې. محسن نقفي مخکې شک څرګند کړی و چې ایا هندي لوبډله به په دې ټورنمنټ کې برخه واخليکه نه. خو تمیم اقبال په خپلو تازه څرګندونو کې وویل چې د پاکستاني چارواکي لخوا په دې اړه هېڅ کره او د باور وړ معلومات نشته. د کرکټ په نړیوالو سرچینو کې د دې مسلې په اړه بحثونه روان دي چې آیا راتلونکی آسیا جام به په بشپړ ډول ترسره شي که څنګه. تمیم اقبال زیاته کړه چې د هند د ګډون په اړه اټکلونه او اندېښنې تر اوسه پر ځای نه دي او په دې اړه لا وخت دی چې پرېکړه وشي.",
-"img": "https://media.crictracker.com/media/attachments/1780914951566_Tamim-Iqbal.jpeg",
-"source": "CricTracker"
+"first_seen": {
+"https://www.crictracker.com/cricket-news/this-behaviour-is-unacceptable-shoaib-akhtar-on-india-pakistan-u-19-players-on-field-conduct-1702/": 1797583456.348812
 },
+"fb_queue": [
 {
 "title": "جیمي سمیت د ناروغۍ له امله له لومړي ټېسټ پاتې شو",
 "summary": "د انګلستان کرکټ ملي لوبډلې لوبغاړی جیمي سمیت د سویلي افریقا پر وړاندې د لومړۍ ټېسټ لوبې په سهار په ناڅاپي توګه د ناروغۍ له امله له ترکیب څخه ووت. د هغه پر ځای د ګلامورګن ځوان لوبغاړي اسا ټرایب په لومړي ځل په ټېسټ لوبه کې د ګډون چانس ترلاسه کړ او خپله نړیواله سټېج پیل کړه. د انګلستان لپاره دا یو ناڅاپي بدلون و چې د لوبې په سهار رامنځته شو. ټرایب ته په دې لوبه کې د خپلې وړتیا ښودلو فرصت په لاس ورغی. تمه ده چې نوموړی به د خپلې لومړۍ لوبې په ترڅ کې ښه وځلېږي. انګلستان د دې مهمې لوبې لپاره خپله اتلولۍ مبارزه روانه ساتلې ده.",
@@ -1653,34 +1650,16 @@
 "summary": "د انګلستان ملي ټیم دوه وتلو لوبغاړو مارک وډ او بین سټوکس د آی‌پي‌اېل د ۲۰۲۷ کال بولۍ ته په کتلو سره اندېښنه څرګنده کړې ده. دوی پر هندي کرکټ بورډ غږ کړی چې د بهرنیو لوبغاړو د تګ مخه دې ونیسي. د یادونې وړ ده چې وروستیو کې ځینو بهرنیو لوبغاړو د آی‌پي‌اېل پر ځای نورو سوداګریزو لیګونو ته لومړیتوب ورکړی دی. د انګلستان دغه دواړو ستورو ټینګار کړی چې د دې پروسې دوام به یاد نامتو لیګ ته زیان ورسوي. د دوی په خبره، که د بهرنیو لوبغاړو د وتلو لړۍ همداسې دوام وکړي، نو د آی‌پي‌اېل سیالیو اعتبار او ځلا به کمه شي.",
 "img": "https://media.crictracker.com/media/attachments/1754560824458_Ben-Stokes.jpeg",
 "source": "CricTracker"
+},
+{
+"title": "د هند او پاکستان ترمنځ د ځوانانو کړنلاره",
+"summary": "پخواني چټک بریدګر لوبغاړي شعیب اختر د هند او پاکستان ترمنځ د ۱۹ کلنو اسیا جام پایلوبې پر مهال د دواړو لوبډلو د ځوانو لوبغاړو پر کړنو او رویې سختې نیوکې وکړې. دغه پخوانی لوبغاړی په دې باور دی چې د ځوانو لوبغاړو ترمنځ په میدان کې دا ډول ناسم چلند او غبرګونونه په هېڅ توګه د منلو وړ نه دي. یادې پایلوبې په ډېرو ناندریو او د لوبې وروستیو شېبو کې د هند په یوه ویکټ بریا پای ته رسېدلې وه. شعیب اختر له ځوانو لوبغاړو غوښتي چې په لوبو کې مسلکي تګلاره خپله کړي او د ورزش اخلاق مراعات کړي. د هغه په خبره، لوبغاړي باید د خپل هېواد د نوم او عزت ساتلو لپاره د ورته ناخوالو مخنیوی وکړي.",
+"img": "https://media.crictracker.com/media/attachments/1740369271864_Shoiab-Akhtar-.jpeg",
+"source": "CricTracker"
 }
 ],
-"last_post_ts": 1797582215.2111132,
+"last_post_ts": 1797583568.4010944,
 "titles": [
-[
-"Bihar",
-"Raj",
-"Ritvij",
-"U19",
-"Yadav",
-"Yuvraj",
-"age",
-"alleged",
-"among",
-"cricketers",
-"fraud",
-"over",
-"six",
-"suspended"
-],
-[
-"بیهار",
-"شول",
-"شپږ",
-"وځنډول",
-"ځوان",
-"کرکټران"
-],
 [
 "15",
 "Australia",
@@ -6005,21 +5984,29 @@
 "سټوکس",
 "مارک",
 "وډ"
+],
+[
+"19",
+"Akhtar",
+"India",
+"Pakistan",
+"Shoaib",
+"This",
+"behaviour",
+"conduct",
+"field",
+"players",
+"unacceptable"
+],
+[
+"ترمنځ",
+"هند",
+"پاکستان",
+"ځوانانو",
+"کړنلاره"
 ]
 ],
 "log": [
-{
-"t": "2026-12-13T12:02:05.598573+00:00",
-"title": "لیتم د اسټرالیا پر وړاندې د مساوي شوې لوبې ستاینه وکړه",
-"summary": "د نوي زیلینډ کرکټ لوبډلې کپتان تام لیتم په پرت ښار کې د اسټرالیا پر وړاندې په لومړۍ ټسټ لوبه کې د خپلو لوبغاړو له عزم او مبارزې خوښي څرګنده کړه. د نوموړي په وینا، د دې لوبډلې لوبغاړو په پوره حوصلې او ثبات سره لوبه مخته یووړه. نوي زیلینډ په دې مسابقه کې د پام وړ مقاومت وکړ او لوبه یې مساوي کړه. د کرکټ کارپوهان په دې باور دي چې دا پایله د نوي زیلینډ لپاره د پام وړ لاسته راوړنه ده. د دواړو لوبډلو ترمنځ دا سیالي د کرکټ په نړۍ کې ډېره وستايل شوه. لوبډله اوس د راتلونکو لوبو لپاره چمتووالی نیسي.",
-"img": "http://p.imgci.com/db/PICTURES/CMS/426400/426459.jpg",
-"imgs": [
-"http://p.imgci.com/db/PICTURES/CMS/426400/426459.jpg"
-],
-"source": "ESPNcricinfo",
-"cat": "کرکټ",
-"link": "https://www.cricinfo.com/ci/content/story/1566831.html?ex_cid=OTC-RSS"
-},
 {
 "t": "2026-12-13T12:31:59.753354+00:00",
 "title": "د ۲۰۱۷ کال ای پي اېل بولۍ لپاره ۷۳ بهرني لوبغاړي نوملړ شوي",
@@ -8068,9 +8055,23 @@
 "source": "CricTracker",
 "cat": "کرکټ",
 "link": "https://www.crictracker.com/cricket-news/mark-wood-and-ben-stokes-fire-warning-to-bcci-over-foreign-stars-exodus-from-ipl-9941/"
+},
+{
+"t": "2026-12-18T08:46:08.401134+00:00",
+"title": "د هند او پاکستان ترمنځ د ځوانانو کړنلاره",
+"summary": "پخواني چټک بریدګر لوبغاړي شعیب اختر د هند او پاکستان ترمنځ د ۱۹ کلنو اسیا جام پایلوبې پر مهال د دواړو لوبډلو د ځوانو لوبغاړو پر کړنو او رویې سختې نیوکې وکړې. دغه پخوانی لوبغاړی په دې باور دی چې د ځوانو لوبغاړو ترمنځ په میدان کې دا ډول ناسم چلند او غبرګونونه په هېڅ توګه د منلو وړ نه دي. یادې پایلوبې په ډېرو ناندریو او د لوبې وروستیو شېبو کې د هند په یوه ویکټ بریا پای ته رسېدلې وه. شعیب اختر له ځوانو لوبغاړو غوښتي چې په لوبو کې مسلکي تګلاره خپله کړي او د ورزش اخلاق مراعات کړي. د هغه په خبره، لوبغاړي باید د خپل هېواد د نوم او عزت ساتلو لپاره د ورته ناخوالو مخنیوی وکړي.",
+"img": "https://media.crictracker.com/media/attachments/1740369271864_Shoiab-Akhtar-.jpeg",
+"imgs": [
+"https://media.crictracker.com/media/attachments/1740369271864_Shoiab-Akhtar-.jpeg",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75",
+"https://media.crictracker.com/web/small/media/attachments/1773919098178_Paul-Stirling.webp"
+],
+"source": "CricTracker",
+"cat": "کرکټ",
+"link": "https://www.crictracker.com/cricket-news/this-behaviour-is-unacceptable-shoaib-akhtar-on-india-pakistan-u-19-players-on-field-conduct-1702/"
 }
 ],
-"last_run": "2026-12-18T08:40:06.284362+00:00",
+"last_run": "2026-12-18T08:46:08.406742+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
