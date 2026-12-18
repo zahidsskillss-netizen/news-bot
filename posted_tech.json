@@ -1039,7 +1039,8 @@
 "https://www.gsmarena.com/honor_magic9_pro_max_key_features-news-75971.php",
 "https://thenextweb.com/news/micron-earnings-marcy-new-york-hbm-packaging-plant",
 "https://9to5google.com/2026/12/17/motorola-ma2-review-wireless-android-auto-adapter/",
-"https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
+"https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+"https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/"
 ],
 "first_seen": {
 "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/": 1797516926.2486935,
@@ -1067,7 +1068,6 @@
 "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying": 1797595378.6563826,
 "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day": 1797595378.6563826,
 "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban": 1797595378.6563826,
-"https://thenextweb.com/news/cyberattacks-worldwide-december-2026-artex": 1797595378.6563826,
 "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/": 1797596131.4999127,
 "https://thenextweb.com/news/google-search-sign-in-page-3-results-scraping": 1797596131.4999127,
 "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss": 1797596895.0587308,
@@ -1085,7 +1085,9 @@
 "https://thenextweb.com/news/ft-people-of-the-year-dario-daniela-amodei-anthropic": 1797601545.6630104,
 "https://www.engadget.com/2350286/elizabeth-holmes-seeks-to-overturn-her-conviction-claiming-prosecutors-suppressed-evidence/": 1797601784.901346,
 "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review": 1797602524.2555153,
-"https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss": 1797602524.2555153
+"https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss": 1797602524.2555153,
+"https://thenextweb.com/news/anthropic-uk-staff-pay-1-2m-average-2025": 1797603245.1820714,
+"https://thenextweb.com/news/nvidia-neoclouds-export-controls-vet-downstream-customers-cnbc": 1797603245.1820714
 },
 "fb_queue": [
 {
@@ -7292,6 +7294,6 @@
 "link": "https://thenextweb.com/news/micron-earnings-marcy-new-york-hbm-packaging-plant"
 }
 ],
-"last_run": "2026-12-18T14:10:04.696934+00:00",
+"last_run": "2026-12-18T14:14:05.183179+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
