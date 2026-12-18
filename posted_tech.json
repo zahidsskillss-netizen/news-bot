@@ -1054,10 +1054,11 @@
 "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
 "https://www.gsmarena.com/galaxy_watch_sleep_apnea_detection_put_to_the_test_in_yearlong_stanford_medicine_study-news-75954.php",
 "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
-"https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/"
+"https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/",
+"https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+"https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/"
 ],
 "first_seen": {
-"https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/": 1797526749.5090501,
 "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/": 1797526991.9568448,
 "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/": 1797526991.9568448,
 "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/": 1797530658.9194355,
@@ -1086,7 +1087,6 @@
 "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss": 1797602524.2555153,
 "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses": 1797604987.3251007,
 "https://www.gsmarena.com/redmi_pad_3_arrives_with_familiar_looks_and_larger_battery_-news-75974.php": 1797605227.5078013,
-"https://thenextweb.com/news/british-retail-sales-gta-vi-consoles-november-ons": 1797605733.944688,
 "https://9to5google.com/2026/12/18/iphone-screen-protectors-work-perfectly-on-the-honor-magic-9-pro-max-and-thats-hilariously-amazing/": 1797606218.3838282,
 "https://thenextweb.com/news/lionsbot-series-b2-84-4m-freudenberg-cleaning-robots": 1797606218.3838282,
 "https://9to5google.com/2026/12/18/motorola-signature-27-carrier-problem/": 1797608274.1299312,
@@ -1103,7 +1103,9 @@
 "https://thenextweb.com/news/gpt-live-1-2-chatgpt-live-video-screen-sharing": 1797612217.1470551,
 "https://9to5google.com/2026/12/18/deals-pixel-watch-5-best-buy-last-minute-doorbuster-sale/": 1797612939.1390944,
 "https://thenextweb.com/news/inkling-interaction-thinking-machines-real-time-ai": 1797612939.1390944,
-"https://thenextweb.com/news/savitar-enterprises-45m-rmb-capitalworks-utilities-ai": 1797612939.1390944
+"https://thenextweb.com/news/savitar-enterprises-45m-rmb-capitalworks-utilities-ai": 1797612939.1390944,
+"https://9to5google.com/2026/12/18/galaxy-s26-ultra-long-term-look-the-year-samsung-settled-video/": 1797613438.789337,
+"https://thenextweb.com/news/bridge-data-centres-zenlayer-megaspeed-malaysia-bloomberg": 1797613438.789337
 },
 "fb_queue": [
 {
@@ -7363,6 +7365,6 @@
 "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
 }
 ],
-"last_run": "2026-12-18T16:59:39.364298+00:00",
+"last_run": "2026-12-18T17:03:58.790139+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
