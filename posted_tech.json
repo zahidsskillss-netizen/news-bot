@@ -1053,7 +1053,6 @@
 "first_seen": {
 "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/": 1797523367.9596364,
 "https://www.engadget.com/2348801/meta-quest-headsets-3d-movies-peacock/": 1797523840.394534,
-"https://www.engadget.com/2348772/linkedin-teams-up-with-spotify-so-you-can-tag-books-and-podcasts-that-have-influenced-you/": 1797523840.394534,
 "https://www.engadget.com/2349286/spotify-will-let-you-stream-imported-audio-files-on-other-devices/": 1797524815.2520525,
 "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/": 1797526508.0624824,
 "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/": 1797526749.5090501,
@@ -1095,7 +1094,9 @@
 "https://thenextweb.com/news/lionsbot-series-b2-84-4m-freudenberg-cleaning-robots": 1797606218.3838282,
 "https://9to5google.com/2026/12/18/motorola-signature-27-carrier-problem/": 1797608274.1299312,
 "https://thenextweb.com/news/ai-cyberattacks-us-banks-china-state-actors-wsj": 1797608763.1506097,
-"https://thenextweb.com/news/deloitte-breach-payroll-data-389450-people": 1797608763.1506097
+"https://thenextweb.com/news/deloitte-breach-payroll-data-389450-people": 1797608763.1506097,
+"https://www.engadget.com/2344699/when-two-drives-better-than-one-pc/": 1797609008.8971112,
+"https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/": 1797609008.8971112
 },
 "fb_queue": [
 {
@@ -7338,6 +7339,6 @@
 "link": "https://thenextweb.com/news/mercor-hack-anthropic-pauses-work-foody-confirms"
 }
 ],
-"last_run": "2026-12-18T15:46:03.151637+00:00",
+"last_run": "2026-12-18T15:50:08.898225+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
