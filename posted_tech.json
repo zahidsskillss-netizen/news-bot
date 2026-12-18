@@ -1064,7 +1064,6 @@
 "https://www.gsmarena.com/internal_reports_suggest_apples_vision_pro_is_done_for-news-75950.php": 1797562464.2220757,
 "https://www.gsmarena.com/oneplus_turbo_7_pro_announced_with_snapdragon_8_gen_5_and_a_case_with_a_cooling_fan-news-75956.php": 1797562464.2220757,
 "https://www.gsmarena.com/ipad_mini_2026_teardown_reveals_moderately_repairable_design_-news-75969.php": 1797592211.2535386,
-"https://thenextweb.com/news/character-ai-sale-approved-disney-licence-smirks-pangs": 1797592458.5090911,
 "https://www.engadget.com/2350237/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/": 1797593659.6046135,
 "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying": 1797595378.6563826,
 "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day": 1797595378.6563826,
@@ -1083,7 +1082,8 @@
 "https://www.engadget.com/2344628/how-to-adjust-onscreen-keyboard-ipad/": 1797599801.078723,
 "https://thenextweb.com/news/meta-ofcom-ruling-online-safety-act-fines-worldwide-revenue": 1797599801.078723,
 "https://thenextweb.com/news/muse-for-enterprise-meta-2027-muse-realtime-voice-api": 1797600283.5048552,
-"https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/": 1797601032.1690228
+"https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/": 1797601032.1690228,
+"https://thenextweb.com/news/ft-people-of-the-year-dario-daniela-amodei-anthropic": 1797601545.6630104
 },
 "fb_queue": [
 {
@@ -7290,6 +7290,6 @@
 "link": "https://thenextweb.com/news/micron-earnings-marcy-new-york-hbm-packaging-plant"
 }
 ],
-"last_run": "2026-12-18T13:41:35.342547+00:00",
+"last_run": "2026-12-18T13:45:45.664088+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
