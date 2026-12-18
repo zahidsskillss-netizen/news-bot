@@ -1463,9 +1463,12 @@
 "https://www.wisden.com/cricket-news/wisden-cricket-weekly-marques-ackerman-england-vs-sa-psl-vs-ipl",
 "https://www.cricinfo.com/ci/content/story/1567530.html?ex_cid=OTC-RSS",
 "https://www.wisden.com/cricket-news/cricket-business-report-player-agents-important-than-ever",
-"https://www.crictracker.com/cricket-news/hyderabad-kingsmen-owner-confirms-mitchell-marshs-84m-contract-paid-in-full-8196/"
+"https://www.crictracker.com/cricket-news/hyderabad-kingsmen-owner-confirms-mitchell-marshs-84m-contract-paid-in-full-8196/",
+"https://www.crictracker.com/cricket-previews/india-vs-sri-lanka-2026-3rd-odi-preview/"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.crictracker.com/cricket-previews/india-vs-sri-lanka-2026-3rd-odi-preview/": 1797579319.8692749
+},
 "fb_queue": [
 {
 "title": "اسټرالیایی ویکټ ساتونکي په تېروتنې امپایر وواهه",
@@ -8079,7 +8082,7 @@
 "link": "https://www.crictracker.com/cricket-news/hyderabad-kingsmen-owner-confirms-mitchell-marshs-84m-contract-paid-in-full-8196/"
 }
 ],
-"last_run": "2026-12-18T07:31:20.841159+00:00",
+"last_run": "2026-12-18T07:35:19.869634+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
