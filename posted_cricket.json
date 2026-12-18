@@ -1464,7 +1464,8 @@
 "https://www.cricinfo.com/ci/content/story/1567530.html?ex_cid=OTC-RSS"
 ],
 "first_seen": {
-"https://www.cricinfo.com/ci/content/story/1567530.html?ex_cid=OTC-RSS": 1797577772.494338
+"https://www.wisden.com/cricket-news/cricket-business-report-player-agents-important-than-ever": 1797578046.2886512,
+"https://www.crictracker.com/cricket-news/hyderabad-kingsmen-owner-confirms-mitchell-marshs-84m-contract-paid-in-full-8196/": 1797578046.2886512
 },
 "fb_queue": [
 {
@@ -8076,7 +8077,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1567530.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-18T07:09:55.182233+00:00",
+"last_run": "2026-12-18T07:14:06.288921+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
