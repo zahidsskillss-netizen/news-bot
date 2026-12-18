@@ -1514,10 +1514,7 @@
 "https://www.crictracker.com/social-tracker-cricket/ground-staff-member-collapses-during-sri-lanka-women-vs-australia-women-odi-at-dambulla-3261/",
 "https://www.cricinfo.com/ci/content/story/1567583.html?ex_cid=OTC-RSS"
 ],
-"first_seen": {
-"https://news.google.com/rss/articles/CBMiygFBVV95cUxNVHVBcXVXUjFkaVRMemR3OG1HcHl1eVpZMUY1QW5DZUZhTjBXOUJFbmR1U2ZUVW14YVdwaXhaV3FsYndsdE9mb0ppc2pKTTNiV2NBbDJPWWNXLWRvUFhpbW9uMEZocGNtbVVLT0lvTWRPVkdXTmpKQ2NlbFd0VU1nYjJJQS0tTTJ3c284d1hBNDROS3ZNOG1uUkhIRWpiZW1uX09HQlVmZHplWXZCR2lweXNwOVpWNGs4d0tlVlNIMkItNlN5SFQ5RWpB?oc=5": 1797602388.1507568,
-"https://www.cricinfo.com/ci/content/story/1567583.html?ex_cid=OTC-RSS": 1797602388.1507568
-},
+"first_seen": {},
 "fb_queue": [
 {
 "title": "د ایرلنډ کرکټ ټیم پاکستان ته د سفر لپاره اعلان شو",
@@ -8101,7 +8098,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1567583.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-18T14:00:05.177495+00:00",
+"last_run": "2026-12-18T14:04:13.818693+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
