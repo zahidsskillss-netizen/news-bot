@@ -1052,7 +1052,8 @@
 "https://www.engadget.com/2348801/meta-quest-headsets-3d-movies-peacock/",
 "https://www.engadget.com/2349286/spotify-will-let-you-stream-imported-audio-files-on-other-devices/",
 "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-"https://www.gsmarena.com/galaxy_watch_sleep_apnea_detection_put_to_the_test_in_yearlong_stanford_medicine_study-news-75954.php"
+"https://www.gsmarena.com/galaxy_watch_sleep_apnea_detection_put_to_the_test_in_yearlong_stanford_medicine_study-news-75954.php",
+"https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/"
 ],
 "first_seen": {
 "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/": 1797526508.0624824,
@@ -1083,8 +1084,6 @@
 "https://www.engadget.com/2350286/elizabeth-holmes-seeks-to-overturn-her-conviction-claiming-prosecutors-suppressed-evidence/": 1797601784.901346,
 "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review": 1797602524.2555153,
 "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss": 1797602524.2555153,
-"https://thenextweb.com/news/anthropic-uk-staff-pay-1-2m-average-2025": 1797603245.1820714,
-"https://thenextweb.com/news/tp-link-systems-arqorem-name-change-fcc-routers": 1797604511.9401402,
 "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses": 1797604987.3251007,
 "https://www.gsmarena.com/redmi_pad_3_arrives_with_familiar_looks_and_larger_battery_-news-75974.php": 1797605227.5078013,
 "https://thenextweb.com/news/british-retail-sales-gta-vi-consoles-november-ons": 1797605733.944688,
@@ -1101,7 +1100,10 @@
 "https://www.engadget.com/2350512/chatgpts-voice-mode-can-see-now-too/": 1797610693.0548267,
 "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/": 1797611983.5392914,
 "https://thenextweb.com/news/gemini-helium-replaces-hydrogen-google": 1797612217.1470551,
-"https://thenextweb.com/news/gpt-live-1-2-chatgpt-live-video-screen-sharing": 1797612217.1470551
+"https://thenextweb.com/news/gpt-live-1-2-chatgpt-live-video-screen-sharing": 1797612217.1470551,
+"https://9to5google.com/2026/12/18/deals-pixel-watch-5-best-buy-last-minute-doorbuster-sale/": 1797612939.1390944,
+"https://thenextweb.com/news/inkling-interaction-thinking-machines-real-time-ai": 1797612939.1390944,
+"https://thenextweb.com/news/savitar-enterprises-45m-rmb-capitalworks-utilities-ai": 1797612939.1390944
 },
 "fb_queue": [
 {
@@ -7361,6 +7363,6 @@
 "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
 }
 ],
-"last_run": "2026-12-18T16:51:36.305709+00:00",
+"last_run": "2026-12-18T16:55:39.140040+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
