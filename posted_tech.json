@@ -1070,7 +1070,6 @@
 "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day": 1797595378.6563826,
 "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban": 1797595378.6563826,
 "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/": 1797596131.4999127,
-"https://thenextweb.com/news/google-search-sign-in-page-3-results-scraping": 1797596131.4999127,
 "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss": 1797596895.0587308,
 "https://thenextweb.com/news/block-cash-app-settlement-964m-doj-money-laundering": 1797597376.9556844,
 "https://9to5google.com/2026/12/18/pixel-11a-may-have-just-been-leaked-by-an-australian-electronics-store/": 1797598337.4119997,
@@ -1089,8 +1088,7 @@
 "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss": 1797602524.2555153,
 "https://thenextweb.com/news/anthropic-uk-staff-pay-1-2m-average-2025": 1797603245.1820714,
 "https://thenextweb.com/news/nvidia-neoclouds-export-controls-vet-downstream-customers-cnbc": 1797603245.1820714,
-"https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date": 1797603728.576836,
-"https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak": 1797603728.576836
+"https://thenextweb.com/news/tp-link-systems-arqorem-name-change-fcc-routers": 1797604511.9401402
 },
 "fb_queue": [
 {
@@ -7316,6 +7314,6 @@
 "link": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak"
 }
 ],
-"last_run": "2026-12-18T14:31:04.062565+00:00",
+"last_run": "2026-12-18T14:35:11.941203+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
