@@ -1467,9 +1467,7 @@
 "https://www.crictracker.com/cricket-previews/india-vs-sri-lanka-2026-3rd-odi-preview/",
 "https://www.cricinfo.com/ci/content/story/1567532.html?ex_cid=OTC-RSS"
 ],
-"first_seen": {
-"https://www.cricinfo.com/ci/content/story/1567532.html?ex_cid=OTC-RSS": 1797579564.6836948
-},
+"first_seen": {},
 "fb_queue": [
 {
 "title": "د افغان لوبغاړو په انګلستان لیګ کې برخه له خطر سره مخ",
@@ -8076,7 +8074,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1567532.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-18T07:39:37.324684+00:00",
+"last_run": "2026-12-18T07:43:40.133817+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
