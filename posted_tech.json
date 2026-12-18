@@ -1059,7 +1059,8 @@
 "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
 "https://www.gsmarena.com/samsung_and_nvidia_team_up_to_bring_hdr10_gaming_to_the_cloud-news-75975.php",
 "https://9to5google.com/2026/12/18/google-pixel-tablet-2-pen-keyboard-leak/",
-"https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/"
+"https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+"https://www.gsmarena.com/oneplus_turbo_7_is_official_with_a_10000mah_battery-news-75960.php"
 ],
 "first_seen": {
 "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/": 1797530658.9194355,
@@ -1111,7 +1112,9 @@
 "https://thenextweb.com/news/amazon-fauna-sprout-humanoid-hundreds-shipped-demo": 1797614425.3753762,
 "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/": 1797614770.7261631,
 "https://9to5google.com/2026/12/18/the-sideload-054-the-open-source-future-of-reading/": 1797615261.5560875,
-"https://thenextweb.com/news/nemesiis-governments-confirm-break-ins-luxembourg-austria": 1797615261.5560875
+"https://thenextweb.com/news/nemesiis-governments-confirm-break-ins-luxembourg-austria": 1797615261.5560875,
+"https://www.engadget.com/2344346/graphics-card-how-hot-is-too-hot/": 1797616237.3270335,
+"https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/": 1797616237.3270335
 },
 "fb_queue": [
 {
@@ -7392,6 +7395,6 @@
 "link": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/"
 }
 ],
-"last_run": "2026-12-18T17:46:39.106324+00:00",
+"last_run": "2026-12-18T17:50:37.327875+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
