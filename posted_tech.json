@@ -1065,11 +1065,12 @@
 "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
 "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
 "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-"https://www.engadget.com/2349565/samsung-revealed-some-techy-kitchen-appliances-ahead-of-ces/"
+"https://www.engadget.com/2349565/samsung-revealed-some-techy-kitchen-appliances-ahead-of-ces/",
+"https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
+"https://thenextweb.com/news/renfe-data-breach-passwords-mas-renfe-december",
+"https://thenextweb.com/news/google-humboldt-cable-chile-approval-china-cable-frozen"
 ],
 "first_seen": {
-"https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/": 1797531132.6939542,
-"https://www.engadget.com/2349565/samsung-revealed-some-techy-kitchen-appliances-ahead-of-ces/": 1797531397.7707992,
 "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/": 1797533589.038158,
 "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/": 1797534302.961699,
 "https://www.gsmarena.com/ipad_mini_2026_teardown_reveals_moderately_repairable_design_-news-75969.php": 1797592211.2535386,
@@ -1095,12 +1096,10 @@
 "https://www.engadget.com/2344699/when-two-drives-better-than-one-pc/": 1797609008.8971112,
 "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/": 1797609008.8971112,
 "https://www.gsmarena.com/itel_is_bringing_a_familiar_phone_case_feature_to_its_upcoming_atom_series-news-75977.php": 1797609248.801151,
-"https://thenextweb.com/news/crux-series-c-100m-clean-energy-financing-ai": 1797609248.801151,
 "https://9to5google.com/2026/12/18/gemini-helium/": 1797609728.3490129,
 "https://www.engadget.com/2350512/chatgpts-voice-mode-can-see-now-too/": 1797610693.0548267,
 "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/": 1797611983.5392914,
 "https://thenextweb.com/news/gemini-helium-replaces-hydrogen-google": 1797612217.1470551,
-"https://thenextweb.com/news/gpt-live-1-2-chatgpt-live-video-screen-sharing": 1797612217.1470551,
 "https://9to5google.com/2026/12/18/deals-pixel-watch-5-best-buy-last-minute-doorbuster-sale/": 1797612939.1390944,
 "https://thenextweb.com/news/inkling-interaction-thinking-machines-real-time-ai": 1797612939.1390944,
 "https://thenextweb.com/news/savitar-enterprises-45m-rmb-capitalworks-utilities-ai": 1797612939.1390944,
@@ -1116,15 +1115,11 @@
 "https://www.engadget.com/2344346/graphics-card-how-hot-is-too-hot/": 1797616237.3270335,
 "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/": 1797616237.3270335,
 "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/": 1797616984.3177624,
-"https://thenextweb.com/news/nol8-jason-brushe-ai-governance-guardrails-interview": 1797617227.44753
+"https://thenextweb.com/news/nol8-jason-brushe-ai-governance-guardrails-interview": 1797617227.44753,
+"https://thenextweb.com/news/renfe-data-breach-passwords-mas-renfe-december": 1797617731.7581656,
+"https://thenextweb.com/news/google-humboldt-cable-chile-approval-china-cable-frozen": 1797617731.7581656
 },
 "fb_queue": [
-{
-"title": "برتانیا د خپلې مصنوعي ځیرکتیا او چپونو جوړولو پلان اعلان کړ",
-"summary": "برتانیا د راتلونکو لسو کلونو لپاره یو نوی پلان اعلان کړی، چې موخه یې په دغه هېواد کې د مصنوعي ځیرکتیا او پرمختللو چپونو خپلواک تولید دی. د حکومت په وینا، برتانیا غواړي په دې برخه کې پر نورو هېوادونو خپله اتکا پای ته ورسوي او د نړۍ مخکښو هېوادونو ته ځان ورسوي. د یاد شوي پلان مهم ټکي په لاندې ډول دي:\n\n▫️ د حکومت لخوا به په برتانوي مصنوعي ځیرکتیا شرکتونو او پروژو کې پانګونه کېږي او په دولتي قراردادونو کې به کورنیو ټکنالوژیو ته لومړیتوب ورکول کېږي.\n▫️ په هېواد کې به نوي ډیټا سنټرونه جوړ شي، ترڅو د روغتیايي سکتور په ګډون دولتي ادارو ته خوندي او چټک ډیجیټل خدمتونه برابر کړي.\n▫️ د چپ جوړولو او ټکنالوژۍ نوي مرکزونه به د سکاتلنډ، ویلز او شمالي ايرلنډ په ګډون په بېلابېلو سیمو کې پرانیستل شي.\n▫️ په دولتي او عامه خدمتونو کې به د مصنوعي ځیرکتیا کارول ډېر شي، خو که په کومې پرېکړې کې AI ونډه ولري، خلکو ته به په دې اړه روښانه معلومات او د ستونزو د حل لارې ورکول کېږي.\n▫️ د پولیسو او امنیتي ادارو لخوا به د مصنوعي ځیرکتیا د کارولو لپاره ځانګړی عامه راجستر جوړېږي او قوانین به یې نور هم روښانه شي.\n\nپایله کې، برتانیا هڅه کوي د دې ستراتیژیک پلان په تطبیق سره د ټکنالوژۍ او مصنوعي ځیرکتیا په برخه کې خپله راتلونکې خوندي کړي او کورني تولیدات پیاوړي کړي.",
-"img": "https://media.thenextweb.com/2026/12/andy-burnham-crimea-conference-guildhall.jpg",
-"source": "The Next Web"
-},
 {
 "title": "نیوزویک پر اوپن‌ای‌اي د کاپي‌رایټ قضایي دعوه وکړه",
 "summary": "نړیوالې رسنۍ «نیوزویک» او دریو اړوندو شرکتونو په منهاتن کې پر اوپن‌ای‌اي شرکت د کاپي‌رایټ د سرغړونې قضایي دعوه ثبت کړه. دغه راپور د رسنیو د کارکوونکو او خپرونو د حقونو د ژغورلو لپاره پیل شوی دی.\n\n▫️ د دعوې پر بنسټ، د اوپن‌ای‌اي لویې ژبنۍ ماډلونه د رسنیو له اجازې پرته د دوی له لیکنو او مقالو څخه په استفادې روزل شوي دي.\n▫️ په دې قضیه کې د مستقیمې کاپي‌رایټ سرغړونې، د حقونو د خبرتیاوو لرې کولو او نورو مواردو په اړه شکایت شوی دی.\n▫️ نیوزویک یوازې د تاوان غوښتنه نه کوي، بلکې غواړي چې د دوی خپور شوی محتوا دې د چیټ‌جی‌پي‌ټي له لارې ونه لټول شي او اړوند ډیټاسېټونه دې له منځه یووړل شي.\n▫️ د یاد شرکت مشر ویلي چې دا د رسنیو د صنعت لپاره یو لوی ګواښ دی او د کیفیت لرونکي ژورنالیزم پر اقتصادي بنسټونو اغېزه کوي.\n▫️ دا په روان کال کې د مصنوعي ځیرکتیا پر شرکتونو سلتمه او په ټولیزه توګه ۱۷۶مه د کاپي‌رایټ قضایي دعوه ده چې ثبتېږي.\n\nپه پای کې به محکمه پرېکړه وکړي چې ایا دا قضیه به له نورو ورته قضیو سره یوځای شي که نه، او د دې قضیې پایلې به د ټکنالوژۍ او رسنیو پر راتلونکې ژوره اغېزه ولري.",
@@ -1298,9 +1293,15 @@
 "summary": "د «اډوانسډ ایم ډي» په نوم د روغتیايي خدمتونو شرکت خپل آنلاین سیستمونه د امنیتي اندېښنو له امله د لنډ وخت لپاره بند کړي دي. دا سافټویر په امریکا کې د ۱۴ زرو څخه زیاتو روغتیايي مرکزونو شاوخوا ۶۵ زره ډاکټرانو او کارکوونکو لخوا کارول کېږي. د دغه تخنیکي ستونزې له امله د ناروغانو د برېښنايي دوتنو، آنلاین نسخو لیکلو، د لیدنې وختونو او نورو اړینو خدمتونو سیستمونه هم له کاره لوېدلي دي. \n\n▫️ د شرکت د معلوماتو له مخې، ستونزه د چهارشنبې په ورځ، د ډسمبر په ۱۶مه پیل شوه او د څېړنو په ترڅ کې سیستمونه په خپله ودرول شول.\n▫️ د کار د دوام لپاره، اغېزمنو ډاکټرانو په ردېټ پاڼه کې پرېکړه کړې چې مهالوېشونه چاپ کړي، په ګوګل ډاکس کې یادښتونه وڅاري او د لنډ مهال لپاره له نورو بدیلو لارو کار واخلي.\n▫️ د رېډوکس په نوم بل روغتیايي بنسټ هم د احتیاط په توګه خپلې اړیکې له دې سیستم سره لنډې کړې دي.\n▫️ تر اوسه د سیستمونو د بیا فعالېدو دقیق وخت نه دی ښودل شوی، خو تخنیکي ټیمونه پرې په چټکۍ سره کار کوي.\n\nپه پای کې، په دې وروستیو کې په ډېری مهمو بنسټونو سایبري بریدونه زیات شوي چې ځینې شرکتونه د خپلو مالوماتو د ساتنې لپاره خپله سیستمونه په خپله بندوي.",
 "img": "https://techcrunch.com/wp-content/uploads/2024/01/GettyImages-1424868032.jpg?resize=1200,800",
 "source": "TechCrunch"
+},
+{
+"title": "ګوګل له چيلي تر اسټرالیا د سمندر لاندې کیبل بشپړوي",
+"summary": "ګوګل په چيلي کې د «همبولټ» په نوم د سمندر لاندې نوي انټرنېټي کیبل د غځولو لپاره وروستي دولتي پونتونه ترلاسه کړل. دا ۱۴۸۰۰ کیلومتره اوږد کیبل به د سویلي امریکا او اسيا-پاسفیک سیمې ترمنځ لومړنی مستقیم ارتباط جوړ کړي، چې د پلان له مخې به د ۲۰۲۷ کال په ډسمبر کې په کار پیل وکړي. \n\n▫️ د دې پروژې نږدې ۹۹ سلنه برخه د ګوګل په واک کې ده او پاتې برخه یې د چيلي دولتي شرکت «ډیسارولو پايس» لري.\n▫️ کیبل له چيلي څخه د فرانسوي پولینیشیا له لارې تر اسټرالیا (سیدني) پورې غځېږي او لګښت یې تر ۳۰۰ ډالرو پورې اتمان شوی دی.\n▫️ د دې تر څنګ، چيلي د چین په ملاتړ د بل سیال کیبل پروژه چې غوښتل یې چيلي له هانګ کانګ سره وتړي، ځنډولې ده؛ ځکه د امریکا متحده ایالاتو پرې کلک مخالفت کړی و.\n▫️ ګوګل سربیره پر دې په نورو سیمو لکه له لاتینې امریکا تر فلوریډا او له افریقا تر اسټرالیا هم د نویو سمندري کیبلونو په غځولو کار کوي.\n\nپه پای کې، د همبولټ کیبل بشپړېدل به د سویلي امریکا او اسیا ترمنځ د انټرنېټ چټکتیا او اړیکې په لویه کچه پیاوړې کړي.",
+"img": "https://media.thenextweb.com/2026/10/google-headquarters-glass-facade-logo-birch-tree.jpg",
+"source": "The Next Web"
 }
 ],
-"last_post_ts": 1797614530.5767677,
+"last_post_ts": 1797617779.599217,
 "titles": [
 [
 "AI",
@@ -5297,22 +5298,28 @@
 "سافټویر",
 "ستونزې",
 "ډي"
+],
+[
+"Australia",
+"Chile",
+"Google",
+"Humboldt",
+"approval",
+"cable",
+"final",
+"wins"
+],
+[
+"اسټرالیا",
+"بشپړوي",
+"سمندر",
+"لاندې",
+"چيلي",
+"کیبل",
+"ګوګل"
 ]
 ],
 "log": [
-{
-"t": "2026-12-07T19:11:10.863092+00:00",
-"title": "میټا خپل «ویلوکس» ډیټا انجن لینوکس بنسټ ته وسپارله",
-"summary": "د ټکنالوژۍ په نړۍ کې، د میټا (Meta) شرکت خپله د «ویلوکس» (Velox) په نوم د ډیټا پروسس کولو پرانیستې سرچینې (open-source) انجن د لینوکس بنسټ (Linux Foundation) ته ډالۍ کړی دی، او ټاکل شوې چې دا بنسټ د دې پروژې د سمبالولو لپاره یو ځانګړی بنسټ جوړ کړي. دا خبر په جاپان کې د پرانیستې سرچینې په غونډه کې اعلان شو. \n\n▫️ ویلوکس یو (C++) سافټویر دی چې د ډیټا د لټون او پروسس کولو اصلي کارونه لکه یوځای کول او په ترتیب کول سر ته رسوي.\n▫️ لوی شرکتونه لکه ګوګل، مایکرو سافټ، آی‌بی‌اېم، ان‌وي‌ډیا، اوبر او انټ ګروپ اوس د دې ملاتړ کوي او په خپلو ډیټا سیسټمونو کې یې کاروي.\n▫️ میټا دا انجن په ۲۰۲۰ کال کې جوړ کړی و او په ۲۰۲۲ کال کې یې د هرچا لپاره خلاص کړی و، خو تر دې دمه د میټا په خپله پاڼه کې و.\n▫️ د لینوکس بنسټ تر دې مخکې هم د مصنوعي ځیرکتیا او نورو تخنیکي پروژو لپاره ورته بنسټونه جوړ کړي دي.\n\nپه پای کې، د دې کار موخه د پروژې لپاره د یوې خوندي، بې‌طرفه او د باور وړ فضا جوړول دي ترڅو ټولو شرکتونو ته په مساوي توګه په لاس کې وي.",
-"img": "https://media.thenextweb.com/2026/12/linux-foundation-velox-foundation-announcement-card.jpg",
-"imgs": [
-"https://media.thenextweb.com/2026/12/linux-foundation-velox-foundation-announcement-card.jpg",
-"https://media.thenextweb.com/2026/12/linux-foundation-velox-foundation-announcement-card.avif"
-],
-"source": "The Next Web",
-"cat": "ټکنالوژي",
-"link": "https://thenextweb.com/news/meta-velox-linux-foundation-velox-foundation"
-},
 {
 "t": "2026-12-13T06:37:00.275716+00:00",
 "title": "د سامسنګ په نوې آی‌او کې د واټساپ غږیزو مکالمو د ریکارډ کولو ځانګړتیا",
@@ -7395,8 +7402,21 @@
 "source": "TechCrunch",
 "cat": "روغتیا",
 "link": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/"
+},
+{
+"t": "2026-12-18T18:16:19.599255+00:00",
+"title": "ګوګل له چيلي تر اسټرالیا د سمندر لاندې کیبل بشپړوي",
+"summary": "ګوګل په چيلي کې د «همبولټ» په نوم د سمندر لاندې نوي انټرنېټي کیبل د غځولو لپاره وروستي دولتي پونتونه ترلاسه کړل. دا ۱۴۸۰۰ کیلومتره اوږد کیبل به د سویلي امریکا او اسيا-پاسفیک سیمې ترمنځ لومړنی مستقیم ارتباط جوړ کړي، چې د پلان له مخې به د ۲۰۲۷ کال په ډسمبر کې په کار پیل وکړي. \n\n▫️ د دې پروژې نږدې ۹۹ سلنه برخه د ګوګل په واک کې ده او پاتې برخه یې د چيلي دولتي شرکت «ډیسارولو پايس» لري.\n▫️ کیبل له چيلي څخه د فرانسوي پولینیشیا له لارې تر اسټرالیا (سیدني) پورې غځېږي او لګښت یې تر ۳۰۰ ډالرو پورې اتمان شوی دی.\n▫️ د دې تر څنګ، چيلي د چین په ملاتړ د بل سیال کیبل پروژه چې غوښتل یې چيلي له هانګ کانګ سره وتړي، ځنډولې ده؛ ځکه د امریکا متحده ایالاتو پرې کلک مخالفت کړی و.\n▫️ ګوګل سربیره پر دې په نورو سیمو لکه له لاتینې امریکا تر فلوریډا او له افریقا تر اسټرالیا هم د نویو سمندري کیبلونو په غځولو کار کوي.\n\nپه پای کې، د همبولټ کیبل بشپړېدل به د سویلي امریکا او اسیا ترمنځ د انټرنېټ چټکتیا او اړیکې په لویه کچه پیاوړې کړي.",
+"img": "https://media.thenextweb.com/2026/10/google-headquarters-glass-facade-logo-birch-tree.jpg",
+"imgs": [
+"https://media.thenextweb.com/2026/10/google-headquarters-glass-facade-logo-birch-tree.jpg",
+"https://media.thenextweb.com/2026/10/google-headquarters-glass-facade-logo-birch-tree.avif"
+],
+"source": "The Next Web",
+"cat": "ټکنالوژي",
+"link": "https://thenextweb.com/news/google-humboldt-cable-chile-approval-china-cable-frozen"
 }
 ],
-"last_run": "2026-12-18T18:11:09.379536+00:00",
+"last_run": "2026-12-18T18:16:19.604306+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
