@@ -1106,13 +1106,11 @@
 "https://thenextweb.com/news/savitar-enterprises-45m-rmb-capitalworks-utilities-ai": 1797612939.1390944,
 "https://9to5google.com/2026/12/18/galaxy-s26-ultra-long-term-look-the-year-samsung-settled-video/": 1797613438.789337,
 "https://thenextweb.com/news/bridge-data-centres-zenlayer-megaspeed-malaysia-bloomberg": 1797613438.789337,
-"https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/": 1797613681.8962343,
-"https://9to5google.com/2026/12/18/google-pixel-tablet-2-pen-keyboard-leak/": 1797613681.8962343,
 "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/": 1797613681.8962343,
 "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/": 1797613681.8962343,
-"https://www.gsmarena.com/samsung_and_nvidia_team_up_to_bring_hdr10_gaming_to_the_cloud-news-75975.php": 1797614425.3753762,
 "https://thenextweb.com/news/gpt-6-3-astra-elliptic-curve-attack-kaiyi-zhang": 1797614425.3753762,
-"https://thenextweb.com/news/amazon-fauna-sprout-humanoid-hundreds-shipped-demo": 1797614425.3753762
+"https://thenextweb.com/news/amazon-fauna-sprout-humanoid-hundreds-shipped-demo": 1797614425.3753762,
+"https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/": 1797614770.7261631
 },
 "fb_queue": [
 {
@@ -7393,6 +7391,6 @@
 "link": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/"
 }
 ],
-"last_run": "2026-12-18T17:22:10.582692+00:00",
+"last_run": "2026-12-18T17:26:10.727330+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
