@@ -1033,11 +1033,11 @@
 "https://www.gsmarena.com/report_galaxy_z_trifold_2_will_bring_shorter_and_wider_display-news-75945.php",
 "https://thenextweb.com/news/perplexity-for-engineering-coding-agent-claude-code-codex",
 "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
-"https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss"
+"https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
+"https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/"
 ],
 "first_seen": {
 "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss": 1797505821.0361433,
-"https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss": 1797511348.8942206,
 "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/": 1797514274.4469032,
 "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/": 1797516926.2486935,
 "https://9to5google.com/2026/12/17/motorola-ma2-review-wireless-android-auto-adapter/": 1797517901.125282,
@@ -1077,7 +1077,9 @@
 "https://9to5google.com/2026/12/18/pixel-11a-may-have-just-been-leaked-by-an-australian-electronics-store/": 1797598337.4119997,
 "https://thenextweb.com/news/lutnick-chip-location-verification-rule-china-huang-investigation": 1797598577.463064,
 "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses": 1797598828.2756941,
-"https://www.engadget.com/2345821/foldable-phones-finally-went-mainstream-in-2026/": 1797599070.830304
+"https://www.engadget.com/2345821/foldable-phones-finally-went-mainstream-in-2026/": 1797599070.830304,
+"https://www.sciencedaily.com/releases/2026/12/261215225746.htm": 1797599557.5540013,
+"https://www.sciencedaily.com/releases/2026/12/261213035442.htm": 1797599557.5540013
 },
 "fb_queue": [
 {
@@ -7267,6 +7269,6 @@
 "link": "https://thenextweb.com/news/perplexity-for-engineering-coding-agent-claude-code-codex"
 }
 ],
-"last_run": "2026-12-18T13:08:36.562054+00:00",
+"last_run": "2026-12-18T13:12:37.554632+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
