@@ -1533,7 +1533,9 @@
 "https://www.bbc.co.uk/sounds/play/p0pv1m2y?at_medium=RSS&at_campaign=rss",
 "https://www.cricinfo.com/ci/content/story/1567607.html?ex_cid=OTC-RSS"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo?at_medium=RSS&at_campaign=rss": 1797623145.6411178
+},
 "fb_queue": [
 {
 "title": "د حیدراباد کینګزمین مالک د مېچل مارش ۸.۴ میلیونه ډالر ورکړي دي",
@@ -8120,7 +8122,7 @@
 "link": "https://www.crictracker.com/cricket-news/shai-hope-was-a-steal-varun-aaron-on-srhs-58-crore-hope-hetmyer-double/"
 }
 ],
-"last_run": "2026-12-18T19:41:35.863941+00:00",
+"last_run": "2026-12-18T19:46:09.877675+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
