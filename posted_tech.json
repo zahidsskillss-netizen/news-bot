@@ -1088,7 +1088,8 @@
 "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss": 1797602524.2555153,
 "https://thenextweb.com/news/anthropic-uk-staff-pay-1-2m-average-2025": 1797603245.1820714,
 "https://thenextweb.com/news/nvidia-neoclouds-export-controls-vet-downstream-customers-cnbc": 1797603245.1820714,
-"https://thenextweb.com/news/tp-link-systems-arqorem-name-change-fcc-routers": 1797604511.9401402
+"https://thenextweb.com/news/tp-link-systems-arqorem-name-change-fcc-routers": 1797604511.9401402,
+"https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses": 1797604987.3251007
 },
 "fb_queue": [
 {
@@ -7314,6 +7315,6 @@
 "link": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak"
 }
 ],
-"last_run": "2026-12-18T14:39:09.511078+00:00",
+"last_run": "2026-12-18T14:43:07.325785+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
