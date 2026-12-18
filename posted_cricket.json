@@ -1505,9 +1505,12 @@
 "https://www.crictracker.com/cricket-analysis/ipl-2027-pbkss-predicted-playing-xi-after-the-auction-6315/",
 "https://www.crictracker.com/cricket-appeal/ipl-2027-lsgs-predicted-playing-xi-after-the-auction-4213/",
 "https://www.crictracker.com/cricket-appeal/top-10-youngest-players-in-ipl-2027/",
-"https://www.wisden.com/cricket-videos/andre-fletcher-t20-crickets-underrated-six-hitting-machine"
+"https://www.wisden.com/cricket-videos/andre-fletcher-t20-crickets-underrated-six-hitting-machine",
+"https://www.crictracker.com/cricket-analysis/ipl-2027-dcs-predicted-playing-xi-after-the-auction-2291/"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.crictracker.com/cricket-analysis/ipl-2027-dcs-predicted-playing-xi-after-the-auction-2291/": 1797598854.61789
+},
 "fb_queue": [
 {
 "title": "پنجاب د مارکو جانسن پر پرېکړه د قانوني اقدام خبر ورکړ",
@@ -8077,7 +8080,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1567579.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-18T12:56:41.197982+00:00",
+"last_run": "2026-12-18T13:00:54.618282+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
