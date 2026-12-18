@@ -1089,7 +1089,6 @@
 "https://www.gsmarena.com/ipad_mini_2026_teardown_reveals_moderately_repairable_design_-news-75969.php": 1797592211.2535386,
 "https://www.engadget.com/2350237/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/": 1797593659.6046135,
 "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying": 1797595378.6563826,
-"https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day": 1797595378.6563826,
 "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/": 1797596131.4999127,
 "https://9to5google.com/2026/12/18/pixel-11a-may-have-just-been-leaked-by-an-australian-electronics-store/": 1797598337.4119997,
 "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses": 1797598828.2756941,
@@ -1137,7 +1136,8 @@
 "https://www.engadget.com/2344784/why-you-shouldnt-trust-every-captcha/": 1797627946.9615846,
 "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/": 1797631478.7044249,
 "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/": 1797632437.5485454,
-"https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/": 1797633161.0632975
+"https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/": 1797633161.0632975,
+"https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust": 1797633643.3719776
 },
 "fb_queue": [
 {
@@ -7438,6 +7438,6 @@
 "link": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/"
 }
 ],
-"last_run": "2026-12-18T22:36:41.469583+00:00",
+"last_run": "2026-12-18T22:40:43.372731+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
