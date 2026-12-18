@@ -1043,7 +1043,12 @@
 "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
 "https://www.gsmarena.com/oneplus_turbo_7_pro_announced_with_snapdragon_8_gen_5_and_a_case_with_a_cooling_fan-news-75956.php",
 "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
-"https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak"
+"https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
+"https://www.gsmarena.com/internal_reports_suggest_apples_vision_pro_is_done_for-news-75950.php",
+"https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
+"https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+"https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
+"https://thenextweb.com/news/mercor-hack-anthropic-pauses-work-foody-confirms"
 ],
 "first_seen": {
 "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/": 1797523367.9596364,
@@ -1072,7 +1077,6 @@
 "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/": 1797596131.4999127,
 "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss": 1797596895.0587308,
 "https://9to5google.com/2026/12/18/pixel-11a-may-have-just-been-leaked-by-an-australian-electronics-store/": 1797598337.4119997,
-"https://thenextweb.com/news/lutnick-chip-location-verification-rule-china-huang-investigation": 1797598577.463064,
 "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses": 1797598828.2756941,
 "https://www.engadget.com/2345821/foldable-phones-finally-went-mainstream-in-2026/": 1797599070.830304,
 "https://www.sciencedaily.com/releases/2026/12/261215225746.htm": 1797599557.5540013,
@@ -1093,15 +1097,12 @@
 "https://thenextweb.com/news/british-retail-sales-gta-vi-consoles-november-ons": 1797605733.944688,
 "https://9to5google.com/2026/12/18/iphone-screen-protectors-work-perfectly-on-the-honor-magic-9-pro-max-and-thats-hilariously-amazing/": 1797606218.3838282,
 "https://thenextweb.com/news/lionsbot-series-b2-84-4m-freudenberg-cleaning-robots": 1797606218.3838282,
-"https://www.theverge.com/entertainment/1059072/007-first-light-sequel": 1797607186.312877
+"https://www.theverge.com/entertainment/1059072/007-first-light-sequel": 1797607186.312877,
+"https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale": 1797607723.4856727,
+"https://9to5google.com/2026/12/18/motorola-signature-27-carrier-problem/": 1797607723.4856727,
+"https://thenextweb.com/news/mercor-hack-anthropic-pauses-work-foody-confirms": 1797607723.4856727
 },
 "fb_queue": [
-{
-"title": "د اروپا د فضا ادارې خپلواک فضا ته د تللو پروګرام پیل کړ",
-"summary": "د اروپا د فضا ادارې (ESA) غړو هېوادونو په خپله وروستۍ غونډه کې پرېکړه وکړه چې د فضا په برخه کې د خپلواکۍ ترلاسه کولو لپاره کار پیل کړي، تر څو په راتلونکو لسو کلونو کې خپل خلک په خپلو وسیلو فضا ته واستوي. د دې موخې لپاره، یادې ادارې د ۲۶۰ میلیونو یورو (شاوخوا ۲۷۷ میلیون ډالرو) په بدلولو سره نوې پروژې پیل کړې دي، چې تر ټولو مهمه برخه یې د یوې داسې فضایي وسیلې جوړول دي چې انسانان د ځمکې ټیټ مدار ته انتقال کړي.\n\n▫️ د دې بودیجې شاوخوا ۱۰۰ میلیون یورو به د فضایي بېړۍ د ډیزاین، د الوتنې د ناورین پر مهال د خوندیتوب سیسټمونو او د اروپا په راکټونو کې د کارولو په برخه کې ولګول شي.\n▫️ د پاتې پیسو یوه برخه به د جاپان په مرسته د سپوږمۍ لپاره د یو نوي رباتیک لینډر په جوړولو او د ناسا د اوریون فضایي بېړۍ لپاره د تجهیزاتو په چټک تولید کې مصرف شي.\n▫️ د اروپا د فضا اداره پلان لري چې په راتلونکو دوو کلونو کې په دې برخه کې خپلې هڅې چټکې کړي او د ایرین ۶ په نوم راکټ څخه په استفادې سره خپلې فضايي بېړۍ وزموي.\n\nپه پای کې، د اروپا د فضا ادارې چارواکي په دې باور دي چې که څه هم په خپلو پښو درېدل او په فضا کې بشپړه خپلواکي ترلاسه کول یو لوی ننګونکی کار دی، خو د دوی پوهه او د فضا په برخه کې شته صنعتي وړتیاوې دا ممکنه کوي چې اروپا په راتلونکي کې په خپلو لورو فضا ته د خلکو د لېږلو په برخه کې پر نورو اتکا کمه کړي.",
-"img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/More_power_first_Ariane_6_with_four_boosters_launched-2-1152x648-1797461382.jpg",
-"source": "Ars Technica"
-},
 {
 "title": "ټیک ټوک د روږدونکې طراحۍ له امله جریمه شو",
 "summary": "اروپايي ټولنې د «ټیک ټوک» (TikTok) اپلیکېشن د روږدونکو ځانګړتیاو له امله په ۱.۹۱ میلیارد یورو (شاوخوا ۱.۶ میلیارد ډالره) ریکارډ جریمه کړی دی. د اروپايي کمیسیون په وینا، د دې اپلیکېشن بې‌پایه سکرول، په خپله چلېدونکې ویډیوګانې او لنډ کلپونه پر کاروونکو ناوړه اغېز کوي او د دې لامل کېږي چې خلک پرې ډېر وځالیږي. \n\nاروپايي چارواکي وايي، دغه اپلیکېشن د قمار د ماشین په څېر کار کوي چې ان کوچنیان هم ورته په اسانۍ لاسرسی لري. د دې پرېکړې له مخې، ټیک ټوک باید خپل ډیزاین بدل کړي، د کارولو اغېزمنې پولې وټاکي او د زیان رسونکو ځانګړتیاو مخه ونیسي. \n\n▫️ د کمیسیون د معلوماتو له مخې، ۱۵ سلنه ماشومان هره ورځ له څلورو ساعتونو ډېر وخت په دې اپلیکېشن کې تېروي.\n▫️ ټیک ټوک تر ۲۰۲۷ کال د مۍ تر پای پورې وخت لري چې خپلې ستونزې هوارې کړي او د بې‌پایه سکرول په څېر ځانګړتیاوې لرې کړي.\n▫️ د دې اپلیکېشن د وخت محدودولو اوسني وسایل هومره اغېزمن نه دي چې خلک پرې خپل وخت سم مدیریت کړي.\n\nپه پای کې، که ټیک ټوک پر وخت یاد شوي بندیزونه او بدلونونه ونه مني، ممکن له نورو درنو مالي جریمو سره مخ شي.",
@@ -1275,9 +1276,15 @@
 "summary": "▫️ د ګوګل راتلونکي «پېکسل ۱۱اې» (Pixel 11a) موبایل ځانګړتیاوې او مشخصات مخکې له رسمي اعلان څخه په یوه پلورنځي کې افشا شول.\n▫️ په دې نوي موبایل کې به د پخواني «ټینسر جي ۵» پرځای د «ټینسر جي ۶» پیاوړی پروسسر کارول شوی وي چې تر پخوا به یې چټکتیا ډېره وي.\n▫️ دغه موبایل به ۸ جيګابایټ رم ولري او د سکرین رڼا به یې له ۳۰۰۰ نېټس څخه ۳۳۰۰ نېټس ته لوړه شوې ده.\n▫️ په نورو بدلونونو کې یې د سیلفي کیمرې ښه کېدل (د اتوماتیک فوکس سره) او تر ۳۶ ساعتونو پورې د بېټۍ اوږد عمر شامل دي.\n▫️ همدارنګه، دغه موبایل به په شنه، ګلابي، سپین او تور رنګونو کې بازار ته راووځي.\nپه پای کې، که څه هم ګوګل لا تر اوسه دا موبایل په رسمي ډول نه دی معرفي کړی، خو دغه افشا شوي معلومات ښيي چې دا ځل به د پېکسل په دې منځنۍ کچې موبایل کې مهم او په زړه پورې پرمختګونه شوي وي.",
 "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/pixel11a.jpg?quality=90&strip=all&crop=0%2C10.715127532981%2C100%2C78.569744934037&w=1200",
 "source": "The Verge"
+},
+{
+"title": "د «مرکور» شرکت هک شو؛ انتروپیک کارونه ځنډولي",
+"summary": "د مصنوعي ځیرکتیا د روزنیزو معلوماتو لوی سټارټ اپ «مرکور» (Mercor) تایید کړه چې د نومبر په وروستیو کې د دوی پر زیربنا سایبري بر شوی دی. د دې پېښې له امله، د «انتروپیک» (Anthropic) په ګډون ځینو لویو شرکتونو په لنډمهالي توګه د دې شرکت سره خپل کارونه او پروژې ځنډولي دي. \n\n▫️ د مرکور اجراییوي مشر برېندان فوډي وویل چې سایبري برید د دوی د زیربنا یوازې پر یوې کوچنۍ برخې اغېز کړی و او په ۲۴ ساعتونو کې دننه کنټرول شو.\n▫️ انتروپیک ویلي چې تر اوسه یې هېڅ داسې نښه نه ده لیدلې چې وښيي بريد دې د دوی پر ماډلونو یا د پېرودونکو پر معلوماتو اغېز کړی وي.\n▫️ د رپوټونو له مخې، مخکې تر دې ګوګل او اوپن‌ای‌اي هم د همدې امنیتي ستونزې له امله له مرکور سره خپل کارونه په لنډمهالي توګه ځنډولي وو.\n▫️ د مرکور مشر همدارنګه رد کړه چې ګېک چینايي لابراتوارونو ته د امریکايي ماډلونو په کاپي کولو کې کارېدلی، خو زیاته يې کړه چې دوی به روانه میاشت چین ته خپلې چارې پای ته ورسوي.\n\nپه پای کې، مرکور څرګنده کړه چې دوی د خپلو امنیتي سیستمونو د پیاوړتیا لپاره له نامتو سایبري شرکتونو سره کار کوي او تمه لري چې ځنډول شوې پروژې به ژر بېرته پیل شي.",
+"img": "https://media.thenextweb.com/2026/11/data-centre-server-racks-corridor-blue-purple-lights-render.jpg",
+"source": "The Next Web"
 }
 ],
-"last_post_ts": 1797604264.0574267,
+"last_post_ts": 1797607763.8434124,
 "titles": [
 [
 "AI",
@@ -5211,24 +5218,28 @@
 "ځانګړتیاوې",
 "ګوګل",
 "۱۱اې"
+],
+[
+"Anthropic",
+"Forbes",
+"Mercor",
+"also",
+"confirms",
+"hack",
+"paused",
+"reports",
+"work"
+],
+[
+"انتروپیک",
+"شرکت",
+"مرکور",
+"هک",
+"ځنډولي",
+"کارونه"
 ]
 ],
 "log": [
-{
-"t": "2026-12-07T16:32:25.574287+00:00",
-"title": "د آیفون او اپل واچ د نښلونې ستونزې حل لارې",
-"summary": "که ستاسو اپل واچ له آیفون سره نه نښلي، نو ځینې اسانه لارې شته چې مخکې له دې چې د ملاتړ ټیم سره اړیکه ونیسئ، پخپله یې هڅه کولی شئ. د آیفون او ساعت ترمنځ اړیکه د بلوتوث او وای‌فای له لارې کیږي، نو لومړی ډاډ ترلاسه کړئ چې دا دواړه فعال دي او وسایل یو بل ته نږدې دي. \n\n▫️ دواړه وسایل یو ځل بند او بيا یې په همدې ترتیب (لومړی آیفون او بیا ساعت) روشن کړئ.\n▫️ د آیفون د شبکې تنظیمات (Network Settings) له سره عیار کړئ؛ د ترتیباتو (Settings) له لارې جنرال ته لاړ شئ، د ریسیټ په برخه کې د شبکې تنظیمات پاک کړئ.\n▫️ که ساعت له بل آیفون سره پاتې وي، باید له پخواني آیفون څخه د اپل واچ اپلیکېشن له لارې بې‌نښله (Unpair) شي، یا یې په خپله د ساعت له ترتیباتو څخه ټول معلومات پاک کړئ.\n▫️ که سکرین په سپین اپل لوگو ولاړ وي، ډیجیټل تاج (Digital Crown) او غاړې تڼۍ یوځای ونیوئ تر څو ساعت له سره پیل شي.\n▫️ د زړو ساعتونو لپاره د سافټویر اپډېټ تازه کړئ او ساعت په چارج کې وساتئ.\n\nپه پای کې، که پورته ټولې لارې ناکامې شي، ښايي ساعت بند وي یا تخنیکي ستونزه ولري چې بیا باید د اپل ملاتړ ټیم سره خبرې وشي.",
-"img": "https://www.engadget.com/img/gallery/apple-watch-not-pairing-with-your-iphone-try-these-fixes-first/l-intro-1796322668.jpg",
-"imgs": [
-"https://www.engadget.com/img/gallery/apple-watch-not-pairing-with-your-iphone-try-these-fixes-first/l-intro-1796322668.jpg",
-"https://www.engadget.com/img/gallery/apple-watch-not-pairing-with-your-iphone-try-these-fixes-first/intro-1796322668.jpg",
-"https://www.engadget.com/img/gallery/apple-watch-not-pairing-with-your-iphone-try-these-fixes-first/what-if-the-apple-watch-is-paired-to-another-iphone-1796322670.jpg",
-"https://www.engadget.com/img/gallery/apple-watch-not-pairing-with-your-iphone-try-these-fixes-first/if-pairing-did-not-complete-1796322671.jpg"
-],
-"source": "Engadget",
-"cat": "ټکنالوژي",
-"link": "https://www.engadget.com/2335172/apple-watch-not-pairing-to-iphone-fixes/"
-},
 {
 "t": "2026-12-07T17:25:44.397299+00:00",
 "title": "د امازون فایر ټي وي سټیک د وای فای ستونزه",
@@ -7317,8 +7328,21 @@
 "source": "The Verge",
 "cat": "ټکنالوژي",
 "link": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak"
+},
+{
+"t": "2026-12-18T15:29:23.843450+00:00",
+"title": "د «مرکور» شرکت هک شو؛ انتروپیک کارونه ځنډولي",
+"summary": "د مصنوعي ځیرکتیا د روزنیزو معلوماتو لوی سټارټ اپ «مرکور» (Mercor) تایید کړه چې د نومبر په وروستیو کې د دوی پر زیربنا سایبري بر شوی دی. د دې پېښې له امله، د «انتروپیک» (Anthropic) په ګډون ځینو لویو شرکتونو په لنډمهالي توګه د دې شرکت سره خپل کارونه او پروژې ځنډولي دي. \n\n▫️ د مرکور اجراییوي مشر برېندان فوډي وویل چې سایبري برید د دوی د زیربنا یوازې پر یوې کوچنۍ برخې اغېز کړی و او په ۲۴ ساعتونو کې دننه کنټرول شو.\n▫️ انتروپیک ویلي چې تر اوسه یې هېڅ داسې نښه نه ده لیدلې چې وښيي بريد دې د دوی پر ماډلونو یا د پېرودونکو پر معلوماتو اغېز کړی وي.\n▫️ د رپوټونو له مخې، مخکې تر دې ګوګل او اوپن‌ای‌اي هم د همدې امنیتي ستونزې له امله له مرکور سره خپل کارونه په لنډمهالي توګه ځنډولي وو.\n▫️ د مرکور مشر همدارنګه رد کړه چې ګېک چینايي لابراتوارونو ته د امریکايي ماډلونو په کاپي کولو کې کارېدلی، خو زیاته يې کړه چې دوی به روانه میاشت چین ته خپلې چارې پای ته ورسوي.\n\nپه پای کې، مرکور څرګنده کړه چې دوی د خپلو امنیتي سیستمونو د پیاوړتیا لپاره له نامتو سایبري شرکتونو سره کار کوي او تمه لري چې ځنډول شوې پروژې به ژر بېرته پیل شي.",
+"img": "https://media.thenextweb.com/2026/11/data-centre-server-racks-corridor-blue-purple-lights-render.jpg",
+"imgs": [
+"https://media.thenextweb.com/2026/11/data-centre-server-racks-corridor-blue-purple-lights-render.jpg",
+"https://media.thenextweb.com/2026/11/data-centre-server-racks-corridor-blue-purple-lights-render.avif"
+],
+"source": "The Next Web",
+"cat": "ټکنالوژي",
+"link": "https://thenextweb.com/news/mercor-hack-anthropic-pauses-work-foody-confirms"
 }
 ],
-"last_run": "2026-12-18T15:19:46.313945+00:00",
+"last_run": "2026-12-18T15:29:23.849289+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
