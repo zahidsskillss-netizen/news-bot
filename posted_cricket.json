@@ -1521,16 +1521,13 @@
 "https://www.cricinfo.com/ci/content/story/1567599.html?ex_cid=OTC-RSS",
 "https://www.crictracker.com/cricket-news/ca-ceo-todd-greenberg-backs-mitchell-marsh-in-ipl-psl-power-struggle-8742/",
 "https://www.crictracker.com/cricket-news/in-india-he-will-get-baked-kris-srikkanths-verdict-on-sonny-baker-5657/",
-"https://news.google.com/rss/articles/CBMisAFBVV95cUxPLW91OVQzS3YzRmIzTnljSnlHTTlLLW0wcTFfcjNQOHU2VExieEFJSmFLcWxBaUduck1rdTZfM3YwcjI5Vm5SRjVkTm1qYk1BR1JQR0d2S2J1RUFNZ0VtOEd5b3hvdkhPWXduTERyckpUaVVjVDRtOEcwMzRIWDk3WE9OVHoxMy1kWVV1VVQzOXdUVDZqQUk5OEJsSWhsal9FaUh6b19rVG9LUTRzYW9FTA?oc=5"
+"https://news.google.com/rss/articles/CBMisAFBVV95cUxPLW91OVQzS3YzRmIzTnljSnlHTTlLLW0wcTFfcjNQOHU2VExieEFJSmFLcWxBaUduck1rdTZfM3YwcjI5Vm5SRjVkTm1qYk1BR1JQR0d2S2J1RUFNZ0VtOEd5b3hvdkhPWXduTERyckpUaVVjVDRtOEcwMzRIWDk3WE9OVHoxMy1kWVV1VVQzOXdUVDZqQUk5OEJsSWhsal9FaUh6b19rVG9LUTRzYW9FTA?oc=5",
+"https://news.google.com/rss/articles/CBMiT0FVX3lxTE5xR2VnWEwtSHBUbGtGWE5CakRFa3FLT0JEVmFoMXRHZmczaTc5Y3BuM1FOdjdzeURNcDExRXRfamFGR0ppaGhQTGxOSUJJZDA?oc=5"
 ],
-"first_seen": {},
-"fb_queue": [
-{
-"title": "د آی‌پي‌اېل د بنسټیزو بیو لوړولو غوښتنه",
-"summary": "د آی‌پي‌اېل ځینو لوبډلو مسؤلینو د پي‌اېس‌اېل لخوا د پخوانیو نامتو بهرنیو لوبغاړو د جذبولو له امله اندېښنه څرګنده کړې ده. دوی پر دې باور دي چې د نورو لیګونو د سیالۍ له امله باید د آی‌پي‌اېل د معاشونو جوړښت او د لوبغاړو بنسټیزې بیې له سره وارزول شي. د دې غوښتنې موخه د لوړ پوړو لوبغاړو ساتل او د راتلونکو بولیو په ځانګړې توګه د ۲۰۲۸ کال بولۍ لپاره د لوبډلو پیاوړتیا ده. د آی‌پي‌اېل چارواکي اوس د دې مسلې په اړه غور کوي ترڅو د بهرنیو ستورو د وتلو مخه ونیول شي.",
-"img": "http://p.imgci.com/db/PICTURES/CMS/426600/426685.jpg",
-"source": "ESPNcricinfo"
+"first_seen": {
+"https://news.google.com/rss/articles/CBMiT0FVX3lxTE5xR2VnWEwtSHBUbGtGWE5CakRFa3FLT0JEVmFoMXRHZmczaTc5Y3BuM1FOdjdzeURNcDExRXRfamFGR0ppaGhQTGxOSUJJZDA?oc=5": 1797611479.6783357
 },
+"fb_queue": [
 {
 "title": "د سمیټ په زړه پورې کیچ اسټرالیا مخکې کړه",
 "summary": "په یوه تازه کرکټ لوبه کې، سټیو سمیټ یو په زړه پورې او حیرانونکی کیچ واخیست چې د لوبې بڼه یې بدله کړه. د اسټرالیا چټکو او تجربه لرونکو بریدګرو توپ اچونکو لکه مچل سټارک، مایکل نېسر او سکاټ بولنډ په پوره دقت او ځیرکتیا سره توپ اچونه وکړه. د دغو توپ اچونکو کلکې او منظمې توپ اچونې د نیوزیلنډ د بیټنګ پرمختګ او سیالۍ مخنیوی وکړ. د اسټرالیا لوبډلې په دې ښه او بنسټیز پلان سره د سیال ټیم پر وړاندې برلاسۍ وساتله. د یادولو وړ ده چې په دې لوبه کې د اسټرالیا لوبغاړو دواړو برخو (توپ اچونې او فیلډنګ) په زړه پورې وځلېدل. د دې بریا په تر لاسه کولو سره اسټرالیايي لوبډله په میدان کې نوره هم پیاوړې شوه.",
@@ -1704,35 +1701,16 @@
 "summary": "د هند کرکټ پخواني وتلي لوبغاړي کرشن سريکانت د ډهلي کپیټلس لوبډلې لخوا په آی‌پي‌اېل ۲۰۲۷ بولي کې د انګلستان په چټک توپ اچونکي سوني بیکر د لوړې کچې پیسو لګولو په غبرګون کې سختې نیوکې وکړې. نوموړي په ګوا ښار کې د ترسره شوې یادې بولۍ پر مهال د دې لوبډلې پر تګلاره اندېښنه وښوده او زیاته یې کړه چې په هند کې به د دې لوبغاړي کارول ستونزمن وي. یادې فرینچایز د دې پېرلو لپاره تر ټولو زیاته اندازه لګښت کړی دی چې د کرکټ د ځینو شنوونکو له غبرګون سره مخ شوی دی. د سريکانت په خبره، په دغو سیالیو کې د لوبغاړو پر انتخاب باید ډېر احتیاط وشي. تر دې مخکې هم د ځینو نورو لوبډلو پر استازولیو او د لوبغاړو پر بیو ورته نقدونه شوي وو. تمه ده چې دغه چټک توپ اچونکی به په راتلونکو سیالیو کې د خپلې نوې لوبډلې لپاره د لوبېدو چانس ترلاسه کړي.",
 "img": "https://media.crictracker.com/media/attachments/1797142789942_FotoJet-(1).jpeg",
 "source": "CricTracker"
+},
+{
+"title": "په خوست کې د شپږیزې ۱۱م پړاو پیل شو",
+"summary": "د افغانستان په کورنیو کرکټ سیالیو کې د شپږیزې لیګ یوولسم پړاو په رسمي توګه په خوست ولایت کې پیل شو. په دغه لوب لړۍ کې به د هېواد په کچه پیاوړي لوبغاړي د خپلو لوبډلو ترمنځ د بریا لپاره د سیالۍ ډګر ته ووځي. د یاد لیګ موخه په ولایتونو کې د کرکټ وده او د نویو ځوانو څېرو موندل دي. مسؤولین هیله مند دي چې سږنۍ سیالۍ به د تېر په پرتله په خورا لوړ کیفیت او په زړه پورې ډول تر تر سره شي. په دې سیالیو کې ګڼ شمېر نندارچیان د خپلو خوشې لوبډلو د تشویق لپاره لوبغالي ته ورغلي دي. د یادونې وړ ده چې دا لیګ د افغانستان د کرکټ بورډ په مالي او تخنیکي ملاتړ تر سره کېږي.",
+"img": "https://thekabultribune.com/storage/uploads/post/6a44bf44e7b11_1782890308.jpg",
+"source": "thekabultribune.com"
 }
 ],
-"last_post_ts": 1797609479.1161468,
+"last_post_ts": 1797611503.1108925,
 "titles": [
-[
-"2026",
-"Indian",
-"SMAT",
-"Top",
-"comeback",
-"good",
-"make",
-"performances",
-"players",
-"who"
-],
-[
-"امکان",
-"بېرته",
-"جام",
-"دریو",
-"راتګ",
-"سید",
-"علي",
-"لوبغاړو",
-"مشتاق",
-"هندي",
-"وروسته"
-],
 [
 "Bangladesh",
 "SA",
@@ -6034,21 +6012,25 @@
 "سريکانت",
 "سوني",
 "نیوکه"
+],
+[
+"11th",
+"Cricket",
+"Khost",
+"Kicks",
+"League",
+"Off",
+"Shpageeza"
+],
+[
+"خوست",
+"شپږیزې",
+"پړاو",
+"پیل",
+"۱۱م"
 ]
 ],
 "log": [
-{
-"t": "2026-12-14T10:05:13.669612+00:00",
-"title": "د افغانستان پریمیر لیګ لپاره د بدیلو لوبغاړو د غوراوي بهیر نن ترسره کېږي",
-"summary": "د افغانستان پریمیر لیګ سیالیو لپاره د نویو او بدیلو لوبغاړو د غوراوي ځانګړی بهیر نن په متحده عربي اماراتو کې تر سره کېږي. په دې غونډه کې به بېلابېلې لوبډلې د هغو لوبغاړو پر ځای نوي کسان وټاکي چې په دې ټورنمنټ کې د ګډون چانس نه لري. دا پروسه د دې لپاره پلان شوې ترڅو ټولې لوبډلې خپل پاتې تشو ځایونو ته پیاوړي لوبغاړي راجلب کړي. د لوبډلو مسوولین او روزونکي د سیالیو تر پیل مخکې د خپلو ډلو د لا پیاوړتیا په موخه دغو انتخابونو ته چمتو دي. دا بهیر به له ټولو لوبډلو سره مرسته وکړي چې د راتلونکو سیالیو لپاره بشپړ چمتووالی ولري. په دې سره به د ټورنمنټ د پیل لپاره د لوبډلو وروستي نوملړونه هم بشپړ شي.",
-"img": "https://pajhwok.com/wp-content/uploads/2026/12/APL-T20-794x630.webp",
-"imgs": [
-"https://pajhwok.com/wp-content/uploads/2026/12/APL-T20-794x630.webp"
-],
-"source": "Pajhwok Afghan News",
-"cat": "کرکټ",
-"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWnN6eE9SX0hNZ09EalA2VzhXak1XaENjZ0ZxYmt1emF0T1RZNl9aUTJwWjA3Vmtfdy1XcDUtYUo2TzlkUWxGZUdHUWxjazR5Q0p3RDdXNGRUQUNzZWdnYTVkcGlPUk5yVmx4dzJ2a05DZEV3Zm8tR3NBMmhiblBheWRSWV92bFE0RHJsTW9sN2E?oc=5"
-},
 {
 "t": "2026-12-14T10:18:26.779493+00:00",
 "title": "کل راهول د ډیلي کپیټلټس نوی کپتان شو",
@@ -8102,9 +8084,21 @@
 "source": "CricTracker",
 "cat": "کرکټ",
 "link": "https://www.crictracker.com/cricket-news/in-india-he-will-get-baked-kris-srikkanths-verdict-on-sonny-baker-5657/"
+},
+{
+"t": "2026-12-18T16:31:43.110934+00:00",
+"title": "په خوست کې د شپږیزې ۱۱م پړاو پیل شو",
+"summary": "د افغانستان په کورنیو کرکټ سیالیو کې د شپږیزې لیګ یوولسم پړاو په رسمي توګه په خوست ولایت کې پیل شو. په دغه لوب لړۍ کې به د هېواد په کچه پیاوړي لوبغاړي د خپلو لوبډلو ترمنځ د بریا لپاره د سیالۍ ډګر ته ووځي. د یاد لیګ موخه په ولایتونو کې د کرکټ وده او د نویو ځوانو څېرو موندل دي. مسؤولین هیله مند دي چې سږنۍ سیالۍ به د تېر په پرتله په خورا لوړ کیفیت او په زړه پورې ډول تر تر سره شي. په دې سیالیو کې ګڼ شمېر نندارچیان د خپلو خوشې لوبډلو د تشویق لپاره لوبغالي ته ورغلي دي. د یادونې وړ ده چې دا لیګ د افغانستان د کرکټ بورډ په مالي او تخنیکي ملاتړ تر سره کېږي.",
+"img": "https://thekabultribune.com/storage/uploads/post/6a44bf44e7b11_1782890308.jpg",
+"imgs": [
+"https://thekabultribune.com/storage/uploads/post/6a44bf44e7b11_1782890308.jpg"
+],
+"source": "thekabultribune.com",
+"cat": "کرکټ",
+"link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5xR2VnWEwtSHBUbGtGWE5CakRFa3FLT0JEVmFoMXRHZmczaTc5Y3BuM1FOdjdzeURNcDExRXRfamFGR0ppaGhQTGxOSUJJZDA?oc=5"
 }
 ],
-"last_run": "2026-12-18T16:27:12.763639+00:00",
+"last_run": "2026-12-18T16:31:43.117931+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
