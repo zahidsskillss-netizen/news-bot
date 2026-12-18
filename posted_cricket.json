@@ -1514,7 +1514,9 @@
 "https://www.crictracker.com/social-tracker-cricket/ground-staff-member-collapses-during-sri-lanka-women-vs-australia-women-odi-at-dambulla-3261/",
 "https://www.cricinfo.com/ci/content/story/1567583.html?ex_cid=OTC-RSS"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.crictracker.com/cricket-news/id-probably-say-india-travis-head-reveals-his-preferred-test-opponent-6451/": 1797602909.2145557
+},
 "fb_queue": [
 {
 "title": "د ایرلنډ کرکټ ټیم پاکستان ته د سفر لپاره اعلان شو",
@@ -8098,7 +8100,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1567583.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-18T14:04:13.818693+00:00",
+"last_run": "2026-12-18T14:08:29.214821+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
