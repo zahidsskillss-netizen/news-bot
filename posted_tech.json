@@ -1093,7 +1093,6 @@
 "first_seen": {
 "https://www.gsmarena.com/ipad_mini_2026_teardown_reveals_moderately_repairable_design_-news-75969.php": 1797592211.2535386,
 "https://www.engadget.com/2350237/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/": 1797593659.6046135,
-"https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying": 1797595378.6563826,
 "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/": 1797596131.4999127,
 "https://9to5google.com/2026/12/18/pixel-11a-may-have-just-been-leaked-by-an-australian-electronics-store/": 1797598337.4119997,
 "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses": 1797598828.2756941,
@@ -1140,7 +1139,8 @@
 "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/": 1797627180.5422058,
 "https://www.gsmarena.com/iphone_air_2_18_and_18e_dummy_units_detail_their_design_changes-news-75984.php": 1797634706.6476192,
 "https://www.engadget.com/2351172/fender-changes-its-online-stores-instructions-for-ai-shopping-assistants-after-accusations-of-prompt-injection/": 1797634945.567371,
-"https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/": 1797634945.567371
+"https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/": 1797634945.567371,
+"https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control": 1797635727.5326774
 },
 "fb_queue": [
 {
@@ -7435,6 +7435,6 @@
 "link": "https://www.engadget.com/2344784/why-you-shouldnt-trust-every-captcha/"
 }
 ],
-"last_run": "2026-12-18T23:06:24.648302+00:00",
+"last_run": "2026-12-18T23:15:27.533647+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
