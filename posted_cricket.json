@@ -1467,7 +1467,9 @@
 "https://www.crictracker.com/cricket-previews/india-vs-sri-lanka-2026-3rd-odi-preview/",
 "https://www.cricinfo.com/ci/content/story/1567532.html?ex_cid=OTC-RSS"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.crictracker.com/cricket-news/i-dont-know-where-their-luck-comes-from-r-ashwin-praises-srhs-ipl-2027-auction-5871/": 1797580067.110653
+},
 "fb_queue": [
 {
 "title": "د افغان لوبغاړو په انګلستان لیګ کې برخه له خطر سره مخ",
@@ -8074,7 +8076,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1567532.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-18T07:43:40.133817+00:00",
+"last_run": "2026-12-18T07:47:47.110923+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
