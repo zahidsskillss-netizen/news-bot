@@ -1080,12 +1080,10 @@
 "https://www.sciencedaily.com/releases/2026/12/261213035442.htm": 1797599557.5540013,
 "https://www.engadget.com/2344628/how-to-adjust-onscreen-keyboard-ipad/": 1797599801.078723,
 "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/": 1797601032.1690228,
-"https://thenextweb.com/news/ft-people-of-the-year-dario-daniela-amodei-anthropic": 1797601545.6630104,
 "https://www.engadget.com/2350286/elizabeth-holmes-seeks-to-overturn-her-conviction-claiming-prosecutors-suppressed-evidence/": 1797601784.901346,
 "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review": 1797602524.2555153,
 "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss": 1797602524.2555153,
 "https://thenextweb.com/news/anthropic-uk-staff-pay-1-2m-average-2025": 1797603245.1820714,
-"https://thenextweb.com/news/nvidia-neoclouds-export-controls-vet-downstream-customers-cnbc": 1797603245.1820714,
 "https://thenextweb.com/news/tp-link-systems-arqorem-name-change-fcc-routers": 1797604511.9401402,
 "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses": 1797604987.3251007,
 "https://www.gsmarena.com/redmi_pad_3_arrives_with_familiar_looks_and_larger_battery_-news-75974.php": 1797605227.5078013,
@@ -1101,7 +1099,9 @@
 "https://thenextweb.com/news/crux-series-c-100m-clean-energy-financing-ai": 1797609248.801151,
 "https://9to5google.com/2026/12/18/gemini-helium/": 1797609728.3490129,
 "https://www.engadget.com/2350512/chatgpts-voice-mode-can-see-now-too/": 1797610693.0548267,
-"https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/": 1797611983.5392914
+"https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/": 1797611983.5392914,
+"https://thenextweb.com/news/gemini-helium-replaces-hydrogen-google": 1797612217.1470551,
+"https://thenextweb.com/news/gpt-live-1-2-chatgpt-live-video-screen-sharing": 1797612217.1470551
 },
 "fb_queue": [
 {
@@ -7361,6 +7361,6 @@
 "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
 }
 ],
-"last_run": "2026-12-18T16:39:43.540100+00:00",
+"last_run": "2026-12-18T16:43:37.147941+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
