@@ -1165,7 +1165,8 @@
 "https://www.engadget.com/2345209/how-to-record-screen-with-audio-ipad/",
 "https://www.engadget.com/2345221/why-new-electric-toothbrush-include-bluetooth/",
 "https://www.engadget.com/2351392/tesla-restricts-supercharger-access-drivers-who-skip-virual-queue/",
-"https://www.engadget.com/2346882/best-monitor-settings-for-eye-strain/"
+"https://www.engadget.com/2346882/best-monitor-settings-for-eye-strain/",
+"https://www.engadget.com/2345237/is-numeric-pin-or-lettered-password-more-secure/"
 ],
 "first_seen": {
 "https://www.engadget.com/2337713/cloud-security-tips-to-protect-data/": 1797686925.254641,
@@ -1179,15 +1180,10 @@
 "https://www.engadget.com/2345229/ios-27-added-call-context-feature-save-your-relationship/": 1797696226.4470525,
 "https://www.gsmarena.com/redmi_turbo_6_max_may_not_be_called_that_after_all-news-75989.php": 1797696946.662546,
 "https://www.engadget.com/2345232/icloud-email-cant-access-on-iphone/": 1797697669.1345608,
-"https://www.engadget.com/2351398/google-released-gemini-decision-2-whats-new-better/": 1797698645.7917273
+"https://www.engadget.com/2351398/google-released-gemini-decision-2-whats-new-better/": 1797698645.7917273,
+"https://www.engadget.com/2345237/is-numeric-pin-or-lettered-password-more-secure/": 1797698889.6099966
 },
 "fb_queue": [
-{
-"title": "د مایرون عاید څلور برابره زیات شو",
-"summary": "د مایرون (Micron) شرکت په وروستۍ درې میاشتنۍ کې خپل عاید څلور برابره زیات کړی او تر ۶۳.۶ میلیارد ډالرو پورې رسېدلی دی، چې تر ټولو لویه برخه یې د مصنوعي ځیرکتیا لپاره د کارېدونکو چپرکونو له لارې تر لاسه شوې ده. د دې شرکت خالصه ګټه هم تر ۴۷ میلیارد ډالرو واوښته او تمه لري چې په راتلونکې درې میاشتنۍ کې به یې عاید تر ۶۸ میلیارد ډالرو پورې ورسېږي.\n▫️ د عایداتو زیاتوالی: د کلاوډ حافظې او ډاټا سنټر برخو تر ټولو ډېره ګټه کړې، او د موبایلونو او موټرو برخې هم پر مخ تللې دي.\n▫️ د نیویارک نوی فابریکه: مایرون پلان لري چې د نیویارک په مارسي سیمه کې د ۲۵ میلیارد ډالرو په لګښت د پرمختللو حافظو د جوړولو او بسته‌بندۍ لومړۍ امریکايي فابریکه جوړه کړي، چې په ۲۰۳۱ کال کې به یې تولید پیل شي.\n▫️ د کار فرصتونه: په دې پروژه کې به زرګونه دندې رامنځته شي او د نیویارک ایالت به په دې برخه کې مالیاتي مرستې هم وکړي.\nد دې شرکت مشر سانجای مه‌هروترا وایي چې د مصنوعي ځیرکتیا په دې دور کې د حافظې وسایل خورا مهم شوي دي. که څه هم د مایرون عایدات ډېر ښه وو، خو د سټاک په بازار کې یې ونډې لږې راټیټې شوې.",
-"img": "https://media.thenextweb.com/2026/12/micron-san-jose-california-office-buildings-sunset.jpg",
-"source": "The Next Web"
-},
 {
 "title": "د ګوګل پېکسل ۱۱اې موبایل ځانګړتیاوې",
 "summary": "▫️ د ګوګل راتلونکي «پېکسل ۱۱اې» (Pixel 11a) موبایل ځانګړتیاوې او مشخصات مخکې له رسمي اعلان څخه په یوه پلورنځي کې افشا شول.\n▫️ په دې نوي موبایل کې به د پخواني «ټینسر جي ۵» پرځای د «ټینسر جي ۶» پیاوړی پروسسر کارول شوی وي چې تر پخوا به یې چټکتیا ډېره وي.\n▫️ دغه موبایل به ۸ جيګابایټ رم ولري او د سکرین رڼا به یې له ۳۰۰۰ نېټس څخه ۳۳۰۰ نېټس ته لوړه شوې ده.\n▫️ په نورو بدلونونو کې یې د سیلفي کیمرې ښه کېدل (د اتوماتیک فوکس سره) او تر ۳۶ ساعتونو پورې د بېټۍ اوږد عمر شامل دي.\n▫️ همدارنګه، دغه موبایل به په شنه، ګلابي، سپین او تور رنګونو کې بازار ته راووځي.\nپه پای کې، که څه هم ګوګل لا تر اوسه دا موبایل په رسمي ډول نه دی معرفي کړی، خو دغه افشا شوي معلومات ښيي چې دا ځل به د پېکسل په دې منځنۍ کچې موبایل کې مهم او په زړه پورې پرمختګونه شوي وي.",
@@ -1361,27 +1357,16 @@
 "summary": "د کمپیوټر سکرینونو او مانیټرونو اوږده کارونه د دې لامل کېږي چې سترګې ستړې شي، درد وکړي او لید کمزوری کړي چې ډاکټران ورته ډیجیټل سترګو ستړیا وایي. د دې ستونزې د مخنیوي او د سترګو د روغتیا لپاره د مانیټر په ترتیباتو کې ځینې بدلونونه ډېر مرسته کوي. د دې ترڅنګ باید د ناستې ځای، فاصلې او د کار پر مهال پاملرنه هم وشي، او د ۲۰-۲۰-۲۰ اصول وکارول شي، یعنې په هរ ۲۰ دقیقو کې باید د ۲۰ ثانیو لپاره تر ۲۰ فوټو لرې ځای ته وکتل شي.\n\n▫️ ۱. د رڼا برابرول: د مانیټر رڼا باید د کوټې له چاپېریال سره سمه وي؛ په روښانه کوټه کې د سپین سکرین (Light Mode) او په تیاره کوټه کې د تورو ششونو (Dark Mode) څخه ګټه واخلئ.\n▫️ ۲. د توپیر (Contrast) تنظیم: د انځورونو ترمنځ روښانتیا او تیارتیا باید په سمه اندازه وي. د مانیټر contrast تر ۶۰ یا ۷۰ سلنې پورې تنظیم کړئ ترڅو سترګې په اسانۍ سره شیان وویني.\n▫️ ۳. د رنګ تودوخه (Color Temperature): د شپې له خوا د مانیټر رنګ تودوخې ته پاملرنه وکړئ او د ژېړ رنګه رڼا (Night Light یا Night Shift) څخه کار واخلئ ترڅو سترګې مو آرامې وي او خوب مو خراب نشي.\n▫️ ۴. د ریفرش نرخ (Refresh Rate) لوړول: مانیټر په لوړ refresh rate تنظیم کړئ ترڅو انځورونه او لیکنې په اسانۍ سره وښودل شي او سترګې کمې ستړې شي.\n▫️ ۵. د لیکونو د اندازې لویول: د متن اندازه (Text Size) لږه لوړه کړئ ترڅو د لوستلو پر مهال سترګو ته زیات فشار راشي او په اسانۍ سره یې ووینئ.\n\nپایله کې، که څه هم د مانیټر ترتیبات بدلول سترګې ژغوري، خو د منظمو وقفو اخیستل او د مناسبې فاصلې ساتل د سترګو د اوږدمهاله روغتیا لپاره خورا مهم دي.",
 "img": "https://www.engadget.com/img/gallery/these-5-settings-can-make-your-monitor-easier-on-the-eyes/l-intro-1797009862.jpg",
 "source": "Engadget"
+},
+{
+"title": "د موبایل پټ نوم: پین که تورو لرونکی پاسورد؟",
+"summary": "زموږ موبایلونه شخصي او مهم مالومات لکه د بانک اپلیکېشنونه او پټ نومونه لري، نو د سکرین قلفول او یو پیاوړی پاسورډ ټاکل ډېر مهم دی. \n\n▫️ د ټکو او تورو لرونکی پاسورډ د څلورو شمېرو په پرتله ماتول ډېر سخت دي او ستاسو موبایل لا ډېر خوندي ساتي.\n▫️ د شمېرو پین (PIN) هم هر څومره اوږد وي، هومره یې ترکیبونه زیاتېږي؛ د بېلګې په توګه، شپږ شمېره پین د څلورو شمېرو په پرتله هکرانو ته ډېر ستونزمن وي.\n▫️ دواړه انډرایډ او آی‌فون سیستمونه د ناسم پاسورډ په واردولو سره د بریدونو مخه نیسي او حتی د معلوماتو د ځان‌کارې پاکولو اسانتیا هم لري.\n▫️ د اسانۍ لپاره، تاسو کولی شئ د مخ پېژندنې (Face ID) یا د ګوتې نښې په څېر د بایومټریک لارو چارو څخه هم کار واخلئ، چې په ورځني ژوند کې ستاسو کار اسانه کوي.\n▫️ په آی‌فون کې د پاسورډ بدلولو لپاره د ترتیباتو (Settings) برخې ته لاړ شئ او په انډرایډ کې د امنیت او محرمیت (Security & Privacy) له لارې خپل پټ نوم بدل کړئ.\n\nپه پای کې، که غواړئ خپل موبایل په بشپړ ډول خوندي وساتئ، هڅه وکړئ چې داسې تصادفي شمېرې یا توري وکاروئ چې نور یې په اسانۍ اټکل نه شي کړای.",
+"img": "https://www.engadget.com/img/gallery/is-a-numeric-pin-or-a-lettered-password-more-secure-for-your-phones-lock-screen/l-intro-1796925156.jpg",
+"source": "Engadget"
 }
 ],
-"last_post_ts": 1797695750.885841,
+"last_post_ts": 1797698901.4990904,
 "titles": [
-[
-"faster",
-"feel",
-"iPad",
-"make",
-"old",
-"to",
-"ways",
-"your"
-],
-[
-"آیپډ",
-"زاړه",
-"ورکړو",
-"څنګه",
-"چټکتیا"
-],
 [
 "One",
 "Samsung",
@@ -5331,25 +5316,30 @@
 "لارې",
 "کمولو",
 "کمپیوټر"
+],
+[
+"Is",
+"PIN",
+"lettered",
+"lock",
+"numeric",
+"password",
+"phone",
+"screen",
+"secure"
+],
+[
+"تورو",
+"لرونکی",
+"موبایل",
+"نوم",
+"پاسورد",
+"پټ",
+"پین",
+"که"
 ]
 ],
 "log": [
-{
-"t": "2026-12-14T03:22:18.253375+00:00",
-"title": "په عامه وای‌فای کې د ۱۰ خطرناکو کارونو مخنیوی",
-"summary": "په عامه ځایونو کې د وای‌فای کارول ځینې وختونه اړین وي، خو که پام ورته ونه شي، ستونزې جوړولی شي. د امنیت د ساتلو لپاره باید په عامه وای‌فای کې ځینې مهم ټکي په پام کې ونیول شي.\n\n▫️ لومړی؛ مخکې له دې چې کومې عامه وای‌فای شبکې ته وصل شئ، نوم یې په دقت سره تایید کړئ ترڅو د جعلي شبکو ښکار نه شئ.\n▫️ دویم؛ هېڅکله له هغو پرانیستو شبکو کار مه اخلئ چې پټ نوم (پاسورد) نه لري، ځکه خورا غیر خوندي دي.\n▫️ دریم؛ که براوزر (لکه کروم یا فایرفاکس) د غیر خوندي کېدلو خبرداری درکوي، هېڅکله یې مه ورته ورسئ او پام ورته وکړئ.\n▫️ څلورم؛ په عامه انټرنېټ او وای‌فای کې د انلاین بانکدارۍ او پیرودلو (شاپنګ) له کولو کلک ډډه وکړئ.\n▫️ پنځم؛ کله چې له کور وتلي یاست او په عامه ځای کې یاست، د فایلونو شریکولو (File Sharing) فیچر بند وساتئ ترڅو نورو ته ستاسو په وسیله کې د ننه کېدو لاره پاتې نه شي.\n\nپه پایله کې، که اړتیا نه وي د عامه وای‌فای پر ځای له خپل موبایل انټرنېټ څخه کار واخلئ، یا د خپلو وسیلو امنیت ته جدي پام وکړئ.",
-"img": "https://www.engadget.com/img/gallery/never-do-these-10-things-while-on-public-wi-fi/l-intro-1796410373.jpg",
-"imgs": [
-"https://www.engadget.com/img/gallery/never-do-these-10-things-while-on-public-wi-fi/l-intro-1796410373.jpg",
-"https://www.engadget.com/img/gallery/never-do-these-10-things-while-on-public-wi-fi/intro-1796410373.jpg",
-"https://www.engadget.com/img/gallery/never-do-these-10-things-while-on-public-wi-fi/never-use-unsecured-or-open-networks-1796410374.jpg",
-"https://www.engadget.com/img/gallery/never-do-these-10-things-while-on-public-wi-fi/never-ignore-warnings-from-your-browser-that-a-connection-isnt-secure-1796410376.jpg",
-"https://www.engadget.com/img/gallery/never-do-these-10-things-while-on-public-wi-fi/never-enable-file-sharing-when-out-of-the-house-1796410377.jpg"
-],
-"source": "Engadget",
-"cat": "ټکنالوژي",
-"link": "https://www.engadget.com/2337722/never-do-these-things-on-public-wifi/"
-},
 {
 "t": "2026-12-14T04:13:42.447844+00:00",
 "title": "کمپیوټر کې ډېر یو‌اس‌بي (USB) وسایل لګول ولې ستونزې جوړوي؟",
@@ -7405,8 +7395,23 @@
 "source": "Engadget",
 "cat": "ټکنالوژي",
 "link": "https://www.engadget.com/2346882/best-monitor-settings-for-eye-strain/"
+},
+{
+"t": "2026-12-19T16:48:21.499141+00:00",
+"title": "د موبایل پټ نوم: پین که تورو لرونکی پاسورد؟",
+"summary": "زموږ موبایلونه شخصي او مهم مالومات لکه د بانک اپلیکېشنونه او پټ نومونه لري، نو د سکرین قلفول او یو پیاوړی پاسورډ ټاکل ډېر مهم دی. \n\n▫️ د ټکو او تورو لرونکی پاسورډ د څلورو شمېرو په پرتله ماتول ډېر سخت دي او ستاسو موبایل لا ډېر خوندي ساتي.\n▫️ د شمېرو پین (PIN) هم هر څومره اوږد وي، هومره یې ترکیبونه زیاتېږي؛ د بېلګې په توګه، شپږ شمېره پین د څلورو شمېرو په پرتله هکرانو ته ډېر ستونزمن وي.\n▫️ دواړه انډرایډ او آی‌فون سیستمونه د ناسم پاسورډ په واردولو سره د بریدونو مخه نیسي او حتی د معلوماتو د ځان‌کارې پاکولو اسانتیا هم لري.\n▫️ د اسانۍ لپاره، تاسو کولی شئ د مخ پېژندنې (Face ID) یا د ګوتې نښې په څېر د بایومټریک لارو چارو څخه هم کار واخلئ، چې په ورځني ژوند کې ستاسو کار اسانه کوي.\n▫️ په آی‌فون کې د پاسورډ بدلولو لپاره د ترتیباتو (Settings) برخې ته لاړ شئ او په انډرایډ کې د امنیت او محرمیت (Security & Privacy) له لارې خپل پټ نوم بدل کړئ.\n\nپه پای کې، که غواړئ خپل موبایل په بشپړ ډول خوندي وساتئ، هڅه وکړئ چې داسې تصادفي شمېرې یا توري وکاروئ چې نور یې په اسانۍ اټکل نه شي کړای.",
+"img": "https://www.engadget.com/img/gallery/is-a-numeric-pin-or-a-lettered-password-more-secure-for-your-phones-lock-screen/l-intro-1796925156.jpg",
+"imgs": [
+"https://www.engadget.com/img/gallery/is-a-numeric-pin-or-a-lettered-password-more-secure-for-your-phones-lock-screen/l-intro-1796925156.jpg",
+"https://www.engadget.com/img/gallery/is-a-numeric-pin-or-a-lettered-password-more-secure-for-your-phones-lock-screen/intro-1796925156.jpg",
+"https://www.engadget.com/img/gallery/is-a-numeric-pin-or-a-lettered-password-more-secure-for-your-phones-lock-screen/how-a-numeric-pin-compares-to-a-lettered-password-1796925157.jpg",
+"https://www.engadget.com/img/gallery/is-a-numeric-pin-or-a-lettered-password-more-secure-for-your-phones-lock-screen/choose-and-set-up-a-stronger-lock-screen-passcode-1796925159.jpg"
+],
+"source": "Engadget",
+"cat": "ټکنالوژي",
+"link": "https://www.engadget.com/2345237/is-numeric-pin-or-lettered-password-more-secure/"
 }
 ],
-"last_run": "2026-12-19T16:44:05.791987+00:00",
+"last_run": "2026-12-19T16:48:21.506102+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
