@@ -1553,7 +1553,10 @@
 "https://www.crictracker.com/cricket-news/middlesex-fined-40000-after-former-chief-executive-andrew-cornish-found-guilty-of-misconduct-9888/",
 "https://www.crictracker.com/cricket-news/watch-zuhaib-zubair-pulls-off-stunning-catch-to-dismiss-heinrich-klaasen-3629/"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.crictracker.com/cricket-news/matheesha-pathirana-ticks-neither-box-sadagoppan-ramesh-questions-mis-28-crore-bid-for-sri-lankan-seamer/": 1797662028.6439743,
+"https://www.crictracker.com/cricket-news/owen-and-meredith-likely-to-miss-rest-of-bbl-2026-27-through-injury/": 1797662028.6439743
+},
 "fb_queue": [
 {
 "title": "د هند او پاکستان ترمنځ د ځوانانو کړنلاره",
@@ -8125,7 +8128,7 @@
 "link": "https://www.crictracker.com/cricket-news/watch-zuhaib-zubair-pulls-off-stunning-catch-to-dismiss-heinrich-klaasen-3629/"
 }
 ],
-"last_run": "2026-12-19T06:29:33.833781+00:00",
+"last_run": "2026-12-19T06:33:48.644180+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
