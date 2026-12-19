@@ -1101,7 +1101,12 @@
 "https://www.gsmarena.com/iphone_air_2_18_and_18e_dummy_units_detail_their_design_changes-news-75984.php",
 "https://www.gsmarena.com/honor_confirms_key_details_about_the_upcoming_tablet_x10_note-news-75981.php",
 "https://www.engadget.com/2351172/fender-changes-its-online-stores-instructions-for-ai-shopping-assistants-after-accusations-of-prompt-injection/",
-"https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/"
+"https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+"https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+"https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/",
+"https://www.engadget.com/2347334/tech-gifts-for-mom-anything-but-boring/",
+"https://www.engadget.com/2350944/anker-soundcore-liberty-5-pro-and-pro-max-review/",
+"https://www.engadget.com/2350963/spacex-will-attempt-a-starship-double-catch-again-this-weekend/"
 ],
 "first_seen": {
 "https://www.engadget.com/2350237/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/": 1797593659.6046135,
@@ -1152,12 +1157,6 @@
 "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/": 1797648556.2705712
 },
 "fb_queue": [
-{
-"title": "د ګلکسي ۲۷ موبایلونو د پروسسر سرعت په ډسکه شو",
-"summary": "د سامسنګ د راتلونکو «ګلکسي اېس ۲۷ پرو» او «ګلکسي اېس ۲۷ اولټرا» موبایلونو په اړه تازه معلومات راوتلي چې ښيي په دې وسایلو کې به د سنيپ ډراګن ځانګړی پروسسر کارول شي. \n▫️ د نامتو خبر ورکوونکي «آیس یونیورس» د معلوماتو له مخې، د دې پروسسر د لومړني کور سرعت ۵.۱ ګیګاهټز ته رسېږي. \n▫️ دا د عادي پروسسر په پرتله لږ زیاتوالی لري، ځکه د عادي نسخې سرعت ۵.۰ ګیګاهټز دی. \n▫️ د دې پروسسر پاتې کورونه به د عادي نسخې په څیر په همدې پخوانیو سرعتونو پاتې شي. \n▫️ تمه کېږي چې دا ځانګړی پروسسر به په نویو موبایلونو کې د ګرافیک کیفیت هم ډېر ښه کړي. \nپه پای کې، د سامسنګ دا پروسسر د پخوانیو په څیر یوازې یو کوچنی پرمختګ لري چې د موبایل سرعت لا چټکوي.",
-"img": "https://fdn.gsmarena.com/imgroot/news/26/12/galaxy-s27-snapdragon-for-galaxy-cpu-leak/-952x498w6/gsmarena_00.jpg",
-"source": "GSMArena"
-},
 {
 "title": "د مصنوعي ځیرکتیا له امله پر سایبري امنیت بریدونه زیات شوي",
 "summary": "اوسمهال په ټوله نړۍ کې د سایبري بریدونو بې ساري څپې پیل شوې دي، چې حکومتونه، لوی شرکتونه او روغتیايي بنسټونه یې تر اغېز لاندې راوستي دي. د دې لوی زیاتوالي اصلي لامل «آرټیکس» په نوم د مصنوعي ځیرکتیا یو نوی او پیاوړی هک کولو توکی بلل کېږي.\n▫️ دغه سافټویر په جولای ۲۰۲۶ کې انلاین شو، چې لومړی د امنیتي کارپوهانو لپاره جوړ شوی و، خو مجرمینو په زرګونو ځله ډاونلوډ کړ.\n▫️ دا توکی لږو تخنیکي پوهې لرونکو کسانو ته هم اجازه ورکوي چې په اتومات ډول هک کولو او سایبري بریدونو ته دوام ورکړي.\n▫️ د دې توکي سرعت او دوامداره کار د دې لامل شوی چې هغه کارونه چې پخوا په ورځو کې کېدل, اوس په ساعتونو کې ترسره شي.\n▫️ امنیتي کارپوهان وایي چې د مصنوعي ځیرکتیا له امله رامنځته شوی دا نوی وضعیت د سایبري امنیت د ګډوډۍ پړاو دی.\nد دې ستونزې د مخنیوي لپاره سپارښتنه کېږي چې خپل سیسټمونه وخت په وخت اپډېټ کړئ، د دوه پړاوه تایید (multi-factor authentication) څخه کار واخلئ او حساس سیسټمونو ته لاسرسی محدود کړئ. که څه هم راتلونکی وخت ستونزمن ښکاري، خو تمه ده چې دفاعي مصنوعي ځیرکتیاوې به هم پیاوړې شي.",
@@ -1331,29 +1330,16 @@
 "summary": "د امریکا د بهرنیو چارو وزارت وروسته له هغه چې یو احتمالي امنیتي خطر یې پام شو، خپل ځینې کمپیوټري سیسټمونه یې له انټرنېټ څخه بې‌کاره او بند کړل. د دې وزارت د سایبري څېړنې ټیم اوس په دې موضوع پلټنې کوي او ویل کېږي چې تر بشپړې څېړنې او د ستونزې تر هوارېدو پورې به دا سیسټمونه بند وي. چارواکي وايي تر اوسه هېڅ داسې نښه نشته چې ګوندې کومو معلوماتو ته ناوړه لاسرسی شوی وي او نه هم د کارونو په مخ وړلو کې کوم لوی خنډ جوړ شوی دی. دا ګام وروسته له هغه پورته کېږي چې په وینډوز کې د «NemesIIS» په نوم یوه ډېره خطرناکه او غټه امنیتي ستونزه (CVE-2026-142748) پیدا شوه. دا ستونزه هکرانو ته اجازه ورکوي چې په اسانۍ او له لیرې څخه د ویب سرورونو کنټرول په لاس کې واخلي. مایکروسافټ د ډسمبر په ۸مه د دې ستونزې د هوارولو لپاره یوه نوې لاره (patch) خپره کړې وه، خو د امریکا د سایبري امنیت ادارې خبرداری ورکړی چې هکرانو پر دولتي بنسټونو د بریدونو لړۍ پیل کړې ده.",
 "img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Exterior_of_the_United_States_Department_of_State_Harry_S_Truman_Building-2560x1440.jpg",
 "source": "Ars Technica"
+},
+{
+"title": "سپیس‌ایکس یو ځل بیا د سټارشېپ د دواړو برخو د نیولو هڅه کوي",
+"summary": "د «سپیس‌ایکس» (SpaceX) شرکت پلان لري چې په راتلونکې اونۍ کې د خپل ځواکمن سټارشېپ راکټ او د هغې د سوپر هیوي بوسټر دواړه برخې په یو وخت کې په هوا کې ونیسي او خوندي یې کړي. دا به د فضا په تاریخ کې د مداري توغولو د بشپړ سیسټم لومړنۍ بریا وي. \n\n▫️ د دې ازموینې لپاره ټاکل شوې نېټه د ډسمبر ۲۰مه ده، خو د اضافي اجازو په تر لاسه کولو سره به په ۲۱ او ۲۲ نېټو هم ترسره شي.\n▫️ د دې پرواز په ترڅ کې به د سټارلنک V3 نوي انټرنېټي سپوږمکۍ هم فضا ته ولېږل شي تر څو د شبکې وړتیاوو ته پراختیا ورکړي.\n▫️ شرکت په دې هڅه کې د تېلو د کمښت د ستونزې د مخنیوي لپاره ډېر تېل په ریزرف کې ساتلي او د راکټ په ګرمۍ ضد پوښ کې یې هم پرمختګونه کړي دي.\n▫️ د راکټ له توغولو وروسته به سوپر هیوي بېرته د توغولو ځای ته راوګرځول شي او هلته به په خپلو پښو ونیول شي.\n▫️ د دې توغولو لایو بڼه به د سپیس‌ایکس په وېبپاڼه او پر اېکس (ټویټر) شبکه خپره شي.\n\nد راکټونو په احتیاط او بیا کارولو سره به سپیس‌ایکس وکولای شي چې د سټارلنک انټرنېټ شبکې لپاره په اسانۍ او په ټیټ لګښت سره ډېرې سپوږمکۍ فضا ته ولېږي.",
+"img": "https://www.engadget.com/img/gallery/spacex-will-attempt-a-starship-double-catch-again-this-weekend/l-intro-1797624849.jpg",
+"source": "Engadget"
 }
 ],
-"last_post_ts": 1797646599.761926,
+"last_post_ts": 1797649806.7074695,
 "titles": [
-[
-"2026",
-"Vote",
-"favorite",
-"final",
-"of",
-"on",
-"phone",
-"round",
-"your"
-],
-[
-"اچونه",
-"رایه",
-"غوره",
-"موبایلونو",
-"وروستۍ",
-"۲۰۲۶"
-],
 [
 "Here",
 "and",
@@ -5348,23 +5334,29 @@
 "ځینې",
 "چارو",
 "کړل"
+],
+[
+"SpaceX",
+"Starship",
+"again",
+"attempt",
+"catch",
+"double",
+"weekend"
+],
+[
+"ایکس",
+"برخو",
+"بیا",
+"دواړو",
+"سټارشېپ",
+"سپیس",
+"نیولو",
+"هڅه",
+"ځل"
 ]
 ],
 "log": [
-{
-"t": "2026-12-13T14:25:26.995337+00:00",
-"title": "د یوه وېبسایټ کیش او کوکیز پاکولو لارې",
-"summary": "کله ناکله ځینې وېبسایټونه په ستونزو مخ شي او موږ غواړو چې یوازې د همغه یو پټ ځای (کیش) او کوکیز پاک کړو، پرته له دې چې د نورو ټولو پاڼو معلومات له لاسه ورکړو. دلته په خپلو انټرنېټي لټونګرانو (Browsers) کې د یوه ځانګړي وېبسایټ د معلوماتو د پاکولو اسانه لارې بیان شوې دي:\n\n▫️ کروم (Chrome): د درېیو ټکو مینو ته لاړ شئ، بیا Settings، وروسته Privacy and Security، بیا Site Settings او بیا View Permissions and Data Stored Across Sites وټاکئ. دلته خپل وېبسایټ پیدا کړئ او د کثافاتو په نښه (Trash) کلیک وکړئ تر څو پاک شي.\n▫️ سفاري (Safari): د پورتنۍ مینو بار څخه Settings ته لاړ شئ، بیا Privacy، بیا Manage Website Settings، وېبسایټ وټاکئ او Remove کلیک کړئ.\n▫️ ایج (Edge): د درېیو ټکو مینو ته لاړ شئ، Settings، Privacy and Security، Site Settings، او بیا View Permissions and data stored across sites ته لاړ شئ؛ وېبسایټ ومومئ او د پاکولو نښه کښیکاږئ.\n▫️ فایرفاکس (Firefox): د پورتنۍ کیڼې زاویې ډال نښه (Shield icon) کښیکاږئ او Clear cookies and site data وټاکئ. یا د ترتیباتو له لارې د ځانګړو سایټونو ډېټا پاکه کړئ.\n▫️ اوپرا (Opera): په هغه سایټ کې چې غواړئ پاک یې کړئ، د پته بار (Address bar) په قفل نښه کلیک وکړئ او د محرمیت له لارې یې لرې کړئ.\n▫️ په موبایل کې: په آی فون کې د سفاري له لارې او په انډرایډ کې د کروم یا فایرفاکس موبایل براوزر په مرسته هم کولی شئ د یوې ځانګړې پاڼې کوکیز او ډېټا پاکې کړئ.\n\nپه پای کې، د دې کار په تر ترسره کولو وروسته به اړتیا وي چې یو ځل بیا په وېبسایټ کې خپله کارن نوم او پټ نوم داخل کړئ او لومړنی ځل به پاڼه یو څه په کراره پرانیستل شي.",
-"img": "https://www.engadget.com/img/gallery/how-to-clear-your-browser-cache-and-cookies-for-just-one-website/l-intro-1796585600.jpg",
-"imgs": [
-"https://www.engadget.com/img/gallery/how-to-clear-your-browser-cache-and-cookies-for-just-one-website/l-intro-1796585600.jpg",
-"https://www.engadget.com/img/gallery/how-to-clear-your-browser-cache-and-cookies-for-just-one-website/intro-1796585600.jpg",
-"https://www.engadget.com/img/gallery/how-to-clear-your-browser-cache-and-cookies-for-just-one-website/how-to-clear-the-cache-for-a-specific-website-on-a-phone-1796585602.jpg"
-],
-"source": "Engadget",
-"cat": "ټکنالوژي",
-"link": "https://www.engadget.com/2338769/how-to-clear-browser-cache-cookie-for-one-website/"
-},
 {
 "t": "2026-12-13T15:16:59.646056+00:00",
 "title": "د آی‌فون ډکېدو لامل او د پاکولو لارې",
@@ -7429,8 +7421,21 @@
 "source": "Ars Technica",
 "cat": "ټکنالوژي",
 "link": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/"
+},
+{
+"t": "2026-12-19T03:10:06.707514+00:00",
+"title": "سپیس‌ایکس یو ځل بیا د سټارشېپ د دواړو برخو د نیولو هڅه کوي",
+"summary": "د «سپیس‌ایکس» (SpaceX) شرکت پلان لري چې په راتلونکې اونۍ کې د خپل ځواکمن سټارشېپ راکټ او د هغې د سوپر هیوي بوسټر دواړه برخې په یو وخت کې په هوا کې ونیسي او خوندي یې کړي. دا به د فضا په تاریخ کې د مداري توغولو د بشپړ سیسټم لومړنۍ بریا وي. \n\n▫️ د دې ازموینې لپاره ټاکل شوې نېټه د ډسمبر ۲۰مه ده، خو د اضافي اجازو په تر لاسه کولو سره به په ۲۱ او ۲۲ نېټو هم ترسره شي.\n▫️ د دې پرواز په ترڅ کې به د سټارلنک V3 نوي انټرنېټي سپوږمکۍ هم فضا ته ولېږل شي تر څو د شبکې وړتیاوو ته پراختیا ورکړي.\n▫️ شرکت په دې هڅه کې د تېلو د کمښت د ستونزې د مخنیوي لپاره ډېر تېل په ریزرف کې ساتلي او د راکټ په ګرمۍ ضد پوښ کې یې هم پرمختګونه کړي دي.\n▫️ د راکټ له توغولو وروسته به سوپر هیوي بېرته د توغولو ځای ته راوګرځول شي او هلته به په خپلو پښو ونیول شي.\n▫️ د دې توغولو لایو بڼه به د سپیس‌ایکس په وېبپاڼه او پر اېکس (ټویټر) شبکه خپره شي.\n\nد راکټونو په احتیاط او بیا کارولو سره به سپیس‌ایکس وکولای شي چې د سټارلنک انټرنېټ شبکې لپاره په اسانۍ او په ټیټ لګښت سره ډېرې سپوږمکۍ فضا ته ولېږي.",
+"img": "https://www.engadget.com/img/gallery/spacex-will-attempt-a-starship-double-catch-again-this-weekend/l-intro-1797624849.jpg",
+"imgs": [
+"https://www.engadget.com/img/gallery/spacex-will-attempt-a-starship-double-catch-again-this-weekend/l-intro-1797624849.jpg",
+"https://www.engadget.com/img/gallery/spacex-will-attempt-a-starship-double-catch-again-this-weekend/intro-1797624849.jpg"
+],
+"source": "Engadget",
+"cat": "ټکنالوژي",
+"link": "https://www.engadget.com/2350963/spacex-will-attempt-a-starship-double-catch-again-this-weekend/"
 }
 ],
-"last_run": "2026-12-19T03:05:30.798338+00:00",
+"last_run": "2026-12-19T03:10:06.714481+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
