@@ -1547,9 +1547,7 @@
 "https://www.cricinfo.com/ci/content/story/1567624.html?ex_cid=OTC-RSS",
 "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FTURQaTVJNWEtUDRfbk82MnJjcjZfamdRU29FS1VHMXlzVU5wOE5RUi1pdzZwZmhjSWxIN0p1SUZhWU9JSDA5YlVKMmxLbnp0S0RhWnZXd2pPQnM?oc=5"
 ],
-"first_seen": {
-"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FTURQaTVJNWEtUDRfbk82MnJjcjZfamdRU29FS1VHMXlzVU5wOE5RUi1pdzZwZmhjSWxIN0p1SUZhWU9JSDA5YlVKMmxLbnp0S0RhWnZXd2pPQnM?oc=5": 1797652435.906999
-},
+"first_seen": {},
 "fb_queue": [
 {
 "title": "اشوین د ایس‌ار‌اېچ د بولۍ ستاینه وکړه",
@@ -8125,7 +8123,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1567624.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-19T03:53:55.907171+00:00",
+"last_run": "2026-12-19T03:58:03.403852+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
