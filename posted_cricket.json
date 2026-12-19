@@ -1640,9 +1640,7 @@
 "https://news.google.com/rss/articles/CBMifEFVX3lxTE9yUHpaZERya1JPdWNkMzd0UWVleGlXUlFUTGFsRnFDczNpcWdPb3FBT0llOVlubXQ3ZmJYNThzd2VHT3pYWkIxemVOY2Jyc0FnRG1mRDVhVnJieTFKX3EtbFhpc3BqVGNwRDdvTFdyeEJyb0ZPc1dnbE5HR0w?oc=5",
 "https://www.crictracker.com/cricket-news/virat-kohli-surpasses-ricky-ponting-for-most-50-scores-in-odi-winning-causes/"
 ],
-"first_seen": {
-"https://www.crictracker.com/cricket-news/virat-kohli-surpasses-ricky-ponting-for-most-50-scores-in-odi-winning-causes/": 1797700000.931674
-},
+"first_seen": {},
 "fb_queue": [
 {
 "title": "وارون آرون: هېپ او هېټمایر په ارزانه بیه واخیستل شول",
@@ -8192,7 +8190,7 @@
 "link": "https://www.crictracker.com/cricket-news/virat-kohli-surpasses-ricky-ponting-for-most-50-scores-in-odi-winning-causes/"
 }
 ],
-"last_run": "2026-12-19T17:10:59.311563+00:00",
+"last_run": "2026-12-19T17:15:04.429129+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
