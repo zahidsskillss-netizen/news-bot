@@ -1179,7 +1179,6 @@
 ],
 "first_seen": {
 "https://www.theverge.com/tech/1059462/best-things-installer-2026": 1797688642.067315,
-"https://www.engadget.com/2345225/how-much-power-playstation-5-uses/": 1797695990.8334837,
 "https://www.engadget.com/2345229/ios-27-added-call-context-feature-save-your-relationship/": 1797696226.4470525,
 "https://www.engadget.com/2345232/icloud-email-cant-access-on-iphone/": 1797697669.1345608,
 "https://www.engadget.com/2351398/google-released-gemini-decision-2-whats-new-better/": 1797698645.7917273,
@@ -1195,7 +1194,8 @@
 "https://www.engadget.com/2345287/how-to-measure-yard-with-google-maps/": 1797711336.444244,
 "https://www.gsmarena.com/redmi_turbo_6_max_may_not_be_called_that_after_all-news-75989.php": 1797712108.6454868,
 "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/": 1797713079.9227185,
-"https://www.engadget.com/2345288/how-to-mass-delete-all-emails-icloud/": 1797713079.9227185
+"https://www.engadget.com/2345288/how-to-mass-delete-all-emails-icloud/": 1797713079.9227185,
+"https://www.engadget.com/2345294/underrated-samsung-galaxy-watch-tricks-tips-quick-setup/": 1797714319.1725352
 },
 "fb_queue": [
 {
@@ -7415,6 +7415,6 @@
 "link": "https://www.engadget.com/2345279/what-do-macbook-cursor-moving-on-its-own/"
 }
 ],
-"last_run": "2026-12-19T21:01:21.779555+00:00",
+"last_run": "2026-12-19T21:05:19.172952+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
