@@ -2,69 +2,49 @@
  "offset": 68976453,
  "owner": 440243088,
  "current": {
-  "id": "20261218-1803",
-  "slot": "evening",
-  "label": "ماښامني",
-  "created": 1797600820.3329654,
+  "id": "20261219-1202",
+  "slot": "noon",
+  "label": "غرمني",
+  "created": 1797665549.8755648,
   "segs": [
    {
-    "title": "د ایران او افغانستان په همکارۍ د بادي برېښنا تولید",
-    "summary": "د ایران ولسمشر مسعود پزشکیان وايي، د افغانستان سره په ګډې همکارۍ د سویلي خراسان په سیمه کې د دوه زره مېګاواټه بادي برېښنا تولیدولو بشپړ ظرفیت شتون لري.",
-    "script": "السلام علیکم! د بصرام ټي وي ماښامني خبرونو ته ښه راغلاست. نن ۱۸ دسمبر ۲۰۲۶ ده. لومړی خبر: د ایران ولسمشر مسعود پزشکیان وايي، د افغانستان په همکارۍ د سویلي خراسان په سیمه کې د دوه زره مېګاواټه بادي برېښنا د تولید بشپړ ظرفیت موجود دی.",
-    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/4846/live/4efd9d50-fabe-11f1-ae35-e9a3296410f4.jpg",
+    "title": "د نورستان خلکو د فساد مخه نیولې ده",
+    "summary": "د طالبانو د سرپرست حکومت دفاع وزیر د نورستان له قومي مخورو او دیني عالمانو سره لیدلي دي. ملا یعقوب مجاهد په دې لیدنه کې د نورستان د خلکو ستاینه کړې او ویلي یې دي چې دوی په خپله سیمه کې د بدو عناصرو د فعالیت مخه نیولې ده.",
+    "script": "السلام علیکم! د بصرام ټي وي غرمني خبرونو ته ښه راغلاست. نن ۱۹ دسمبر ۲۰۲۶ ده. لومړی خبر: د نورستان د سرپرست حکومت دفاع وزیر د دغه ولایت له قومي مخورو او دیني عالمانو سره لیدلي دي. ملا یعقوب مجاهد په دې لیدنه کې د نورستان د خلکو ستاینه کړې او ویلي یې دي، چې دوی په خپله سیمه کې د بدو عناصرو د فعالیت بشپړه مخه نیولې ده.",
+    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/6044/live/cfe21c40-fb7a-11f1-83aa-1be806eb3ef7.jpg",
     "imgs": [
-     "https://ichef.bbci.co.uk/news/1200/branded_pashto/4846/live/4efd9d50-fabe-11f1-ae35-e9a3296410f4.jpg",
-     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/2fe1/live/dfa7ab60-fadd-11f1-857b-116d6e26972c.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/fb5e/live/e4e8d280-fa05-11f1-857b-116d6e26972c.png.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/049c/live/77bcf940-fa35-11f1-9ac5-d55a3ed42023.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/a70b/live/644b36a0-fa04-11f1-83aa-1be806eb3ef7.jpg.webp"
+     "https://ichef.bbci.co.uk/news/1200/branded_pashto/6044/live/cfe21c40-fb7a-11f1-83aa-1be806eb3ef7.jpg",
+     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/9784/live/e1875280-fb7a-11f1-83aa-1be806eb3ef7.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/be55/live/6e393ce0-fb01-11f1-b462-6bbda1ac84cb.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/3ff8/live/d24f2e70-fae7-11f1-b462-6bbda1ac84cb.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/9aa3/live/55f2a8a0-fa2b-11f1-b462-6bbda1ac84cb.jpg.webp"
     ],
-    "link": "https://www.bbc.com/pashto/articles/cr1ewwe3nj06o?at_medium=RSS&at_campaign=rss",
+    "link": "https://www.bbc.com/pashto/articles/cqp9d949vl1jo?at_medium=RSS&at_campaign=rss",
+    "source": "بي بي سي پښتو",
+    "cat": "امنیت"
+   },
+   {
+    "title": "د نادرو ځمکنیو فلزاتو په برخه کې د چین پرلاسي",
+    "summary": "چین په هغو نادرو ځمکنیو فلزاتو بشپړ کنټرول لري چې د پرمختللو ټکنالوژیکي، الکترونیکي او پوځي وسایلو په جوړولو کې ترې کار اخیستل کېږي. شنونکي څرګندوي چې بېجینګ له دغه اقتصادي او تخنیکي برلاسه څخه د واشنګټن پر وړاندې د سوداګریز فشار د وسیلې په توګه کار اخلي.",
+    "script": "چین په نادرو ځمکنیو فلزاتو بشپړ کنټرول لري. له دغو فلزاتو څخه د پرمختللو ټکنالوژیکي، الکترونیکي او پوځي وسایلو په جوړولو کې کار اخیستل کېږي. شنونکي وايي، بېجینګ له دغه تخنیکي برلاسه څخه د واشنګټن پر وړاندې د سوداګریز فشار د وسیلې په توګه کار اخلي. دا وو د نن خبرونه. له موږ سره د ملګرتیا مننه، د الله په امان.",
+    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/cc93/live/a22aa450-fb13-11f1-857b-116d6e26972c.jpg",
+    "imgs": [
+     "https://ichef.bbci.co.uk/news/1200/branded_pashto/cc93/live/a22aa450-fb13-11f1-857b-116d6e26972c.jpg",
+     "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/be55/live/6e393ce0-fb01-11f1-b462-6bbda1ac84cb.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3cec/live/29d833d0-fb01-11f1-857b-116d6e26972c.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/30a7/live/38fdcb70-fafe-11f1-b462-6bbda1ac84cb.png.webp",
+     "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3ff8/live/d24f2e70-fae7-11f1-b462-6bbda1ac84cb.jpg.webp"
+    ],
+    "link": "https://www.bbc.com/pashto/watch/cjx2r2676446o?at_medium=RSS&at_campaign=rss",
     "source": "بي بي سي پښتو",
     "cat": "اقتصاد"
-   },
-   {
-    "title": "افغانستان کې د عربي ژبې د زده‌کړو او کارونې لېوالتیا ډېره شوې",
-    "summary": "د لیندۍ ۲۷مه د عربي ژبې له نړیوالې ورځې سره سمون خوري، چې له ۲۰۱۲ راهیسې هر کال نمانځل کېږي. په افغانستان کې د دیني زده‌کړو ترڅنګ، په پوهنتونونو او دولتي ادارو کې هم د دې ژبې کارونه او پام زیات شوی دی.",
-    "script": "نن د لیندۍ ۲۷مه، د عربي ژبې له نړیوالې ورځې سره سمون خوري. په افغانستان کې د دیني زده‌کړو ترڅنګ، په پوهنتونونو او دولتي ادارو کې هم د عربي ژبې د زده‌کړو او کارونې لېوالتیا او پام د پام وړ زیات شوی دی.",
-    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/5916/live/ed1b5c00-fad4-11f1-b462-6bbda1ac84cb.jpg",
-    "imgs": [
-     "https://ichef.bbci.co.uk/news/1200/branded_pashto/5916/live/ed1b5c00-fad4-11f1-b462-6bbda1ac84cb.jpg",
-     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/981a/live/252277f0-fad5-11f1-9a3b-5d1eca5dc5f4.png.webp",
-     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/bbf3/live/fa247f70-fad5-11f1-857b-116d6e26972c.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/fb5e/live/e4e8d280-fa05-11f1-857b-116d6e26972c.png.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/049c/live/77bcf940-fa35-11f1-9ac5-d55a3ed42023.jpg.webp"
-    ],
-    "link": "https://www.bbc.com/pashto/articles/cm4gnnne8eppo?at_medium=RSS&at_campaign=rss",
-    "source": "بي بي سي پښتو",
-    "cat": "ټولنه"
-   },
-   {
-    "title": "په پنځو کلونو کې د زرګونو افغان کډوالو مرګ‌ژوبله",
-    "summary": "د کډوالۍ نړیوال سازمان د معلوماتو له مخې، په تېرو پنځو کلونو کې نږدې شپږ زره افغان کډوالو د کډوالۍ په ناقانونه لارو کې خپل ژوند له لاسه ورکړی دی. په دغو قربانیانو کې سلګونه ماشومان، ښځې او نجونې هم شاملې دي چې په بېلابېلو سیمو کې مړه شوي دي.",
-    "script": "د کډوالۍ نړیوال سازمان په خپرو شویو معلوماتو کې ویلي، چې په تېرو پنځو کلونو کې نږدې شپږ زره افغان کډوالو د کډوالۍ په ناقانونه لارو کې خپل ژوند له لاسه ورکړی دی. \n\nد یاد سازمان په وینا، په دغو قربانیانو کې سلګونه ماشومان، ښځې او نجونې هم شاملې دي، چې په بېلابېلو سیمو کې مړه شوي دي. دا وو د نن خبرونه. له موږ سره د ملګرتیا مننه، د الله په امان.",
-    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/fb5e/live/e4e8d280-fa05-11f1-857b-116d6e26972c.png",
-    "imgs": [
-     "https://ichef.bbci.co.uk/news/1200/branded_pashto/fb5e/live/e4e8d280-fa05-11f1-857b-116d6e26972c.png",
-     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/fb5e/live/e4e8d280-fa05-11f1-857b-116d6e26972c.png.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/049c/live/77bcf940-fa35-11f1-9ac5-d55a3ed42023.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/9f5d/live/f33bee00-f9f9-11f1-8fa1-a54610e984de.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/d4a7/live/02ffffd0-fa08-11f1-b462-6bbda1ac84cb.jpg.webp"
-    ],
-    "link": "https://www.bbc.com/pashto/articles/c38x00rkk0eeo?at_medium=RSS&at_campaign=rss",
-    "source": "بي بي سي پښتو",
-    "cat": "ټولنه"
    }
   ],
   "voices": {},
-  "status": "done",
-  "redo": null,
-  "auto": true,
-  "render_started": 1797603268.015782,
-  "video": "https://youtu.be/GH4-XoKxFQc"
+  "status": "waiting",
+  "redo": null
  },
  "done": [
-  "2026-12-12-evening",
   "2026-12-13-morning",
   "2026-12-13-noon",
   "2026-12-13-evening",
@@ -83,13 +63,12 @@
   "2026-12-18-morning",
   "2026-12-18-noon",
   "2026-12-18-evening",
-  "2026-12-19-morning"
+  "2026-12-19-morning",
+  "2026-12-19-noon"
  ],
  "yt_device": null,
  "yt_channel": "Bisram Tv",
  "used_links": [
-  "https://www.ariananews.af/ps/%d8%a2%d9%84%d9%85%d8%a7%d9%86-%db%b2%db%b1-%d8%b4%d9%87%d8%b1%d9%88%d9%86%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d9%85%d8%aa%d9%87%d9%85-%d8%a8%d9%87-%d8%ac%d8%b1%d8%a7%db%8c%d9%85-%d8%b3%d9%86%da%af/",
-  "https://www.ariananews.af/ps/%d9%84%db%8c%da%af-%d8%a8%d8%b1%d8%aa%d8%b1-%d9%81%d9%88%d8%aa%d8%b3%d8%a7%d9%84-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%db%b1%db%b6-%d9%82%d9%88%d8%b3-%d8%a8%d8%a7-%d9%be%d9%88%d8%b4/",
   "https://www.ariananews.af/ps/%d8%af-%d9%86%d9%88%db%8c%d9%88-%d8%a7%db%8c%d8%a7%d9%84%d8%aa%d9%88%d9%86%d9%88-%d8%af-%d8%ac%d9%88%da%93%d9%88%d9%84%d9%88-%d9%be%d9%87-%d8%b7%d8%b1%d8%ad%d9%87-%da%a9%db%90-%d8%af-%d8%b9%d9%85/",
   "https://www.ariananews.af/ps/%d8%aa%d9%84%d8%a7%d8%b4-%d8%a7%d8%b1%d8%af%d9%88%db%8c-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d8%a8%d8%b1%d8%a7%db%8c-%d8%a7%db%8c%d8%ac%d8%a7%d8%af-%d8%a7%db%8c%d8%a7%d9%84%d8%aa%d9%87/",
   "https://www.ariananews.af/ps/afghanistan-premier-league-receives-official-icc-approval-set-to-begin-december-27/",
@@ -207,6 +186,8 @@
   "https://www.ariananews.af/ps/iran-sees-investment-opportunities-in-afghanistans-mining-food-and-healthcare-sectors/",
   "https://www.bbc.com/pashto/articles/cr1ewwe3nj06o?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.com/pashto/articles/cm4gnnne8eppo?at_medium=RSS&at_campaign=rss",
-  "https://www.bbc.com/pashto/articles/c38x00rkk0eeo?at_medium=RSS&at_campaign=rss"
+  "https://www.bbc.com/pashto/articles/c38x00rkk0eeo?at_medium=RSS&at_campaign=rss",
+  "https://www.bbc.com/pashto/articles/cqp9d949vl1jo?at_medium=RSS&at_campaign=rss",
+  "https://www.bbc.com/pashto/watch/cjx2r2676446o?at_medium=RSS&at_campaign=rss"
  ]
 }
