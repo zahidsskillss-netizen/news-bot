@@ -1544,9 +1544,12 @@
 "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVXVHTU5OWENUY3FORGh2SV9CTEJRaGJydDVLckhRcU95X0x6M2t0bXFvZHkwZF9DVjc1MnZmanF1dVU1a1BESmtRVWlseGRoYl9EbW85Y2lrdVg5bTZMeFJsaVE1al9vTUNlTE1kMW9XT2k5N29qUFdpeWF6UVpnVm9EWHFzOE5HOTh4RW1sUTkxYjFXUG5Jb0p0NExRRVNvY256RmpUOWdEdktvR25UdzNn?oc=5",
 "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Nc0pvV1psUHBzY0pZRmJIQkdkNTcxV19tdmp3MDUwYk5IVmVQc0cwUVNkRktpcDdxRzIyRlhtSEM2T0ZpLW1ibjhNR3B6OWZoZVZLSUp6RWtka256eXdTaE1xRFhlNE5VcEhyWEozMjJsOUxDV2Z1OWNR?oc=5",
 "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWElRWnNnZzlpdXpqUENFWnMxOXB2OTVkakhyaERoZ3lzUmFNX0hDVXptTl80ZVA2aFZfQzBZNnF2aVFpODBhTmk0WnJ1bU5wWDIzd3BSTWl4SU55NGJ5SUxkR2RwUkM4SEJiY3NheVNnSmR3QnIxQ3Y3Vm1pRTIzVTFoT09lRmNNTmZnaVJvTWVvc0hqM1NjbHF3?oc=5",
-"https://www.cricinfo.com/ci/content/story/1567624.html?ex_cid=OTC-RSS"
+"https://www.cricinfo.com/ci/content/story/1567624.html?ex_cid=OTC-RSS",
+"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FTURQaTVJNWEtUDRfbk82MnJjcjZfamdRU29FS1VHMXlzVU5wOE5RUi1pdzZwZmhjSWxIN0p1SUZhWU9JSDA5YlVKMmxLbnp0S0RhWnZXd2pPQnM?oc=5"
 ],
-"first_seen": {},
+"first_seen": {
+"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FTURQaTVJNWEtUDRfbk82MnJjcjZfamdRU29FS1VHMXlzVU5wOE5RUi1pdzZwZmhjSWxIN0p1SUZhWU9JSDA5YlVKMmxLbnp0S0RhWnZXd2pPQnM?oc=5": 1797652435.906999
+},
 "fb_queue": [
 {
 "title": "اشوین د ایس‌ار‌اېچ د بولۍ ستاینه وکړه",
@@ -8122,7 +8125,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1567624.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-19T03:49:43.836404+00:00",
+"last_run": "2026-12-19T03:53:55.907171+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
