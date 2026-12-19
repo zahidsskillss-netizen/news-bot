@@ -1155,7 +1155,11 @@
 "https://9to5google.com/2026/12/18/pixel-11a-may-have-just-been-leaked-by-an-australian-electronics-store/",
 "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
 "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
-"https://www.gsmarena.com/motorola_razr_flex_27_live_images_usa_price-news-75991.php"
+"https://www.gsmarena.com/motorola_razr_flex_27_live_images_usa_price-news-75991.php",
+"https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+"https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+"https://www.engadget.com/2345124/family-friendly-apple-tv-features-should-know-about/",
+"https://www.engadget.com/2345680/windows-11-search-bar-not-working-fixes/"
 ],
 "first_seen": {
 "https://www.engadget.com/2337713/cloud-security-tips-to-protect-data/": 1797686925.254641,
@@ -1169,12 +1173,6 @@
 "https://www.engadget.com/2345124/family-friendly-apple-tv-features-should-know-about/": 1797689120.0070546
 },
 "fb_queue": [
-{
-"title": "د معلوماتو مرکزونه او د میتان ګاز ستونزه",
-"summary": "د مصنوعي ځیرکتیا د ودې او د برښنا د زیاتې اړتیا له امله، لوی ټکنالوژیکي شرکتونه هڅه کوي چې د معلوماتو مرکزونو ته خپله برښنا پخپله برابر کړي. د دې لپاره چې په سمدستي توګه برښنا ترلاسه کړي، ځینې شرکتونه د پسٹن لرونکو انجنونو (reciprocating engines) کارولو ته مخه کړې ده. دا انجنونه د طبیعي ګاز په واسطه کار کوي، خو لویه ستونزه یې دا ده چې د کار پر مهال یو اندازه ناپخلی شوی میتان هوا ته خوشې کوي چې دې پدیدې ته «میتان سلپ» وايي. \n\nد څېړنو له مخې، دا انجنونه د عادي برښنا په پرتله په لویه کچه شنه کوره ګازونه تولیدوي او چاپېریال ته سخت زیان رسوي. که پلان شوې پروژې په همدې ډول پر مخ لاړې شي، نو هر کال به په سلګونو میلیونه ټنه اضافي ککړتیا رامنځته کړي. شرکتونه د برښنا د بندښت د کلونو انتظار پر ځای ژر تر ژره د دې انجنونو په کارولو سره خپل مرکزونه فعالوي، که څه هم دا کار د چاپېریال ساتنې له پلوه زیانمن دی. په پای کې، که څه هم دا ټکنالوژي د شرکتونو د چټک کار لپاره ګټوره ده، خو د اقلیم او چاپېریال لپاره لویه ننګونه جوړوي.",
-"img": "https://wp.technologyreview.com/wp-content/uploads/2026/12/h_16495910.jpg?resize=1200,600",
-"source": "MIT Technology Review"
-},
 {
 "title": "کوالکام په خپلو شرکتونو کې د کارکوونکو کمولو پخوالی وکړ",
 "summary": "د کوالکام (Qualcomm) شرکت په خپلو ټولو څانګو کې د کارکوونکو د کمولو پخوالی کړی او دا پرېکړه د «الفاوېو» په نوم هغه برتانوي شرکت هم راګیروي چې یو کال وړاندې یې پېرلی و. د جمعې په ورځ د لندن سټاک ایکسچینج ته په یو استول شوي سند کې راغلي چې د کوالکام د ډیټا مرکز په برخه کې د الفاوېو شاوخوا ۵ سلنه کارکوونکي خپله دندې له لاسه ورکوي. دغه شرکت په دغه سند کې د ټولیزو برطرفیو شمېر نه دی یاد کړی او نه یې هم د دې کار لامل په ډاګه کړی دی. یاد شرکت د ۲۰۲۵ کال په جون میاشت کې د الفاوېو د پېرلو پر مهال ویلي وو چې د کارکوونکو په شمېر کې به لوی کمښت رامنځ ته نه شي، خو وروسته یې خپله پرېکړه بدله کړه. د کوالکام مشر کریستیانو امون په اکټوبر میاشت کې د کلنیو ارزونو وروسته د کارکوونکو د کمولو خبر ورکړی و. دغه لوی شرکت چې د موبایلونو د چپونو له لویو جوړوونکو څخه دی، په دې وروستیو کې د حافظې د بیو د لوړېدو له امله له ستونزو سره مخ شوی دی. د یادونې وړ ده چې کوالکام د ډیټا مرکزونو لپاره د مصنوعي ځیرکتیا د چپونو د جوړولو په برخه کې هم کار کوي، خو اوس مهال د موبایلونو د پرزو د کمښت او لوړې بیې له امله تر فشار لاندې دی.",
@@ -1348,33 +1346,16 @@
 "summary": "د موټورولا شرکت نوی قاتېدونکی موبایل «موتورولا ریزر فليکس ۲۷ (Motorola Razr Flex 27)» به د جنوري په شپږمه نېټه په رسمي توګه پرانیستل شي، خو تر هغې وړاندې یې نوي ژوندۍ انځورونه او ځانګړتیاوې مخې ته راغلې دي. \n▫️ د دې موبایل په تازه انځورونو کې د هغه ډیزاین په خلاص او بند حالت کې ښه ښکاري، او د سکرین په منځ کې کرښه هم ډېره کمه تر سترګو کېږي.\n▫️ دا موبایل به په دوو رنګونو (ګلابي او شین) کې جوړ شي، چې شاته برخه یې د چرم او جنین په څېر ځانګړې پاتې لري او ورسره مناسب غلافونه هم ورکول کېږي.\n▫️ د راپورونو له مخې، د دې موبایل د ۱۲ جيګابایټ رم او ۲۵۶ جيګابایټ کورنۍ حافظې بیه شاوخوا ۱۵۱۰ یورو، او د ۵۱۲ جيګابایټ ماډل بیه به ۱۵۹۴ یورو وي، په داسې حال کې چې په امریکا او ځینو نورو هېوادونو کې به د دې بیې تر ۱۷۹۹ ډالرو پورې وي.\n▫️ د یاد موبایل لپاره به د سټېپ ډراګون (Snapdragon 8 Gen 5 Advanced Edition) پروسسر کارول کېږي چې ډېر پیاوړی دی.\n▫️ دا وسیله د اوبو او دوړو پر وړاندې د ساتنې IP68 درجې لري او بهرنی سکرین یې په ګوریلا ګلس سرامیک ۳ (Gorilla Glass Ceramic 3) پوښل شوی دی.\nپه پای کې، دا نوی موبایل د پرمختګونو په درشل کې دی او د ټکنالوژۍ مینه وال یې په لوالتیا سره انتظار کوي.",
 "img": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-razr-flex-27-live-images-us-price/-952x498w6/gsmarena_001.jpg",
 "source": "GSMArena"
+},
+{
+"title": "د وینډوز ۱۱ د لټون پټې ستونزې هوارولو لارې",
+"summary": "په وینډوز ۱۱ کې د لټون پټه یا سرچ بار (Search Bar) یو له خورا مهمو برخو څخه ده، خو ځینې وختونه د تخنیکي ستونزو له امله کار نه کوي یا خالي پایلې ښيي. که ستاسو د کمپیوټر لټون پټه هم خرابه شوې وي، دلته څلور اسانه لارې شته چې په مرسته یې کولی شئ خپله ستونزه هواره کړئ.\n\n▫️ لومړی کمپیوټر ریستارت کړئ: ډېر کله یو ساده ریستارت کولی شي د کمپیوټر لنډمُحته تخنیکي ستونزې هوارې کړي.\n▫️ د لټون خدمات بیا پیل کړئ: د (Ctrl + Shift + Esc) کليګانو په کېښودلو سره د ټاسک مېنجر (Task Manager) پرانیزئ او هلته درې غوښتنلیکونه (Windows Explorer, SearchHost.exe او Windows Font Cache Service) ریستارت کړئ.\n▫️ وینډوز تازه او فایزونه یې معاینه کړئ: د کمانډ پرامپټ (Command Prompt) په کارولو سره د (DISM) او (sfc /scannow) امرونه وکاروئ تر څو خراب شوي سیسټمري فایلونه جوړ کړي، او همدارنګه خپل وینډوز اپډېټ وساتئ.\n▫️ د لټون شاخص بیا جوړ کړئ: د کنټرول پینل (Control Panel) له لارې د انډکسینګ اوشنز (Indexing Options) ته لاړ شئ، او په پرمختللو تنظیماتو کې د لټون شاخص (Search Index) له سره جوړ کړئ.\n\nپه پای کې، که دا لارې چارې تعقیب کړئ، ستاسو د وینډوز ۱۱ د لټون پټې ستونزې به هوارې شي او په اسانۍ به خپلو فایلونو او معلوماتو ته لاسرسی ومومئ.",
+"img": "https://www.engadget.com/img/gallery/4-things-to-try-when-your-windows-11-search-bar-isnt-working/l-intro-1797258511.jpg",
+"source": "Engadget"
 }
 ],
-"last_post_ts": 1797686200.3552945,
+"last_post_ts": 1797689393.0849757,
 "titles": [
-[
-"2026",
-"Deals",
-"Fold8",
-"Galaxy",
-"Google",
-"Moto",
-"and",
-"discounted",
-"foldables",
-"iPad",
-"mini",
-"on",
-"sale"
-],
-[
-"تخفیفونه",
-"زیډ",
-"فولد",
-"نورو",
-"وسایلو",
-"ګالکسي"
-],
 [
 "Camera",
 "Pixel",
@@ -5335,24 +5316,29 @@
 "موټورولا",
 "نوي",
 "۲۷"
+],
+[
+"11",
+"Windows",
+"bar",
+"isn",
+"search",
+"things",
+"try",
+"when",
+"working"
+],
+[
+"ستونزې",
+"لارې",
+"لټون",
+"هوارولو",
+"وینډوز",
+"پټې",
+"۱۱"
 ]
 ],
 "log": [
-{
-"t": "2026-12-14T00:46:18.202568+00:00",
-"title": "موبایل څنګه په حرارتي کیمره بدلېږي؟",
-"summary": "د موبایل عادي کیمرې یوازې لیدوړ رڼا ثبتوي او په خپله نشي کولی تودوخه وویني، نو هغه اپلیکېشنونه دروغ دي چې وايي تاسو ته په موبایل کې تودوخي کیمره درکوي. د موبایل د حرارتي کیمرې کولو لپاره ځانګړي وسایل او پرزې کارول کېږي چې له موبایل سره نښلي.\n▫️ لومړی د خپل موبایل له ټایپ سره سم د فلیر (Flir One) په څیر یو مناسب حرارتي سینسر واخلو.\n▫️ کله چې وسیله راورسېده، لومړی یې تر یوه ساعته پورې چارج کړئ ځکه خپلواکه بېټري لري.\n▫️ د موبایل په اپل سټور کې د فلیر اپلیکېشن (Flir One App) ډاونلوډ کړئ ځکه عادي کیمره یې نشي ښودلی.\n▫️ سینسر له موبایل سره ولګوئ، اپلیکېشن پرانیزئ او یو دقیقه صبر وکړئ ترڅو سینسر سم کار پیل کړي.\n▫️ د دې وسیلې په مرسته کولی شئ د کور د تودوخې وتلو ځایونه، نم او د برښنا تختو ګرم ځایونه ووینئ.\n▫️ دا وسایل پر دېوالونو او ښيښو نه تېرېږي او د لوړې تودوخې لپاره مناسب نه دي.\nپه پای کې، که غواړئ په موبایل کې تودوخه ووینئ، د فلیر په څیر یو کوچنی سینسر او د هغې ځانګړی اپلیکېشن وکاروئ.",
-"img": "https://www.engadget.com/img/gallery/the-clever-way-you-can-turn-any-smartphone-into-a-pocket-sized-thermal-camera/l-intro-1796746270.jpg",
-"imgs": [
-"https://www.engadget.com/img/gallery/the-clever-way-you-can-turn-any-smartphone-into-a-pocket-sized-thermal-camera/l-intro-1796746270.jpg",
-"https://www.engadget.com/img/gallery/the-clever-way-you-can-turn-any-smartphone-into-a-pocket-sized-thermal-camera/intro-1796746270.jpg",
-"https://www.engadget.com/img/gallery/the-clever-way-you-can-turn-any-smartphone-into-a-pocket-sized-thermal-camera/how-to-turn-your-phone-into-a-thermal-camera-1796746272.jpg",
-"https://www.engadget.com/img/gallery/the-clever-way-you-can-turn-any-smartphone-into-a-pocket-sized-thermal-camera/what-a-smartphone-thermal-camera-can-do-and-cant-do-1796746273.jpg"
-],
-"source": "Engadget",
-"cat": "ټکنالوژي",
-"link": "https://www.engadget.com/2339400/how-to-turn-smartphone-into-thermal-camera/"
-},
 {
 "t": "2026-12-14T01:38:12.384043+00:00",
 "title": "د وینډوز ۱۱ له اپډېټ وروسته د ډېرو ګیګابایټو خالي کولو لار",
@@ -7405,8 +7391,24 @@
 "source": "GSMArena",
 "cat": "ټکنالوژي",
 "link": "https://www.gsmarena.com/motorola_razr_flex_27_live_images_usa_price-news-75991.php"
+},
+{
+"t": "2026-12-19T14:09:53.085016+00:00",
+"title": "د وینډوز ۱۱ د لټون پټې ستونزې هوارولو لارې",
+"summary": "په وینډوز ۱۱ کې د لټون پټه یا سرچ بار (Search Bar) یو له خورا مهمو برخو څخه ده، خو ځینې وختونه د تخنیکي ستونزو له امله کار نه کوي یا خالي پایلې ښيي. که ستاسو د کمپیوټر لټون پټه هم خرابه شوې وي، دلته څلور اسانه لارې شته چې په مرسته یې کولی شئ خپله ستونزه هواره کړئ.\n\n▫️ لومړی کمپیوټر ریستارت کړئ: ډېر کله یو ساده ریستارت کولی شي د کمپیوټر لنډمُحته تخنیکي ستونزې هوارې کړي.\n▫️ د لټون خدمات بیا پیل کړئ: د (Ctrl + Shift + Esc) کليګانو په کېښودلو سره د ټاسک مېنجر (Task Manager) پرانیزئ او هلته درې غوښتنلیکونه (Windows Explorer, SearchHost.exe او Windows Font Cache Service) ریستارت کړئ.\n▫️ وینډوز تازه او فایزونه یې معاینه کړئ: د کمانډ پرامپټ (Command Prompt) په کارولو سره د (DISM) او (sfc /scannow) امرونه وکاروئ تر څو خراب شوي سیسټمري فایلونه جوړ کړي، او همدارنګه خپل وینډوز اپډېټ وساتئ.\n▫️ د لټون شاخص بیا جوړ کړئ: د کنټرول پینل (Control Panel) له لارې د انډکسینګ اوشنز (Indexing Options) ته لاړ شئ، او په پرمختللو تنظیماتو کې د لټون شاخص (Search Index) له سره جوړ کړئ.\n\nپه پای کې، که دا لارې چارې تعقیب کړئ، ستاسو د وینډوز ۱۱ د لټون پټې ستونزې به هوارې شي او په اسانۍ به خپلو فایلونو او معلوماتو ته لاسرسی ومومئ.",
+"img": "https://www.engadget.com/img/gallery/4-things-to-try-when-your-windows-11-search-bar-isnt-working/l-intro-1797258511.jpg",
+"imgs": [
+"https://www.engadget.com/img/gallery/4-things-to-try-when-your-windows-11-search-bar-isnt-working/l-intro-1797258511.jpg",
+"https://www.engadget.com/img/gallery/4-things-to-try-when-your-windows-11-search-bar-isnt-working/intro-1797258511.jpg",
+"https://www.engadget.com/img/gallery/4-things-to-try-when-your-windows-11-search-bar-isnt-working/restart-windows-search-services-1797258513.jpg",
+"https://www.engadget.com/img/gallery/4-things-to-try-when-your-windows-11-search-bar-isnt-working/update-and-verify-windows-1797258515.jpg",
+"https://www.engadget.com/img/gallery/4-things-to-try-when-your-windows-11-search-bar-isnt-working/run-the-search-troubleshooter-1797258516.jpg"
+],
+"source": "Engadget",
+"cat": "ټکنالوژي",
+"link": "https://www.engadget.com/2345680/windows-11-search-bar-not-working-fixes/"
 }
 ],
-"last_run": "2026-12-19T14:05:20.007327+00:00",
+"last_run": "2026-12-19T14:09:53.090826+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
