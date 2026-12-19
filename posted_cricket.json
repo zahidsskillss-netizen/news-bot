@@ -1650,10 +1650,11 @@
 "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbTVpMFlzSjBHZU1LbnJiTExqRUNKT3djZWRNRTJPejhSV2prSWcyd0paNXl4Vkt0TUV0OUo0czVsUTNMLXU3YlRBTkd1MHpmdklmUnRIRkthLW9VTmZNdTNnandfZGZlSDZub3hoQkQ2Qk9GNlc2NWliWXdBWmlnNFFYTjMxdjBYVTdRQm9JMF9jaEpTV1lyNDFCdnBIRG5pWkRiYg?oc=5",
 "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9EQmthNmVDY3hGUE9nTTlDd2FGcG5OanNYUkNabzBLa2hxeGxpRjM5alVub0ZBa29kN0Jv?oc=5",
 "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZ1NPT1BvZW5qbFRhR0UyaEN4UE9tVzhNOUNSbDhlS3VXX1NXV01HUGZQalJ1dnZOREx5RUVSS2dxektSNU83U2J1QWF0SWMtQUJ6bHJ5a01XbzVCazRnbTl0cXFETDU0cDVWMktUMFZZU0xVWDRGSjlwRkFTblZGVGVmVFBQeThLb3RTQWJ5TGNab0czbW1ROUtEd0o3WEhOT1MxbmtQeUU2M1h5eU1jZ3BpLVBCLWJSd3BrVUhjYkpUYW16QV9sYXNLQzdOc0k?oc=5",
-"https://www.bbc.com/pashto/articles/cqm252kydrz8o?at_medium=RSS&at_campaign=rss"
+"https://www.bbc.com/pashto/articles/cqm252kydrz8o?at_medium=RSS&at_campaign=rss",
+"https://www.cricinfo.com/ci/content/story/1567723.html?ex_cid=OTC-RSS"
 ],
 "first_seen": {
-"https://www.bbc.com/pashto/articles/cqm252kydrz8o?at_medium=RSS&at_campaign=rss": 1797701582.7568378
+"https://www.cricinfo.com/ci/content/story/1567723.html?ex_cid=OTC-RSS": 1797701840.6884878
 },
 "fb_queue": [
 {
@@ -8204,7 +8205,7 @@
 "link": "https://www.crictracker.com/cricket-news/virat-kohli-surpasses-ricky-ponting-for-most-50-scores-in-odi-winning-causes/"
 }
 ],
-"last_run": "2026-12-19T17:33:10.882116+00:00",
+"last_run": "2026-12-19T17:37:28.988630+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
