@@ -1667,10 +1667,7 @@
 "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeXlfdm5EU3lQXzVkZTBpOXBucDczakxLdmQ3NTFvTzRDY2c1RDNXbXZ2Y0dFeVhYTTVRWEtkalEyb3dyMWtzQTV4T2lTbnY2N0dNZXZXNjd3Zk4wOGxmOVNkQzMtbTFxSWltQ0x1UzRYMzdlVVRSd1pnX1RJX3FQNzhZUkZGMzVrclhaakFwSWlXQ2tLMnF5bTYwQlVxcl9qMXk0TTMtZDNDbEY1VmRDYzRIcw?oc=5",
 "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbVhzaHRkNTU4UUR6QlVlLXRFb0RzbDlMX0FvcFhydnhhZVRqbU5BYWMybDBqOGh5d3dJWW9RcG9jS293dkdJUHJqT2d4TVRTM0VfZ1diakpudUNPbS02aXoySUN6YWotSFhFMDFDR1FPMDdvT1o1bUt0M3BRQ2JJNEw5anpkbV9NVGJmZDQ2Y1JINEIyOFh3WnhYVE9iMFRzUi01NDhwVUpFdVViaTBxQ3Q5eXZ2aXJMcUJxLWgxV2FyYVVPblBuR0JKZzRYZw?oc=5"
 ],
-"first_seen": {
-"https://news.google.com/rss/articles/CBMizgFBVV95cUxPbVhzaHRkNTU4UUR6QlVlLXRFb0RzbDlMX0FvcFhydnhhZVRqbU5BYWMybDBqOGh5d3dJWW9RcG9jS293dkdJUHJqT2d4TVRTM0VfZ1diakpudUNPbS02aXoySUN6YWotSFhFMDFDR1FPMDdvT1o1bUt0M3BRQ2JJNEw5anpkbV9NVGJmZDQ2Y1JINEIyOFh3WnhYVE9iMFRzUi01NDhwVUpFdVViaTBxQ3Q5eXZ2aXJMcUJxLWgxV2FyYVVPblBuR0JKZzRYZw?oc=5": 1797720524.6350012,
-"https://news.google.com/rss/articles/CBMiswFBVV95cUxNeXlfdm5EU3lQXzVkZTBpOXBucDczakxLdmQ3NTFvTzRDY2c1RDNXbXZ2Y0dFeVhYTTVRWEtkalEyb3dyMWtzQTV4T2lTbnY2N0dNZXZXNjd3Zk4wOGxmOVNkQzMtbTFxSWltQ0x1UzRYMzdlVVRSd1pnX1RJX3FQNzhZUkZGMzVrclhaakFwSWlXQ2tLMnF5bTYwQlVxcl9qMXk0TTMtZDNDbEY1VmRDYzRIcw?oc=5": 1797720524.6350012
-},
+"first_seen": {},
 "fb_queue": [
 {
 "title": "د هوباټ دوه لوبغاړي ټپیان شول",
@@ -8203,7 +8200,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1567733.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-19T22:48:44.635488+00:00",
+"last_run": "2026-12-19T22:52:46.637180+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
