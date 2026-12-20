@@ -1226,13 +1226,11 @@
 "https://thenextweb.com/news/cyberattacks-this-week-home-affairs-quest-1password"
 ],
 "first_seen": {
-"https://www.engadget.com/2345025/why-long-lasting-electronics-rarely-sold/": 1797772793.911401,
 "https://www.engadget.com/2345374/googlebook-tricks-new-owners-should-know/": 1797773767.5415237,
 "https://www.engadget.com/2345390/set-up-automatic-apple-tv-software-updates/": 1797774743.4217093,
 "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale": 1797775228.8225393,
 "https://www.engadget.com/2345397/change-these-outlook-settings-make-more-like-gmail/": 1797776477.1700752,
 "https://thenextweb.com/news/europe-ai-tax-revenues-labour-tax-base-ft": 1797779887.7221713,
-"https://thenextweb.com/news/anthropic-rattle-programming-language-formal-verification": 1797779887.7221713,
 "https://www.engadget.com/2346884/ring-devices-stop-getting-security-updates-2027/": 1797780122.7144341,
 "https://www.engadget.com/2345412/what-little-satellite-icon-means-iphone/": 1797780122.7144341,
 "https://www.engadget.com/2345414/how-to-clear-chrome-browser-cache/": 1797781087.6766386,
@@ -1249,12 +1247,11 @@
 "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/": 1797786472.7853067,
 "https://www.engadget.com/2345442/recent-gmail-features-every-android-user-should-know/": 1797786472.7853067,
 "https://9to5google.com/2026/12/20/google-nest-cam-floodlight-2nd-gen-2k-leak/": 1797786472.7853067,
-"https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/": 1797787876.859814,
 "https://www.engadget.com/2345102/gmail-alternatives-better-privacy-protections/": 1797787876.859814,
 "https://www.engadget.com/2345432/signs-play-store-app-threatens-security/": 1797787876.859814,
-"https://thenextweb.com/news/cyberattacks-this-week-home-affairs-quest-1password": 1797787876.859814,
 "https://thenextweb.com/news/palo-alto-networks-clutch-security-ai-agent-identities": 1797787876.859814,
-"https://www.engadget.com/2345429/how-to-turn-off-macbook-pro-proled-xdr-display-led-logo/": 1797788122.5397167
+"https://www.engadget.com/2345423/change-these-settings-blink-security-cameras-right-away/": 1797789125.1837752,
+"https://thenextweb.com/news/us-ban-chinese-cars-connected-vehicle-security-act-congress": 1797789125.1837752
 },
 "fb_queue": [
 {
@@ -7436,6 +7433,6 @@
 "link": "https://thenextweb.com/news/cyberattacks-this-week-home-affairs-quest-1password"
 }
 ],
-"last_run": "2026-12-20T17:44:05.373808+00:00",
+"last_run": "2026-12-20T17:52:05.184364+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
