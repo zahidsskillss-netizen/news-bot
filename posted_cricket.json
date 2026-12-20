@@ -1736,9 +1736,7 @@
 "https://www.cricinfo.com/ci/content/story/1567827.html?ex_cid=OTC-RSS",
 "https://news.google.com/rss/articles/CBMixAFBVV95cUxORm5kaTdseW56S3pPY0s1T1JiYjQ2dEtWY0RhTU9ESzN6YU9pekY1bmVYdlZUc2ZxUFk0UzJhNG5jd1piX1BqdkFwekUxQ0VvekRWdzJDeUNrbUl5djZLbE1Yb09TQTg0MzRndkxHLTlHTW53bVBrUlpCWk9FUm80V3pYZEdLaTRKSUoxT3NTV2hWdVRBLXZqOHFBU0JtZjRCM3FxR2M3dVVsbXBHOEJoNlA4UEtTVE9wSEJzaDlIdGpZc0pM?oc=5"
 ],
-"first_seen": {
-"https://news.google.com/rss/articles/CBMixAFBVV95cUxORm5kaTdseW56S3pPY0s1T1JiYjQ2dEtWY0RhTU9ESzN6YU9pekY1bmVYdlZUc2ZxUFk0UzJhNG5jd1piX1BqdkFwekUxQ0VvekRWdzJDeUNrbUl5djZLbE1Yb09TQTg0MzRndkxHLTlHTW53bVBrUlpCWk9FUm80V3pYZEdLaTRKSUoxT3NTV2hWdVRBLXZqOHFBU0JtZjRCM3FxR2M3dVVsbXBHOEJoNlA4UEtTVE9wSEJzaDlIdGpZc0pM?oc=5": 1797781890.9476328
-},
+"first_seen": {},
 "fb_queue": [
 {
 "title": "د کوهلي لخوا د ګېل سټایل ننداره",
@@ -8264,7 +8262,7 @@
 "link": "https://www.wisden.com/series/india-vs-sri-lanka-m-2026/cricket-news/ind-vs-sl-t20is-schedule-squads-venues-match-timings"
 }
 ],
-"last_run": "2026-12-20T15:51:38.852379+00:00",
+"last_run": "2026-12-20T15:55:57.917231+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
