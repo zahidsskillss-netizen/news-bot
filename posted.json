@@ -941,7 +941,7 @@
 "https://www.bbc.com/pashto/articles/cmn4499pnyzno?at_medium=RSS&at_campaign=rss",
 "https://www.ariananews.af/ps/afghanistan-licenses-six-banks-for-islamic-banking-calls-for-global-financial-engagement/"
 ],
-"last_run": "2026-12-20T08:28:01.822131+00:00",
+"last_run": "2026-12-20T08:32:05.200811+00:00",
 "titles": [
 [
 "افغان",
@@ -7199,15 +7199,7 @@
 }
 ],
 "first_seen": {
-"https://www.ariananews.af/ps/afghanistan-licenses-six-banks-for-islamic-banking-calls-for-global-financial-engagement/": 1797755171.619586
+"https://www.ariananews.af/ps/%d8%b4%d9%be%da%96-%d8%b3%d9%88%d8%af%d8%a7%da%ab%d8%b1%db%8c%d8%b2%d9%88-%d8%a8%d8%a7%d9%86%da%a9%d9%88%d9%86%d9%88-%d8%aa%d9%87-%d8%af-%d8%a7%d8%b3%d9%84%d8%a7%d9%85%d9%8a-%d8%a8%d8%a7%d9%86%da%a9/": 1797755525.2005985
 },
-"last_post_ts": 1797755281.8178427,
-"fb_queue": [
-{
-"title": "افغانستان کې شپږو بانکونو ته د اسلامي بانکدارۍ جواز ورکړ شو",
-"summary": "د افغانستان د بهرنیو چارو وزیر مولوي امیر خان متقي په یوه غونډه کې وویل چې سیاسي اختلافونه باید پر اقتصادي، سوداګریزو او ټرانزیټي اړیکو اغېز ونه کړي. په همدې ناسته کې اعلان شو چې په هېواد کې شپږو بانکونو ته د اسلامي بانکدارۍ رسمي جوازونه ورکړل شوي دي.",
-"img": null,
-"source": "اریانا نیوز پښتو"
-}
-]
+"last_post_ts": 1797755281.8178427
 }
