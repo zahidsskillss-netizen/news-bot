@@ -1198,7 +1198,9 @@
 "https://www.engadget.com/2345315/use-keyboard-settings-apple-tv-4k-faster-typing/",
 "https://www.gsmarena.com/google_pixel_11a_makes_a_surprising_appearance_in_an_electronics_store_in_australia-news-75993.php",
 "https://www.engadget.com/2345277/lego-brick-3d-printer-diy-github-project/",
-"https://www.engadget.com/2345276/windows-security-settings-you-should-check/"
+"https://www.engadget.com/2345276/windows-security-settings-you-should-check/",
+"https://www.gsmarena.com/xiaomi_redmi_note_18_series_leaks_in_full-news-75992.php",
+"https://www.engadget.com/2345283/smartwatch-battery-dies-fast-cold-weather/"
 ],
 "first_seen": {
 "https://www.theverge.com/tech/1059462/best-things-installer-2026": 1797688642.067315,
@@ -1209,12 +1211,6 @@
 "https://www.gsmarena.com/xiaomi_redmi_note_18_series_leaks_in_full-news-75992.php": 1797745242.0072525
 },
 "fb_queue": [
-{
-"title": "سپیس‌ایکس یو ځل بیا د سټارشېپ د دواړو برخو د نیولو هڅه کوي",
-"summary": "د «سپیس‌ایکس» (SpaceX) شرکت پلان لري چې په راتلونکې اونۍ کې د خپل ځواکمن سټارشېپ راکټ او د هغې د سوپر هیوي بوسټر دواړه برخې په یو وخت کې په هوا کې ونیسي او خوندي یې کړي. دا به د فضا په تاریخ کې د مداري توغولو د بشپړ سیسټم لومړنۍ بریا وي. \n\n▫️ د دې ازموینې لپاره ټاکل شوې نېټه د ډسمبر ۲۰مه ده، خو د اضافي اجازو په تر لاسه کولو سره به په ۲۱ او ۲۲ نېټو هم ترسره شي.\n▫️ د دې پرواز په ترڅ کې به د سټارلنک V3 نوي انټرنېټي سپوږمکۍ هم فضا ته ولېږل شي تر څو د شبکې وړتیاوو ته پراختیا ورکړي.\n▫️ شرکت په دې هڅه کې د تېلو د کمښت د ستونزې د مخنیوي لپاره ډېر تېل په ریزرف کې ساتلي او د راکټ په ګرمۍ ضد پوښ کې یې هم پرمختګونه کړي دي.\n▫️ د راکټ له توغولو وروسته به سوپر هیوي بېرته د توغولو ځای ته راوګرځول شي او هلته به په خپلو پښو ونیول شي.\n▫️ د دې توغولو لایو بڼه به د سپیس‌ایکس په وېبپاڼه او پر اېکس (ټویټر) شبکه خپره شي.\n\nد راکټونو په احتیاط او بیا کارولو سره به سپیس‌ایکس وکولای شي چې د سټارلنک انټرنېټ شبکې لپاره په اسانۍ او په ټیټ لګښت سره ډېرې سپوږمکۍ فضا ته ولېږي.",
-"img": "https://www.engadget.com/img/gallery/spacex-will-attempt-a-starship-double-catch-again-this-weekend/l-intro-1797624849.jpg",
-"source": "Engadget"
-},
 {
 "title": "امازون په ډرونونو د توکو رسول پیلوي",
 "summary": "امازون شرکت له «زایپلین» (Zipline) نومې ډرون جوړوونکي شرکت سره یو تړون لاسلیک کړی چې له ۲۰۲۷ کال راهیسې به خپل ځینې فرمایشونه په ډرونونو ورسوي. \n▫️ د دې تړون له مخې به ډېر ژر د «امازون ناؤ» (Amazon Now) خدمت له لارې په ۳۰ دقیقو کې د توکو رسولو لپاره له زایپلین ډرونونو کار واخیستل شي.\n▫️ دا لومړی ځل دی چې امازون د بل شرکت ډرونونه کاروي، خو شرکت وایي چې دا به د دوی د خپل «پرایم ایر» (Prime Air) په نوم د ډرونونو له ځواک سره مرسته وکړي.\n▫️ د زایپلین ډرونونه په شاوخوا ۳۰۰ فوته لوړوالي کې پاتې کېږي او توکي د رسۍ په واسطه ځمکې ته راکوزوي، په داسې حال کې چې د امازون خپلې ډرونونه ځمکې ته نږدې کېږي.\n▫️ زایپلین مخکې په رواندا کې د روغتیايي توکو په رسولو پیل کړی و او اوس د والمارت او اوبر لپاره هم کار کوي. د دواړو شرکتونو ترمنځ د دې تړون مالي ارزښت نه دی په ډاګه شوی.",
@@ -1388,29 +1384,16 @@
 "summary": "د کمپیوټر خوندیتوب ساتل ډېر مهم دي، ځکه وینډوز په خپله ځینې امنیتي وسایل نه فعالوي او ځینې یې په پټو مینو کې وي. که تاسو نوې پي‌سي اخیستې وي یا مو له ډېرې مودې راهیسې خپل کمپیوټر نه وي کتلی، دا ۶ مهم امنیتي ترتیبات سمدستي وڅیړئ ترڅو خپل سیسټم له خطرونو وساتئ:\n▫️ د فایلونو اصلي بڼه ښودل: وینډوز د فایلونو پای (لکه .exe یا .docx) پټوي چې هکران ورڅخه په ګټې اخیستنې خطرناک فایلونه د عادي اسنادو په څېر ښيي. د دې لپاره په فایل اکسپلورر کې د ویو (View) له سره، شو (Show) او بیا فایل نیم ایکسټنشنز (File name extensions) فعال کړئ.\n▫️ د ډاینامیک لاک کارول: که له کمپیوټر څخه لیرې کېږئ، دا ځانګړتیا ستاسو د موبایل بلوتوث له لارې پي‌سي په اتومات ډول قفل کوي. د دې لپاره سیټینګز (Settings > Accounts > Sign-in options) ته لاړ شئ او ډاینامیک لاک (Dynamic lock) فعال کړئ.\n▫️ د وینډوز امنیتي ترتیبات: د کور آیسولېشن (Core isolation) لاندې د میموري انټيګرټي (Memory integrity) فعاله کړئ ترڅو سیسټم د هکرانو له بریدونو وساتئ، او همدارنګه د ټېمپر پرټکشن (Tamper Protection) او کنټرولډ فولډر اېکسیس (Controlled folder access) په فعالولو سره خپل فایلونه د رینسمویر (Ransomware) له خطرونو خوندي کړئ.\n▫️ د فایډ مې ډیوایس (Find My Device) فعالول: د دې لپاره چې خپل کمپیوټر په لیرې پرتو سیمو کې په نقشه کې پیدا او قفل کړئ، د پرایفوسي اینډ سیکیورټي (Privacy & security) له لارې دا اختیار فعال کړئ.\n▫️ د یوزر اکاونټ کنټرول (UAC) تنظیمول: دا هغه ځانګړتیا ده چې د پروګرامونو د نصبولو پر مهال د اداري اجازې غوښتنه کوي، ډاډ ترلاسه کړئ چې په نورمال حالت کې وي ترڅو خطرناک اپونه په خپله اجازه ونه‎موندي.\nد دې ترتیباتو په پام کې نیولو سره به ستاسو کمپیوټر تل خوندي پاتې شي او د ناڅاپي ستونزو مخه به ونیول شي.",
 "img": "https://www.engadget.com/img/gallery/6-windows-security-settings-you-should-check-immediately/l-intro-1796843011.jpg",
 "source": "Engadget"
+},
+{
+"title": "ولې په سړه هوا کې د سمارټ واچ بېټري ژر ختمېږي؟",
+"summary": "په سړه هوا کې د سمارټ واچونو او نورو لیتیم آیون بېټریو د کار کولو کیمیاوي پروسه ورو کېږي، چې له امله یې چارج په چټکۍ سره خلاصېږي او ساعت ژر مړ کېږي.\n▫️ د ساعت د ساتنې لپاره تر ټولو اسانه لاره دا ده چې هغه د خپل بدن تودوخې ته نږدې وساتئ او کله چې بهر یاست، لستوڼی پرې کش کړئ.\n▫️ هېڅکله خپل سمارټ واچ په سړه هوا یا د کنګل په حالت کې مه چارجوئ، ځکه دا کار د بېټري ظرفیت ته د تل لپاره زیان رسوي.\n▫️ کله چې له سړې هوا کور ته راشئ، لږ صبر وکړئ تر څو ساعت پخپله تود شي او بیا یې چارج ته ووهئ.\n▫️ که بېټري ډېر ژر خلاصېږي، د ساعت د بیټرۍ سپمولو (Battery Saver) حالت فعال کړئ تر څو اضافي کارونه بند شي او چارج یې اوږد شي.\nپه پای کې، که څه هم په سړه هوا کې د ساعتونو کارول ستونزمن دي، خو د دې ټکو په پام کې نیولو سره یې د چارج عمر زیاتولی شئ.",
+"img": "https://www.engadget.com/img/gallery/why-your-smartwatch-battery-dies-so-fast-in-cold-weather-and-how-to-prevent-it/l-intro-1797265952.jpg",
+"source": "Engadget"
 }
 ],
-"last_post_ts": 1797743770.1082575,
+"last_post_ts": 1797746935.044605,
 "titles": [
-[
-"14M",
-"Diraq",
-"UK",
-"build",
-"computers",
-"contract",
-"quantum",
-"two",
-"wins"
-],
-[
-"برېتانیا",
-"جوړوي",
-"دوه",
-"ډيراق",
-"کمپیوټرونه",
-"کوانټم"
-],
 [
 "AI",
 "OpenAI",
@@ -5319,24 +5302,30 @@
 "ترتیبات",
 "مهم",
 "وینډوز"
+],
+[
+"Why",
+"battery",
+"cold",
+"dies",
+"fast",
+"prevent",
+"smartwatch",
+"so",
+"weather"
+],
+[
+"بېټري",
+"ختمېږي",
+"سمارټ",
+"سړه",
+"هوا",
+"واچ",
+"ولې",
+"ژر"
 ]
 ],
 "log": [
-{
-"t": "2026-12-14T16:30:54.608454+00:00",
-"title": "په مک‌بوک کې د موږک غشي لویول او رنګ بدلول",
-"summary": "په مک‌بوک یا مک کمپیوټرونو کې د موږک غشی (Cursor) ډېر ځله د پردې پر سر د بوختیا پر مهال له پامه غورځېږي، خو تاسو کولی شئ په خپله خوښې د هغه اندازه او رنګ بدل کړئ تر څو په اسانۍ سره یې ووينئ. د دې کار لپاره هېڅ کوم بل پروګرام ته اړتیا نشته، بلکې په خپله ماک او اېس (macOS) سیسټم کې دننه دا اسانتیا شته. \n\n▫️ لومړی د سیسټم تنظیمات (System Settings) خلاص کړئ.\n▫️ د (Accessibility) مینو ته لاړ شئ چې د نیلي نښان لرونکې ده.\n▫️ پر (Display) کلیک وکړئ او لاندې د (Pointer) برخه پیدا کړئ.\n▫️ دلته د (Pointer Size) تڼۍ په مخکښې کولو سره کولی شئ د موږک غشی لوی یا کوچنی کړئ.\n▫️ همدارنګه د (Pointer Fill Color) او (Pointer Outline Color) په مرسته د غشي اصلي او څنډو رنګ بدل کړئ.\n▫️ که غواړئ چې غشی لوی نه کړئ، په همدې برخه کې د (Shake Mouse Pointer To Locate) فیچر فعال کړئ، ترڅو د موږک په چټک خوځولو سره غشی لنډمهاله لوی شي.\n▫️ د تنظیماتو د بېرته ګرځولو لپاره یوازې پر (Reset Colors) کلیک وکړئ.\n\nپه پای کې، دا تنظیمات یوازې ستاسو په شخصي اکاونټ کې بدلون مومي او د نورو کاروونکو په اکاونټونو هېڅ اغېز نه کوي.",
-"img": "https://www.engadget.com/img/gallery/you-can-make-your-macbook-pointer-easier-to-see-with-just-a-few-clicks/l-intro-1796747924.jpg",
-"imgs": [
-"https://www.engadget.com/img/gallery/you-can-make-your-macbook-pointer-easier-to-see-with-just-a-few-clicks/l-intro-1796747924.jpg",
-"https://www.engadget.com/img/gallery/you-can-make-your-macbook-pointer-easier-to-see-with-just-a-few-clicks/intro-1796747924.jpg",
-"https://www.engadget.com/img/gallery/you-can-make-your-macbook-pointer-easier-to-see-with-just-a-few-clicks/change-your-macbook-pointers-size-and-color-1796747925.jpg",
-"https://www.engadget.com/img/gallery/you-can-make-your-macbook-pointer-easier-to-see-with-just-a-few-clicks/shake-the-pointer-to-find-it-quickly-1796747926.jpg"
-],
-"source": "Engadget",
-"cat": "ټکنالوژي",
-"link": "https://www.engadget.com/2339455/make-macbook-pointer-easier-to-see/"
-},
 {
 "t": "2026-12-14T17:23:30.941611+00:00",
 "title": "د جیمینيلایف پرمختللې ځانګړتیاوې معرفي شوې",
@@ -7399,8 +7388,23 @@
 "source": "Engadget",
 "cat": "ټکنالوژي",
 "link": "https://www.engadget.com/2345276/windows-security-settings-you-should-check/"
+},
+{
+"t": "2026-12-20T06:08:55.044650+00:00",
+"title": "ولې په سړه هوا کې د سمارټ واچ بېټري ژر ختمېږي؟",
+"summary": "په سړه هوا کې د سمارټ واچونو او نورو لیتیم آیون بېټریو د کار کولو کیمیاوي پروسه ورو کېږي، چې له امله یې چارج په چټکۍ سره خلاصېږي او ساعت ژر مړ کېږي.\n▫️ د ساعت د ساتنې لپاره تر ټولو اسانه لاره دا ده چې هغه د خپل بدن تودوخې ته نږدې وساتئ او کله چې بهر یاست، لستوڼی پرې کش کړئ.\n▫️ هېڅکله خپل سمارټ واچ په سړه هوا یا د کنګل په حالت کې مه چارجوئ، ځکه دا کار د بېټري ظرفیت ته د تل لپاره زیان رسوي.\n▫️ کله چې له سړې هوا کور ته راشئ، لږ صبر وکړئ تر څو ساعت پخپله تود شي او بیا یې چارج ته ووهئ.\n▫️ که بېټري ډېر ژر خلاصېږي، د ساعت د بیټرۍ سپمولو (Battery Saver) حالت فعال کړئ تر څو اضافي کارونه بند شي او چارج یې اوږد شي.\nپه پای کې، که څه هم په سړه هوا کې د ساعتونو کارول ستونزمن دي، خو د دې ټکو په پام کې نیولو سره یې د چارج عمر زیاتولی شئ.",
+"img": "https://www.engadget.com/img/gallery/why-your-smartwatch-battery-dies-so-fast-in-cold-weather-and-how-to-prevent-it/l-intro-1797265952.jpg",
+"imgs": [
+"https://www.engadget.com/img/gallery/why-your-smartwatch-battery-dies-so-fast-in-cold-weather-and-how-to-prevent-it/l-intro-1797265952.jpg",
+"https://www.engadget.com/img/gallery/why-your-smartwatch-battery-dies-so-fast-in-cold-weather-and-how-to-prevent-it/intro-1797265952.jpg",
+"https://www.engadget.com/img/gallery/why-your-smartwatch-battery-dies-so-fast-in-cold-weather-and-how-to-prevent-it/how-cold-weather-affects-your-smartwatch-1797265954.jpg",
+"https://www.engadget.com/img/gallery/why-your-smartwatch-battery-dies-so-fast-in-cold-weather-and-how-to-prevent-it/a-few-tips-on-extending-battery-life-in-the-winter-1797265955.jpg"
+],
+"source": "Engadget",
+"cat": "ټکنالوژي",
+"link": "https://www.engadget.com/2345283/smartwatch-battery-dies-fast-cold-weather/"
 }
 ],
-"last_run": "2026-12-20T06:04:45.177335+00:00",
+"last_run": "2026-12-20T06:08:55.051933+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
