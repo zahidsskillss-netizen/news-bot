@@ -1697,7 +1697,9 @@
 "https://www.crictracker.com/cricket-news/you-never-know-if-2027-will-be-his-final-year-piyush-chawla-on-virat-kohli-after-ahmedabad-ton/",
 "https://www.wisden.com/series/india-vs-sri-lanka-m-2026/cricket-news/latest-icc-mens-odi-team-rankings-after-india-beat-sri-lanka-2-1"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.crictracker.com/cricket-news/my-role-today-was-to-hold-one-end-in-virat-kohli-on-supporting-shubman-gill-in-chase/": 1797754295.7486744
+},
 "fb_queue": [
 {
 "title": "د هند او سریلانکا په درېیمه لوبه کې د شریس ائیر د نه لوبېدو لامل",
@@ -8208,7 +8210,7 @@
 "link": "https://www.wisden.com/series/india-vs-sri-lanka-m-2026/cricket-news/latest-icc-mens-odi-team-rankings-after-india-beat-sri-lanka-2-1"
 }
 ],
-"last_run": "2026-12-20T08:07:25.860126+00:00",
+"last_run": "2026-12-20T08:11:35.748930+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
