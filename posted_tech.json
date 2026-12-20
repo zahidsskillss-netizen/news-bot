@@ -1239,7 +1239,6 @@
 "first_seen": {
 "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale": 1797775228.8225393,
 "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/": 1797783070.0206697,
-"https://www.engadget.com/2343091/samsung-one-ui-9-android-auto-issue-fixed/": 1797783791.7382069,
 "https://www.engadget.com/2345446/does-phone-keep-sharing-location-history/": 1797784517.9766016,
 "https://9to5google.com/2026/12/20/2026-was-the-year-google-caught-up/": 1797785995.622248,
 "https://thenextweb.com/news/nvidia-anthropic-research-block-musk-no-claude-licence": 1797785995.622248,
@@ -1265,7 +1264,8 @@
 "https://www.gsmarena.com/weekly_poll_what_do_you_think_about_the_honor_magic9_pro_max-news-75951.php": 1797798990.547795,
 "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/": 1797803473.2268915,
 "https://www.engadget.com/2345278/why-ios-27-hides-invisible-watermark-ai-photos/": 1797804441.7375538,
-"https://9to5google.com/2026/12/20/googlebook-linux-apps-lab-feature/": 1797804680.006788
+"https://9to5google.com/2026/12/20/googlebook-linux-apps-lab-feature/": 1797804680.006788,
+"https://www.engadget.com/2345261/tesla-cybertruck-used-market-growth/": 1797806121.8409185
 },
 "fb_queue": [
 {
@@ -7431,6 +7431,6 @@
 "link": "https://www.engadget.com/2345313/apple-carplay-workarounds-for-lost-iphone-internet-service/"
 }
 ],
-"last_run": "2026-12-20T22:31:23.607061+00:00",
+"last_run": "2026-12-20T22:35:21.841430+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
