@@ -1211,9 +1211,7 @@
 "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
 "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit"
 ],
-"first_seen": {
-"https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit": 1797771802.7473621
-},
+"first_seen": {},
 "fb_queue": [
 {
 "title": "د انویډیا د مشر د راستنېدو په اړه نوي جزییات",
@@ -7405,6 +7403,6 @@
 "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
 }
 ],
-"last_run": "2026-12-20T13:03:23.095009+00:00",
+"last_run": "2026-12-20T13:07:34.925267+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
