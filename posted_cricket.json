@@ -1734,9 +1734,12 @@
 "https://www.crictracker.com/cricket-appeal/ipl-2027-auction-ranking-all-8-lsg-buys-from-best-to-worst/",
 "https://www.cricinfo.com/ci/content/story/1567771.html?ex_cid=OTC-RSS",
 "https://www.cricinfo.com/ci/content/story/1567827.html?ex_cid=OTC-RSS",
-"https://news.google.com/rss/articles/CBMixAFBVV95cUxORm5kaTdseW56S3pPY0s1T1JiYjQ2dEtWY0RhTU9ESzN6YU9pekY1bmVYdlZUc2ZxUFk0UzJhNG5jd1piX1BqdkFwekUxQ0VvekRWdzJDeUNrbUl5djZLbE1Yb09TQTg0MzRndkxHLTlHTW53bVBrUlpCWk9FUm80V3pYZEdLaTRKSUoxT3NTV2hWdVRBLXZqOHFBU0JtZjRCM3FxR2M3dVVsbXBHOEJoNlA4UEtTVE9wSEJzaDlIdGpZc0pM?oc=5"
+"https://news.google.com/rss/articles/CBMixAFBVV95cUxORm5kaTdseW56S3pPY0s1T1JiYjQ2dEtWY0RhTU9ESzN6YU9pekY1bmVYdlZUc2ZxUFk0UzJhNG5jd1piX1BqdkFwekUxQ0VvekRWdzJDeUNrbUl5djZLbE1Yb09TQTg0MzRndkxHLTlHTW53bVBrUlpCWk9FUm80V3pYZEdLaTRKSUoxT3NTV2hWdVRBLXZqOHFBU0JtZjRCM3FxR2M3dVVsbXBHOEJoNlA4UEtTVE9wSEJzaDlIdGpZc0pM?oc=5",
+"https://www.crictracker.com/cricket-appeal/ipl-2027-auction-ranking-all-6-rr-buys-from-best-to-worst/"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.crictracker.com/cricket-appeal/ipl-2027-auction-ranking-all-6-rr-buys-from-best-to-worst/": 1797782901.3404593
+},
 "fb_queue": [
 {
 "title": "د کوهلي لخوا د ګېل سټایل ننداره",
@@ -8262,7 +8265,7 @@
 "link": "https://www.wisden.com/series/india-vs-sri-lanka-m-2026/cricket-news/ind-vs-sl-t20is-schedule-squads-venues-match-timings"
 }
 ],
-"last_run": "2026-12-20T16:04:14.297009+00:00",
+"last_run": "2026-12-20T16:08:21.341121+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
