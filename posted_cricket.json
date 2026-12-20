@@ -1725,10 +1725,7 @@
 "https://www.crictracker.com/cricket-news/india-caps-dominant-2026-acc-calendar-with-four-asia-cup-titles/",
 "https://www.cricinfo.com/ci/content/story/1567814.html?ex_cid=OTC-RSS"
 ],
-"first_seen": {
-"https://www.cricinfo.com/ci/content/story/1567814.html?ex_cid=OTC-RSS": 1797771076.631295,
-"https://www.crictracker.com/cricket-news/india-caps-dominant-2026-acc-calendar-with-four-asia-cup-titles/": 1797771076.631295
-},
+"first_seen": {},
 "fb_queue": [
 {
 "title": "تسکین احمد د ۲۰۲۷ وروسته د یوه ورځنیو پرېښودو اشاره وکړه",
@@ -8251,7 +8248,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1567814.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-20T12:51:30.258630+00:00",
+"last_run": "2026-12-20T12:55:39.060098+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
