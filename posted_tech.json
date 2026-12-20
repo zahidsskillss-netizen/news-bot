@@ -1230,7 +1230,9 @@
 "https://thenextweb.com/news/anthropic-rattle-programming-language-formal-verification": 1797779887.7221713,
 "https://www.engadget.com/2346884/ring-devices-stop-getting-security-updates-2027/": 1797780122.7144341,
 "https://www.engadget.com/2345412/what-little-satellite-icon-means-iphone/": 1797780122.7144341,
-"https://www.engadget.com/2345414/how-to-clear-chrome-browser-cache/": 1797781087.6766386
+"https://www.engadget.com/2345414/how-to-clear-chrome-browser-cache/": 1797781087.6766386,
+"https://www.engadget.com/2345417/which-discs-xbox-series-x-support/": 1797781823.2980502,
+"https://thenextweb.com/news/india-data-centres-water-backlash-amazon-thane": 1797781823.2980502
 },
 "fb_queue": [
 {
@@ -7414,6 +7416,6 @@
 "link": "https://thenextweb.com/news/claude-quick-write-dictation-live-translation"
 }
 ],
-"last_run": "2026-12-20T15:46:23.451817+00:00",
+"last_run": "2026-12-20T15:50:23.298592+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
