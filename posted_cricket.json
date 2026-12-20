@@ -1684,9 +1684,12 @@
 "https://www.cricinfo.com/ci/content/story/1567766.html?ex_cid=OTC-RSS",
 "https://www.crictracker.com/cricket-match-predictions/bbl-2026-27-match-8-sta-vs-hea-match-prediction-who-will-win-todays-bbl-match-between-melbourne-stars-vs-brisbane-heat/",
 "https://news.google.com/rss/articles/CBMikwFBVV95cUxOd0prbDJ1U1pDRmVtbmkzbGdtRnVNMEFMMUtMb0NrY0ZYMlB1UHZIS3k4Ym9ldURsLVpqSVh1UFc3c2RtQkVVUGNnajJNa2JKR2sxX25zNkNyRXJWY2JBeENjOHZhbTBwS3lvSkFvc2wxTmxMX296LVhPeXFQUkVfVS1GQXBVQl9hWUkyUzVxNFFJR0k?oc=5",
-"https://news.google.com/rss/articles/CBMiTkFVX3lxTE55Q0doWHhkTkdLYlNBY2lidEYyRDNrYS1BMFVJc194Zk43U2taZFFLZnYxdU5GbTFlVjVtN3Z6b2NPaHJfWjJ3bHZoUDVQZw?oc=5"
+"https://news.google.com/rss/articles/CBMiTkFVX3lxTE55Q0doWHhkTkdLYlNBY2lidEYyRDNrYS1BMFVJc194Zk43U2taZFFLZnYxdU5GbTFlVjVtN3Z6b2NPaHJfWjJ3bHZoUDVQZw?oc=5",
+"https://www.crictracker.com/cricket-news/indias-next-odi-series-when-will-the-men-in-blue-return-to-action/"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.crictracker.com/cricket-news/indias-next-odi-series-when-will-the-men-in-blue-return-to-action/": 1797746600.9982302
+},
 "fb_queue": [
 {
 "title": "د کمنز او هېزل ووډ د بېرته راتګ هڅې",
@@ -8195,7 +8198,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1567766.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-20T05:59:01.237248+00:00",
+"last_run": "2026-12-20T06:03:29.083071+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
