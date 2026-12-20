@@ -1687,9 +1687,7 @@
 "https://news.google.com/rss/articles/CBMiTkFVX3lxTE55Q0doWHhkTkdLYlNBY2lidEYyRDNrYS1BMFVJc194Zk43U2taZFFLZnYxdU5GbTFlVjVtN3Z6b2NPaHJfWjJ3bHZoUDVQZw?oc=5",
 "https://www.crictracker.com/cricket-news/indias-next-odi-series-when-will-the-men-in-blue-return-to-action/"
 ],
-"first_seen": {
-"https://www.crictracker.com/cricket-news/indias-next-odi-series-when-will-the-men-in-blue-return-to-action/": 1797746600.9982302
-},
+"first_seen": {},
 "fb_queue": [
 {
 "title": "د کمنز او هېزل ووډ د بېرته راتګ هڅې",
@@ -8198,7 +8196,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1567766.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-20T06:03:29.083071+00:00",
+"last_run": "2026-12-20T06:07:39.275681+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
