@@ -1673,9 +1673,7 @@
 "https://news.google.com/rss/articles/CBMizwFBVV95cUxPekpEMHJGdEpLaHpMMWtUV3l5WUhUanBoY3E0cWRBT0hNVklCYnJpRGZIQ2RjOEtaTW1odW5HM0wxbWdjYTdkdEZHZ1JoaXB2cHdrRFpPRFY3b0xCYnBibGdCRlk0aldCYTNfRjFLRXo0OHFTRjFPZVphU1l5elVZaFdaV2d4VFRhQ3o5WnRsN3dTWDlyX18xNndpZ2lWQjlMS09JME54SHNPcDFKeFpBd3RJVmNsc2JTa0JZMC1oS3NtRm92TUt1ZXhKaFl0MjA?oc=5",
 "https://www.cricinfo.com/ci/content/story/1567753.html?ex_cid=OTC-RSS"
 ],
-"first_seen": {
-"https://www.cricinfo.com/ci/content/story/1567753.html?ex_cid=OTC-RSS": 1797736270.437973
-},
+"first_seen": {},
 "fb_queue": [
 {
 "title": "زوهېب زبیر په شارجه کې په زړه پورې کیچ واخیست",
@@ -8194,7 +8192,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1567753.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-20T03:11:21.184159+00:00",
+"last_run": "2026-12-20T03:15:33.536554+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
