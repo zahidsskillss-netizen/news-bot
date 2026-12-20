@@ -1682,10 +1682,13 @@
 "https://www.crictracker.com/cricket-news/slc-to-introduce-rules-stopping-players-from-hopping-between-franchise-leagues/",
 "https://www.crictracker.com/cricket-match-predictions/new-zealand-women-vs-bangladesh-women-match-prediction-2nd-odi-who-will-win-todays-match-between-nz-w-vs-ban-w-0427/",
 "https://www.cricinfo.com/ci/content/story/1567766.html?ex_cid=OTC-RSS",
-"https://www.crictracker.com/cricket-match-predictions/bbl-2026-27-match-8-sta-vs-hea-match-prediction-who-will-win-todays-bbl-match-between-melbourne-stars-vs-brisbane-heat/"
+"https://www.crictracker.com/cricket-match-predictions/bbl-2026-27-match-8-sta-vs-hea-match-prediction-who-will-win-todays-bbl-match-between-melbourne-stars-vs-brisbane-heat/",
+"https://news.google.com/rss/articles/CBMikwFBVV95cUxOd0prbDJ1U1pDRmVtbmkzbGdtRnVNMEFMMUtMb0NrY0ZYMlB1UHZIS3k4Ym9ldURsLVpqSVh1UFc3c2RtQkVVUGNnajJNa2JKR2sxX25zNkNyRXJWY2JBeENjOHZhbTBwS3lvSkFvc2wxTmxMX296LVhPeXFQUkVfVS1GQXBVQl9hWUkyUzVxNFFJR0k?oc=5",
+"https://news.google.com/rss/articles/CBMiTkFVX3lxTE55Q0doWHhkTkdLYlNBY2lidEYyRDNrYS1BMFVJc194Zk43U2taZFFLZnYxdU5GbTFlVjVtN3Z6b2NPaHJfWjJ3bHZoUDVQZw?oc=5"
 ],
 "first_seen": {
-"https://www.crictracker.com/cricket-match-predictions/bbl-2026-27-match-8-sta-vs-hea-match-prediction-who-will-win-todays-bbl-match-between-melbourne-stars-vs-brisbane-heat/": 1797745811.7192678
+"https://news.google.com/rss/articles/CBMiTkFVX3lxTE55Q0doWHhkTkdLYlNBY2lidEYyRDNrYS1BMFVJc194Zk43U2taZFFLZnYxdU5GbTFlVjVtN3Z6b2NPaHJfWjJ3bHZoUDVQZw?oc=5": 1797746074.6826499,
+"https://news.google.com/rss/articles/CBMikwFBVV95cUxOd0prbDJ1U1pDRmVtbmkzbGdtRnVNMEFMMUtMb0NrY0ZYMlB1UHZIS3k4Ym9ldURsLVpqSVh1UFc3c2RtQkVVUGNnajJNa2JKR2sxX25zNkNyRXJWY2JBeENjOHZhbTBwS3lvSkFvc2wxTmxMX296LVhPeXFQUkVfVS1GQXBVQl9hWUkyUzVxNFFJR0k?oc=5": 1797746074.6826499
 },
 "fb_queue": [
 {
@@ -8195,7 +8198,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1567766.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-20T05:50:11.719842+00:00",
+"last_run": "2026-12-20T05:54:34.938338+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
