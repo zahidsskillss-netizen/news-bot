@@ -1726,9 +1726,7 @@
 "https://www.cricinfo.com/ci/content/story/1567814.html?ex_cid=OTC-RSS",
 "https://www.crictracker.com/cricket-news/im-pretty-happy-with-where-im-operating-lance-morris-on-record-5-11-as-scorchers-rout-hurricanes/"
 ],
-"first_seen": {
-"https://www.crictracker.com/cricket-news/im-pretty-happy-with-where-im-operating-lance-morris-on-record-5-11-as-scorchers-rout-hurricanes/": 1797772836.3308187
-},
+"first_seen": {},
 "fb_queue": [
 {
 "title": "تسکین احمد د ۲۰۲۷ وروسته د یوه ورځنیو پرېښودو اشاره وکړه",
@@ -8251,7 +8249,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1567814.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-20T13:20:45.276525+00:00",
+"last_run": "2026-12-20T13:24:52.899182+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
