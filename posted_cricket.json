@@ -1747,9 +1747,12 @@
 "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaFh2TkdRWmRGRTVnZWhzVllwRThmTWdiR1VhZ2hVLUU4ckY4MVZ3MXNsaXZUYXhHeThWc0hMQU9Nem5JNFJLbTZsQ2lXOXVTVlJWUzhvZURTUWNtRWdBclBlc2JrTjYwbF81SWo4UkdqWEVRU0NsLXdldFF3dUxhTkhPaC03YUpmdmxGMjhwZi1EX1hFaHIzUFZsRmRqNGM?oc=5",
 "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbnlLbC1KVE93ZkdteDZjMXI1aE4xQTZDVGJPZWd6MUgxdjdPVGMtN1lQbmdGVVlMeWl4a0pxWFMzTGtXU01Md3dvcjBMRWg0OHU3cENZaGJ0VHM1RllRSEN0YzFGMDJrLWREWE9UT1ctRGdFcVI5REVtUXd3R29YcDF6SEZxc043TXBEeVh5QUJZNDgyUDVTdWltYWNmaENNTHQ5VVpzaVM3S0Z6YjJtVlp3?oc=5",
 "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSk0tbVpkeExxaEtSOUVlSkFheWR1MWRoaUZ4YmJnbVd4YnNKYmd2MXd3NjlETUIxOGRRM0FhNWxza1c2M1M2bDB6UWlWVDlHRGF1TlRfdjdTMXRnelo0clVBV0JEd1diWEV2djJiTW1YdF9VYnF5NUVfX0I4aE9nS2poRzA4dC1FWkxiWUcxQXpPSjNEMXdmdUdrV0libTladDRXamdVc2pSbkd1aEw0MldpdkwtYkFoYkJvT3F0c05PbDdF?oc=5",
-"https://www.cricinfo.com/ci/content/story/1567838.html?ex_cid=OTC-RSS"
+"https://www.cricinfo.com/ci/content/story/1567838.html?ex_cid=OTC-RSS",
+"https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVVVYR2wyWWdQVzNUa0RFbG1fdFcySW5oNWZMYWZNamtlZnAwRlI1LWFCS0R0c3Bhb2FLZnZiRTRULTFYWndSN1EzcWlFWkp4M3Jka3A0cGsxQWFOcXE1WXNoMW1XUjhWMF9MX1lud0p6OGlCSnNpSThrT3dqSk9LRmRsdFJ4VXJ0NEpSbTQ1V3A4c3owdGkzU3dKYW96bnc0V29IZnhTZ0pRMTkyWjhTNlZPWnBoRDgtSWpmeHpRWGg?oc=5"
 ],
-"first_seen": {},
+"first_seen": {
+"https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVVVYR2wyWWdQVzNUa0RFbG1fdFcySW5oNWZMYWZNamtlZnAwRlI1LWFCS0R0c3Bhb2FLZnZiRTRULTFYWndSN1EzcWlFWkp4M3Jka3A0cGsxQWFOcXE1WXNoMW1XUjhWMF9MX1lud0p6OGlCSnNpSThrT3dqSk9LRmRsdFJ4VXJ0NEpSbTQ1V3A4c3owdGkzU3dKYW96bnc0V29IZnhTZ0pRMTkyWjhTNlZPWnBoRDgtSWpmeHpRWGg?oc=5": 1797793201.4141436
+},
 "fb_queue": [
 {
 "title": "کوهلي د پونټینګ ریکارډ مات کړ",
@@ -8285,7 +8288,7 @@
 "link": "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo?at_medium=RSS&at_campaign=rss"
 }
 ],
-"last_run": "2026-12-20T18:55:53.844563+00:00",
+"last_run": "2026-12-20T19:00:01.414446+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
