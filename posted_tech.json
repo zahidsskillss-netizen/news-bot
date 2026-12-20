@@ -1230,7 +1230,6 @@
 "https://www.engadget.com/2345390/set-up-automatic-apple-tv-software-updates/": 1797774743.4217093,
 "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale": 1797775228.8225393,
 "https://www.engadget.com/2345397/change-these-outlook-settings-make-more-like-gmail/": 1797776477.1700752,
-"https://thenextweb.com/news/europe-ai-tax-revenues-labour-tax-base-ft": 1797779887.7221713,
 "https://www.engadget.com/2346884/ring-devices-stop-getting-security-updates-2027/": 1797780122.7144341,
 "https://www.engadget.com/2345412/what-little-satellite-icon-means-iphone/": 1797780122.7144341,
 "https://www.engadget.com/2345414/how-to-clear-chrome-browser-cache/": 1797781087.6766386,
@@ -1251,7 +1250,9 @@
 "https://www.engadget.com/2345432/signs-play-store-app-threatens-security/": 1797787876.859814,
 "https://thenextweb.com/news/palo-alto-networks-clutch-security-ai-agent-identities": 1797787876.859814,
 "https://www.engadget.com/2345423/change-these-settings-blink-security-cameras-right-away/": 1797789125.1837752,
-"https://thenextweb.com/news/us-ban-chinese-cars-connected-vehicle-security-act-congress": 1797789125.1837752
+"https://thenextweb.com/news/us-ban-chinese-cars-connected-vehicle-security-act-congress": 1797789125.1837752,
+"https://thenextweb.com/news/gpt-6-3-astra-privacy-viral-clips-pin-shredded-documents": 1797789607.072215,
+"https://thenextweb.com/news/ftc-doj-reverse-acquihires-hsr-merger-filing": 1797789607.072215
 },
 "fb_queue": [
 {
@@ -7433,6 +7434,6 @@
 "link": "https://thenextweb.com/news/cyberattacks-this-week-home-affairs-quest-1password"
 }
 ],
-"last_run": "2026-12-20T17:56:05.497084+00:00",
+"last_run": "2026-12-20T18:00:07.072999+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
