@@ -1807,18 +1807,14 @@
 "https://www.bbc.co.uk/iplayer/episode/m0025gmy/the-making-of-do-they-know-its-christmas?at_mid=Ic6fsbnoVI&at_campaign=The_Making_of_Do_They_Know_Its_Christmas&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0025gmy&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=The_Making_of_Do_They_Know_Its_Christmas&at_bbc_team=BBC",
 "https://www.crictracker.com/cricket-news/england-name-16-player-u19-squad-for-australia-tour-with-farhan-ahmed-as-captain/",
 "https://www.crictracker.com/cricket-match-predictions/bbl-2026-27-match-09-six-vs-ren-match-prediction-who-will-win-todays-bbl-match-between-sydney-sixers-vs-melbourne-renegades/",
-"https://www.wisden.com/series/australia-vs-new-zealand-m-202627/cricket-news/new-zealands-long-wait-ends-how-they-beat-australia-in-adelaide"
+"https://www.wisden.com/series/australia-vs-new-zealand-m-202627/cricket-news/new-zealands-long-wait-ends-how-they-beat-australia-in-adelaide",
+"https://www.crictracker.com/cricket-news/reports-mohammed-siraj-unlikely-to-be-automatic-choice-in-indias-squad-for-border-gavaskar-trophy-2027/"
 ],
 "first_seen": {
-"https://www.wisden.com/series/australia-vs-new-zealand-m-202627/cricket-news/new-zealands-long-wait-ends-how-they-beat-australia-in-adelaide": 1797853368.8667765
+"https://news.google.com/rss/articles/CBMisAFBVV95cUxNM2VPeml5bWFESnc0V1M2eS12RUprRC00dkZONnFOTXlLM3NiVlpYRW5DMk9ocnUtOGRaTEMySjdzSWhtOGNoSnpkX3NkLWY2WFFGZzFIeXIxb2kxT1MxanUtM1BEMXozNG5vcXZLREotMVZQRW9oUm9lMUlYMFFWb0lOcmhPZlJKMlRqa3I2X3gyLXBlLUFFYkcyQ3RsbHhGdkV1aEdjTHpmSndmaWdXWA?oc=5": 1797853647.0024369,
+"https://www.crictracker.com/cricket-news/reports-mohammed-siraj-unlikely-to-be-automatic-choice-in-indias-squad-for-border-gavaskar-trophy-2027/": 1797853647.0024369
 },
 "fb_queue": [
-{
-"title": "د روبنسن او بېکر غوره بالینګ؛ انګلستان په وانډررز کې بریا ته نږدې شو",
-"summary": "د انګلستان کرکټ ملي لوبډلې د وانډررز په لوبغالي کې د پیل شوې ټېسټ لوبې پر مهال خپل پیاوړی دریځ لا پسې ټینګ کړی دی. د غرمې د ډوډۍ تر مهاله مېلمه لوبډله انګلستان له یوې تاریخي او سترې بریا څخه یوازې د شپږو وېکټو په واټن کې ځای لري. په دې لوبه کې د انګلستان توپ اچوونکو روبنسن او بېکر خورا ښه وځلېدل او د سیالې لوبډلې مهم لوبغاړي یې وسوځول. کوربه لوبډله دا مهال تر سخت فشار لاندې ده او وېکټې یې پرله‌پسې له لاسه ورکړې دي. انګلستان هڅه کوي چې پاتې وېکټې ژر تر لاسه کړي او دا مهمه لوبه په خپل نوم کړي. په میدان کې د مېلمه ټیم دا غوره پیل او بالینګ هغوی بریا ته په پوره توګه رسولای شي.",
-"img": "http://p.imgci.com/db/PICTURES/CMS/426900/426970.jpg",
-"source": "ESPNcricinfo"
-},
 {
 "title": "بېن سټوکس نړیوال کرکټ ته د بېرته نه ستنېدو پخلی وکړ",
 "summary": "د انګلستان وتلي الراونډر بېن سټوکس څرګنده کړې چې له نړیوال کرکټ څخه پر خپل تقاعد هېڅ پښېمانه نه دی او بېرته راستنېدو ته زړه نه ښه کوي. نوموړي هغه اوازې په بشپړه توګه رد کړې چې ګواکې د ۲۰۲۷ کال په اېشز لړۍ کې به بیا د خپل هېواد په ګټه ولوبېږي. سټوکس ټینګار کړی چې له پینځلس کلنې نړیوالې مسلکي دورې وروسته، د خپل تقاعد له پرېکړې څخه پوره خوښ او مطمین دی. هغه زیاته کړه چې د نړیوال کرکټ هېڅ ډول تشه نه احساسوي او ارام ژوند تېروي. دا په داسې حال کې ده چې د نوموړي مینه والو د هغه د احتمالي بېرته راتګ هیله درلوده.",
@@ -1992,32 +1988,16 @@
 "summary": "د سویلي افریقا کرکټ لوبډلې د لومړي ټیسټ تر بایللو وروسته مارکوس اکرمان ویلي چې دوی نور هېڅ انتخاب نه لري او باید راتلونکې لوبه وګټي تر څو په لوبلړۍ کې پاتې شي. هغه زیاته کړې چې ټول تمرکز یې په راتلونکې هڅې دی تر څو د سیالیو پایله خپله په ګټه کړي. اکرمان په خپلو خبرو کې ټینګار وکړ چې د لومړۍ لوبې ماتې دوی تر فشار لاندې راوستي دي. د سویلي افریقا لوبډله اوس د سختو ننګونو سره مخ ده او د راتلونکې لوبې لپاره چمتووالی نیسي. د لوبډلې روزونکي او لوبغاړي هڅه کوي چې تېروتنې سمې کړي. د دې لړۍ راتلونکې پر همدې راتلونکې ټیسټ لوبې پورې تړلې ده.",
 "img": "http://p.imgci.com/db/PICTURES/CMS/426900/426968.jpg",
 "source": "ESPNcricinfo"
+},
+{
+"title": "محمد سراج ښايي د اسټرالیا پر وړاندې ټیسټ لوبلړۍ له لاسه ورکړي",
+"summary": "د راپورونو له مخې، د هند چټک بریدګر توپ اچوونکی محمد سراج د اسټرالیا پر وړاندې په راتوونکې پنځه پړاوېزه ټیسټ لوبلړۍ کې په پاره توګه په لومړي سر کې د لوبېدو چانس کم لري. د هند د کرکټ ټیم مدیریت پلان لري چې د جنوري په ۲۱مه نېټه په ناګپور کې پیل کېدونکو سیالیو لپاره د سراج پر ځای په بومرا، اکاش دیپ، پرسید کرشنا او ګورنور برار باندې ډېر باور وکړي. دغه مهم پرېکړې د ټیم د ستراتیژۍ او اوسني فارم پر بنسټ شوې دي، ترڅو د اسټرالیا پر وړاندې په کورنیو لوبو کې پیاوړی ترکیب ولري. د یادولو وړ ده چې سراج مخکې په ورته سیالیو کې ښه ځلیدلی و، خو اوسنیو شرایطو د ټیم مدیریت اړ کړی چې نورو لوبغاړو ته لومړیتوب ورکړي. راتلونکې روزنیزې ناستې به څرګنده کړي چې د وروستي ترکیب لپاره کوم لوبغاړي په بشپړ ډول چمتو دي.",
+"img": "https://media.crictracker.com/media/attachments/1786265001001_Mohammed-Siraj.jpeg",
+"source": "CricTracker"
 }
 ],
-"last_post_ts": 1797851848.5140347,
+"last_post_ts": 1797853660.8399625,
 "titles": [
-[
-"New",
-"Sharp",
-"T20I",
-"Zealand",
-"again",
-"canter",
-"fore",
-"series",
-"sweep"
-],
-[
-"اوریزه",
-"بنګله",
-"دېش",
-"زیلینډ",
-"شل",
-"لړۍ",
-"نوي",
-"وړاندې",
-"وګټله"
-],
 [
 "11",
 "Glenn",
@@ -6191,23 +6171,34 @@
 "لوبه",
 "وګټو",
 "ټیسټ"
+],
+[
+"2027",
+"Border",
+"Gavaskar",
+"India",
+"Mohammed",
+"Reports",
+"Siraj",
+"Trophy",
+"automatic",
+"choice",
+"squad",
+"unlikely"
+],
+[
+"اسټرالیا",
+"سراج",
+"لاسه",
+"لوبلړۍ",
+"محمد",
+"ورکړي",
+"وړاندې",
+"ټیسټ",
+"ښايي"
 ]
 ],
 "log": [
-{
-"t": "2026-12-16T12:34:29.928994+00:00",
-"title": "ناهید رانا په ۱۵ کروړه کلدارو راجستان واخیست",
-"summary": "د بنګله‌دېش چټک توپ‌اچوونکی ناهید رانا د ۲۰۲۷ کال د آی‌پي‌اېل په بولۍ کې په ۱۵ کروړه هندي کلدارو وپېره شو. نوموړی چې په ښي لاس چټک توپ‌اچونه کوي، د راجستان رویلرز لوبډلې لخوا جذب شو. دا پچه د ۲۰۲۶ کال د ډسمبر په ۱۶ نېټه ترسره شوه. د بنګله‌دېش دغه ځوان او چټک لوبغاړي په دې لوړ قیمت سره د پام وړ پاملرنه ځانته راجلب کړه. راجستان رویلرز هیله لري چې ناهید رانا به په راتلونکو سیالیو کې د دوی د بریا لپاره مهم رول ولوبوي. دغه پېرنه د بنګله‌دېش کرکټ لپاره هم یو لوی پرمختګ ګڼل کېږي چې لوبغاړي یې په نړیوالو لیګونو کې په لوړو بیو پلورل کېږي.",
-"img": "https://media.crictracker.com/media/attachments/1783340782689_Nahid-Rana.jpeg",
-"imgs": [
-"https://media.crictracker.com/media/attachments/1783340782689_Nahid-Rana.jpeg",
-"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fverified_badge.d38dfdcb.png&amp;w=40&amp;q=75",
-"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75"
-],
-"source": "CricTracker",
-"cat": "کرکټ",
-"link": "https://www.crictracker.com/cricket-news/nahid-rana-bought-by-rajasthan-royals-for-inr-15-crore-at-ipl-2027-auction-9894/"
-},
 {
 "t": "2026-12-16T13:15:58.423498+00:00",
 "title": "فضل الحق فاروقي په آی پي ایل بولۍ کې وپلورل شو",
@@ -8252,9 +8243,23 @@
 "source": "ESPNcricinfo",
 "cat": "کرکټ",
 "link": "https://www.cricinfo.com/ci/content/story/1567893.html?ex_cid=OTC-RSS"
+},
+{
+"t": "2026-12-21T11:47:40.840005+00:00",
+"title": "محمد سراج ښايي د اسټرالیا پر وړاندې ټیسټ لوبلړۍ له لاسه ورکړي",
+"summary": "د راپورونو له مخې، د هند چټک بریدګر توپ اچوونکی محمد سراج د اسټرالیا پر وړاندې په راتوونکې پنځه پړاوېزه ټیسټ لوبلړۍ کې په پاره توګه په لومړي سر کې د لوبېدو چانس کم لري. د هند د کرکټ ټیم مدیریت پلان لري چې د جنوري په ۲۱مه نېټه په ناګپور کې پیل کېدونکو سیالیو لپاره د سراج پر ځای په بومرا، اکاش دیپ، پرسید کرشنا او ګورنور برار باندې ډېر باور وکړي. دغه مهم پرېکړې د ټیم د ستراتیژۍ او اوسني فارم پر بنسټ شوې دي، ترڅو د اسټرالیا پر وړاندې په کورنیو لوبو کې پیاوړی ترکیب ولري. د یادولو وړ ده چې سراج مخکې په ورته سیالیو کې ښه ځلیدلی و، خو اوسنیو شرایطو د ټیم مدیریت اړ کړی چې نورو لوبغاړو ته لومړیتوب ورکړي. راتلونکې روزنیزې ناستې به څرګنده کړي چې د وروستي ترکیب لپاره کوم لوبغاړي په بشپړ ډول چمتو دي.",
+"img": "https://media.crictracker.com/media/attachments/1786265001001_Mohammed-Siraj.jpeg",
+"imgs": [
+"https://media.crictracker.com/media/attachments/1786265001001_Mohammed-Siraj.jpeg",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fverified_badge.d38dfdcb.png&amp;w=40&amp;q=75",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75"
+],
+"source": "CricTracker",
+"cat": "کرکټ",
+"link": "https://www.crictracker.com/cricket-news/reports-mohammed-siraj-unlikely-to-be-automatic-choice-in-indias-squad-for-border-gavaskar-trophy-2027/"
 }
 ],
-"last_run": "2026-12-21T11:43:14.881360+00:00",
+"last_run": "2026-12-21T11:47:40.846964+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
