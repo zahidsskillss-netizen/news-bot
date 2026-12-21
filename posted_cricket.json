@@ -1851,9 +1851,12 @@
 "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbURXWDBDN3lRNFFXZEJEYXZGMU4wMFQ4UGpxS1NjTXA1S09iLXp1dm01Wmk0WXltcTdBQXkyYkJEUEtoc28yLXVNMXRaelRkWFMwYTFzOW1DTE94dFRsdFkyeTI5dkZ3VEo3NDgtZ2swN0lJTGMzOEhLMW01M0ZSeUJCVDJLeTRTazNyUENieXZjTEVYb3c4ano2OGRrbFlGdVk0eG9ObVVJaDZWeUN2SU5TQzg2TzZuVGd0SXBTazlDOGxIVjRldm9UYk0wdm1mTno1Qi1zNXgzV0VoMHBBcEtROEs1bXVEREZB?oc=5",
 "https://news.google.com/rss/articles/CBMidkFVX3lxTE9mNDZfMUJOWS1JWUExUnRNUFpjRkNTQ3JCS3diek9JZUZkY3JQYUxzVUNNaURkYnhEemZkNjdtcUJVM1ZiR2lQUDk0UVJUYWNldkF0dEhQazl3N2hXSHNHTlJobkpxS0RySVVNeDRZX1hOS1FIeHc?oc=5",
 "https://www.cricinfo.com/ci/content/story/1567955.html?ex_cid=OTC-RSS",
-"https://www.cricinfo.com/ci/content/story/1567956.html?ex_cid=OTC-RSS"
+"https://www.cricinfo.com/ci/content/story/1567956.html?ex_cid=OTC-RSS",
+"https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WZUZySDhlUEZkQWNiYjk2V3dXeEpqXzFFVk5vel9HNmstODE2WkVLV1JGQzU0eHo0M29zUHZxQUMzOXlFbm03c3BUVFNFMGZlNm0tM2ZFbkpjOUc0dXVvYW5QaDlyUQ?oc=5"
 ],
-"first_seen": {},
+"first_seen": {
+"https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WZUZySDhlUEZkQWNiYjk2V3dXeEpqXzFFVk5vel9HNmstODE2WkVLV1JGQzU0eHo0M29zUHZxQUMzOXlFbm03c3BUVFNFMGZlNm0tM2ZFbkpjOUc0dXVvYW5QaDlyUQ?oc=5": 1797896382.6178725
+},
 "fb_queue": [
 {
 "title": "د نیوزیلنډ برلاسی؛ ګرین اوت شو",
@@ -8253,7 +8256,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1567956.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-21T23:35:35.198726+00:00",
+"last_run": "2026-12-21T23:39:43.150966+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
