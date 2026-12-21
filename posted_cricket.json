@@ -1833,9 +1833,7 @@
 "https://www.cricinfo.com/ci/content/story/1567921.html?ex_cid=OTC-RSS",
 "https://www.cricinfo.com/ci/content/story/1567920.html?ex_cid=OTC-RSS"
 ],
-"first_seen": {
-"https://www.cricinfo.com/ci/content/story/1567920.html?ex_cid=OTC-RSS": 1797862366.380373
-},
+"first_seen": {},
 "fb_queue": [
 {
 "title": "ګلن فلپس: د پي‌اېس‌اېل پر ځایمې آی‌پي‌اېل ته لومړیتوب ورکړ",
@@ -8241,7 +8239,7 @@
 "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLXZmeFNQYjQyczRmWVVwMENUdV9fNmxIZWUtVVE5dlBxcWw1V1ZLcUcyTG94NVdkUFNndE1KVEJDclA0N1pYSG5wNTZUV3NaZ3BiRzhKNndDbGxkQ2xkN1RhWUFmRVFEeGo5Y05KR3dkQ0x3VmJRUGw5QVFJTGtqZXRtbjJ3b21FWTczVEt3eW9MMTJVQnNn?oc=5"
 }
 ],
-"last_run": "2026-12-21T14:12:46.380777+00:00",
+"last_run": "2026-12-21T14:16:53.331238+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
