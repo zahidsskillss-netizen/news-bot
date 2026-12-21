@@ -1789,16 +1789,16 @@
 "https://www.bbc.co.uk/sport/cricket/articles/cxddd7n5pre3o?at_medium=RSS&at_campaign=rss",
 "https://www.crictracker.com/cricket-news/lhuan-dre-pretorius-ruled-out-of-england-test-series-after-suffering-thumb-fracture-9931/",
 "https://www.crictracker.com/cricket-news/new-zealand-end-15-year-wait-with-77-run-win-over-australia-at-adelaide/",
-"https://www.crictracker.com/cricket-appeal/list-of-cricketers-who-brought-their-ipl-journeys-to-an-end-in-2026/"
+"https://www.crictracker.com/cricket-appeal/list-of-cricketers-who-brought-their-ipl-journeys-to-an-end-in-2026/",
+"https://www.cricinfo.com/ci/content/story/1567899.html?ex_cid=OTC-RSS",
+"https://www.crictracker.com/cricket-news/reports-bcci-interviews-tommy-simsek-for-team-indias-head-physiotherapist-role-2041/"
 ],
-"first_seen": {},
-"fb_queue": [
-{
-"title": "د آی‌پي‌اېل ۲۰۱۷ بولۍ کې د سیدهارت جون په اړه بحثونه",
-"summary": "د هندي کرکټ په کورنیو سیالیو کې د سیدهارت جون پیاوړې توپوهنې او له ۲۰۰ څخه لوړ سټرایټ رېټ د پام وړ ګرځېدلی دی. د نوموړي دغه ځلاندو لوبو او لوړ سټرایټ رېټ د کرکټ مینه وال او کارپوهان هک پک کړي دي. د آی‌پي‌اېل د راتلونکې بولۍ په ترڅ کې په نوموړي باندې د ۱۹.۷۵ کروړه هندي کلدارو لګښت په اړه هم مختلفې خبرې کېږي. ځینې شنوونکي دا لویه سودا ګڼي، خو ځینې نور بیا د هغه پر وړتیاوو پوره باور لري. ټاکل شوې ده چې نوموړی په راتلونکو سیالیو کې د خپلې لوبډلې لپاره مهم روب ولوبوي. د دې ځوان لوبغاړي په اړه اوس مهال په رسنیو کې پراخ بحثونه روان دي.",
-"img": "https://media.crictracker.com/media/attachments/1797413638159_FotoJet-(58)-(1).jpeg",
-"source": "CricTracker"
+"first_seen": {
+"https://www.cricinfo.com/ci/content/story/1567899.html?ex_cid=OTC-RSS": 1797846523.8121424,
+"https://www.crictracker.com/cricket-news/reports-bcci-interviews-tommy-simsek-for-team-indias-head-physiotherapist-role-2041/": 1797846523.8121424,
+"https://www.crictracker.com/cricket-news/sunil-gavaskar-urges-indian-media-to-invoke-sandpapergate-during-bgt/": 1797846523.8121424
 },
+"fb_queue": [
 {
 "title": "ممبيي انډینز د پاتیرانا په اخیستلو ۲۸ کروړه هندي کلدارې ولګولې",
 "summary": "د آی‌پي‌اېل د ۲۰۲۷ کال لپاره په ترسره شوې کوچنۍ بولۍ کې، د ممبيي انډینز لوبډلې د سریلانکا ځوان او چټک توپ اچوونکی ماتیشا پاتیرانا په لوړه بیه خپل کړ. ممبيي په دې بولۍ کې پاتیرانا د ۲۸ کروړه هندي کلدارو په بدل کې د خپلې لوبډلې برخه کړ. د کرکټ کارپوهان د ممبيي دا پرېکړه څيي چې آیا دا به د لوبډلې لپاره ګټوره تمامه شي که نه. پاتیرانا په پخوانیو سیالیو کې هم په خپل ځانګړي توپ اچونه کې ښه وځلېد. تمه کېږي چې نوموړی به د ممبيي لپاره په راتلونکو سیالیو کې مهم رول ولوبوي. دا په روانه بولۍ کې یو له تر ټولو لوړو او پام وړ پېرودنو څخه شمېرل کېږي. د دې لوبغاړي په راتګ سره به د ممبيي انډینز د توپ اچونې څانګه نوره هم پیاوړې شي.",
@@ -1972,42 +1972,16 @@
 "summary": "د جرسي کرکټ ټوبډې په رسمي توګه د یو ورځنیو نړیوالو لوبو (ODI) ځایګی ترلاسه کړ. دغه پرمختګ د جرسي لپاره یوه مهمه لاسته راوړنه بلل کېږي چې د ۲۰۲۷ کال پنځوس اووریز کرکټ نړیوال جام ته د لارموندنې هيلې یې نورې هم پیاوړې کړې دي. یادې لوبډلې په دې بریا سره په نړیوال کرکټ کې خپل دریځ نور هم لوړ کړ. اوس به دغه لوبډله هڅه وکړي چې په راتلونکو سیالیو کې هم خپله ښه لوبه نندارې ته وړاندې کړي. د جرسي لوبغاړو او چارواکو لپاره دا یو تاریخي او د خوښۍ خبر دی. دغه ټیم د راتلونکي نړیوال جام په لور مهم او مثبت ګام پورته کړ.",
 "img": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/025b/live/d9d076d0-fc5a-11f1-9f6d-4559d999607c.jpg",
 "source": "BBC Sport"
+},
+{
+"title": "د هند کرکټ بورډ لپاره د نوې فزیوتراپیست لټون؛ ټامي سیمسېک سره مرکه شوې",
+"summary": "د هند کرکټ بورډ د ملي ټپونو روزونکي کاملیش جایان د پرځای کولو په موخه د هڅو لړۍ پیل کړې ده. راپورونه وايي چې د کرکټ بورډ چارواکو د مالبورن اوسېدونکي ټامي سیمسېک سره د مرکو پروسه تر سره کړې ده. نوموړی د چنای سپر کینګز لوبډلې سره له ۲۰۱۱ میلادي کال راهیسې په لومړني پړاو کې همکار پاتې شوی دی. ټامي سیمسېک د فزیوتراپۍ په برخه کې اوږده تجربه لري او د هند کرکټ بورډ یې د خپلې فزیوتراپۍ څانګې د نوي مشر په توګه په پام کې نیسي. د دې پوست لپاره وروستۍ پرېکړه به په نږدې راتلونکې کې اعلان شي. دا بدلون د هندي لوبغاړو د روغتیايي حالت د ښه والي او د ټپونو د مدیریت په برخه کې مهم ګام بلل کېږي.",
+"img": "https://media.crictracker.com/media/attachments/1797845062299_Tommy-Simsek.jpeg",
+"source": "CricTracker"
 }
 ],
-"last_post_ts": 1797844004.0159688,
+"last_post_ts": 1797846667.8636956,
 "titles": [
-[
-"ابدالیان",
-"ابدالیانو",
-"اسیا",
-"افغان",
-"اړخیزې",
-"ترڅ",
-"جام",
-"خپل",
-"سفر",
-"سیالیو",
-"غوره",
-"لوبډلې",
-"لوبې",
-"ماتې",
-"هانګ",
-"هر",
-"ورکړه",
-"پایله",
-"ځوانانو",
-"کانګ",
-"یادو",
-"یوې"
-],
-[
-"ابدالیانو",
-"افغان",
-"ماتې",
-"هانګ",
-"ورکړه",
-"کانګ"
-],
 [
 "افغان",
 "افغانستان",
@@ -6208,23 +6182,32 @@
 "ورځنیو",
 "پیدا",
 "کړه"
+],
+[
+"BCCI",
+"India",
+"Reports",
+"Simsek",
+"Team",
+"Tommy",
+"head",
+"interviews",
+"physiotherapist",
+"role"
+],
+[
+"بورډ",
+"سیمسېک",
+"فزیوتراپیست",
+"لټون",
+"مرکه",
+"نوې",
+"هند",
+"ټامي",
+"کرکټ"
 ]
 ],
 "log": [
-{
-"t": "2026-12-16T10:57:23.779917+00:00",
-"title": "ډیلي کپیټلز سوني بیکر په ۲۴ کروړه هندي کلدارو واخیست",
-"summary": "د آی‌پي‌اېل ۲۰۲۷ کال په بولۍ کې د ډیلي کپیټلز لوبډلې د انګلستان چټک توپ‌اچوونکی سوني بیکر په لوړه بیه د ۲۴ کروړه هندي کلدارو په ارزښت خپل کړ. راجستان رویلرز هم تر وروستي حده هڅه وکړه چې نوموړی تر لاسه کړي خو تر ۲۳.۷۵ کروړه وروسته یې خپله بولي ودوله. دا په سږنۍ بولۍ کې یو له تر ټولو لویو او چټکو سیالیو څخه ګڼل کېږي چې د لوبغاړي پر سر ترسره شوه. سوني بیکر د خپلو چټکو توپونو له امله د یادې فرینچایز پام ځان ته راواړوه. د ډیلي کپیټلز دا پرېکړه به د دوی د توپ‌اچونې برخه نور هم پیاوړې کړي. مینه وال په راتلونکي پړاو کې د نوموړي له پرمختګ څخه لویې تمې لري.",
-"img": "https://media.crictracker.com/media/attachments/1797080618647_FotoJet-(46)-(1).jpeg",
-"imgs": [
-"https://media.crictracker.com/media/attachments/1797080618647_FotoJet-(46)-(1).jpeg",
-"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fverified_badge.d38dfdcb.png&amp;w=40&amp;q=75",
-"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75"
-],
-"source": "CricTracker",
-"cat": "کرکټ",
-"link": "https://www.crictracker.com/cricket-news/might-be-the-quickest-bidding-dc-bid-massive-inr-24-crore-for-sonny-baker-at-ipl-2027-auction-5597/"
-},
 {
 "t": "2026-12-16T11:09:50.976435+00:00",
 "title": "سیدهارت جون په ۲.۱۴ میلیونه ډالرو وپېره شو",
@@ -8271,9 +8254,24 @@
 "source": "BBC Sport",
 "cat": "کرکټ",
 "link": "https://www.bbc.co.uk/sport/cricket/articles/cxddd7n5pre3o?at_medium=RSS&at_campaign=rss"
+},
+{
+"t": "2026-12-21T09:51:07.863744+00:00",
+"title": "د هند کرکټ بورډ لپاره د نوې فزیوتراپیست لټون؛ ټامي سیمسېک سره مرکه شوې",
+"summary": "د هند کرکټ بورډ د ملي ټپونو روزونکي کاملیش جایان د پرځای کولو په موخه د هڅو لړۍ پیل کړې ده. راپورونه وايي چې د کرکټ بورډ چارواکو د مالبورن اوسېدونکي ټامي سیمسېک سره د مرکو پروسه تر سره کړې ده. نوموړی د چنای سپر کینګز لوبډلې سره له ۲۰۱۱ میلادي کال راهیسې په لومړني پړاو کې همکار پاتې شوی دی. ټامي سیمسېک د فزیوتراپۍ په برخه کې اوږده تجربه لري او د هند کرکټ بورډ یې د خپلې فزیوتراپۍ څانګې د نوي مشر په توګه په پام کې نیسي. د دې پوست لپاره وروستۍ پرېکړه به په نږدې راتلونکې کې اعلان شي. دا بدلون د هندي لوبغاړو د روغتیايي حالت د ښه والي او د ټپونو د مدیریت په برخه کې مهم ګام بلل کېږي.",
+"img": "https://media.crictracker.com/media/attachments/1797845062299_Tommy-Simsek.jpeg",
+"imgs": [
+"https://media.crictracker.com/media/attachments/1797845062299_Tommy-Simsek.jpeg",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fverified_badge.d38dfdcb.png&amp;w=40&amp;q=75",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75",
+"https://media.crictracker.com/web/small/media/attachments/1787034516865_Nitish-Rana-emotional.webp"
+],
+"source": "CricTracker",
+"cat": "کرکټ",
+"link": "https://www.crictracker.com/cricket-news/reports-bcci-interviews-tommy-simsek-for-team-indias-head-physiotherapist-role-2041/"
 }
 ],
-"last_run": "2026-12-21T09:44:33.414092+00:00",
+"last_run": "2026-12-21T09:51:07.871220+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
