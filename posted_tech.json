@@ -1291,9 +1291,12 @@
 "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
 "https://thenextweb.com/news/meta-india-takedowns-5-4-million-posts-it-rules-nyt",
 "https://9to5google.com/2026/12/21/spotify-local-audio-files-upgrade/",
-"https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/"
+"https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+"https://thenextweb.com/news/china-ai-chip-curbs-resolute-measures-silicon-curtain-house-vote"
 ],
-"first_seen": {},
+"first_seen": {
+"https://thenextweb.com/news/china-ai-chip-curbs-resolute-measures-silicon-curtain-house-vote": 1797855652.3605013
+},
 "fb_queue": [
 {
 "title": "د ټیسلا د چارج سټیشنونو شبکه",
@@ -7482,6 +7485,6 @@
 "link": "https://www.gsmarena.com/honor_play11m_goes_official_with_a_snapdragon_4_gen_4_chipset_and_7500mah_battery-news-75998.php"
 }
 ],
-"last_run": "2026-12-21T12:16:49.817433+00:00",
+"last_run": "2026-12-21T12:21:01.180565+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
