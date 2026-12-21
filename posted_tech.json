@@ -1351,7 +1351,6 @@
 "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix": 1797874854.0565324,
 "https://thenextweb.com/news/shopify-shell-ai-agents-custom-software-labs": 1797874854.0565324,
 "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/": 1797875096.3507817,
-"https://9to5google.com/2026/12/21/some-gifts-that-might-be-perfect-for-the-tech-nerd-who-already-has-everything/": 1797875350.0680192,
 "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/": 1797876615.9523063,
 "https://9to5google.com/2026/12/21/samsung-galaxy-owners-first-letter/": 1797876615.9523063,
 "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/": 1797876862.86304,
@@ -1359,7 +1358,9 @@
 "https://thenextweb.com/news/longsys-lpdimm-removable-lpddr5x-memory-laptops": 1797877352.2655096,
 "https://thenextweb.com/news/europe-cyberattacks-cgd-ikea-luxembourg-dgt-nukib": 1797877352.2655096,
 "https://www.engadget.com/2346276/how-much-refurbished-ps5-costs/": 1797877831.9279957,
-"https://9to5google.com/2026/12/21/google-confirms-what-vehicles-support-android-auto-video-apps-and-how-to-check/": 1797877831.9279957
+"https://9to5google.com/2026/12/21/google-confirms-what-vehicles-support-android-auto-video-apps-and-how-to-check/": 1797877831.9279957,
+"https://thenextweb.com/news/axelera-ai-inference-titania-fabrizio-del-maffeo": 1797878558.8558598,
+"https://thenextweb.com/news/anthropic-alignment-reports-claude-evaluations-model-7": 1797878558.8558598
 },
 "fb_queue": [
 {
@@ -7562,6 +7563,6 @@
 "link": "https://www.engadget.com/2346275/ways-airpods-changed-with-ios-27/"
 }
 ],
-"last_run": "2026-12-21T18:38:39.860015+00:00",
+"last_run": "2026-12-21T18:42:38.856431+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
