@@ -1333,7 +1333,9 @@
 "https://www.engadget.com/2346275/ways-airpods-changed-with-ios-27/",
 "https://thenextweb.com/news/antigravity-mobile-app-android-ios-europe",
 "https://thenextweb.com/news/axelera-ai-inference-titania-fabrizio-del-maffeo",
-"https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+"https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+"https://thenextweb.com/news/apkudo-105m-device-passport-mufg-grotech",
+"https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/"
 ],
 "first_seen": {
 "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/": 1797859896.3775463,
@@ -1349,7 +1351,6 @@
 "https://www.engadget.com/2352693/open-ai-voyager-will-give-select-companies-access-to-its-most-advanced-models/": 1797874127.23063,
 "https://www.engadget.com/2346273/smart-tv-updates-constantly-not-always-your-benefit/": 1797874127.23063,
 "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix": 1797874854.0565324,
-"https://thenextweb.com/news/shopify-shell-ai-agents-custom-software-labs": 1797874854.0565324,
 "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/": 1797875096.3507817,
 "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/": 1797876615.9523063,
 "https://9to5google.com/2026/12/21/samsung-galaxy-owners-first-letter/": 1797876615.9523063,
@@ -1372,15 +1373,10 @@
 "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/": 1797884218.706048,
 "https://www.gsmarena.com/xiaomi_18_pro_and_xiaomi_18_pro_max_are_now_available_in_the_uk-news-76013.php": 1797884218.706048,
 "https://www.gsmarena.com/motorolas_wide_foldable_surfaces_in_handson_and_unboxing_videos-news-76005.php": 1797884218.706048,
-"https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/": 1797885422.857911
+"https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/": 1797885422.857911,
+"https://thenextweb.com/news/apkudo-105m-device-passport-mufg-grotech": 1797885906.3139606
 },
 "fb_queue": [
-{
-"title": "اوپن‌ای‌آي د ریاضیاتو یوه بله لویه معما حل کړه",
-"summary": "د اوپن‌ای‌آي (OpenAI) شرکت په وینا، د دوی مصنوعي ځیرکتیا د ریاضیاتو یو بل مهم او پخوانیه ستونزه (Birch and Swinnerton-Dyer conjecture) حل کړې ده؛ چې دا د «ملینیم پرایز» له اوو نامتو ستونزو څخه یوه ده او شاوخوا ۶۰ کاله یې د نړۍ پوهان حیران کړي وو. \n▫️ د دې نوې ادعا له مخې، شرکت یو ۹۰۰ مخی مسوده خپره کړې چې پکې د یو داخلي مصنوعي ځیرکتیا ماډل او د «لین» (Lean) په نوم د کمپیوټري ژبې په مرسته لیکل شوی ثبوت شامل دی.\n▫️ د کلې ریاضیاتو انسټیټیوټ (Clay Mathematics Institute) د دې ستونزو لپاره یو ملیون ډالر جایزه ایښې ده، خو د دوی د قوانینو له مخې باید هره حل‌لاره د دوو کلونو لپاره د نړیوالې پوهنې ټولنې له لوري وڅېړل شي او تایید شي.\n▫️ د مصنوعي ځیرکتیا لابراتوارونو په دې وروستیو کې په ساینسي او ریاضياتي برخو کې لوی پرمختګونه کړي، خو پوهان پر دې اندېښنه لري چې دا په چټکۍ سره خپرېدونکې AI څېړنې باید په پوره دقت سره وپلټل شي.\nپه پای کې، که څه هم د دې نوې ادعاواو په اړه لا هم بشپړ علمي تایید نه دی شوی، خو دا پرمختګونه ښيي چې مصنوعي ځیرکتیا د ساینس او ریاضیاتو په ډګر کې تر پخوا ډېر چټک ګامونه اخلي.",
-"img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-"source": "The Verge"
-},
 {
 "title": "په انډرایډ کې د شین ټکي مانا",
 "summary": "په انډرایډ موبایلونو کې د ګوګل میسجز اپلیکېشن د کارولو پر مهال به مو لیدلي وي چې د ځینو کسانو تر څنګ یو کوچنی شین یا ابي ټکی ښکاري. \n▫️ دا شین ټکی مانا لري چې ستاسو مخاطب یا مقابل لوری د آر سي اېس (RCS) په نوم له پرمختللو ځانګړتیاوو ګټه اخلي.\n▫️ دغه ټکنالوژي د پخوانیو سې‌اېم‌اس (SMS) پیغامونو پر ځای یوه نوې او پرمختللې لاره ده چې ډېرې اسانتیاوې لري.\n▫️ د آر سي اېس په مرسته کولی شئ لوی عکسونه او ویډیوګانې ولېږئ، د لیکلو پر مهال د بل لوري د ځواب تمه وګورئ، د لوستلو نښې ووینئ او په پیغامونو ایموجي غبرګون وښایاست.\n▫️ دا نوې بڼه پخواني پیغامونه نه له منځه وړي، بلکې تر څنګ یې کار کوي او د انټرنېټ د نشتوالي پر مهال په خپله پخوانیو عادي پیغامونو ته ګرځي.\nپه پای کې، ګوګل هڅه کړې چې دا پرمختللی سیستم په ټولو انډرایډ موبایلونو کې عام کړي تر څو د خلکو ترمنځ د پیغامونو تبادله اسانه او خوندي شي.",
@@ -1554,28 +1550,16 @@
 "summary": "د انټراپیک شرکت خپاره دوه مشهور مصنوعي ځیرکتیا ماډلونه، سانیټ او اوپس (Sonnet and Opus)، د ۵.۶ نسخې ته لوړ کړل. دا تازه معلومات په ځانګړي ډول د کاري وړتیاوو لکه سوداګرۍ، کوډینګ او قانوني چارو د ښه کولو لپاره جوړ شوي او په ازموینو کې یې تر پخوا ډېرې لوړې نمرې اخیستې دي. \n\nپه دې نوې نسخه کې د سایبر امنیت، ارپوهنې او کریپټوګرافۍ برخو لپاره لا پیاوړي خوندیتوبونه هم ځای پر ځای شوي دي، خو بیې به یې هغسې پاتې شي. تر ټولو مهمه نوې ځانګړتیا د «۳ ډي بلډ» په نوم د درې بعدي یا ۳ ډي (3D) ماډل جوړولو برخه ده، چې کاروونکو ته اجازه ورکوي د شیانو درې بعدي شکلونه جوړ، ایدټ او د سي‌ای‌ډي (CAD) پروګرامونو ته ولیږدوي.\n\n▫️ د دې نوې ځانګړتیا په مرسته کاروونکي کولی شي په کور کې د ۳ ډي پرنټر لپاره د کارولو وړ شیان یا د کور جوړونې پلانونه په اسانۍ سره ډیزاین کړي.\n▫️ د يونټي په څیر د ویډیوګیمونو لویو شرکتونو یې په ازموینه کې د خپلو دفترونو د واقعي وخت درې بعدي ماډلونه جوړ کړي دي.\n▫️ دا پرمختګ ښایي په راتلونکي کې د دودیزو سي‌ای‌ډي (CAD) سافټویر شرکتونو لپاره لویه ننګونه جوړه کړي.\n\nپه پای کې، که څه هم دا مصنوعي ځیرکتیا اوس ډېر پرمختګ کړی، خو لا به وخت معلومه کړي چې تر کومه حده کولی شي د مسلکي سافټویرونو ځای ونیسي.",
 "img": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
 "source": "TechCrunch"
+},
+{
+"title": "د لمریزې برښنا په جوړولو کې د روباتونو کارول",
+"summary": "په امریکا کې د لمریزې برښنا پروژې په چټکۍ سره پرمختګ کوي، خو د کارګرانو د کمښت له امله شرکتونه اوس د روباتونو په مرسته د لمریزې برښنا فارمونه جوړوي. \n▫️ د «مکسیمو روبوټکس» (Maximo Robotics) په نوم شرکت یو داسې فزیکي مصنوعي ځیرکتیا سیسټم جوړ کړی، چې لوی ځنځیر لرونکي روباتونه او صنعتي بازوګانې لري او په اتومات ډول درانه لمریز تختونه پورته کوي او په قطارونو کې یې د وروستي نصب لپاره ځای پر ځای کوي.\n▫️ دا روباتونه مرسته کوي چې د یو کارګر د کار په ساعت کې د لمریز تختو لګولو کچه ۲.۵ برابره زیاته شي، ځکه چې بشري کارګران یوازې پر دې تمرکز کوي چې راوړل شوي تختونه په ځای کلک کړي.\n▫️ د دغه شرکت د معلوماتو له مخې، د دوی روباتیک سیسټم د ۲۰۲۶ کال تر اکتوبر پورې د لمریزې برښنا په لویو پروژو کې له ۳۰۰ زرو ډېر کارونه بشپړ کړي او تمه ده چې په ۲۰۲۷ کال کې به د ۳ ملیونو نورو دندو چارې هم ترسره کړي.\nپه پایله کې، د مصنوعي ځیرکتیا او روباتونو کارول په صنعتي برخه کې د کارګرانو کمښت ستونزه حل کوي او د پروژو کارونه په ډېر دقت او چټکۍ سره مخ ته وړي.",
+"img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Maximo-Solar-Panel-Installation-Aerial-1152x648.jpg",
+"source": "Ars Technica"
 }
 ],
-"last_post_ts": 1797882733.832344,
+"last_post_ts": 1797885932.5577607,
 "titles": [
-[
-"Claude",
-"How",
-"better",
-"get",
-"results"
-],
-[
-"Claude",
-"ترلاسه",
-"لارې",
-"مصنوعي",
-"پایلو",
-"ځیرکتیا",
-"ښو",
-"کلاوډ",
-"کولو"
-],
 [
 "The",
 "any",
@@ -5481,25 +5465,28 @@
 "نوي",
 "ځانګړتیاوو",
 "ډي"
+],
+[
+"Robots",
+"US",
+"build",
+"faces",
+"farms",
+"growth",
+"labor",
+"power",
+"shortage",
+"solar"
+],
+[
+"برښنا",
+"جوړولو",
+"روباتونو",
+"لمریزې",
+"کارول"
 ]
 ],
 "log": [
-{
-"t": "2026-12-15T19:44:13.361223+00:00",
-"title": "د پروسيسر ګیګاهرتز سرعت ولې مهم نه دی؟",
-"summary": "کله چې کمپیوټر ته نوی پروسيسر (CPU) پېروئ، ډېری خلک لومړی د ګیګاهرتز (GHz) سرعت ګوري، خو حقیقت دا دی چې دا شمېره د پروسيسر اصلي ځواک په بشپړ ډول نه ښيي. \n▫️ د سرعت ناسم تله: که څه هم لوړ ګیګاهرتز معنی دا ده چې پروسيسر په یوه ثانیه کې ډېر کارونه کولی شي، خو د بېلابېلو شرکتونو او نسلونو پروسيسرونه یوازې په دې معیار نشئ پرتله کولی. د بېلګې په توګه، ځینې زاړه ماډلونه د ټیټ سرعت باوجود د نوو پروسيسرونو په پرتله په لوبو کې غوره کار کوي.\n▫️ د حافظې او ډیزاین رول: د پروسيسر اصلي جوړښت (Architecture) او د L3 په نوم لنډمهاله حافظه خورا مهمه ده. د بېلګې په توګه، په لوبو کې لویه حافظه د لوړ سرعت په پرتله ډېره ګټوره ده، ځکه پروسيسر وکولی شي اړین مالومات په چټکۍ سره ترلاسه کړي.\n▫️ د کار ساحه او تودوخه: د کار پر مهال د پروسيسر تودوخه او د برېښنا مصرف (TDP) هغه مهم شیان دي چې باید پام ورته وشي؛ که یخونکی (Cooler) یې سمه تودوخه کنټرول نه کړي، د کمپیوټر سرعت په خپله راټیټېږي. همدارنګه د کار ډول (لکه لوبې که د ویډیوګانو ایډېټ) ټاکي چې کوم ډول پروسيسر تاسو ته ښه دی.\n▫️ د ټولیز لګښت اهمیت: کله چې پروسيسر پېروئ، یوازې د هغه پر بیې مه ورکوئ؛ د موربورډ (Motherboard) او رام (RAM) بیې هم په پام کې ونیسئ. ځینې وختونه د یوې برخې لږ زیات لګښت د دې لامل کېږي چې د نورو شیانو د بدلولو اړتیا پاتې نه شي.\nپه پای کې، د پروسيسر په پېرلو کې یوازې د ګیګاهرتز لوړې شمېرې ته مه تکیه کوئ، بلکې د هغې ټولیز جوړښت، حافظه او ستاسو د کار اړتیاوې په پام کې ونیسئ.",
-"img": "https://www.engadget.com/img/gallery/this-cpu-spec-doesnt-matter-as-much-as-you-think/l-intro-1796793653.jpg",
-"imgs": [
-"https://www.engadget.com/img/gallery/this-cpu-spec-doesnt-matter-as-much-as-you-think/l-intro-1796793653.jpg",
-"https://www.engadget.com/img/gallery/this-cpu-spec-doesnt-matter-as-much-as-you-think/intro-1796793653.jpg",
-"https://www.engadget.com/img/gallery/this-cpu-spec-doesnt-matter-as-much-as-you-think/why-clock-speed-rarely-matters-1796793655.jpg",
-"https://www.engadget.com/img/gallery/this-cpu-spec-doesnt-matter-as-much-as-you-think/what-specs-matter-on-a-cpu-1796793656.jpg",
-"https://www.engadget.com/img/gallery/this-cpu-spec-doesnt-matter-as-much-as-you-think/affordability-matters-too-1796793658.jpg"
-],
-"source": "Engadget",
-"cat": "ټکنالوژي",
-"link": "https://www.engadget.com/2340453/cpu-spec-doesnt-matter-as-much-as-you-think/"
-},
 {
 "t": "2026-12-15T20:36:50.124503+00:00",
 "title": "د آیفون ۲۰ پرو ممکن ځانګړی ډیزاین ولري",
@@ -7566,8 +7553,20 @@
 "source": "TechCrunch",
 "cat": "ټکنالوژي",
 "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+},
+{
+"t": "2026-12-21T20:45:32.557801+00:00",
+"title": "د لمریزې برښنا په جوړولو کې د روباتونو کارول",
+"summary": "په امریکا کې د لمریزې برښنا پروژې په چټکۍ سره پرمختګ کوي، خو د کارګرانو د کمښت له امله شرکتونه اوس د روباتونو په مرسته د لمریزې برښنا فارمونه جوړوي. \n▫️ د «مکسیمو روبوټکس» (Maximo Robotics) په نوم شرکت یو داسې فزیکي مصنوعي ځیرکتیا سیسټم جوړ کړی، چې لوی ځنځیر لرونکي روباتونه او صنعتي بازوګانې لري او په اتومات ډول درانه لمریز تختونه پورته کوي او په قطارونو کې یې د وروستي نصب لپاره ځای پر ځای کوي.\n▫️ دا روباتونه مرسته کوي چې د یو کارګر د کار په ساعت کې د لمریز تختو لګولو کچه ۲.۵ برابره زیاته شي، ځکه چې بشري کارګران یوازې پر دې تمرکز کوي چې راوړل شوي تختونه په ځای کلک کړي.\n▫️ د دغه شرکت د معلوماتو له مخې، د دوی روباتیک سیسټم د ۲۰۲۶ کال تر اکتوبر پورې د لمریزې برښنا په لویو پروژو کې له ۳۰۰ زرو ډېر کارونه بشپړ کړي او تمه ده چې په ۲۰۲۷ کال کې به د ۳ ملیونو نورو دندو چارې هم ترسره کړي.\nپه پایله کې، د مصنوعي ځیرکتیا او روباتونو کارول په صنعتي برخه کې د کارګرانو کمښت ستونزه حل کوي او د پروژو کارونه په ډېر دقت او چټکۍ سره مخ ته وړي.",
+"img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Maximo-Solar-Panel-Installation-Aerial-1152x648.jpg",
+"imgs": [
+"https://cdn.arstechnica.net/wp-content/uploads/2026/12/Maximo-Solar-Panel-Installation-Aerial-1152x648.jpg"
+],
+"source": "Ars Technica",
+"cat": "ټکنالوژي",
+"link": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/"
 }
 ],
-"last_run": "2026-12-21T20:41:01.993068+00:00",
+"last_run": "2026-12-21T20:45:32.565253+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
