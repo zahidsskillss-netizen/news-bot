@@ -1243,7 +1243,9 @@
 "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
 "https://www.engadget.com/2345327/why-apple-ios-wont-autocorrect-certain-words-phrases-gray-list/",
 "https://www.engadget.com/2345346/underrated-xbox-series-x-features/",
-"https://www.engadget.com/2345350/cool-ai-features-for-apple-watch/"
+"https://www.engadget.com/2345350/cool-ai-features-for-apple-watch/",
+"https://www.engadget.com/2345578/popular-1990s-gadgets-can-experience-today/",
+"https://www.engadget.com/2345233/how-to-back-up-android-phone-files-usb-flash-drive/"
 ],
 "first_seen": {
 "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale": 1797775228.8225393,
@@ -1251,10 +1253,8 @@
 "https://9to5google.com/2026/12/20/2026-was-the-year-google-caught-up/": 1797785995.622248,
 "https://thenextweb.com/news/nvidia-anthropic-research-block-musk-no-claude-licence": 1797785995.622248,
 "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/": 1797786472.7853067,
-"https://www.engadget.com/2345442/recent-gmail-features-every-android-user-should-know/": 1797786472.7853067,
 "https://9to5google.com/2026/12/20/google-nest-cam-floodlight-2nd-gen-2k-leak/": 1797786472.7853067,
 "https://www.engadget.com/2345102/gmail-alternatives-better-privacy-protections/": 1797787876.859814,
-"https://www.engadget.com/2345432/signs-play-store-app-threatens-security/": 1797787876.859814,
 "https://thenextweb.com/news/palo-alto-networks-clutch-security-ai-agent-identities": 1797787876.859814,
 "https://www.engadget.com/2345423/change-these-settings-blink-security-cameras-right-away/": 1797789125.1837752,
 "https://thenextweb.com/news/us-ban-chinese-cars-connected-vehicle-security-act-congress": 1797789125.1837752,
@@ -1267,15 +1267,12 @@
 "https://www.engadget.com/2345356/before-replace-wifi-router-do-this-first/": 1797794599.5056202,
 "https://www.gsmarena.com/samsung_galaxy_studio_galaxy_buds_active_bluetooth_sig_certified-news-75994.php": 1797798990.547795,
 "https://www.gsmarena.com/weekly_poll_what_do_you_think_about_the_honor_magic9_pro_max-news-75951.php": 1797798990.547795,
-"https://www.engadget.com/2345252/automakers-planning-to-use-carplay-ultra/": 1797809878.7958167
+"https://www.engadget.com/2345252/automakers-planning-to-use-carplay-ultra/": 1797809878.7958167,
+"https://www.engadget.com/2345578/popular-1990s-gadgets-can-experience-today/": 1797812737.4552643,
+"https://www.engadget.com/2345233/how-to-back-up-android-phone-files-usb-flash-drive/": 1797812737.4552643,
+"https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/": 1797812737.4552643
 },
 "fb_queue": [
-{
-"title": "د کمپیوټر سکرینونو د سترګو ستړیا کمولو لارې",
-"summary": "د کمپیوټر سکرینونو او مانیټرونو اوږده کارونه د دې لامل کېږي چې سترګې ستړې شي، درد وکړي او لید کمزوری کړي چې ډاکټران ورته ډیجیټل سترګو ستړیا وایي. د دې ستونزې د مخنیوي او د سترګو د روغتیا لپاره د مانیټر په ترتیباتو کې ځینې بدلونونه ډېر مرسته کوي. د دې ترڅنګ باید د ناستې ځای، فاصلې او د کار پر مهال پاملرنه هم وشي، او د ۲۰-۲۰-۲۰ اصول وکارول شي، یعنې په هរ ۲۰ دقیقو کې باید د ۲۰ ثانیو لپاره تر ۲۰ فوټو لرې ځای ته وکتل شي.\n\n▫️ ۱. د رڼا برابرول: د مانیټر رڼا باید د کوټې له چاپېریال سره سمه وي؛ په روښانه کوټه کې د سپین سکرین (Light Mode) او په تیاره کوټه کې د تورو ششونو (Dark Mode) څخه ګټه واخلئ.\n▫️ ۲. د توپیر (Contrast) تنظیم: د انځورونو ترمنځ روښانتیا او تیارتیا باید په سمه اندازه وي. د مانیټر contrast تر ۶۰ یا ۷۰ سلنې پورې تنظیم کړئ ترڅو سترګې په اسانۍ سره شیان وویني.\n▫️ ۳. د رنګ تودوخه (Color Temperature): د شپې له خوا د مانیټر رنګ تودوخې ته پاملرنه وکړئ او د ژېړ رنګه رڼا (Night Light یا Night Shift) څخه کار واخلئ ترڅو سترګې مو آرامې وي او خوب مو خراب نشي.\n▫️ ۴. د ریفرش نرخ (Refresh Rate) لوړول: مانیټر په لوړ refresh rate تنظیم کړئ ترڅو انځورونه او لیکنې په اسانۍ سره وښودل شي او سترګې کمې ستړې شي.\n▫️ ۵. د لیکونو د اندازې لویول: د متن اندازه (Text Size) لږه لوړه کړئ ترڅو د لوستلو پر مهال سترګو ته زیات فشار راشي او په اسانۍ سره یې ووینئ.\n\nپایله کې، که څه هم د مانیټر ترتیبات بدلول سترګې ژغوري، خو د منظمو وقفو اخیستل او د مناسبې فاصلې ساتل د سترګو د اوږدمهاله روغتیا لپاره خورا مهم دي.",
-"img": "https://www.engadget.com/img/gallery/these-5-settings-can-make-your-monitor-easier-on-the-eyes/l-intro-1797009862.jpg",
-"source": "Engadget"
-},
 {
 "title": "د موبایل پټ نوم: پین که تورو لرونکی پاسورد؟",
 "summary": "زموږ موبایلونه شخصي او مهم مالومات لکه د بانک اپلیکېشنونه او پټ نومونه لري، نو د سکرین قلفول او یو پیاوړی پاسورډ ټاکل ډېر مهم دی. \n\n▫️ د ټکو او تورو لرونکی پاسورډ د څلورو شمېرو په پرتله ماتول ډېر سخت دي او ستاسو موبایل لا ډېر خوندي ساتي.\n▫️ د شمېرو پین (PIN) هم هر څومره اوږد وي، هومره یې ترکیبونه زیاتېږي؛ د بېلګې په توګه، شپږ شمېره پین د څلورو شمېرو په پرتله هکرانو ته ډېر ستونزمن وي.\n▫️ دواړه انډرایډ او آی‌فون سیستمونه د ناسم پاسورډ په واردولو سره د بریدونو مخه نیسي او حتی د معلوماتو د ځان‌کارې پاکولو اسانتیا هم لري.\n▫️ د اسانۍ لپاره، تاسو کولی شئ د مخ پېژندنې (Face ID) یا د ګوتې نښې په څېر د بایومټریک لارو چارو څخه هم کار واخلئ، چې په ورځني ژوند کې ستاسو کار اسانه کوي.\n▫️ په آی‌فون کې د پاسورډ بدلولو لپاره د ترتیباتو (Settings) برخې ته لاړ شئ او په انډرایډ کې د امنیت او محرمیت (Security & Privacy) له لارې خپل پټ نوم بدل کړئ.\n\nپه پای کې، که غواړئ خپل موبایل په بشپړ ډول خوندي وساتئ، هڅه وکړئ چې داسې تصادفي شمېرې یا توري وکاروئ چې نور یې په اسانۍ اټکل نه شي کړای.",
@@ -1449,28 +1446,16 @@
 "summary": "په اپل واچ کې نوې مصنوعي ځیرکتیا ځانګړتیاوې اضافه شوې دي، چې دا ساعت تر پخوا ډېر ګټور او د یو باوري ملګري په څیر ګرځوي. د دې ټکنالوژۍ په مرسته ساعت کولی شي ستاسو شاوخوا غږونه وپیژني او د روغتیا په برخه کې هم پرمختللي معلومات درکړي.\n\n▫️ د غږ او موسیقۍ پېژندنه: د «آډیو انټلیجنس» په نوم ځانګړتیا د ساعت او انټرنېټ په مرسته د زنګونو، سیرن او نورو غږونو په پېژندلو سره تاسو ته خبرداری درکوي. همدارنګه، د شزام (Shazam) په مرسته په شاوخوا کې غږېدونکې سندرې په خپله پېژني او نوم یې ښيي.\n▫️ د خبرو اترو ژوندي بیا کتنه: د ډیجیټل تاج (Digital Crown) په دوه ځله فشارولو سره «لايورېونډ» (Live Rewind) ځانګړتیا کار پیلوي او د تیرو ۱۵ ثانیو د خبرو متن ښيي. سربیره پردې، «سیري ريکیپ» (Siri Recap) د ورځې په اوږدو کې د خبرو یادښتونه اخلي او لنډیزونه جوړوي، چې وروسته په خپله هم پاکېدای شي.\n▫️ د روغتیا او فټنس نوې څارنه: د اپل د نوي روغتیا اپلیکېشن له لارې د خوب، زړه ضربان او اوږدمهاله روغتیا ارزونه کیږي. د «هيلټ ایج» (Health Age) ځانګړتیا ستاسو روغتیايي حالت له اصلي عمر سره پرتله کوي، او د کامرې په مرسته ستاسو د بدن غځېدنه او توازن هم ارزوي.\n\nپه پای کې، که څه هم دا نوې ځانګړتیاوې ځینې خلک د محرمیت په اړه اندېښمن کړي، خو اپل شرکت ډاډ ورکړی چې د غږونو او ویډیوګانو هېڅ ډول ریکارډ نه ساتل کېږي او ټول معلومات په خوندي توګه پروسس کېږي. د دې کارولو لپاره پرمختللي ماډلونه او د آی‌فون مناسب سیسټم اړین دی.",
 "img": "https://www.engadget.com/img/gallery/3-cool-ai-features-you-can-try-on-your-apple-watch/l-intro-1796926298.jpg",
 "source": "Engadget"
+},
+{
+"title": "په انډرایډ کې فلش ډرایو ته د فایلونو خوندي کولو لارښود",
+"summary": "پر انډرایډ موبایلونو د عکسونو، ویډیوګانو او مهمو فایلونو ساتلو لپاره د یوسي‌بي فلش ډرایو (USB flash drive) کارول یو ساده او ارزان د حل لار ده. که ستاسو د ګوګل اکاونټ ۱۵ ګیګابایټه وړیا ځای ډک شوی وي، په اسانۍ سره خپل مالومات فلش ته انتقالولی شئ. د دې کار لپاره لاندې ګامونه تعقیب کړئ:\n▫️ لومړی د ټایپ-سي (USB-C) فلش ډرایو مستقیم پر موبایل ولګوئ، او که زاړه ډرایو لرئ، د تبدیل په واسطه یې وصل کړئ.\n▫️ د ګوګل فایل مینیجر (Files by Google) اپلیکېشن پرانیزئ او د «All storage» لاندې پر «USB Drive» کلیک وکړئ.\n▫️ د موبایل د فایلونو لیدلو لپاره بېرته «Internal storage» ته لاړ شئ.\n▫️ غوښتل شوي فایلونه او فولډرې د ګوتې په اوږده نیولو سره انتخاب کړئ، د دریو ټکو له مینو څخه «Copy to» وټاکئ او بیا فلش ډرایو په نښه کړئ.\n▫️ د کمرې عکسونه او ویډیوګانې په (DCIM > Camera)، سکرین شاټونه په (Pictures) او له انټرنېټ څخه ډاونلوډ شوي شیان په (Download) فولډر کې موندلی شئ.\nپه پای کې، د اپلیکېشنونو ډېټا (Android > data) کاپي کولو ته اړتیا نشته، خو د واټساپ په څېر ځینې رسنۍ په (Android > media) کې خوندي کېږي چې کتلو ته یې ارزښت لري.",
+"img": "https://www.engadget.com/img/gallery/how-to-back-up-your-android-phone-files-to-a-usb-flash-drive/l-intro-1796826571.jpg",
+"source": "Engadget"
 }
 ],
-"last_post_ts": 1797809634.1896324,
+"last_post_ts": 1797812758.9063044,
 "titles": [
-[
-"NVIDIA",
-"Ti",
-"What",
-"card",
-"graphics",
-"means"
-],
-[
-"Ti",
-"انویډیا",
-"اهمیت",
-"مانا",
-"نښې",
-"پوره",
-"کارډونو",
-"ګرافیک"
-],
 [
 "Apple",
 "Calendar",
@@ -5347,22 +5332,29 @@
 "پورې",
 "ځانګړتیاوې",
 "ځیرکتیا"
+],
+[
+"Android",
+"How",
+"USB",
+"back",
+"drive",
+"files",
+"flash",
+"phone",
+"up"
+],
+[
+"انډرایډ",
+"خوندي",
+"فایلونو",
+"فلش",
+"لارښود",
+"ډرایو",
+"کولو"
 ]
 ],
 "log": [
-{
-"t": "2026-12-15T04:43:47.489502+00:00",
-"title": "د SSD حافظې عمر څومره دی او څنګه یې اوږد کړو؟",
-"summary": "د SSD حافظې (Solid-state drives) د هغو پرمختګونو له مخې چې حرکت کوونکې برخې نه لري، ډېرې چټکې دي او عموماً تر هغه کمپیوټره زیات عمر کوي چې په کې کارېږي. د عامو کاروونکو لپاره د دغو حافظو عمر تر ډېره د ۵ او ۱۰ کلونو ترمنځ وي، خو د پاملرنې او ځینو ټکو په پام کې نیولو سره یې عمر نور هم غځېدلی شي. \n\nدلته د SSD حافظې د اوږد عمر لپاره څو مهمې لارښوونې دي:\n▫️ د حافظې تر ۱۰ تر ۱۵ سلنې پورې ځای خالي وساتئ، ترڅو د معلوماتو د تنظیم پر مهال یې سرعت ونه لړزېږي.\n▫️ د کمپیوټري وسایلو د هوا جریان ته پاملرنه وکړئ او د تودوخې د کنټرول لپاره مناسب سمنډر یا یخوونکي (Heatsinks) وکاروئ، ځکه ډېره ګرمني یې عمر لنډوي.\n▫️ د حافظې د روغتیا او لیکل شویو معلوماتو د اندازې معلومولو لپاره ځانګړي پروګرامونه لکه Samsung Magician یا CrystalDiskInfo وکاروئ.\n▫️ تل خپل مهم مالومات په کلاوډ (Cloud) یا بلې جلا حافظې کې کاپي (Backup) کړئ، ځکه د خرابېدو په صورت کې د معلوماتو بېرته راګرځول ډېر ستونزمن دي.\n\nپه پای کې، د دغو حافظو د عمر اصلي معیار په کلونو نه، بلکې په ترابایټ لیکلو (TBW) او د ورځې په سر د حافظې پر لیکلو (DWPD) حسابېږي، چې د عادي کاروونکو لپاره تر ډېره پوره او ډاډمن وي.",
-"img": "https://www.engadget.com/img/gallery/how-long-do-ssds-typically-last/l-intro-1796754375.jpg",
-"imgs": [
-"https://www.engadget.com/img/gallery/how-long-do-ssds-typically-last/l-intro-1796754375.jpg",
-"https://www.engadget.com/img/gallery/how-long-do-ssds-typically-last/intro-1796754375.jpg"
-],
-"source": "Engadget",
-"cat": "ټکنالوژي",
-"link": "https://www.engadget.com/2339729/how-long-ssd-last-lifespan/"
-},
 {
 "t": "2026-12-15T05:35:35.841077+00:00",
 "title": "د ویوو ایس ۷۰ موبایلونه د لویې بېټۍ سره راووتل",
@@ -7429,8 +7421,22 @@
 "source": "Engadget",
 "cat": "ټکنالوژي",
 "link": "https://www.engadget.com/2345350/cool-ai-features-for-apple-watch/"
+},
+{
+"t": "2026-12-21T00:25:58.906343+00:00",
+"title": "په انډرایډ کې فلش ډرایو ته د فایلونو خوندي کولو لارښود",
+"summary": "پر انډرایډ موبایلونو د عکسونو، ویډیوګانو او مهمو فایلونو ساتلو لپاره د یوسي‌بي فلش ډرایو (USB flash drive) کارول یو ساده او ارزان د حل لار ده. که ستاسو د ګوګل اکاونټ ۱۵ ګیګابایټه وړیا ځای ډک شوی وي، په اسانۍ سره خپل مالومات فلش ته انتقالولی شئ. د دې کار لپاره لاندې ګامونه تعقیب کړئ:\n▫️ لومړی د ټایپ-سي (USB-C) فلش ډرایو مستقیم پر موبایل ولګوئ، او که زاړه ډرایو لرئ، د تبدیل په واسطه یې وصل کړئ.\n▫️ د ګوګل فایل مینیجر (Files by Google) اپلیکېشن پرانیزئ او د «All storage» لاندې پر «USB Drive» کلیک وکړئ.\n▫️ د موبایل د فایلونو لیدلو لپاره بېرته «Internal storage» ته لاړ شئ.\n▫️ غوښتل شوي فایلونه او فولډرې د ګوتې په اوږده نیولو سره انتخاب کړئ، د دریو ټکو له مینو څخه «Copy to» وټاکئ او بیا فلش ډرایو په نښه کړئ.\n▫️ د کمرې عکسونه او ویډیوګانې په (DCIM > Camera)، سکرین شاټونه په (Pictures) او له انټرنېټ څخه ډاونلوډ شوي شیان په (Download) فولډر کې موندلی شئ.\nپه پای کې، د اپلیکېشنونو ډېټا (Android > data) کاپي کولو ته اړتیا نشته، خو د واټساپ په څېر ځینې رسنۍ په (Android > media) کې خوندي کېږي چې کتلو ته یې ارزښت لري.",
+"img": "https://www.engadget.com/img/gallery/how-to-back-up-your-android-phone-files-to-a-usb-flash-drive/l-intro-1796826571.jpg",
+"imgs": [
+"https://www.engadget.com/img/gallery/how-to-back-up-your-android-phone-files-to-a-usb-flash-drive/l-intro-1796826571.jpg",
+"https://www.engadget.com/img/gallery/how-to-back-up-your-android-phone-files-to-a-usb-flash-drive/intro-1796826571.jpg",
+"https://www.engadget.com/img/gallery/how-to-back-up-your-android-phone-files-to-a-usb-flash-drive/heres-where-android-stores-your-data-1796826572.jpg"
+],
+"source": "Engadget",
+"cat": "ټکنالوژي",
+"link": "https://www.engadget.com/2345233/how-to-back-up-android-phone-files-usb-flash-drive/"
 }
 ],
-"last_run": "2026-12-20T23:41:59.170413+00:00",
+"last_run": "2026-12-21T00:25:58.912394+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
