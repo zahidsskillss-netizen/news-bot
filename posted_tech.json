@@ -1287,11 +1287,15 @@
 "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
 "https://thenextweb.com/news/chalamet-snl-ai-guardrails-schumer-warren-democrats",
 "https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series",
-"https://www.gsmarena.com/nothing_phone_5a_lite_emerges_in_listing-news-75999.php"
+"https://www.gsmarena.com/nothing_phone_5a_lite_emerges_in_listing-news-75999.php",
+"https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+"https://thenextweb.com/news/meta-india-takedowns-5-4-million-posts-it-rules-nyt",
+"https://9to5google.com/2026/12/21/spotify-local-audio-files-upgrade/"
 ],
 "first_seen": {
-"https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series": 1797854334.59938,
-"https://www.gsmarena.com/nothing_phone_5a_lite_emerges_in_listing-news-75999.php": 1797854334.59938
+"https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know": 1797854587.0933201,
+"https://9to5google.com/2026/12/21/spotify-local-audio-files-upgrade/": 1797854587.0933201,
+"https://thenextweb.com/news/meta-india-takedowns-5-4-million-posts-it-rules-nyt": 1797854587.0933201
 },
 "fb_queue": [
 {
@@ -7481,6 +7485,6 @@
 "link": "https://www.gsmarena.com/honor_play11m_goes_official_with_a_snapdragon_4_gen_4_chipset_and_7500mah_battery-news-75998.php"
 }
 ],
-"last_run": "2026-12-21T11:59:12.406223+00:00",
+"last_run": "2026-12-21T12:04:23.937323+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
