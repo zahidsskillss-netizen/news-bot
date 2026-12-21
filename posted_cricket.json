@@ -1760,9 +1760,7 @@
 "https://www.cricinfo.com/ci/content/story/1567849.html?ex_cid=OTC-RSS",
 "https://www.cricinfo.com/ci/content/story/1567851.html?ex_cid=OTC-RSS"
 ],
-"first_seen": {
-"https://www.cricinfo.com/ci/content/story/1567851.html?ex_cid=OTC-RSS": 1797823023.967512
-},
+"first_seen": {},
 "fb_queue": [
 {
 "title": "بروک د خرابې وېکټې له لاسه ورکولو وروسته دفاع شو",
@@ -8291,7 +8289,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1567849.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-21T03:17:13.484592+00:00",
+"last_run": "2026-12-21T03:21:17.912544+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
