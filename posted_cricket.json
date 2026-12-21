@@ -1841,16 +1841,14 @@
 "https://www.bbc.co.uk/sport/cricket/articles/c6p99rexd8kvo?at_medium=RSS&at_campaign=rss",
 "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMUhSYUNvdlRwR2c4Zml3V0V3YjZaNWh2UTdrS0VEQXFIMzNZYnFqM0JwdXRUVUxqYzhKR2tFaFFQbERPUXRjX1FsZWRZemdObnVGRDNZdjBHMmlsRE5tOHZkdkYxNWxaNUZBZzRMRFp6QjVuc0Vid3Q1aGdIMWhDTllCU0dWdlBYRFZFQXNKRU1fc0VDbjM2R2lEWTY3NXNtTkYxVkp0bEtvUW0zTm1adE1mcFdIWWhzTHY2LWFzQjNoVFQyMkE?oc=5",
 "https://www.crictracker.com/cricket-news/yashasvi-jaiswal-slams-166-off-111-balls-as-mumbai-beat-saurashtra-in-vijay-hazare-trophy-1929/",
-"https://www.cricinfo.com/ci/content/story/1567933.html?ex_cid=OTC-RSS"
+"https://www.cricinfo.com/ci/content/story/1567933.html?ex_cid=OTC-RSS",
+"https://www.cricinfo.com/ci/content/story/1567936.html?ex_cid=OTC-RSS"
 ],
-"first_seen": {},
-"fb_queue": [
-{
-"title": "اسټرالیايي سپنرماتئو کوهنیمان ټپی شو",
-"summary": "د اسټرالیا کیڼ لاس سپن بالر ماتئو کوهنیمان د اډلیډ په میدان کې د فیلډینګ پر مهال د ورون له ټپ سره مخ شو او د ټیم د ټپیانو په لړۍ کې شامل شو. نوموړی اوس مهال د روغتیا په حال کې دی ترڅو خپلې درملنې ته ادامه ورکړي. بلخوا، بل سپن بالر روچيچولي هیله لري چې د هند پر وړاندې د راتلونکې لوبلړۍ په ځینو پړاوونو کې د لوبېدو جوګه شي. د اسټرالیا کرکټ بورډ چارواکي د دغو لوبغاړو د روغتیايي حالت په اړه جدي څارنه کوي. دغه ټپونه کولی شي د اسټرالیا په راتلونکو سترو سیالیو کې د دوی پر تګلاره اغېز وکړي. ټیم هڅه کوي چې د هند پر وړاندې د مهمو لوبو لپاره بدیل او اماده لوبغاړي چمتو کړي.",
-"img": "http://p.imgci.com/db/PICTURES/CMS/427000/427007.jpg",
-"source": "ESPNcricinfo"
+"first_seen": {
+"https://www.cricinfo.com/ci/content/story/1567936.html?ex_cid=OTC-RSS": 1797872546.1930728,
+"https://www.bbc.co.uk/sounds/play/p0pvg6sh?at_medium=RSS&at_campaign=rss": 1797872546.1930728
 },
+"fb_queue": [
 {
 "title": "فشر نیوزیلنډ ته د بریا هیلې پیدا کړې",
 "summary": "د نیوزیلنډ او اسټرالیا ترمنځ په روانه ټیسټ لوبه کې د غرمې ډوډۍ مخکې فشر دوه مهمې وېکټې واخیستې، چې په کې د ټرېوس هېډ چټکه سلیزه او ۵۵ منډې هم شاملې وې. د دې په ترڅ کې اسټرالیا اوس هم د بریا لپاره ۲۴۹ منډو ته اړتیا لري، په داسې حال کې چې نیوزیلنډ د لوبې د ګټلو لپاره یوازې اتو نورو وېکټو ته اړتیا لري. دواړه لوبډلې د یوې سختې او نندارې وړ پای پر لور روانې دي او کوربه لوبډلې په ښه بالینګ سره په لوبه کې خپله واکمني نوره هم پیاوړې کړې ده.",
@@ -2024,33 +2022,16 @@
 "summary": "د سریلانکا د کرکټ ټپ لوبډلمشر د هند پر وړاندې تر شل اوریزو لوبو مخکې د نوي ټیم او نویو لوبغاړو پر جوړولو ټینګار وکړ. نوموړي ۲۱ کلن جایاوردهنا د خپلې لوبډلې راتلونکیopener یاد کړ. کوشل همدارنګه په بهرنیو لیګونو کې د خپلو سپنبالرانو پر تجربه هم رڼا واچوله. سریلانکايي مشر هیله وښوده چې په دې لړۍ کې به ځوان او باصلاحیته لوبغاړي په ښه توګه وځلیږي. دغه راز، لوبډله هڅه کوي چې د هند په څیر پیاوړي حریف پر وړاندې خپله غوره لوبه نندارې ته وړاندې کړي.",
 "img": "http://p.imgci.com/db/PICTURES/CMS/424900/424986.jpg",
 "source": "ESPNcricinfo"
+},
+{
+"title": "د سویلي افریقا «الف» او انګلستان «ل‌یونز» لوبلړۍ مساوي شوه",
+"summary": "د سویلي افریقا «الف» او انګلستان «ل‌یونز» ترمنځ د کرکټ وروستۍ څلور ورځنۍ لوبه مساوي پای ته ورسېده. د لوبې په وروستۍ ورځ د سویلي افریقا لپاره هرمن په زړه پورې ناټوټ ۱۰۰ منډې جوړې کړې او خپله لوبډله یې له ماتې وژغوره. بېډینګهم هم د خپلې لوبډلې په ژغورلو کې مهم رول ولوباوه. د انګلستان لپاره په لومړي سر کې تام ریوز او واسکونسیلوس په خپلو نیمه‌سېزه لوبو سره ښه درېدلې وو. د دواړو لوبډلو ترمنځ ترسره شوې دا مسابقه یوه له خوندورو او ننګونو ډکه لوبه وه. په پای کې د هڅو او ښې لوبې په پایله کې ټوله لوبلړۍ مساوي پای ته ورسېده.",
+"img": "http://p.imgci.com/db/PICTURES/CMS/408600/408632.jpg",
+"source": "ESPNcricinfo"
 }
 ],
-"last_post_ts": 1797868544.3821828,
+"last_post_ts": 1797872557.7079573,
 "titles": [
-[
-"Five",
-"Hyderabad",
-"Kingsmen",
-"Marsh",
-"T20",
-"Where",
-"contracts",
-"does",
-"expensive",
-"franchise",
-"most",
-"rank"
-],
-[
-"اوریزو",
-"ریکارډونه",
-"شل",
-"قرارداد",
-"لیګونو",
-"مېرش",
-"ګران"
-],
 [
 "Brisbane",
 "Edwards",
@@ -6193,23 +6174,32 @@
 "هند",
 "وړاندې",
 "کوشل"
+],
+[
+"104",
+"England",
+"Hermann",
+"Lions",
+"SA",
+"against",
+"drawn",
+"leaves",
+"match",
+"saving",
+"series"
+],
+[
+"افریقا",
+"الف",
+"انګلستان",
+"سویلي",
+"شوه",
+"لوبلړۍ",
+"مساوي",
+"یونز"
 ]
 ],
 "log": [
-{
-"t": "2026-12-17T05:11:50.176932+00:00",
-"title": "هند پر یوه لوبډله د ۱۰۰ یوه ورځنیو بریاوو ریکارډ جوړ کړ",
-"summary": "د هند کرکټ ملي لوبډلې د ډسمبر په ۱۶مه په بنګلور کې د سریلانکا پر وړاندې په دویمه یوه ورځنۍ لوبه کې د ۹۶ منډو په توپیر بریا خپله کړه. د دې بریا په تر لاسه کولو سره، هند په نړیوال کرکټ تاریخ کې لومړنۍ لوبډله شوه چې د یوې ځانګړې سیالې لوبډلې پر وړاندې یې د یوه ورځنیو لوبو ۱۰۰ بریاوې پوره کړې. په دغه یوه ورځنۍ سیالۍ کې هندي لوبغاړو په توپ وهنه او توپ اچونه کې ښه وځلېدل او د لوبې واک یې تر پایه سره وساته. د سریلانکا لوبډله ونه توانېده چې د هند لخوا ورکړل شوی هدف پوره کړي او لوبه یې بایلوده. په دې توګه هندي لوبډلې یو ځل بیا په نړیوال کرکټ کې خپل تاریخي برترۍ او ریکارډ ثبت کړ. دغه بریا د هندي لوبغاړو او مینه والو لپاره په زړه پورې او د ویاړ یوه مهمه شېبه بلل شوې ده.",
-"img": "https://media.crictracker.com/media/attachments/1797440235892_Team-India.jpeg",
-"imgs": [
-"https://media.crictracker.com/media/attachments/1797440235892_Team-India.jpeg",
-"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75",
-"https://media.crictracker.com/web/small/media/attachments/1797440148137_Team-India.webp"
-],
-"source": "CricTracker",
-"cat": "کرکټ",
-"link": "https://www.crictracker.com/cricket-news/india-become-first-team-in-international-cricket-to-win-100-odis-against-a-single-opponent-6281/"
-},
 {
 "t": "2026-12-17T05:24:58.381638+00:00",
 "title": "جیسوال د بلو لړۍ پر مهال له نورو ټیمونو سره خبرې کړې وې",
@@ -8251,9 +8241,21 @@
 "source": "ESPNcricinfo",
 "cat": "کرکټ",
 "link": "https://www.cricinfo.com/ci/content/story/1567933.html?ex_cid=OTC-RSS"
+},
+{
+"t": "2026-12-21T17:02:37.707999+00:00",
+"title": "د سویلي افریقا «الف» او انګلستان «ل‌یونز» لوبلړۍ مساوي شوه",
+"summary": "د سویلي افریقا «الف» او انګلستان «ل‌یونز» ترمنځ د کرکټ وروستۍ څلور ورځنۍ لوبه مساوي پای ته ورسېده. د لوبې په وروستۍ ورځ د سویلي افریقا لپاره هرمن په زړه پورې ناټوټ ۱۰۰ منډې جوړې کړې او خپله لوبډله یې له ماتې وژغوره. بېډینګهم هم د خپلې لوبډلې په ژغورلو کې مهم رول ولوباوه. د انګلستان لپاره په لومړي سر کې تام ریوز او واسکونسیلوس په خپلو نیمه‌سېزه لوبو سره ښه درېدلې وو. د دواړو لوبډلو ترمنځ ترسره شوې دا مسابقه یوه له خوندورو او ننګونو ډکه لوبه وه. په پای کې د هڅو او ښې لوبې په پایله کې ټوله لوبلړۍ مساوي پای ته ورسېده.",
+"img": "http://p.imgci.com/db/PICTURES/CMS/408600/408632.jpg",
+"imgs": [
+"http://p.imgci.com/db/PICTURES/CMS/408600/408632.jpg"
+],
+"source": "ESPNcricinfo",
+"cat": "کرکټ",
+"link": "https://www.cricinfo.com/ci/content/story/1567936.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-21T16:58:18.322722+00:00",
+"last_run": "2026-12-21T17:02:37.714057+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
