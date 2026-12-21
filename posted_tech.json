@@ -1324,13 +1324,14 @@
 "https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car/",
 "https://www.gsmarena.com/heres_when_you_can_buy_the_huawei_mate_x8_teleconverter_kit-news-76008.php",
 "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/",
-"https://thenextweb.com/news/deepseek-charge-chatbot-users-pay-as-you-go-latepost"
+"https://thenextweb.com/news/deepseek-charge-chatbot-users-pay-as-you-go-latepost",
+"https://thenextweb.com/news/anthropic-claude-research-block-antitrust-caffarra-lecun",
+"https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
 ],
 "first_seen": {
 "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/": 1797859896.3775463,
 "https://www.gsmarena.com/motorolas_wide_foldable_surfaces_in_handson_and_unboxing_videos-news-76005.php": 1797861115.667847,
 "https://www.engadget.com/2345551/how-much-apple-ipod-cost-2001-vs-2026/": 1797861597.2013593,
-"https://thenextweb.com/news/oracle-ai-push-magouyrk-500-people-war-room-business-insider": 1797861838.6214023,
 "https://thenextweb.com/news/instinct-amazon-ai-agent-shopping-alexa-for-shopping": 1797863080.4681332,
 "https://www.engadget.com/2345590/can-always-on-usb-ports-drain-laptop-battery/": 1797863322.8922493,
 "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/": 1797863813.1513474,
@@ -1342,15 +1343,10 @@
 "https://www.engadget.com/2345897/vehicle-phone-mount-features-what-look-for/": 1797872403.9354634,
 "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/": 1797872403.9354634,
 "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/": 1797872650.7830868,
-"https://thenextweb.com/news/coreweave-physical-ai-richard-ahlfeld-robot-data-world-models": 1797872650.7830868
+"https://thenextweb.com/news/coreweave-physical-ai-richard-ahlfeld-robot-data-world-models": 1797872650.7830868,
+"https://thenextweb.com/news/anthropic-claude-research-block-antitrust-caffarra-lecun": 1797873127.0027857
 },
 "fb_queue": [
-{
-"title": "زوړ ډي‌وي‌ډي پلیر په رسبري پای بدل کړئ",
-"summary": "تاسو کولای شئ خپل زاړه ډي‌وي‌ډي (DVD) پلیر ته یو ځل بیا د «رسبري پای» (Raspberry Pi) کامپیوټر په کارولو سره نوې ساه ورکړئ او د فلمونو او ویډیوګانو لپاره یې په یو عالي کورني سټریمینګ مرکز بدل کړئ. دا کار نه یوازې د ډېرو لګښتونو مخنیوی کوي، بلکې تارونه او وسایل هم په یوه پاک او ښکلي بکس کې منظموي.\n\n▫️ لومړی پړاو (اړین توکي): تاسو یو رسبري پای ۳بي+، ۴ یا ۵، د کوډي (Kodi) سافټویر لرونکې ۱۶ جیګابایټي مایکرو ایس ډي کارډ، د برېښنا تار، د ایچ ډي اېم آی (HDMI) او یو اېس بي تارونو ته اړتیا لرئ. که غواړئ ډي‌وي‌ډي ډیسکونه هم وکاروئ، یوه وړه یو اېس بي ډي‌وي‌ډي ډرایو او د فلمونو لپاره ایس اېس ډي (SSD) یا فلاش حافظه ورسره واخلئ.\n\n▫️ دویم پړاو (د زاړه وسیف لوټول او نوی کول): زوړ ډي‌وي‌ډي پلیر خلاص کړئ، د هغې دننه اضافي او زاړه تختې او د ډیسک لوستلو برخه وباسئ، خو د وسیلې بهرنی خولۍ، مخکنۍ تڼۍ او لاندې برخه وساتئ. اوس رسبري پای کامپیوټر، یو اېس بي حب او حافظه د پیچونو په مرسته د ډي‌وي‌ډي پلیر دننه په خوندي توګه ځای پر ځای کړئ.\n\n▫️ درېیم پړاو (وروستي کارونه): که غواړئ، کولای شئ د ډي‌وي‌ډي پلیر خپله پخوانۍ د برېښنا تڼۍ یا یو کوچنی ريموټ سینسر له رسبري پای سره وصل کړئ ترڅو وسیله په اسانۍ سره بنده او بیداره کړئ.\n\nپه پای کې، د دې ساده لارښوونو په تعقیبولو سره به تاسو د یو زاړه او بې‌کاره ډي‌وي‌ډي پلیر په بدل کې د کور لپاره یو ډېر په زړه پورې او عصري ډیجیټل رسنیز مرکز جوړ کړی وي.",
-"img": "https://www.engadget.com/img/gallery/you-can-turn-your-old-dvd-player-into-a-media-center-using-raspberry-pi/l-intro-1796927462.jpg",
-"source": "Engadget"
-},
 {
 "title": "د ۳۰ ډالرو په لګښت د لګو ټوټو څخه د ۳ ډي پرنټر جوړول",
 "summary": "▫️ یو پوهنتون محصل ادم توراج د لګو (Lego) له پخوانیو لوبو توکو څخه یو کارېدونکی او فعال ۳ ډي (3D) پرنټر جوړ کړی دی، چې لګښت یې په پام وړ توګه کم دی.\n▫️ د دې پرنټر د جوړولو لپاره، لګو ټوټې د پرنټر د اصلي چوکاټ، بنسټ او خوځېدونکي تختې په توګه کارول شوي دي، چې په دې برخه کې توراج یوازې ۳۰ ډالره پرې لګولي دي.\n▫️ د دې پرنټر ۹۲ سلنه برخه له لګو جوړه شوې ده، خو د برښنايي چارو او ځانګړو برخو لپاره ځینې نورو وسایلو لکه د رسبري پای (Raspberry Pi) ته هم اړتیا لیدل کېږي.\n▫️ د دغه لاسي جوړ شوي ۳ ډي پرنټر ټول لګښت نږدې ۱۷۳ ډالرو ته رسېږي، چې د کورنیو او نوښتګرو کسانو لپاره خورا ارزانه تمامېږي.\n▫️ نوموړي د دې پرنټر د جوړولو نقشې او لارښوونې په ګیټ‌هب (GitHub) کې ایښې دي تر څو نور علاقه مندان هم وکولای شي په خپله دغه پرنټر جوړ کړي.\nپه پای کې، دا نوښت ښيي چې د لګو په مرسته تر کومه بره نوښتونه کېدای شي او د کور په کچه د پرنټر جوړول اوس نور هم اسانه شوي دي.",
@@ -1524,25 +1520,16 @@
 "summary": "د ټکنالوژۍ نړۍ کې داسې راپورونه ورکړل شوي چې د چینایي مصنوعي ځیرکتیا شرکت «ډیپ‌سیک (DeepSeek)» غواړي د لومړي ځل لپاره له عامو کاروونکو څخه د خپلو چټ‌بوټ خدماتو په بدل کې پیسې واخلي، خو دا فیس به میاشتنی نه وي بلکې د کارولو په اندازه به وي. د دې لپاره چې لوستونکي پر دې نوي سیستم پوه شي، مهم ټکي یې په لاندې ډول دي:\n\n▫️ وړیا او پيسې ورکوونکې بڼې: د ډیپ‌سیک ویب‌پاڼه او اپلیکېشن به په عمومي توګه تر ډېره وړیا پاتې شي، خو کله چې کاروونکي خپل وړیا حد پای ته ورسوي، پخپله کولی شي د تادیې وړ حالت ته واوړي او بیا بېرته وړیا حالت ته راګرځي.\n▫️ د لګښت تګلاره: د دې خدماتو بیې به د هغو نرخونو پر بنسټ وي چې مخکې د سافټویر جوړونکو (developers) لپاره ټاکل شوي وو، او دا بیې د نورو مصنوعي ځیرکتیا پروګرامونو په پرتله خورا ټیټې دي.\n▫️ د نورو شرکتونو توپیر: د چټ‌جي‌پي‌تي (ChatGPT) او کلود (Claude) په څیر نور مشهور پروګرامونه معمولاً میاشتني فیسونه اخلي، خو ډیپ‌سیک غواړي چې خلک یوازې د هغې ځیرکتیا او کمپیوټري ځواک په اندازه پیسې ورکړي چې په خپله یې کاروي.\n▫️ د اضافي اسانتیاوو زیاتول: تمه کېږي چې هغو کاروونکو ته چې پیسې ورکوي، په راتلونکي کې به ځینې نورې ځانګړې ګټې او اسانتیاوې هم ورکړل شي.\n\nپه پای کې، که څه هم تر اوسه د دې نوي خدماتو د پیل کره نېټه او د وړیا کارولو سمه کچه نه ده په ډاګه شوې، خو دغه بدلون به د مصنوعي ځیرکتیا کاروونکو ته دا زمینه برابره کړي چې د میاشتنيو لګښتونو پر ځای د خپل کار په اندازه لږې پیسې ورکړي.",
 "img": "https://media.thenextweb.com/2026/04/DeepSeek.jpg",
 "source": "The Next Web"
+},
+{
+"title": "د «پای روم» په نوم د مصنوعي ځیرکتیا نوې پلیټ‌فورم",
+"summary": "د «ایرینډیل» په نوم نوې ټکنالوژیکي کمپنۍ د «پای روم» (Pi Roam) په نوم یو پرانیستې سرچینې (open-source) عامل سیسټم معرفي کړی، چې کاروونکو ته اجازه ورکوي ترڅو د مصنوعي ځیرکتیا اېجنټان جوړ، شریک او وکاروي. همدارنګه، دې کمپنۍ د «یو اېس وي» او نورو پانګوالو په مشرۍ ۲۵ ملیونه ډالره لومړنۍ پانګه هم ترلاسه کړې ده ترڅو خپله ټکنالوژي نوره هم پراخه کړي.\n\n▫️ د پای روم عامل سیسټم کاروونکو ته اجازه ورکوي چې اېجنټان په ګډه او لیرې پرتو سیمو کې وکاروي.\n▫️ دا سیسټم د سوداګریزو او شرکتونو لپاره ډېر ګټور دی، ځکه چې لګښتونه یې کم او فعالیتونه یې روښانه دي.\n▫️ د دې پرانیستې سرچینې پروژې تر څنګ، یادې کمپنۍ د «ریډیس» په نوم د تادیې وړ خدمتونه هم پیل کړي دي.\n\nپه پای کې، د دې پروژې بنسټ ایښودونکي وایي چې موخه یې د یو قوي او ګټور بنسټ جوړول دي چې لوی شرکتونه وکولای شي د خپلو پروژو لپاره پرې بشپړ ډاډ ولري.",
+"img": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_3296.jpg?resize=1200,650",
+"source": "TechCrunch"
 }
 ],
-"last_post_ts": 1797869945.2333953,
+"last_post_ts": 1797873147.8287237,
 "titles": [
-[
-"What",
-"between",
-"difference",
-"malware",
-"ransomware",
-"spyware"
-],
-[
-"توپیر",
-"جاسوسي",
-"غوښتونکو",
-"ویروسونو",
-"پروګرامونو"
-],
 [
 "Don",
 "PC",
@@ -5453,25 +5440,30 @@
 "ځای",
 "ډیپ",
 "کارولو"
+],
+[
+"Earendil",
+"Pi",
+"Roam",
+"agentic",
+"open",
+"operating",
+"releases",
+"source",
+"system"
+],
+[
+"روم",
+"فورم",
+"مصنوعي",
+"نوم",
+"نوې",
+"پای",
+"پلیټ",
+"ځیرکتیا"
 ]
 ],
 "log": [
-{
-"t": "2026-12-15T16:06:13.600432+00:00",
-"title": "د آیفون ۱۸ لړۍ او ایر ۲ په مارچ کې جوړېږي",
-"summary": "اپل شرکت پلان لري چې د ۲۰۲۷ کال په پسرلي کې د آیفون ۱۸، آیفون ۱۸اي او آیفون ایر ۲ نوي موبایلونه بازار ته وړاندې کړي. د راپورونو له مخې، د دې وسایلو ازمایښتي جوړونه ژر پیلېږي او په مارچ میاشت کې به یې په لویه کچه تولید په سمه توګه پیل شي. \n\n▫️ د فاکسکان (Foxconn) شرکت به آیفون ۱۸ او آیفون ایر ۲ جوړوي، او پيګاټران (Pegatron) به د آیفون ۱۸اي ماډل تولید په غاړه ولري.\n▫️ د دې موبایلونو لپاره به ټي‌اېس‌اېم‌سي (TSMC) شرکت په ۲ نانومېټر ټکنالوژۍ سره پروسسرونه جوړوي، چې د ۱۸ او ۱۸اي لپاره به A20 او د ایر ۲ لپاره به احتمالا A20 Pro پروسسر کارول کېږي.\n▫️ د اټکل له مخې، آیفون ۱۸ او ۱۸اي به ۹ جیګابایټه رم (RAM) ولري، چې د پخوانیو ماډلونو په پرتله لږ زیاتوالی ښيي.\n▫️ د نویو معلوماتو پر بنسټ، د آیفون ایر ۲ په وروستي ماډل کې به دوه ګونې کامرې ځای پر ځای شي.\n\nپه پای کې، د یادو موبایلونو پرزې او وسایل اوسمهال د تولید لپاره چمتو کېږي او تمه ده چې په نږدې راتلونکي کې به د اپل شرکت دا نوي او پرمختللي سمارټ فونونه په رسمي توګه پرمخ ولاړ شي.",
-"img": "https://fdn.gsmarena.com/imgroot/news/26/12/apple-iphone-18-18e-air2-mass-production-in-march/-952x498w6/gsmarena_000.jpg",
-"imgs": [
-"https://fdn.gsmarena.com/imgroot/news/26/12/apple-iphone-18-18e-air2-mass-production-in-march/-952x498w6/gsmarena_000.jpg",
-"https://fdn.gsmarena.com/imgroot/news/26/12/apple-iphone-18-18e-air2-mass-production-in-march/-728x314/gsmarena_000.jpg",
-"https://fdn.gsmarena.com/imgroot/news/26/12/apple-iphone-18-18e-air2-mass-production-in-march/popup/-x200/gsmarena_001.jpg",
-"https://fdn.gsmarena.com/imgroot/news/26/12/apple-iphone-18-18e-air2-mass-production-in-march/popup/-x200/gsmarena_002.jpg",
-"https://fdn.gsmarena.com/imgroot/news/26/12/apple-iphone-18-18e-air2-mass-production-in-march/popup/-x200/gsmarena_003.jpg"
-],
-"source": "GSMArena",
-"cat": "ټکنالوژي",
-"link": "https://www.gsmarena.com/apple_rumored_to_start_mass_production_of_iphone_18_18e_and_air_2_by_the_end_of_march-news-75918.php"
-},
 {
 "t": "2026-12-15T16:59:10.852975+00:00",
 "title": "د ګالیلیو په نوم نوی مصنوعي ځیرکتیا اپلیکېشن راغی",
@@ -7548,8 +7540,20 @@
 "source": "The Next Web",
 "cat": "ټکنالوژي",
 "link": "https://thenextweb.com/news/deepseek-charge-chatbot-users-pay-as-you-go-latepost"
+},
+{
+"t": "2026-12-21T17:12:27.828762+00:00",
+"title": "د «پای روم» په نوم د مصنوعي ځیرکتیا نوې پلیټ‌فورم",
+"summary": "د «ایرینډیل» په نوم نوې ټکنالوژیکي کمپنۍ د «پای روم» (Pi Roam) په نوم یو پرانیستې سرچینې (open-source) عامل سیسټم معرفي کړی، چې کاروونکو ته اجازه ورکوي ترڅو د مصنوعي ځیرکتیا اېجنټان جوړ، شریک او وکاروي. همدارنګه، دې کمپنۍ د «یو اېس وي» او نورو پانګوالو په مشرۍ ۲۵ ملیونه ډالره لومړنۍ پانګه هم ترلاسه کړې ده ترڅو خپله ټکنالوژي نوره هم پراخه کړي.\n\n▫️ د پای روم عامل سیسټم کاروونکو ته اجازه ورکوي چې اېجنټان په ګډه او لیرې پرتو سیمو کې وکاروي.\n▫️ دا سیسټم د سوداګریزو او شرکتونو لپاره ډېر ګټور دی، ځکه چې لګښتونه یې کم او فعالیتونه یې روښانه دي.\n▫️ د دې پرانیستې سرچینې پروژې تر څنګ، یادې کمپنۍ د «ریډیس» په نوم د تادیې وړ خدمتونه هم پیل کړي دي.\n\nپه پای کې، د دې پروژې بنسټ ایښودونکي وایي چې موخه یې د یو قوي او ګټور بنسټ جوړول دي چې لوی شرکتونه وکولای شي د خپلو پروژو لپاره پرې بشپړ ډاډ ولري.",
+"img": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_3296.jpg?resize=1200,650",
+"imgs": [
+"https://techcrunch.com/wp-content/uploads/2026/12/IMG_3296.jpg?resize=1200,650"
+],
+"source": "TechCrunch",
+"cat": "ټکنالوژي",
+"link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
 }
 ],
-"last_run": "2026-12-21T17:08:08.092782+00:00",
+"last_run": "2026-12-21T17:12:27.833372+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
