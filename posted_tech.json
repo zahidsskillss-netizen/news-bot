@@ -1308,7 +1308,13 @@
 "https://www.engadget.com/2345548/common-problems-xbox-series-x-how-to-fix/",
 "https://9to5google.com/2026/12/21/google-messages-only-send-sms-toggle/",
 "https://thenextweb.com/news/openai-voyager-gpt-ada-unreleased-model-partners-axios",
-"https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
+"https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+"https://thenextweb.com/news/check-point-sase-retire-corporate-vpn-zero-trust",
+"https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
+"https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+"https://thenextweb.com/news/arctic-wolf-rad-security-acquisition-agentkeeper-ai-agents",
+"https://www.engadget.com/2345596/flat-screen-tv-1998-vs-2026-how-much-cost/",
+"https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/"
 ],
 "first_seen": {
 "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/": 1797859896.3775463,
@@ -7523,6 +7529,6 @@
 "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
 }
 ],
-"last_run": "2026-12-21T15:09:03.174523+00:00",
+"last_run": "2026-12-21T15:14:39.109424+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
