@@ -1761,9 +1761,12 @@
 "https://www.cricinfo.com/ci/content/story/1567851.html?ex_cid=OTC-RSS",
 "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeDVsLVRLWXJ3eWUxU1FFa0pQTFRmZnpUNmNRR0plZWVtNndJai1FLW9QOEs0U002ZXBBSjlaeGlXZmZzc1RXTGlPbWtxTlQtVU9KMnJ5bW5HNUp3XzdUZXRTTW0yWHJmYUtJbFZwcU9DemJ6UXBkSzFKUm1SWW5LRnZ5UGlGZTZqaFNfOEJlNzhZUVlRM0hQdWZMU0xObzFBdUhld1ZjYnhYVnN3OVRBZUdmUU5pcVFpYkZkdmVvOTdGODJEOUR5M0lB?oc=5",
 "https://www.crictracker.com/cricket-news/nothing-has-changed-since-1947-mohammad-hafeez-slams-psl-pay-disparity-for-pakistani-stars/",
-"https://www.crictracker.com/cricket-news/mohsin-naqvi-speechless-as-reporter-confronts-him-over-asia-cup-trophy-refusal/"
+"https://www.crictracker.com/cricket-news/mohsin-naqvi-speechless-as-reporter-confronts-him-over-asia-cup-trophy-refusal/",
+"https://www.crictracker.com/cricket-news/international-league-t20-2026-prize-money-and-full-list-of-awards/"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.crictracker.com/cricket-news/international-league-t20-2026-prize-money-and-full-list-of-awards/": 1797830035.659616
+},
 "fb_queue": [
 {
 "title": "بروک د خرابې وېکټې له لاسه ورکولو وروسته دفاع شو",
@@ -8292,7 +8295,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1567849.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-21T05:09:45.786270+00:00",
+"last_run": "2026-12-21T05:14:04.692964+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
