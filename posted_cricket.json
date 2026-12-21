@@ -1854,9 +1854,7 @@
 "https://www.cricinfo.com/ci/content/story/1567956.html?ex_cid=OTC-RSS",
 "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WZUZySDhlUEZkQWNiYjk2V3dXeEpqXzFFVk5vel9HNmstODE2WkVLV1JGQzU0eHo0M29zUHZxQUMzOXlFbm03c3BUVFNFMGZlNm0tM2ZFbkpjOUc0dXVvYW5QaDlyUQ?oc=5"
 ],
-"first_seen": {
-"https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WZUZySDhlUEZkQWNiYjk2V3dXeEpqXzFFVk5vel9HNmstODE2WkVLV1JGQzU0eHo0M29zUHZxQUMzOXlFbm03c3BUVFNFMGZlNm0tM2ZFbkpjOUc0dXVvYW5QaDlyUQ?oc=5": 1797896382.6178725
-},
+"first_seen": {},
 "fb_queue": [
 {
 "title": "د نیوزیلنډ برلاسی؛ ګرین اوت شو",
@@ -8256,7 +8254,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1567956.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-21T23:39:43.150966+00:00",
+"last_run": "2026-12-21T23:44:13.066251+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
