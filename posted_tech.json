@@ -1274,9 +1274,7 @@
 "https://www.gsmarena.com/deal_the_samsung_galaxy_z_fold8_is_460_off_and_you_can_get_200_cashback_from_samsung_uk-news-75973.php",
 "https://thenextweb.com/news/openai-pauses-eim1-agents"
 ],
-"first_seen": {
-"https://thenextweb.com/news/openai-pauses-eim1-agents": 1797841217.8120286
-},
+"first_seen": {},
 "fb_queue": [
 {
 "title": "د ګوګل مپس په مرسته د ځمکې او انګړ اندازه کول",
@@ -7451,6 +7449,6 @@
 "link": "https://thenextweb.com/news/nvidia-anthropic-research-block-musk-no-claude-licence"
 }
 ],
-"last_run": "2026-12-21T08:20:31.670405+00:00",
+"last_run": "2026-12-21T08:24:30.877373+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
