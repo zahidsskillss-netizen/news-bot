@@ -1362,7 +1362,11 @@
 "https://thenextweb.com/news/anthropic-alignment-reports-claude-evaluations-model-7": 1797878558.8558598,
 "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions": 1797879801.869977,
 "https://thenextweb.com/news/capital-one-cars-com-acquisition-993m": 1797879801.869977,
-"https://thenextweb.com/news/jensen-huang-memo-nvidia-staff-all-in-bloomberg": 1797880293.7392018
+"https://thenextweb.com/news/jensen-huang-memo-nvidia-staff-all-in-bloomberg": 1797880293.7392018,
+"https://www.engadget.com/2346277/why-nintendo-handheld-console-gameboy-light-rarely-seen-in-us/": 1797880535.0331783,
+"https://9to5google.com/2026/12/21/google-home-automations-help-me-create-update/": 1797880535.0331783,
+"https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/": 1797880535.0331783,
+"https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/": 1797880535.0331783
 },
 "fb_queue": [
 {
@@ -7560,6 +7564,6 @@
 "link": "https://thenextweb.com/news/axelera-ai-inference-titania-fabrizio-del-maffeo"
 }
 ],
-"last_run": "2026-12-21T19:11:33.739962+00:00",
+"last_run": "2026-12-21T19:15:35.033847+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
