@@ -1849,9 +1849,7 @@
 "https://www.bbc.co.uk/sounds/play/p0pvg6sh?at_medium=RSS&at_campaign=rss",
 "https://news.google.com/rss/articles/CBMikAFBVV95cUxPU2F5RFM1VmhkcjU3ck91czJGZTlmMXkzRDBJdlNkZDVrMXF5TVh0WUI3THpkLTJWNUJmcWhaVGljeEVkdEtpdkU2SnFhWFdDOVBMZndERDVhQkptVDhFYW41RWlRUTFBT193RGNzRkpfQ19ocUYyQkM0S0JONURyV0V3SGJkd0wzQVVpeUlxTW8?oc=5"
 ],
-"first_seen": {
-"https://news.google.com/rss/articles/CBMikAFBVV95cUxPU2F5RFM1VmhkcjU3ck91czJGZTlmMXkzRDBJdlNkZDVrMXF5TVh0WUI3THpkLTJWNUJmcWhaVGljeEVkdEtpdkU2SnFhWFdDOVBMZndERDVhQkptVDhFYW41RWlRUTFBT193RGNzRkpfQ19ocUYyQkM0S0JONURyV0V3SGJkd0wzQVVpeUlxTW8?oc=5": 1797875852.929973
-},
+"first_seen": {},
 "fb_queue": [
 {
 "title": "ناهید رانا بېرته کرکټ ته راستنېږي",
@@ -8260,7 +8258,7 @@
 "link": "https://www.crictracker.com/cricket-news/there-are-11-players-shreyas-iyer-responds-to-questions-on-vaibhav-sooryavanshis-selection-2307/"
 }
 ],
-"last_run": "2026-12-21T17:57:33.896200+00:00",
+"last_run": "2026-12-21T18:01:40.668989+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
