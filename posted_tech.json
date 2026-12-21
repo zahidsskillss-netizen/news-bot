@@ -1296,9 +1296,21 @@
 "https://thenextweb.com/news/starship-flight-16-pad-leak-scrub-double-catch-retry",
 "https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/",
 "https://www.engadget.com/2352039/xbox-and-skydance-team-up-to-make-a-halo-movie-and-warcraft-tv-series/",
-"https://9to5google.com/2026/12/21/youtube-tv-multiview-january-2027-ending-older-devices/"
+"https://9to5google.com/2026/12/21/youtube-tv-multiview-january-2027-ending-older-devices/",
+"https://www.sciencedaily.com/releases/2026/12/261217201321.htm",
+"https://www.sciencedaily.com/releases/2026/12/261217201312.htm",
+"https://www.sciencedaily.com/releases/2026/12/261215010444.htm",
+"https://www.sciencedaily.com/releases/2026/12/261211205619.htm",
+"https://www.engadget.com/2349669/my-kingdom-for-better-big-tech-criticism-in-hollywood/"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.engadget.com/2349669/my-kingdom-for-better-big-tech-criticism-in-hollywood/": 1797858845.681569,
+"https://thenextweb.com/news/super-micro-fixer-willy-sun-megaspeed-probe-business-insider": 1797858845.681569,
+"https://www.sciencedaily.com/releases/2026/12/261217201321.htm": 1797858845.681569,
+"https://www.sciencedaily.com/releases/2026/12/261217201312.htm": 1797858845.681569,
+"https://www.sciencedaily.com/releases/2026/12/261215010444.htm": 1797858845.681569,
+"https://www.sciencedaily.com/releases/2026/12/261211205619.htm": 1797858845.681569
+},
 "fb_queue": [
 {
 "title": "د ټیسلا د چارج سټیشنونو شبکه",
@@ -7487,6 +7499,6 @@
 "link": "https://www.gsmarena.com/honor_play11m_goes_official_with_a_snapdragon_4_gen_4_chipset_and_7500mah_battery-news-75998.php"
 }
 ],
-"last_run": "2026-12-21T13:10:06.381444+00:00",
+"last_run": "2026-12-21T13:14:27.372966+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
