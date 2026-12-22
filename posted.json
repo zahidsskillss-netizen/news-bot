@@ -978,34 +978,11 @@
 "https://www.ariananews.af/ps/%d8%af-%d9%bc%d8%b1%d8%a7%d9%86%d8%b3%d9%be%d9%88%d8%b1%d9%bc-%d8%a7%d9%88-%d9%87%d9%88%d8%a7%d9%8a%d9%8a-%da%86%d9%84%d9%86%d8%af-%d8%b9%d9%85%d9%84%db%8c%d8%a7%d8%aa%d9%8a-%d9%85%d8%b1%d8%b3%d8%aa/",
 "https://www.ariananews.af/ps/%d9%84%d9%87-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%b3%d8%b1%d9%87-%d8%af-%d8%b3%d9%88%d8%af%d8%a7%da%ab%d8%b1%db%8d-%d8%a8%d9%86%d8%af%db%90%d8%af%d8%a7-%d9%be%d8%a7%da%a9%d8%b3/",
 "https://www.ariananews.af/ps/%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d9%be%d8%b1-%d8%b3%d8%b9%d9%88%d8%af%d9%8a-%d8%b9%d8%b1%d8%a8%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d8%aa%d9%88%d8%ba%d9%86%d8%af%db%8c%d9%88-%d8%af-%d8%ae%d8%a8%d8%b1/",
-"https://www.bbc.com/pashto/articles/c3700zqy5n5vo?at_medium=RSS&at_campaign=rss"
+"https://www.bbc.com/pashto/articles/c3700zqy5n5vo?at_medium=RSS&at_campaign=rss",
+"https://www.ariananews.af/ps/china-and-central-asian-countries-emphasize-constructive-cooperation-with-afghanistan/"
 ],
-"last_run": "2026-12-22T08:50:07.437445+00:00",
+"last_run": "2026-12-22T08:54:45.276335+00:00",
 "titles": [
-[
-"بریدونو",
-"بېړۍ",
-"ترڅ",
-"ترڅنګ",
-"تېلو",
-"حوثیانو",
-"دوبۍ",
-"ساحلونو",
-"سختو",
-"سعودي",
-"لېږدونکې",
-"متقابلو",
-"نږدې",
-"چاودنه"
-],
-[
-"اوبو",
-"بېړۍ",
-"تېلو",
-"دوبۍ",
-"لېږدونکې",
-"چاودنه"
-],
 [
 "اذربایجان",
 "افغانان",
@@ -5222,25 +5199,27 @@
 "لرل",
 "هند",
 "کړل"
+],
+[
+"Afghanistan",
+"Asian",
+"Central",
+"China",
+"constructive",
+"cooperation",
+"countries",
+"emphasize"
+],
+[
+"اسیا",
+"افغانستان",
+"مرکزي",
+"هېوادونو",
+"ټینګار",
+"چین"
 ]
 ],
 "log": [
-{
-"t": "2026-12-02T11:52:55.956883+00:00",
-"title": "ډنمارک کې پر څارنوالانو د مذهبي حجاب اغوستلو بندیز",
-"summary": "ډنمارک قضايي او څارنوالۍ ادارې پر کارکوونکو د مذهبي حجاب اغوستل بند کړي دي. د زهرا صدیقي په نوم یوه څارنواله وايي د همدې پرېکړې له امله نوره نشي کولای خپله دنده پر مخ بوځي او باید بله دنده وټاکي.",
-"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/426b/live/789f8e40-ee46-11f1-95b3-bff07e36c896.jpg",
-"imgs": [
-"https://ichef.bbci.co.uk/news/1200/branded_pashto/426b/live/789f8e40-ee46-11f1-95b3-bff07e36c896.jpg",
-"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/0c77/live/582a3030-ee45-11f1-99b6-a35a62fa4264.png.webp",
-"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/22fd/live/61dccb10-ee45-11f1-99b6-a35a62fa4264.png.webp",
-"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/d701/live/686f6140-ee45-11f1-99b6-a35a62fa4264.png.webp",
-"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/738d/live/6d782320-ee45-11f1-99b6-a35a62fa4264.png.webp"
-],
-"source": "بي بي سي پښتو",
-"cat": "نړۍ",
-"link": "https://www.bbc.com/pashto/articles/cxp80z5mnq12o?at_medium=RSS&at_campaign=rss"
-},
 {
 "t": "2026-12-02T12:51:31.820841+00:00",
 "title": "د جوارو بار یوه بېړۍ ایران کې ډوبه شوه",
@@ -7248,8 +7227,28 @@
 "source": "بي بي سي پښتو",
 "cat": "سیاست",
 "link": "https://www.bbc.com/pashto/articles/c3700zqy5n5vo?at_medium=RSS&at_campaign=rss"
+},
+{
+"t": "2026-12-22T08:54:45.271148+00:00",
+"title": "د چین او مرکزي اسیا هېوادونو پر افغانستان ټینګار",
+"summary": "چین او پنځو مرکزي اسیايي هېوادونو د بهرنیو چارو وزیرانو له افغانستان سره پر رغنده او عملي همکاریو ټینګار کړی دی. دوی ویلي چې یو امن، باثباته او له ترهګرۍ او نشه‌يي توکو پاک افغانستان د ټولو په ګټه دی.",
+"img": null,
+"imgs": [],
+"source": "اریانا نیوز پښتو",
+"cat": "نړۍ",
+"link": "https://www.ariananews.af/ps/china-and-central-asian-countries-emphasize-constructive-cooperation-with-afghanistan/"
 }
 ],
-"first_seen": {},
-"last_post_ts": 1797928167.7972138
+"first_seen": {
+"https://www.ariananews.af/ps/china-and-central-asian-countries-emphasize-constructive-cooperation-with-afghanistan/": 1797929652.5456855
+},
+"last_post_ts": 1797929685.271101,
+"fb_queue": [
+{
+"title": "د چین او مرکزي اسیا هېوادونو پر افغانستان ټینګار",
+"summary": "چین او پنځو مرکزي اسیايي هېوادونو د بهرنیو چارو وزیرانو له افغانستان سره پر رغنده او عملي همکاریو ټینګار کړی دی. دوی ویلي چې یو امن، باثباته او له ترهګرۍ او نشه‌يي توکو پاک افغانستان د ټولو په ګټه دی.",
+"img": null,
+"source": "اریانا نیوز پښتو"
+}
+]
 }
