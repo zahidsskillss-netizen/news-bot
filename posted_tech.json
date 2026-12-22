@@ -1432,7 +1432,6 @@
 "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit": 1797952866.8469446,
 "https://9to5google.com/2026/12/22/pixel-10-lowest-price-ever/": 1797953373.3318377,
 "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/": 1797953373.3318377,
-"https://thenextweb.com/news/anthropic-claude-constitution-v2-whistleblowing-ai-agents": 1797953612.8922994,
 "https://www.sciencedaily.com/releases/2026/12/261218221246.htm": 1797953854.8170311,
 "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/": 1797954372.905258,
 "https://9to5google.com/2026/12/22/googles-pixel-11-series-is-getting-a-price-hike-in-2027-but-not-for-everyone/": 1797954372.905258,
@@ -1452,7 +1451,8 @@
 "https://9to5google.com/2026/12/22/leaked-motorola-moto-ai-pin-uses-a-physical-cover-to-block-the-camera/": 1797958835.7792633,
 "https://thenextweb.com/news/slite-ai-agents-christophe-pasquier-interview": 1797958835.7792633,
 "https://thenextweb.com/news/intel-crescent-island-china-ai-chips-bytedance-alibaba-tencent-reuters": 1797958835.7792633,
-"https://thenextweb.com/news/ftc-sues-roblox-baszucki-child-safety-coppa": 1797959320.0249863
+"https://thenextweb.com/news/ftc-sues-roblox-baszucki-child-safety-coppa": 1797959320.0249863,
+"https://thenextweb.com/news/quantum-systems-valuation-11bn-series-d-extension": 1797959805.9214544
 },
 "fb_queue": [
 {
@@ -7642,6 +7642,6 @@
 "link": "https://thenextweb.com/news/deepseek-hacking-benchmark-cyberwarbench-23-cents"
 }
 ],
-"last_run": "2026-12-22T17:12:47.569514+00:00",
+"last_run": "2026-12-22T17:16:45.922552+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
