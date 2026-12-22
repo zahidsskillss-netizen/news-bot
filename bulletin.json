@@ -110,10 +110,11 @@
    }
   ],
   "voices": {},
-  "status": "rendering",
+  "status": "done",
   "redo": null,
   "auto": true,
-  "render_started": 1797927604.4085643
+  "render_started": 1797927604.4085643,
+  "video": "https://youtu.be/LVqUNzAjUqc"
  },
  "done": [
   "2026-12-16-morning",
