@@ -1941,16 +1941,13 @@
 "https://news.google.com/rss/articles/CBMigAFBVV95cUxQR3huRkdPaTgyQ1A4Vk13MWE2dXBNeC1xQV9uY0RuNFdtdTNDdFQwMGdnYmFEQzYxbHk3OTN6d2lrdGNnWWlIdXV2b3RwNXRYSHFRNndWNkFmVFlmRjBoLTNUc0RybjVMbnpaQjhyeTNKbTBhRlRGU0hPY0NwSEY1Vg?oc=5",
 "https://www.cricinfo.com/ci/content/story/1568073.html?ex_cid=OTC-RSS",
 "https://www.bbc.co.uk/sport/cricket/articles/cw1mm9prxg14o?at_medium=RSS&at_campaign=rss",
-"https://www.crictracker.com/cricket-news/ind-vs-sl-2026-india-vs-sri-lanka-highlights-review-1st-t20i/"
+"https://www.crictracker.com/cricket-news/ind-vs-sl-2026-india-vs-sri-lanka-highlights-review-1st-t20i/",
+"https://www.crictracker.com/cricket-news/yuvraj-will-breathe-a-sigh-of-relief-ravi-shastri-after-abhishek-sharma-misses-six-sixes-record/"
 ],
-"first_seen": {},
-"fb_queue": [
-{
-"title": "د سویلي افریقا «الف» او انګلستان «ل‌یونز» لوبلړۍ مساوي شوه",
-"summary": "د سویلي افریقا «الف» او انګلستان «ل‌یونز» ترمنځ د کرکټ وروستۍ څلور ورځنۍ لوبه مساوي پای ته ورسېده. د لوبې په وروستۍ ورځ د سویلي افریقا لپاره هرمن په زړه پورې ناټوټ ۱۰۰ منډې جوړې کړې او خپله لوبډله یې له ماتې وژغوره. بېډینګهم هم د خپلې لوبډلې په ژغورلو کې مهم رول ولوباوه. د انګلستان لپاره په لومړي سر کې تام ریوز او واسکونسیلوس په خپلو نیمه‌سېزه لوبو سره ښه درېدلې وو. د دواړو لوبډلو ترمنځ ترسره شوې دا مسابقه یوه له خوندورو او ننګونو ډکه لوبه وه. په پای کې د هڅو او ښې لوبې په پایله کې ټوله لوبلړۍ مساوي پای ته ورسېده.",
-"img": "http://p.imgci.com/db/PICTURES/CMS/408600/408632.jpg",
-"source": "ESPNcricinfo"
+"first_seen": {
+"https://www.crictracker.com/cricket-news/yuvraj-will-breathe-a-sigh-of-relief-ravi-shastri-after-abhishek-sharma-misses-six-sixes-record/": 1797960197.747123
 },
+"fb_queue": [
 {
 "title": "سټېو سمیت: د منډې پر مهال تېروتنه د ستونزې لامل شوه",
 "summary": "د اسټرالیا ټیسټ لوبډلې سرپرست کپتان سټېو سمیت د نیوزیلنډ پر وړاندې په دویمه ټیسټ لوبه کې د کیمرون ګرین د اوټ کېدو په اړه څرګندونې وکړې. په اډلیډ اوول لوبغالي کې ترسره شوې دې سیالۍ کې اسټرالیايي لوبډله په ۲۷۳ منډو وسوځېده. سمیت وویل چې د منډو په منځ کې ناسم پوهاوی او د «رن اوټ» پېښې هېڅکله د لوبډلې په ګټه نه وي. نوموړي په خپلو خبرو کې د دې مهمې تېروتنې پر زیانونو او د لوبغاړو ترمنځ پر ښه همکارۍ ټینګار وکړ. د دواړو لوبډلو ترمنځ دا یوه بې ساري او ننګونکې لوبه وه چې د لوبغاړو په شخصي تېروتنو هم اغېزمنه شوه.",
@@ -2124,37 +2121,16 @@
 "summary": "د هند کرکټ ملي لوبډلې د سر روزونکي ګوتم ګمبیر د خوب پر مهال د پټې ویډیو جوړولو او خپرولو په تور، د ټیم په بس کې یو کارمند له دندې وویستل شو. دا پېښه د سریلانکا پر وړاندې د شل اوریزو لوبو د لړۍ پر مهال شوې وه. د راپورونو له مخې، یاد کس د بس د پاکولو دندې پر غوه درلوده چې د روزونکي ناسم حالت یې ثبت کړی و. دغه ویډیو په رسنیو او ټولنیزو شبکو کې ډېر زیات غبرګونونه راپارولي وو. د کرکټ بورډ چارواکو تر پېښې وروسته ژر تر ژره د یاد کس پر ضد د اقدام پرېکړه وکړه.",
 "img": "https://media.crictracker.com/media/attachments/1786012421263_Gautam-Gambhir-.jpeg",
 "source": "CricTracker"
+},
+{
+"title": "راوي شاستري: یووراج به اوس ارامه ساه واخلي",
+"summary": "په راجکوټ کې د یوې لوبې پر مهال ابهیشک شرما په پرله پسې توګه څلور شپږیزې وهل بریاوي ترلاسه کړې، خو د یووراج سنگھ د شپږو پرله پسې شپږیزو ریکارډ ماتولو ته ورسېد، خو په دې کار نه دی بریالی شوی. د دې په غبرګون کې، پخواني هندي روزونکي راوي شاستري په خوندوره ژبه وویل چې د دې ریکارډ ماتول ډېر ستونزمن کار دی او اوس به یووراج سنگھ په ډاډه زړه ارامه ساه واخلي. د نوموړي په خبره، په کرکټ کې د دغه ډول تاریخي ریکارډونو تکرارول اسانه نه دي او ځوان لوبغاړي لا هم ډېر کار ته اړتیا لري. یاد شوي لوبغاړي په پلمه شوې سیالۍ کې ښه توپ وهنه وکړه، مګر د پخواني ستوري ریکارډ یې ونه شو کولی په خپل نوم کړي. دا خبر د کرکټ مینه والو ترمنځ د پام وړ ګرځېدلی دی.",
+"img": "https://media.crictracker.com/media/attachments/1732014318307_Ravi-Shastri.jpeg",
+"source": "CricTracker"
 }
 ],
-"last_post_ts": 1797951160.7165918,
+"last_post_ts": 1797960211.597435,
 "titles": [
-[
-"2027",
-"24",
-"Baker",
-"DC",
-"INR",
-"IPL",
-"Might",
-"Sonny",
-"auction",
-"bid",
-"bidding",
-"crore",
-"massive",
-"quickest"
-],
-[
-"بیکر",
-"سوني",
-"هندي",
-"واخیست",
-"ډیلي",
-"کروړه",
-"کلدارو",
-"کپیټلز",
-"۲۴"
-],
 [
 "14",
 "Indian",
@@ -6333,21 +6309,33 @@
 "کېدو",
 "ګمبیر",
 "ګوتم"
+],
+[
+"Abhishek",
+"Ravi",
+"Sharma",
+"Shastri",
+"Yuvraj",
+"breathe",
+"misses",
+"record",
+"relief",
+"sigh",
+"six",
+"sixes"
+],
+[
+"ارامه",
+"اوس",
+"به",
+"راوي",
+"ساه",
+"شاستري",
+"واخلي",
+"یووراج"
 ]
 ],
 "log": [
-{
-"t": "2026-12-18T02:56:10.993248+00:00",
-"title": "د سمیټ په زړه پورې کیچ اسټرالیا مخکې کړه",
-"summary": "په یوه تازه کرکټ لوبه کې، سټیو سمیټ یو په زړه پورې او حیرانونکی کیچ واخیست چې د لوبې بڼه یې بدله کړه. د اسټرالیا چټکو او تجربه لرونکو بریدګرو توپ اچونکو لکه مچل سټارک، مایکل نېسر او سکاټ بولنډ په پوره دقت او ځیرکتیا سره توپ اچونه وکړه. د دغو توپ اچونکو کلکې او منظمې توپ اچونې د نیوزیلنډ د بیټنګ پرمختګ او سیالۍ مخنیوی وکړ. د اسټرالیا لوبډلې په دې ښه او بنسټیز پلان سره د سیال ټیم پر وړاندې برلاسۍ وساتله. د یادولو وړ ده چې په دې لوبه کې د اسټرالیا لوبغاړو دواړو برخو (توپ اچونې او فیلډنګ) په زړه پورې وځلېدل. د دې بریا په تر لاسه کولو سره اسټرالیايي لوبډله په میدان کې نوره هم پیاوړې شوه.",
-"img": "http://p.imgci.com/db/PICTURES/CMS/426800/426820.jpg",
-"imgs": [
-"http://p.imgci.com/db/PICTURES/CMS/426800/426820.jpg"
-],
-"source": "ESPNcricinfo",
-"cat": "کرکټ",
-"link": "https://www.cricinfo.com/ci/content/story/1567502.html?ex_cid=OTC-RSS"
-},
 {
 "t": "2026-12-18T07:09:55.178176+00:00",
 "title": "نیوزیلنډ په لومړۍ لوبه کې بنګله‌دېش ته ماتې ورکړه",
@@ -8376,9 +8364,23 @@
 "source": "CricTracker",
 "cat": "کرکټ",
 "link": "https://www.crictracker.com/cricket-news/cleaner-who-filmed-gautam-gambhir-sleeping-on-team-bus-reportedly-fired/"
+},
+{
+"t": "2026-12-22T17:23:31.597478+00:00",
+"title": "راوي شاستري: یووراج به اوس ارامه ساه واخلي",
+"summary": "په راجکوټ کې د یوې لوبې پر مهال ابهیشک شرما په پرله پسې توګه څلور شپږیزې وهل بریاوي ترلاسه کړې، خو د یووراج سنگھ د شپږو پرله پسې شپږیزو ریکارډ ماتولو ته ورسېد، خو په دې کار نه دی بریالی شوی. د دې په غبرګون کې، پخواني هندي روزونکي راوي شاستري په خوندوره ژبه وویل چې د دې ریکارډ ماتول ډېر ستونزمن کار دی او اوس به یووراج سنگھ په ډاډه زړه ارامه ساه واخلي. د نوموړي په خبره، په کرکټ کې د دغه ډول تاریخي ریکارډونو تکرارول اسانه نه دي او ځوان لوبغاړي لا هم ډېر کار ته اړتیا لري. یاد شوي لوبغاړي په پلمه شوې سیالۍ کې ښه توپ وهنه وکړه، مګر د پخواني ستوري ریکارډ یې ونه شو کولی په خپل نوم کړي. دا خبر د کرکټ مینه والو ترمنځ د پام وړ ګرځېدلی دی.",
+"img": "https://media.crictracker.com/media/attachments/1732014318307_Ravi-Shastri.jpeg",
+"imgs": [
+"https://media.crictracker.com/media/attachments/1732014318307_Ravi-Shastri.jpeg",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fverified_badge.d38dfdcb.png&amp;w=40&amp;q=75",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75"
+],
+"source": "CricTracker",
+"cat": "کرکټ",
+"link": "https://www.crictracker.com/cricket-news/yuvraj-will-breathe-a-sigh-of-relief-ravi-shastri-after-abhishek-sharma-misses-six-sixes-record/"
 }
 ],
-"last_run": "2026-12-22T17:19:07.850940+00:00",
+"last_run": "2026-12-22T17:23:31.604706+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
