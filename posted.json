@@ -968,29 +968,11 @@
 "https://www.ariananews.af/ps/us-approves-possible-sale-to-saudi-of-ballistic-missile-warning-satellite-communications-system/",
 "https://shamshadnews.com/%d9%88%d8%b1%d9%88%d8%b3%d8%aa%db%8c%d9%88-%d8%b7%d8%a8%db%8c%d8%b9%d9%8a-%d9%be%db%90%da%9a%d9%88-%d8%a7%d9%88-%d9%88%d8%b1%da%9a%d8%aa%d9%88%d9%86%d9%88-%d9%84%d9%87-%db%b4%db%b0-%d8%b2%db%8c%d8%a7/",
 "https://www.ariananews.af/ps/%d9%be%d9%87-%d8%af%db%8c%d9%86%d9%8a-%d9%85%d8%af%d8%b1%d8%b3%d9%88-%da%a9%db%90-%d8%af-%d8%b9%d8%b5%d8%b1%d9%8a-%d8%b9%d9%84%d9%88%d9%85%d9%88-%d8%aa%d8%af%d8%b1%db%8c%d8%b3-%d8%aa%d8%b1-%db%8c/",
-"https://shamshadnews.com/%d8%af-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d8%ad%da%a9%d9%88%d9%85%d8%aa-%d9%87%d8%ba%d9%88-%d8%a8%d9%87%d8%b1%d9%86%db%8c%d9%88-%d9%88%da%ab%da%93%d9%88-%d8%aa%d9%87-%d9%86%d9%88%d9%8a-%d9%85%d9%82/"
+"https://shamshadnews.com/%d8%af-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d8%ad%da%a9%d9%88%d9%85%d8%aa-%d9%87%d8%ba%d9%88-%d8%a8%d9%87%d8%b1%d9%86%db%8c%d9%88-%d9%88%da%ab%da%93%d9%88-%d8%aa%d9%87-%d9%86%d9%88%d9%8a-%d9%85%d9%82/",
+"https://shamshadnews.com/%d8%af-%d8%aa%d8%a7%d8%b2%d9%87-%d8%b1%d8%a7%d8%b3%d8%aa%d9%86%d9%88-%d8%b4%d9%88%db%8c%d9%88-%d9%81%d8%b1%db%8c%d8%a7%d8%af-%d9%86%d9%87-%d8%b3%d8%b1%d9%be%d9%86%d8%a7%d9%87-%d9%84%d8%b1%d9%88%d8%8c/"
 ],
-"last_run": "2026-12-22T06:39:30.321705+00:00",
+"last_run": "2026-12-22T06:43:50.928283+00:00",
 "titles": [
-[
-"Afghan",
-"Kabulov",
-"Russia",
-"delegations",
-"future",
-"in",
-"may",
-"near",
-"visit"
-],
-[
-"افغان",
-"روسیې",
-"سفر",
-"ممکن",
-"وکړي",
-"پلاوي"
-],
 [
 "اسلامي",
 "افغانستان",
@@ -5209,21 +5191,30 @@
 "شوه",
 "غوښتونکو",
 "نوې"
+],
+[
+"تازه",
+"تودولو",
+"خواړه",
+"راستنو",
+"سرپناه",
+"شویو",
+"فریاد",
+"لرو",
+"وسایل"
+],
+[
+"افغان",
+"بشري",
+"دي",
+"راستانه",
+"ستونزو",
+"سختو",
+"مخ",
+"کډوال"
 ]
 ],
 "log": [
-{
-"t": "2026-12-02T08:04:21.118105+00:00",
-"title": "آلمان ۲۱ افغان تورن کسان وویستل",
-"summary": "د آلمان کورنیو چارو وزارت ویلي چې ۲۱ تنه افغانان یې د درنو جرمونو په تور په یوه چارتر الوتکه کې له هیواده شړلي دي. دا په روان حکومت کې د دې ډول اخراج لسمه الوتنه بلل شوې ده.",
-"img": "https://www.ariananews.af/wp-content/uploads/2026/12/Plane.jpg",
-"imgs": [
-"https://www.ariananews.af/wp-content/uploads/2026/12/Plane.jpg"
-],
-"source": "اریانا نیوز پښتو",
-"cat": "نړۍ",
-"link": "https://www.ariananews.af/ps/%d8%a2%d9%84%d9%85%d8%a7%d9%86-%db%b2%db%b1-%d8%b4%d9%87%d8%b1%d9%88%d9%86%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d9%85%d8%aa%d9%87%d9%85-%d8%a8%d9%87-%d8%ac%d8%b1%d8%a7%db%8c%d9%85-%d8%b3%d9%86%da%af/"
-},
 {
 "t": "2026-12-02T09:35:04.614776+00:00",
 "title": "پوهنې وزارت د ملګرو ملتونو راپور رد کړ",
@@ -7226,6 +7217,18 @@
 "source": "شمشاد نیوز",
 "cat": "نړۍ",
 "link": "https://shamshadnews.com/%d8%af-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d8%ad%da%a9%d9%88%d9%85%d8%aa-%d9%87%d8%ba%d9%88-%d8%a8%d9%87%d8%b1%d9%86%db%8c%d9%88-%d9%88%da%ab%da%93%d9%88-%d8%aa%d9%87-%d9%86%d9%88%d9%8a-%d9%85%d9%82/"
+},
+{
+"t": "2026-12-22T06:43:50.923316+00:00",
+"title": "راستانه شوي افغان کډوال له سختو بشري ستونزو سره مخ دي",
+"summary": "له ګاونډیو هېوادونو څخه د افغان کډوالو د جبري شړلو بهیر چټک شوی او په میلیونونه کسان هېواد ته راستانه شوي دي. تازه راستانه شوي کډوال وایي چې د سرپناه، خوراکي توکو او د ژمي لپاره د تودولو وسایلو له شدید کمښت سره مخ دي.",
+"img": "https://shamshadnews.com/wp-content/uploads/2026/12/کډوال-1.jpg",
+"imgs": [
+"https://shamshadnews.com/wp-content/uploads/2026/12/کډوال-1.jpg"
+],
+"source": "شمشاد نیوز",
+"cat": "ټولنه",
+"link": "https://shamshadnews.com/%d8%af-%d8%aa%d8%a7%d8%b2%d9%87-%d8%b1%d8%a7%d8%b3%d8%aa%d9%86%d9%88-%d8%b4%d9%88%db%8c%d9%88-%d9%81%d8%b1%db%8c%d8%a7%d8%af-%d9%86%d9%87-%d8%b3%d8%b1%d9%be%d9%86%d8%a7%d9%87-%d9%84%d8%b1%d9%88%d8%8c/"
 }
 ],
 "first_seen": {
@@ -7234,5 +7237,13 @@
 "https://shamshadnews.com/%d8%af-%d8%aa%d8%a7%d8%b2%d9%87-%d8%b1%d8%a7%d8%b3%d8%aa%d9%86%d9%88-%d8%b4%d9%88%db%8c%d9%88-%d9%81%d8%b1%db%8c%d8%a7%d8%af-%d9%86%d9%87-%d8%b3%d8%b1%d9%be%d9%86%d8%a7%d9%87-%d9%84%d8%b1%d9%88%d8%8c/": 1797921570.3213868,
 "https://www.ariananews.af/ps/%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d9%88-%d8%aa%d8%b1%da%a9%d9%85%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%db%b2%db%b0%db%b2%db%b7%d8%b2-%da%a9%d8%a7%d9%84-%d8%af-%d9%88%d8%a7/": 1797921570.3213868
 },
-"last_post_ts": 1797920597.860954
+"last_post_ts": 1797921830.9232707,
+"fb_queue": [
+{
+"title": "راستانه شوي افغان کډوال له سختو بشري ستونزو سره مخ دي",
+"summary": "له ګاونډیو هېوادونو څخه د افغان کډوالو د جبري شړلو بهیر چټک شوی او په میلیونونه کسان هېواد ته راستانه شوي دي. تازه راستانه شوي کډوال وایي چې د سرپناه، خوراکي توکو او د ژمي لپاره د تودولو وسایلو له شدید کمښت سره مخ دي.",
+"img": "https://shamshadnews.com/wp-content/uploads/2026/12/کډوال-1.jpg",
+"source": "شمشاد نیوز"
+}
+]
 }
