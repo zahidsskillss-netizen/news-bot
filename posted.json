@@ -980,28 +980,11 @@
 "https://www.ariananews.af/ps/%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d9%be%d8%b1-%d8%b3%d8%b9%d9%88%d8%af%d9%8a-%d8%b9%d8%b1%d8%a8%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d8%aa%d9%88%d8%ba%d9%86%d8%af%db%8c%d9%88-%d8%af-%d8%ae%d8%a8%d8%b1/",
 "https://www.bbc.com/pashto/articles/c3700zqy5n5vo?at_medium=RSS&at_campaign=rss",
 "https://www.ariananews.af/ps/china-and-central-asian-countries-emphasize-constructive-cooperation-with-afghanistan/",
-"https://www.ariananews.af/ps/%da%86%db%8c%d9%86-%d8%a7%d9%88-%d8%af-%d9%85%d9%86%da%81%d9%86%db%8d-%d8%a2%d8%b3%db%8c%d8%a7-%d9%87%db%90%d9%88%d8%a7%d8%af%d9%88%d9%86%d9%88-%d9%84%d9%87-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa/"
+"https://www.ariananews.af/ps/%da%86%db%8c%d9%86-%d8%a7%d9%88-%d8%af-%d9%85%d9%86%da%81%d9%86%db%8d-%d8%a2%d8%b3%db%8c%d8%a7-%d9%87%db%90%d9%88%d8%a7%d8%af%d9%88%d9%86%d9%88-%d9%84%d9%87-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa/",
+"https://shamshadnews.com/%d8%a8%d9%84%d8%ae-%da%a9%db%90-%d8%af-%d8%a8%d9%87%d8%b1%d9%86%db%8c%d9%88-%d9%85%d8%ae%d8%a7%d8%a8%d8%b1%d8%a7%d8%aa%d9%8a-%d8%b4%d8%a8%da%a9%d9%88-%d8%af-%d9%be%d9%88%da%9a%da%9a-%da%a9%d9%85%d9%88/"
 ],
-"last_run": "2026-12-22T09:15:10.375320+00:00",
+"last_run": "2026-12-22T09:20:18.578937+00:00",
 "titles": [
-[
-"اذربایجان",
-"افغانان",
-"بندیان",
-"تور",
-"ناقانونه",
-"هېواد",
-"ورتګ",
-"پنځه"
-],
-[
-"اذربایجان",
-"افغانان",
-"بند",
-"شول",
-"محکوم",
-"پنځه"
-],
 [
 "تاوتریخوالی",
 "تجربه",
@@ -5218,25 +5201,31 @@
 "هېوادونو",
 "ټینګار",
 "چین"
+],
+[
+"بلخ",
+"بهرنیو",
+"شبکو",
+"لوړلو",
+"مخابراتي",
+"پوښښ",
+"پیل",
+"چارې",
+"کمولو",
+"کورنیو",
+"کیفیت"
+],
+[
+"بلخ",
+"شبکو",
+"لوړولو",
+"مخابراتي",
+"هڅې",
+"پیل",
+"کیفیت"
 ]
 ],
 "log": [
-{
-"t": "2026-12-02T12:51:31.820841+00:00",
-"title": "د جوارو بار یوه بېړۍ ایران کې ډوبه شوه",
-"summary": "د ایران په انزلي بندر کې هغه بېړۍ ډوبه شوه، چې له روسیې یې ۲۸۰۰ ټنه جوار لېږدول. په دې پېښه کې د اوښتو مالي او ځاني زیانونو په اړه کره معلومات نه دي ورکړل شوي.",
-"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/605a/live/02601a10-ee46-11f1-a094-5fdc692f3e33.jpg",
-"imgs": [
-"https://ichef.bbci.co.uk/news/1200/branded_pashto/605a/live/02601a10-ee46-11f1-a094-5fdc692f3e33.jpg",
-"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/605a/live/02601a10-ee46-11f1-a094-5fdc692f3e33.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/da09/live/3afbfbf0-ee46-11f1-99b6-a35a62fa4264.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/4ec0/live/8930f010-ee31-11f1-99b6-a35a62fa4264.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/35c8/live/7b3df5f0-ee3d-11f1-99b6-a35a62fa4264.jpg.webp"
-],
-"source": "بي بي سي پښتو",
-"cat": "اقتصاد",
-"link": "https://www.bbc.com/pashto/articles/c9y7rvjykjpzo?at_medium=RSS&at_campaign=rss"
-},
 {
 "t": "2026-12-02T18:20:31.869905+00:00",
 "title": "په افغانستان کې د ۵۶۰ روغتیايي مرکزونو او ۱۴ روغتونونو مرستې درېږي",
@@ -7238,10 +7227,30 @@
 "source": "اریانا نیوز پښتو",
 "cat": "نړۍ",
 "link": "https://www.ariananews.af/ps/china-and-central-asian-countries-emphasize-constructive-cooperation-with-afghanistan/"
+},
+{
+"t": "2026-12-22T09:20:18.574414+00:00",
+"title": "بلخ کې د مخابراتي شبکو د کیفیت لوړولو هڅې پیل شوې",
+"summary": "په مزارشریف کې د بهرنیو مخابراتي شبکو د انتانونو د پوښښ د محدودولو او پر ځای یې د کورنیو شبکو د کیفیت د لوړولو او پراخولو پروسه پیل شوه. دغه اقدام د سیمه ییزو چارواکو په لارښوونه او د هیواد د مخابراتي خوندیتوب او پیاوړتیا په موخه تر لاس لاندې نیول شوی دی.",
+"img": "https://shamshadnews.com/wp-content/uploads/2026/12/بلخ،-مخابرات.jpg",
+"imgs": [
+"https://shamshadnews.com/wp-content/uploads/2026/12/بلخ،-مخابرات.jpg"
+],
+"source": "شمشاد نیوز",
+"cat": "ټکنالوژي",
+"link": "https://shamshadnews.com/%d8%a8%d9%84%d8%ae-%da%a9%db%90-%d8%af-%d8%a8%d9%87%d8%b1%d9%86%db%8c%d9%88-%d9%85%d8%ae%d8%a7%d8%a8%d8%b1%d8%a7%d8%aa%d9%8a-%d8%b4%d8%a8%da%a9%d9%88-%d8%af-%d9%be%d9%88%da%9a%da%9a-%da%a9%d9%85%d9%88/"
 }
 ],
 "first_seen": {
-"https://www.ariananews.af/ps/%da%86%db%8c%d9%86-%d8%a7%d9%88-%d8%af-%d9%85%d9%86%da%81%d9%86%db%8d-%d8%a2%d8%b3%db%8c%d8%a7-%d9%87%db%90%d9%88%d8%a7%d8%af%d9%88%d9%86%d9%88-%d9%84%d9%87-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa/": 1797930669.265189
+"https://shamshadnews.com/%d8%a8%d9%84%d8%ae-%da%a9%db%90-%d8%af-%d8%a8%d9%87%d8%b1%d9%86%db%8c%d9%88-%d9%85%d8%ae%d8%a7%d8%a8%d8%b1%d8%a7%d8%aa%d9%8a-%d8%b4%d8%a8%da%a9%d9%88-%d8%af-%d9%be%d9%88%da%9a%da%9a-%da%a9%d9%85%d9%88/": 1797931154.2398515
 },
-"last_post_ts": 1797929685.271101
+"last_post_ts": 1797931218.5743735,
+"fb_queue": [
+{
+"title": "بلخ کې د مخابراتي شبکو د کیفیت لوړولو هڅې پیل شوې",
+"summary": "په مزارشریف کې د بهرنیو مخابراتي شبکو د انتانونو د پوښښ د محدودولو او پر ځای یې د کورنیو شبکو د کیفیت د لوړولو او پراخولو پروسه پیل شوه. دغه اقدام د سیمه ییزو چارواکو په لارښوونه او د هیواد د مخابراتي خوندیتوب او پیاوړتیا په موخه تر لاس لاندې نیول شوی دی.",
+"img": "https://shamshadnews.com/wp-content/uploads/2026/12/بلخ،-مخابرات.jpg",
+"source": "شمشاد نیوز"
+}
+]
 }
