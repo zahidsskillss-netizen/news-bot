@@ -1933,9 +1933,14 @@
 "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNnFtVlQwcml4UEdpTlpJYlc2TDJHWmRnZXR6YksyYlJRT0hzbEFkV1pibWdYUnFJNDZJbWQyekdSRmFxQmhpQll1QVNXdXNLVFBYWHBTQ2tLSmN3VkJEUW5vTmd1blp4YlF2TFZHOTBBZzFZdjdiM1o1X3dMdVFZd0hWMXpzWVZEOHRScVZCWjRvSmFUUHhQTUlRWnN4SnZyYnBZd0NvVFZUZzJ6?oc=5",
 "https://www.crictracker.com/cricket-news/cleaner-who-filmed-gautam-gambhir-sleeping-on-team-bus-reportedly-fired/",
 "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVEFWdms5MFgzSTBwMnNEOXlaYXA5eXRpdWtEUzNnVHhmaThyZGV5aFRxbVZ2M3hLSl85SkZMTVkwRS1JRnBwOFJVdFNfVFlFNXFlU3MybE8wb2NBc0xyZVhEMkJTcXJMSFZjcXMxRWR3Si1rcTA0SHQ5OVNBeC1MTzRSYnFQT2FmUHhJWEJR?oc=5",
-"https://www.crictracker.com/cricket-news/smriti-mandhana-slams-92-ball-century-vs-south-africa-to-equal-meg-lannings-world-record/"
+"https://www.crictracker.com/cricket-news/smriti-mandhana-slams-92-ball-century-vs-south-africa-to-equal-meg-lannings-world-record/",
+"https://news.google.com/rss/articles/CBMirAFBVV95cUxPNnB6dzhicS02ajJVQnpYTHJVR2YtRUUyaVVkSlZ1VnYzV0h6bHpKTkJfNFNWZlJGZnFWd292OXl4VU53WDJIT3AwMzdNV1hZR21BdEl3bFI2Y0RDMFc0bHpCWExUY3BxcGxiQnlaTHgwRU1fWG5oSEI5cFNndVFHclF3all4WGl0dzQwUnVneEVUTEdwLXJpdDh5Vmh5Rmhuenc5Vk51SE5QYk94?oc=5",
+"https://www.cricinfo.com/ci/content/story/1568069.html?ex_cid=OTC-RSS"
 ],
-"first_seen": {},
+"first_seen": {
+"https://news.google.com/rss/articles/CBMirAFBVV95cUxPNnB6dzhicS02ajJVQnpYTHJVR2YtRUUyaVVkSlZ1VnYzV0h6bHpKTkJfNFNWZlJGZnFWd292OXl4VU53WDJIT3AwMzdNV1hZR21BdEl3bFI2Y0RDMFc0bHpCWExUY3BxcGxiQnlaTHgwRU1fWG5oSEI5cFNndVFHclF3all4WGl0dzQwUnVneEVUTEdwLXJpdDh5Vmh5Rmhuenc5Vk51SE5QYk94?oc=5": 1797955661.8166945,
+"https://www.cricinfo.com/ci/content/story/1568069.html?ex_cid=OTC-RSS": 1797955661.8166945
+},
 "fb_queue": [
 {
 "title": "د سویلي افریقا «الف» او انګلستان «ل‌یونز» لوبلړۍ مساوي شوه",
@@ -8370,7 +8375,7 @@
 "link": "https://www.crictracker.com/cricket-news/cleaner-who-filmed-gautam-gambhir-sleeping-on-team-bus-reportedly-fired/"
 }
 ],
-"last_run": "2026-12-22T16:03:32.283311+00:00",
+"last_run": "2026-12-22T16:07:42.271704+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
