@@ -1884,9 +1884,12 @@
 "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNWN4UFpPSmJDejdnMDkwSnlGaU1oRnNhNlBadmg5dGx6eVBWYW9pSldkcDU4WUpValRQaXVEelkzWGs5NlhIUlBiU2VFWG8ta3R3Mmh1NElfaWpJREthc1VTdEtWOVIzSnpxQWUyVnRVWElTU3Q1ZWF3UFB3NGRmRXVKUjVJc2pUb1UtZDN0Mi05Njhv?oc=5",
 "https://www.crictracker.com/cricket-appeal/list-of-indian-cricketers-who-got-married-in-2026/",
 "https://www.cricinfo.com/ci/content/story/1567987.html?ex_cid=OTC-RSS",
-"https://www.bbc.co.uk/sport/cricket/articles/cqr7752j4grjo?at_medium=RSS&at_campaign=rss"
+"https://www.bbc.co.uk/sport/cricket/articles/cqr7752j4grjo?at_medium=RSS&at_campaign=rss",
+"https://news.google.com/rss/articles/CBMipwFBVV95cUxOODRLYTlwWFhhY2hPVFY4c3hYOHFEZnVlSUJEdDlYWVNVbnJTbkFXd2t6YkpvczdkRXRjTERDTUtqbHlTNUZObnZIZjRPY0pXQ05OUnVINjc0NTJLYmtfUFFHQS1IckJibzNoSDdaZUg5Q3ptSnVSVFhZWUhpQi1GcUt3VXJ2UFg5MEVqaFZkNTYxTWZNbk1VVGtmNF9UWS1Nbmc4RkZHcw?oc=5"
 ],
-"first_seen": {},
+"first_seen": {
+"https://news.google.com/rss/articles/CBMipwFBVV95cUxOODRLYTlwWFhhY2hPVFY4c3hYOHFEZnVlSUJEdDlYWVNVbnJTbkFXd2t6YkpvczdkRXRjTERDTUtqbHlTNUZObnZIZjRPY0pXQ05OUnVINjc0NTJLYmtfUFFHQS1IckJibzNoSDdaZUg5Q3ptSnVSVFhZWUhpQi1GcUt3VXJ2UFg5MEVqaFZkNTYxTWZNbk1VVGtmNF9UWS1Nbmc4RkZHcw?oc=5": 1797934803.5898488
+},
 "fb_queue": [
 {
 "title": "محمد سراج ښايي د اسټرالیا پر وړاندې ټیسټ لوبلړۍ له لاسه ورکړي",
@@ -8309,7 +8312,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1567991.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-22T10:15:57.874799+00:00",
+"last_run": "2026-12-22T10:20:12.841904+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
