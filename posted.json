@@ -977,30 +977,11 @@
 "https://www.ariananews.af/ps/afghan-deputy-minister-of-transport-travels-to-tajikistan-for-talks/",
 "https://www.ariananews.af/ps/%d8%af-%d9%bc%d8%b1%d8%a7%d9%86%d8%b3%d9%be%d9%88%d8%b1%d9%bc-%d8%a7%d9%88-%d9%87%d9%88%d8%a7%d9%8a%d9%8a-%da%86%d9%84%d9%86%d8%af-%d8%b9%d9%85%d9%84%db%8c%d8%a7%d8%aa%d9%8a-%d9%85%d8%b1%d8%b3%d8%aa/",
 "https://www.ariananews.af/ps/%d9%84%d9%87-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%b3%d8%b1%d9%87-%d8%af-%d8%b3%d9%88%d8%af%d8%a7%da%ab%d8%b1%db%8d-%d8%a8%d9%86%d8%af%db%90%d8%af%d8%a7-%d9%be%d8%a7%da%a9%d8%b3/",
-"https://www.ariananews.af/ps/%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d9%be%d8%b1-%d8%b3%d8%b9%d9%88%d8%af%d9%8a-%d8%b9%d8%b1%d8%a8%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d8%aa%d9%88%d8%ba%d9%86%d8%af%db%8c%d9%88-%d8%af-%d8%ae%d8%a8%d8%b1/"
+"https://www.ariananews.af/ps/%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d9%be%d8%b1-%d8%b3%d8%b9%d9%88%d8%af%d9%8a-%d8%b9%d8%b1%d8%a8%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d8%aa%d9%88%d8%ba%d9%86%d8%af%db%8c%d9%88-%d8%af-%d8%ae%d8%a8%d8%b1/",
+"https://www.bbc.com/pashto/articles/c3700zqy5n5vo?at_medium=RSS&at_campaign=rss"
 ],
-"last_run": "2026-12-22T08:24:08.224742+00:00",
+"last_run": "2026-12-22T08:29:27.802493+00:00",
 "titles": [
-[
-"اڅکزی",
-"تقابل",
-"زېرمو",
-"سیمه",
-"طبیعي",
-"قدرتونه",
-"لوټلو",
-"مخه",
-"نړیوال",
-"ښايي"
-],
-[
-"اڅکزی",
-"زېرمو",
-"قدرتونه",
-"مخامخ",
-"نړیوال",
-"کېږي"
-],
 [
 "بریدونو",
 "بېړۍ",
@@ -5215,21 +5196,35 @@
 "سفر",
 "مرستیال",
 "وزارت"
+],
+[
+"امنیتي",
+"برید",
+"تورونو",
+"دغه",
+"ده",
+"ریکوډیک",
+"ستونزې",
+"سیاستونو",
+"ملاتړ",
+"هند",
+"هېواد",
+"پاکستان",
+"پایله",
+"پخوانیو",
+"ځواب"
+],
+[
+"برید",
+"رد",
+"ریکوډیک",
+"لاس",
+"لرل",
+"هند",
+"کړل"
 ]
 ],
 "log": [
-{
-"t": "2026-12-02T10:58:27.208953+00:00",
-"title": "راشد خان په شل‌آوریز کرکټ کې تاریخي ریکارډ جوړ کړ",
-"summary": "افغان لوبغاړي راشد خان د ابوظبي په شل‌آوریز لیګ کې د «ام‌آی امارات» لپاره د لوبې پر مهال یو ځانګړی او تاریخي ریکارډ خپل کړ. نوموړی په دغه فارمټ کې د لومړي ځل لپاره په خپلو توپ‌اچونو سره د پام وړ لاسته راوړنې په ثبتولو سره لومړنی توپ‌اچوونکی شو.",
-"img": "https://www.ariananews.af/wp-content/uploads/2026/12/Rashid-Khan-.png",
-"imgs": [
-"https://www.ariananews.af/wp-content/uploads/2026/12/Rashid-Khan-.png"
-],
-"source": "اریانا نیوز پښتو",
-"cat": "کرکټ",
-"link": "https://www.ariananews.af/ps/%d8%b1%d8%a7%d8%b4%d8%af-%d8%ae%d8%a7%d9%86-%d9%be%d9%87-%d8%b4%d9%84%d8%a2%d9%88%d8%b1%db%8c%d8%b2-%da%a9%d8%b1%da%a9%d9%bc-%da%a9%db%90-%d9%84%d9%88%d9%85%da%93%d9%86%db%8c-%d8%aa%d9%88/"
-},
 {
 "t": "2026-12-02T11:52:55.956883+00:00",
 "title": "ډنمارک کې پر څارنوالانو د مذهبي حجاب اغوستلو بندیز",
@@ -7237,8 +7232,34 @@
 "source": "اریانا نیوز پښتو",
 "cat": "سیاست",
 "link": "https://www.ariananews.af/ps/afghan-deputy-minister-of-transport-travels-to-tajikistan-for-talks/"
+},
+{
+"t": "2026-12-22T08:29:27.797257+00:00",
+"title": "هند پر ریکوډیک برید کې لاس لرل رد کړل",
+"summary": "نوي ډیلي د بلوچستان په ریکوډیک پروژه کې د لاس لرلو په اړه د اسلام‌آباد تورونه بې‌ببته وبلل. هند په پاکستان غږ کړی چې د نورو تورنولو پر ځای دې خپل کورنی امنیت ټینګ کړي.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/2216/live/c54f9490-fdde-11f1-857b-116d6e26972c.jpg",
+"imgs": [
+"https://ichef.bbci.co.uk/news/1200/branded_pashto/2216/live/c54f9490-fdde-11f1-857b-116d6e26972c.jpg",
+"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/602b/live/55106c30-fddf-11f1-83aa-1be806eb3ef7.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/eaa5/live/a470b460-fddf-11f1-b462-6bbda1ac84cb.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/ed11/live/10753e20-fdd0-11f1-b462-6bbda1ac84cb.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/0dd5/live/ce9eefe0-fdd5-11f1-83aa-1be806eb3ef7.jpg.webp"
+],
+"source": "بي بي سي پښتو",
+"cat": "سیاست",
+"link": "https://www.bbc.com/pashto/articles/c3700zqy5n5vo?at_medium=RSS&at_campaign=rss"
 }
 ],
-"first_seen": {},
-"last_post_ts": 1797925695.0084531
+"first_seen": {
+"https://www.bbc.com/pashto/articles/c3700zqy5n5vo?at_medium=RSS&at_campaign=rss": 1797928091.379362
+},
+"last_post_ts": 1797928167.7972138,
+"fb_queue": [
+{
+"title": "هند پر ریکوډیک برید کې لاس لرل رد کړل",
+"summary": "نوي ډیلي د بلوچستان په ریکوډیک پروژه کې د لاس لرلو په اړه د اسلام‌آباد تورونه بې‌ببته وبلل. هند په پاکستان غږ کړی چې د نورو تورنولو پر ځای دې خپل کورنی امنیت ټینګ کړي.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/2216/live/c54f9490-fdde-11f1-857b-116d6e26972c.jpg",
+"source": "بي بي سي پښتو"
+}
+]
 }
