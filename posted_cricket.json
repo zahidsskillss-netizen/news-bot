@@ -1855,10 +1855,11 @@
 "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WZUZySDhlUEZkQWNiYjk2V3dXeEpqXzFFVk5vel9HNmstODE2WkVLV1JGQzU0eHo0M29zUHZxQUMzOXlFbm03c3BUVFNFMGZlNm0tM2ZFbkpjOUc0dXVvYW5QaDlyUQ?oc=5",
 "https://www.cricinfo.com/ci/content/story/1567932.html?ex_cid=OTC-RSS",
 "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSy1uUmxEVDJ3Z3g0Mkh3blFnQXo0SmhLaERGZ3pRdURsNUV4LUV0ZVNnSXhxdjU1dXhuTEVDb2RpOTFDcmpuTGg1T0xjWDdHTXIzYUhWTWRCa2liY1U4NzdOMUtVNk9JVWdQNXM2UkxkVnpfbnhUbVprTnFFazVncTBDdlcya1pnaWRWUkdCNWR2Nnh1TGRxU3c5X2dWdW90Qnd6LVVSMGpaZm5wWVppNzlRa1pzZXBaVUg1dF9BcnB0Y00?oc=5",
-"https://news.google.com/rss/articles/CBMitAFBVV95cUxPOHd0VGZRdS1keHZ2anlDZUxKalVXa3M4Tk5idmVqRF95TmRydzNHV2dobV9HOTAyQ0JiX1pUSEVnTUp6dUpPTFdPVi1Lb2YzYlhfYWRsZWRJcm9GZUUtM3RXbEdPZGQyV3pqSWRrSW1ndUFVZVpUMnZLRktSajVPSUhFQlp0SU9nLVJHeU5ZRTl4VnBXYm5sa3czVXZmeGppTVA1aDJUd29PTmY2TGpqc0xEdUU?oc=5"
+"https://news.google.com/rss/articles/CBMitAFBVV95cUxPOHd0VGZRdS1keHZ2anlDZUxKalVXa3M4Tk5idmVqRF95TmRydzNHV2dobV9HOTAyQ0JiX1pUSEVnTUp6dUpPTFdPVi1Lb2YzYlhfYWRsZWRJcm9GZUUtM3RXbEdPZGQyV3pqSWRrSW1ndUFVZVpUMnZLRktSajVPSUhFQlp0SU9nLVJHeU5ZRTl4VnBXYm5sa3czVXZmeGppTVA1aDJUd29PTmY2TGpqc0xEdUU?oc=5",
+"https://news.google.com/rss/articles/CBMic0FVX3lxTFA5OHBhU2pfamZCMl9wcXVxS1IyQ0MtUFNiN2JsRzFJR0w2RzkyU3JVcWVTS29yMGZ0Y3pfVTRqOGZwcXpwQlN3dEM2VUV5MjNPNVdxeUdRRkZuM1VIYXlCQzY2QzczaXBOdTBBSXFPTTE2d1k?oc=5"
 ],
 "first_seen": {
-"https://news.google.com/rss/articles/CBMitAFBVV95cUxPOHd0VGZRdS1keHZ2anlDZUxKalVXa3M4Tk5idmVqRF95TmRydzNHV2dobV9HOTAyQ0JiX1pUSEVnTUp6dUpPTFdPVi1Lb2YzYlhfYWRsZWRJcm9GZUUtM3RXbEdPZGQyV3pqSWRrSW1ndUFVZVpUMnZLRktSajVPSUhFQlp0SU9nLVJHeU5ZRTl4VnBXYm5sa3czVXZmeGppTVA1aDJUd29PTmY2TGpqc0xEdUU?oc=5": 1797907227.221669
+"https://news.google.com/rss/articles/CBMic0FVX3lxTFA5OHBhU2pfamZCMl9wcXVxS1IyQ0MtUFNiN2JsRzFJR0w2RzkyU3JVcWVTS29yMGZ0Y3pfVTRqOGZwcXpwQlN3dEM2VUV5MjNPNVdxeUdRRkZuM1VIYXlCQzY2QzczaXBOdTBBSXFPTTE2d1k?oc=5": 1797907475.6508987
 },
 "fb_queue": [
 {
@@ -8255,7 +8256,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1567932.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-22T02:40:28.626774+00:00",
+"last_run": "2026-12-22T02:44:35.958435+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
