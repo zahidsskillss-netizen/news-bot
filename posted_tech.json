@@ -1391,7 +1391,6 @@
 "https://9to5google.com/2026/12/21/google-home-automations-help-me-create-update/": 1797880535.0331783,
 "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/": 1797880535.0331783,
 "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/": 1797880535.0331783,
-"https://www.engadget.com/2353080/att-will-pay-out-millions-of-dollars-following-two-massive-data-breaches/": 1797881271.7697482,
 "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/": 1797881752.381131,
 "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss": 1797886184.8649042,
 "https://www.engadget.com/2347126/how-ram-crisis-destroying-budget-friendly-tech/": 1797887640.4304461,
@@ -1435,7 +1434,9 @@
 "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer": 1797948656.249227,
 "https://thenextweb.com/news/google-deleted-post-ai-search-far-fewer-clicks-editorial-lapse": 1797948897.8664029,
 "https://9to5google.com/2026/12/22/some-gifts-that-might-be-perfect-for-the-tech-nerd-who-already-has-everything/": 1797949138.756613,
-"https://thenextweb.com/news/hmrc-hack-8-5-million-records-unpatched-flaw-jenrick-cover-up": 1797951395.342379
+"https://thenextweb.com/news/hmrc-hack-8-5-million-records-unpatched-flaw-jenrick-cover-up": 1797951395.342379,
+"https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/": 1797951633.024345,
+"https://www.engadget.com/2347116/how-iphone-helps-cut-app-subscription-costs/": 1797951633.024345
 },
 "fb_queue": [
 {
@@ -7616,6 +7617,6 @@
 "link": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/"
 }
 ],
-"last_run": "2026-12-22T14:56:35.343584+00:00",
+"last_run": "2026-12-22T15:00:33.025250+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
