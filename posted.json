@@ -965,34 +965,11 @@
 "https://shamshadnews.com/%d9%be%d9%87-%d9%88%d8%a7%d9%88%d8%b1%d9%88-%d8%af-%da%98%d9%85%d9%8a-%d9%84%d9%87-%d9%be%d9%8a%d9%84-%d8%af-%d8%ae%d9%84%da%a9%d9%88-%d8%ae%d9%88%da%9a%d9%8a%d8%8c-%d8%af%d9%88%db%8c-%da%89%db%90/",
 "https://www.ariananews.af/ps/%d8%af-%d9%87%d9%86%d8%af-%d8%ac%db%8c%d9%86%da%89%d8%a7%d9%84-%d8%b4%d8%b1%da%a9%d8%aa-%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d9%85%d8%b3%d9%88-%d9%be%d9%87-%da%a9/",
 "https://shamshadnews.com/%d8%ae%d8%a7%d9%84%d8%af-%d8%ad%d9%86%d9%81%d9%8a-%d8%af%da%9a%d9%85%d9%86%db%90-%da%a9%da%93%db%8d-%d8%af-%d8%a7%d9%85%d8%b1%d8%a8%d8%a7%d9%84%d9%85%d8%b9%d8%b1%d9%88%d9%81-%d9%88%d8%b2%d8%a7%d8%b1/",
-"https://www.ariananews.af/ps/us-approves-possible-sale-to-saudi-of-ballistic-missile-warning-satellite-communications-system/"
+"https://www.ariananews.af/ps/us-approves-possible-sale-to-saudi-of-ballistic-missile-warning-satellite-communications-system/",
+"https://shamshadnews.com/%d9%88%d8%b1%d9%88%d8%b3%d8%aa%db%8c%d9%88-%d8%b7%d8%a8%db%8c%d8%b9%d9%8a-%d9%be%db%90%da%9a%d9%88-%d8%a7%d9%88-%d9%88%d8%b1%da%9a%d8%aa%d9%88%d9%86%d9%88-%d9%84%d9%87-%db%b4%db%b0-%d8%b2%db%8c%d8%a7/"
 ],
-"last_run": "2026-12-22T05:37:19.160521+00:00",
+"last_run": "2026-12-22T05:41:35.383198+00:00",
 "titles": [
-[
-"اعلان",
-"امریکا",
-"تعرفې",
-"خپلو",
-"سترو",
-"سوداګریزو",
-"شریکانو",
-"نوې",
-"هند",
-"چین",
-"کړې",
-"ګډون"
-],
-[
-"امریکا",
-"تعرفې",
-"خپلو",
-"سترو",
-"سوداګریزو",
-"شریکانو",
-"نوې",
-"ولګولې"
-],
 [
 "Alice",
 "Artwork",
@@ -5207,21 +5184,31 @@
 "وسلو",
 "پرمختللو",
 "پلورل"
+],
+[
+"اړولې",
+"زیاتو",
+"طبیعي",
+"مرګ",
+"وروستیو",
+"ورښتونو",
+"پېښو",
+"ژوبله",
+"کسانو",
+"۴۰"
+],
+[
+"اړولې",
+"طبیعي",
+"مرګ",
+"ورښتونو",
+"پېښو",
+"ژوبله",
+"کسانو",
+"۴۲"
 ]
 ],
 "log": [
-{
-"t": "2026-12-02T06:20:57.312672+00:00",
-"title": "پوتین او شهباز شریف د امنیتي ګواښونو پر وړاندې پر ګډو هڅو ټینګار وکړ",
-"summary": "د روسيې او پاکستان مشرانو په خپله وروستۍ لیدنه کې د سیمې د امنیتي ننګونو د مخنیوي په موخه پر چټکو او ګډو اقداماتو ټینګار کړی دی. دغه څرګندوونې د دواړو هواوو تر خبرو وروسته د کرملین په خپره شوې اعلامیه کې شوې دي.",
-"img": "https://www.ariananews.af/wp-content/uploads/2026/12/Putin-Sharif.jpg",
-"imgs": [
-"https://www.ariananews.af/wp-content/uploads/2026/12/Putin-Sharif.jpg"
-],
-"source": "اریانا نیوز پښتو",
-"cat": "نړۍ",
-"link": "https://www.ariananews.af/ps/%d9%be%d9%88%d8%aa%db%8c%d9%86-%d8%a7%d9%88-%d8%b4%d9%87%d8%a8%d8%a7%d8%b2-%d8%b4%d8%b1%db%8c%d9%81-%d8%af-%d8%a7%d9%85%d9%86%db%8c%d8%aa%d9%8a-%da%ab%d9%88%d8%a7%da%9a%d9%88%d9%86%d9%88-%d8%af-%d9%85/"
-},
 {
 "t": "2026-12-02T06:44:37.848100+00:00",
 "title": "امریکايي میلیارډر وارن بافیټ وفات شو",
@@ -7224,6 +7211,18 @@
 "source": "اریانا نیوز پښتو",
 "cat": "نړۍ",
 "link": "https://www.ariananews.af/ps/us-approves-possible-sale-to-saudi-of-ballistic-missile-warning-satellite-communications-system/"
+},
+{
+"t": "2026-12-22T05:41:35.376299+00:00",
+"title": "طبیعي پېښو او ورښتونو ۴۲ کسانو ته مرګ ژوبله اړولې",
+"summary": "د پېښو پر وړاندې د چمتووالي ادارې د معلوماتو له مخې، په تېرو دوو ورځو کې د هېواد په بېلابېلو سیمو کې د درنو واورو، بارانونو او زلزلو له امله ۱۲ کسان مړه او ۳۰ نور ټپیان شوي دي. همدارنګه، د دغو پېښو په ترڅ کې ګڼو استوګنیزو کورونو هم زیان رسېدلی دی.",
+"img": "https://shamshadnews.com/wp-content/uploads/2026/12/سالنګ.jpg",
+"imgs": [
+"https://shamshadnews.com/wp-content/uploads/2026/12/سالنګ.jpg"
+],
+"source": "شمشاد نیوز",
+"cat": "ټولنه",
+"link": "https://shamshadnews.com/%d9%88%d8%b1%d9%88%d8%b3%d8%aa%db%8c%d9%88-%d8%b7%d8%a8%db%8c%d8%b9%d9%8a-%d9%be%db%90%da%9a%d9%88-%d8%a7%d9%88-%d9%88%d8%b1%da%9a%d8%aa%d9%88%d9%86%d9%88-%d9%84%d9%87-%db%b4%db%b0-%d8%b2%db%8c%d8%a7/"
 }
 ],
 "first_seen": {
@@ -7231,5 +7230,13 @@
 "https://www.ariananews.af/ps/%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d9%be%d8%b1-%d8%b3%d8%b9%d9%88%d8%af%d9%8a-%d8%b9%d8%b1%d8%a8%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d8%aa%d9%88%d8%ba%d9%86%d8%af%db%8c%d9%88-%d8%af-%d8%ae%d8%a8%d8%b1/": 1797917115.554923,
 "https://shamshadnews.com/%d9%88%d8%b1%d9%88%d8%b3%d8%aa%db%8c%d9%88-%d8%b7%d8%a8%db%8c%d8%b9%d9%8a-%d9%be%db%90%da%9a%d9%88-%d8%a7%d9%88-%d9%88%d8%b1%da%9a%d8%aa%d9%88%d9%86%d9%88-%d9%84%d9%87-%db%b4%db%b0-%d8%b2%db%8c%d8%a7/": 1797917358.623678
 },
-"last_post_ts": 1797916869.768098
+"last_post_ts": 1797918095.3762555,
+"fb_queue": [
+{
+"title": "طبیعي پېښو او ورښتونو ۴۲ کسانو ته مرګ ژوبله اړولې",
+"summary": "د پېښو پر وړاندې د چمتووالي ادارې د معلوماتو له مخې، په تېرو دوو ورځو کې د هېواد په بېلابېلو سیمو کې د درنو واورو، بارانونو او زلزلو له امله ۱۲ کسان مړه او ۳۰ نور ټپیان شوي دي. همدارنګه، د دغو پېښو په ترڅ کې ګڼو استوګنیزو کورونو هم زیان رسېدلی دی.",
+"img": "https://shamshadnews.com/wp-content/uploads/2026/12/سالنګ.jpg",
+"source": "شمشاد نیوز"
+}
+]
 }
