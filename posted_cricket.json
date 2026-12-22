@@ -1886,9 +1886,7 @@
 "https://www.cricinfo.com/ci/content/story/1567987.html?ex_cid=OTC-RSS",
 "https://www.bbc.co.uk/sport/cricket/articles/cqr7752j4grjo?at_medium=RSS&at_campaign=rss"
 ],
-"first_seen": {
-"https://www.bbc.co.uk/sport/cricket/articles/cqr7752j4grjo?at_medium=RSS&at_campaign=rss": 1797934312.0075758
-},
+"first_seen": {},
 "fb_queue": [
 {
 "title": "محمد سراج ښايي د اسټرالیا پر وړاندې ټیسټ لوبلړۍ له لاسه ورکړي",
@@ -8311,7 +8309,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1567991.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-22T10:11:52.008172+00:00",
+"last_run": "2026-12-22T10:15:57.874799+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
