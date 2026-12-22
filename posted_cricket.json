@@ -1939,10 +1939,11 @@
 "https://news.google.com/rss/articles/CBMizwFBVV95cUxOblMwMThRRTNYQkVMS05YUEFRWDNkQVMyeTZUZEJDSkpnY1hobm05ODNtOTFlc1lKMVNHTkhfUkZPTDFjbEVpNnNudFBjOWE2aFRBQ0c1d0FMeWNRY0RsVjF0aTR0Ri15ckZsMVE1cG9XUHFJNVFaTktVUjlTT21MZkdPaWE2b1BHcUZZMWFib1BxMTVxRWZZLWxrSTgzN1BnM3VHWjlUOGRWQnY5ZHVSeHpMNWF0RUxxeUhvT3hfNFpBb1dqWHA2NVpiZFp4SzjSAdQBQVVfeXFMUHcyZjBRUkozWFd6R0dmeEI2bE1TclpkbHVQeFl5MXRVVjhvNjljRTF5a0VzcDRDZS1aekZCazFLTUdlenFyWS03d2VIelc4S1RjMmh4ZzVKRW1DTHV1Ung2b3BkZ1JESlc0MlVTSDk0OUxndXJHR0RCZDdRMEpoMHJHdTFxc0ZaNTM1Z2ZyY21hS1RfWlB0ZGRUTE1QU0tWX2NlZDV3WTQ5STQwTlhRT0JXOTF5T3VIXzF4R0FQamtMVk9uVWZ5S2ltaExfRjNhcUYwTGM?oc=5",
 "https://news.google.com/rss/articles/CBMieEFVX3lxTE05aS1FbVNaX1lkMlZ5NW9fWGx1SVBsTGZRQUtrQUhHX3NFQXdaTnZUdU8xSDR6eFZ4WWJ0U01FTWNEcG1oXzBPNUFaSzNhanJCV1Q5UE1kTkFPRUNiOFhCclEtOW1QS0NrcTMxTElRdFBHQnBzT1JmUg?oc=5",
 "https://news.google.com/rss/articles/CBMigAFBVV95cUxQR3huRkdPaTgyQ1A4Vk13MWE2dXBNeC1xQV9uY0RuNFdtdTNDdFQwMGdnYmFEQzYxbHk3OTN6d2lrdGNnWWlIdXV2b3RwNXRYSHFRNndWNkFmVFlmRjBoLTNUc0RybjVMbnpaQjhyeTNKbTBhRlRGU0hPY0NwSEY1Vg?oc=5",
-"https://www.cricinfo.com/ci/content/story/1568073.html?ex_cid=OTC-RSS"
+"https://www.cricinfo.com/ci/content/story/1568073.html?ex_cid=OTC-RSS",
+"https://www.bbc.co.uk/sport/cricket/articles/cw1mm9prxg14o?at_medium=RSS&at_campaign=rss"
 ],
 "first_seen": {
-"https://www.cricinfo.com/ci/content/story/1568073.html?ex_cid=OTC-RSS": 1797959176.7619221
+"https://www.bbc.co.uk/sport/cricket/articles/cw1mm9prxg14o?at_medium=RSS&at_campaign=rss": 1797959435.8797114
 },
 "fb_queue": [
 {
@@ -8378,7 +8379,7 @@
 "link": "https://www.crictracker.com/cricket-news/cleaner-who-filmed-gautam-gambhir-sleeping-on-team-bus-reportedly-fired/"
 }
 ],
-"last_run": "2026-12-22T17:06:26.232896+00:00",
+"last_run": "2026-12-22T17:10:49.504020+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
