@@ -1415,10 +1415,8 @@
 "https://www.engadget.com/2353777/xbox-outage-december-2026/": 1797942462.9882977,
 "https://9to5google.com/2026/12/22/google-finally-said-the-quiet-part-out-loud/": 1797942725.2436063,
 "https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse": 1797943210.9245503,
-"https://thenextweb.com/news/anthropic-ai-speed-limit-model-8-pilot-axios-hollow": 1797944706.5907345,
 "https://www.engadget.com/2352870/chinese-companies-showed-us-that-smartphones-dont-have-to-fold-to-be-interesting/": 1797945196.3892555,
 "https://www.engadget.com/2353180/ozlo-sleepbuds-2-review/": 1797945196.3892555,
-"https://thenextweb.com/news/starship-flight-16-booster-catch-ship-tuesday-operational": 1797945196.3892555,
 "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues": 1797945921.942153,
 "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy": 1797945921.942153,
 "https://thenextweb.com/news/sap-pigment-acquisition-exclusive-talks-3bn": 1797945921.942153,
@@ -1439,11 +1437,14 @@
 "https://thenextweb.com/news/ajay-patel-world-id-bots-deepfakes-holiday-shopping": 1797952622.580339,
 "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit": 1797952866.8469446,
 "https://thenextweb.com/news/mujin-168m-series-d-extension-mujinos-physical-ai": 1797953124.851417,
-"https://9to5google.com/2026/12/22/samsung-ceo-tm-roh-teases-agentic-ai-for-tvs-and-appliances-without-naming-products/": 1797953373.3318377,
 "https://9to5google.com/2026/12/22/pixel-10-lowest-price-ever/": 1797953373.3318377,
 "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/": 1797953373.3318377,
 "https://thenextweb.com/news/anthropic-claude-constitution-v2-whistleblowing-ai-agents": 1797953612.8922994,
-"https://www.sciencedaily.com/releases/2026/12/261218221246.htm": 1797953854.8170311
+"https://www.sciencedaily.com/releases/2026/12/261218221246.htm": 1797953854.8170311,
+"https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/": 1797954372.905258,
+"https://9to5google.com/2026/12/22/googles-pixel-11-series-is-getting-a-price-hike-in-2027-but-not-for-everyone/": 1797954372.905258,
+"https://thenextweb.com/news/shinyhunters-indictment-el-mainy-lenoir-breachforums": 1797954372.905258,
+"https://thenextweb.com/news/softbank-daiwa-house-humanoid-robot-construction-flooring": 1797954372.905258
 },
 "fb_queue": [
 {
@@ -7633,6 +7634,6 @@
 "link": "https://9to5google.com/2026/12/22/samsung-ceo-tm-roh-teases-agentic-ai-for-tvs-and-appliances-without-naming-products/"
 }
 ],
-"last_run": "2026-12-22T15:41:56.215684+00:00",
+"last_run": "2026-12-22T15:46:12.906623+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
