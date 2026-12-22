@@ -973,31 +973,11 @@
 "https://www.bbc.com/pashto/articles/cmn44yxp3gpdo?at_medium=RSS&at_campaign=rss",
 "https://shamshadnews.com/%d8%af-%d8%a8%d8%b3%da%a9%db%90%d9%bc%d8%a8%d8%a7%d9%84-%d9%84%d9%88%d8%a8%d8%ba%d8%a7%da%93%d9%8a-%d8%af-%d9%be%d8%a7%d9%85%d9%84%d8%b1%d9%86%db%90-%d9%86%d9%87-%da%a9%db%90%d8%af%d9%88-%d9%84%d9%87/",
 "https://www.bbc.com/pashto/articles/cm7556zzg6zro?at_medium=RSS&at_campaign=rss",
-"https://www.ariananews.af/ps/%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d9%88-%d8%aa%d8%b1%da%a9%d9%85%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%db%b2%db%b0%db%b2%db%b7%d8%b2-%da%a9%d8%a7%d9%84-%d8%af-%d9%88%d8%a7/"
+"https://www.ariananews.af/ps/%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d9%88-%d8%aa%d8%b1%da%a9%d9%85%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%db%b2%db%b0%db%b2%db%b7%d8%b2-%da%a9%d8%a7%d9%84-%d8%af-%d9%88%d8%a7/",
+"https://www.ariananews.af/ps/afghan-deputy-minister-of-transport-travels-to-tajikistan-for-talks/"
 ],
-"last_run": "2026-12-22T07:44:04.367196+00:00",
+"last_run": "2026-12-22T07:48:15.013772+00:00",
 "titles": [
-[
-"افغانستان",
-"حالت",
-"دي",
-"راستانه",
-"مخ",
-"ملتونه",
-"ملګري",
-"ناوړه",
-"کډوال"
-],
-[
-"دي",
-"راستانه",
-"ستونزو",
-"سختو",
-"مخ",
-"ملتونه",
-"ملګري",
-"کډوال"
-],
 [
 "اڅکزی",
 "تقابل",
@@ -5216,21 +5196,25 @@
 "ترکمنستان",
 "تړون",
 "غځوي"
+],
+[
+"Afghan",
+"Tajikistan",
+"deputy",
+"minister",
+"talks",
+"transport",
+"travels"
+],
+[
+"تاجکستان",
+"ترانسپورت",
+"سفر",
+"مرستیال",
+"وزارت"
 ]
 ],
 "log": [
-{
-"t": "2026-12-02T10:34:47.719208+00:00",
-"title": "جوزجان کې د چرګانو دانې کارخونې فعالیت پیل کړ",
-"summary": "په جوزجان ولایت کې د چرګانو د خوراکي دانو یوې نوې کارخونې په کار پیل وکړ. دغه کارخونه به تر ډېره په سیمه ییزه کچه د چرګانو د دانو اړتیاوې پوره کړي.",
-"img": "https://shamshadnews.com/wp-content/uploads/2026/12/تولیدي-فابریکه.jpg",
-"imgs": [
-"https://shamshadnews.com/wp-content/uploads/2026/12/تولیدي-فابریکه.jpg"
-],
-"source": "شمشاد نیوز",
-"cat": "اقتصاد",
-"link": "https://shamshadnews.com/%d8%ac%d9%88%d8%b2%d8%ac%d8%a7%d9%86-%da%a9%db%90-%d8%af-%da%86%d8%b1%da%ab%d8%a7%d9%86%d9%88-%d8%af%d8%a7%d9%86%db%90-%d8%aa%d9%88%d9%84%db%8c%d8%af%d9%88%d9%84%d9%88-%da%a9%d8%a7%d8%b1%d8%ae%d9%88/"
-},
 {
 "t": "2026-12-02T10:58:27.208953+00:00",
 "title": "راشد خان په شل‌آوریز کرکټ کې تاریخي ریکارډ جوړ کړ",
@@ -7238,6 +7222,18 @@
 "source": "اریانا نیوز پښتو",
 "cat": "اقتصاد",
 "link": "https://www.ariananews.af/ps/%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d9%88-%d8%aa%d8%b1%da%a9%d9%85%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%db%b2%db%b0%db%b2%db%b7%d8%b2-%da%a9%d8%a7%d9%84-%d8%af-%d9%88%d8%a7/"
+},
+{
+"t": "2026-12-22T07:48:15.008527+00:00",
+"title": "تاجکستان ته د ترانسپورت وزارت د مرستیال سفر",
+"summary": "د ترانسپورت او هوايي چلند وزارت د هوايي چارو عملیاتي مرستیال د تاجکستان د حکومت په رسمي بلنه د دغه هېواد پلازمېنې دوشنبې ته تللی دی. نوموړی به هلته له تاجک چارواکو سره د دوه اړخیزو اړیکو د پیاوړتیا په اړه خبرې اترې وکړي.",
+"img": "https://www.ariananews.af/wp-content/uploads/2026/12/Mansoor.jpg",
+"imgs": [
+"https://www.ariananews.af/wp-content/uploads/2026/12/Mansoor.jpg"
+],
+"source": "اریانا نیوز پښتو",
+"cat": "سیاست",
+"link": "https://www.ariananews.af/ps/afghan-deputy-minister-of-transport-travels-to-tajikistan-for-talks/"
 }
 ],
 "first_seen": {
@@ -7245,5 +7241,13 @@
 "https://www.ariananews.af/ps/%d9%84%d9%87-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%b3%d8%b1%d9%87-%d8%af-%d8%b3%d9%88%d8%af%d8%a7%da%ab%d8%b1%db%8d-%d8%a8%d9%86%d8%af%db%90%d8%af%d8%a7-%d9%be%d8%a7%da%a9%d8%b3/": 1797924810.9493947,
 "https://www.ariananews.af/ps/afghan-deputy-minister-of-transport-travels-to-tajikistan-for-talks/": 1797925188.33331
 },
-"last_post_ts": 1797924316.6514785
+"last_post_ts": 1797925695.0084531,
+"fb_queue": [
+{
+"title": "تاجکستان ته د ترانسپورت وزارت د مرستیال سفر",
+"summary": "د ترانسپورت او هوايي چلند وزارت د هوايي چارو عملیاتي مرستیال د تاجکستان د حکومت په رسمي بلنه د دغه هېواد پلازمېنې دوشنبې ته تللی دی. نوموړی به هلته له تاجک چارواکو سره د دوه اړخیزو اړیکو د پیاوړتیا په اړه خبرې اترې وکړي.",
+"img": "https://www.ariananews.af/wp-content/uploads/2026/12/Mansoor.jpg",
+"source": "اریانا نیوز پښتو"
+}
+]
 }
