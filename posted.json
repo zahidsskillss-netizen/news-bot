@@ -985,7 +985,7 @@
 "https://shamshadnews.com/%d8%af-%d8%b1%d9%88%d8%a8-%d8%aa%d9%88%d9%84%db%8c%d8%af%d9%88%d9%84%d9%88-%da%a9%db%90-%da%81%d8%a7%d9%86-%d8%a8%d8%b3%db%8c%d8%a7-%d8%b4%d9%88%db%8c-%d9%87%d8%b1%d8%a7%d8%aa%d8%8c-%d8%af-%d8%b1/",
 "https://www.ariananews.af/ps/afghanistan-premier-league-rescheduled-to-begin-on-january-7-in-sharjah/"
 ],
-"last_run": "2026-12-22T10:22:35.611584+00:00",
+"last_run": "2026-12-22T10:26:37.824739+00:00",
 "titles": [
 [
 "احتجاجونه",
@@ -7234,16 +7234,6 @@
 "link": "https://www.ariananews.af/ps/afghanistan-premier-league-rescheduled-to-begin-on-january-7-in-sharjah/"
 }
 ],
-"first_seen": {
-"https://www.ariananews.af/ps/afghanistan-premier-league-rescheduled-to-begin-on-january-7-in-sharjah/": 1797934894.01363
-},
-"last_post_ts": 1797934955.6071236,
-"fb_queue": [
-{
-"title": "د افغانستان پریمیر لیګ سیالۍ وځنډېدې",
-"summary": "د افغانستان پریمیر لیګ د نویو نېټو له مخې د جنورۍ په اوومه په شارجه کې پیلېږي. د یاد لیګ مسؤولینو په یوه ګډه اعلامیه کې ویلي چې دا پرېکړه د ښو چمتووالي، میدان، رسنیزو چارو او لیدونکو ته د ښو اسانتیاو برابرولو په موخه شوې ده.",
-"img": "https://www.ariananews.af/wp-content/uploads/2026/12/Sharjah.jpg",
-"source": "اریانا نیوز پښتو"
-}
-]
+"first_seen": {},
+"last_post_ts": 1797934955.6071236
 }
