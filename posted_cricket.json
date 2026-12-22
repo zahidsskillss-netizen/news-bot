@@ -1869,9 +1869,12 @@
 "https://www.crictracker.com/cricket-match-predictions/south-africa-women-vs-india-women-prediction-3rd-odi-who-will-win-todays-match-between-sa-w-vs-ind-w-0557/",
 "https://acb.af/ps-AF/post/afghanistan-premier-league-to-begin-on-7-january-2027-at-the-sharjah-cricket-stadium",
 "https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o?at_medium=RSS&at_campaign=rss",
-"https://www.crictracker.com/cricket-match-predictions/new-zealand-women-vs-bangladesh-women-match-prediction-3rd-odi-who-will-win-todays-match-between-nz-w-vs-ban-w-7861/"
+"https://www.crictracker.com/cricket-match-predictions/new-zealand-women-vs-bangladesh-women-match-prediction-3rd-odi-who-will-win-todays-match-between-nz-w-vs-ban-w-7861/",
+"https://www.wisden.com/series/australia-vs-new-zealand-m-202627/cricket-news/australias-injury-watch-ahead-of-the-boxing-day-test"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.wisden.com/series/australia-vs-new-zealand-m-202627/cricket-news/australias-injury-watch-ahead-of-the-boxing-day-test": 1797926671.597543
+},
 "fb_queue": [
 {
 "title": "سوریاوانشي د هند له بلنې وروسته د ویجي هزاري ټرافي پرېښود",
@@ -8285,7 +8288,7 @@
 "link": "https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o?at_medium=RSS&at_campaign=rss"
 }
 ],
-"last_run": "2026-12-22T07:55:58.147290+00:00",
+"last_run": "2026-12-22T08:05:34.366966+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
