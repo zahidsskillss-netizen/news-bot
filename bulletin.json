@@ -2,53 +2,118 @@
  "offset": 68976453,
  "owner": 440243088,
  "current": {
-  "id": "20261221-1801",
-  "slot": "evening",
-  "label": "ماښامني",
-  "created": 1797859909.670003,
+  "id": "20261222-1205",
+  "slot": "noon",
+  "label": "غرمني",
+  "created": 1797924941.4342124,
   "segs": [
    {
-    "title": "د هند او پاکستان په پوله د نشه‌يي توکو قاچاق",
-    "summary": "د هند او پاکستان پر پوله په داسې حال کې چې خلک د ورځنیو مراسمو لیدو ته راټول شوي وو، امنیتي ځواکونو د ډرون په واسطه د نشه‌يي توکو د قاچاق پر ضد پټ عملیات ترسره کړل. دغه قاچاق د سیمې ځوانان له لویو ګواښونو سره مخ کړي دي.",
-    "script": "السلام علیکم! د بصرام ټي وي ماښامني خبرونو ته ښه راغلاست. نن ۲۱ دسمبر ۲۰۲۶ ده. لومړی خبر: د هند او پاکستان پر پوله د ورځنیو مراسمو پر مهال، امنیتي ځواکونو د ډرون په واسطه د نشه‌يي توکو د قاچاق پر ضد پټ عملیات ترسره کړل. د یادونې وړ ده چې د نشه‌يي توکو دغه قاچاق د سیمې ځوانان له لویو ګواښونو سره مخ کړي دي.",
-    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/8ad7/live/c531a1d0-fd19-11f1-83aa-1be806eb3ef7.jpg",
+    "title": "افغانستان او ترکمنستان د برښنا تړون غځوي",
+    "summary": "د افغانستان برښنا شرکت او ترکمن‌انرګو چارواکو په یوه انلاین ناسته کې تر ۲۰۲۷ کال پورې د وارداتي برښنا د تړون د غځولو او ګډو همکاریو په اړه خبرې وکړې. دواړو لورو د برښنا د پېرودلو کچې د زیاتولو او د اړیکو د پراختیا هوکړه وکړه.",
+    "script": "السلام علیکم! د بصرام ټي وي غرمني خبرونو ته ښه راغلاست. نن ۲۲ دسمبر ۲۰۲۶ ده. لومړی خبر: افغانستان او ترکمنستان د برښنا تړون غځوي. د افغانستان برښنا شرکت او ترکمن‌انرګو چارواکو په یوه انلاین ناسته کې، تر ۲۰۲۷ کال پورې د وارداتي برښنا تړون د غځولو او ګډو همکاریو په اړه خبرې وکړې. دواړو لورو د برښنا پېرودلو کچې د زیاتولو او اړیکو پراختیا هوکړه وکړه.",
+    "img": "https://www.ariananews.af/wp-content/uploads/2022/08/electricity-1000x600.jpg",
     "imgs": [
-     "https://ichef.bbci.co.uk/news/1200/branded_pashto/8ad7/live/c531a1d0-fd19-11f1-83aa-1be806eb3ef7.jpg",
-     "https://ichef.bbci.co.uk/images/ic/512xn/p0pv313x.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/3697/live/cf68dda0-fc77-11f1-857b-116d6e26972c.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/b66f/live/97bde550-fbd0-11f1-9a8c-55ba8513df27.jpg.webp"
+     "https://www.ariananews.af/wp-content/uploads/2022/08/electricity-1000x600.jpg",
+     "https://www.ariananews.af/wp-content/uploads/2022/08/electricity.jpg"
     ],
-    "link": "https://www.bbc.com/pashto/articles/cwddd7qy43p3o?at_medium=RSS&at_campaign=rss",
-    "source": "بي بي سي پښتو",
-    "cat": "امنیت"
+    "link": "https://www.ariananews.af/ps/%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d9%88-%d8%aa%d8%b1%da%a9%d9%85%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%db%b2%db%b0%db%b2%db%b7%d8%b2-%da%a9%d8%a7%d9%84-%d8%af-%d9%88%d8%a7/",
+    "source": "اریانا نیوز پښتو",
+    "cat": "اقتصاد"
    },
    {
-    "title": "د کریمیا پر پله بریدونو د اورګاډو تګ راتګ ودراوه",
-    "summary": "د اوکرایین ستر درستیز ویلي چې د روسیې او کریمیا ترمنځ پر ستر پله د وروستیو بریدونو له امله د اورګاډو تګ راتګ په بشپړ ډول بند شوی دی. دغو ځواکونو تېره شپه د یاد پله پر کماني برخه او د اورګاډي پر کرښه ځانګړي عملیات ترسره کړي دي.",
-    "script": "د بصرام ټي وي قدرمنو لیدونکو، سلامونه!\n\nد اوکرایین ستر درستیز ویلي، چې د روسیې او کریمیا ترمنځ پر ستر پله د وروستیو بریدونو له امله د اورګاډو تګ راتګ په بشپړ ډول بند شوی دی. \n\nد اوکرایین ځواکونو تېره شپه د یاد پله پر کماني برخه او د اورګاډي پر کرښه ځانګړي عملیات ترسره کړي دي. دا وو د نن خبرونه. له موږ سره د ملګرتیا مننه، د الله په امان.",
-    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
+    "title": "په غزه کې د اسرائیلي بریدونو له امله اووه فلسطینیان وژل شوي",
+    "summary": "روغتیايي چارواکي او مرستندویه کارکوونکي وايي چې په غزه کې د اسرائیلي ځواکونو په تازه بریدونو کې لږترلږه اووه کسان وژل شوي دي. دا پېښه په داسې حال کې شوې چې د اسرائیلي چارواکو او مرستندویه بنسټونو ترمنځ لیدنې شوې دي.",
+    "script": "په غزه کې د اسرائیلي ځواکونو په تازه بریدونو کې لږترلږه اووه فلسطینیان وژل شوي دي. روغتیايي چارواکي او مرستندویه کارکوونکي دا تاییدوي. دا پېښه په داسې حال کې شوې چې د اسرائیلي چارواکو او مرستندویه بنسټونو ترمنځ تازه لیدنې شوې دي.",
+    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/ed11/live/10753e20-fdd0-11f1-b462-6bbda1ac84cb.jpg",
     "imgs": [
-     "https://ichef.bbci.co.uk/news/1200/branded_pashto/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
-     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/3697/live/cf68dda0-fc77-11f1-857b-116d6e26972c.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e938/live/745e9440-9043-11f1-a7ab-8b30adf0800a.jpg.webp"
+     "https://ichef.bbci.co.uk/news/1200/branded_pashto/ed11/live/10753e20-fdd0-11f1-b462-6bbda1ac84cb.jpg",
+     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/ed11/live/10753e20-fdd0-11f1-b462-6bbda1ac84cb.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/8ad7/live/c531a1d0-fd19-11f1-83aa-1be806eb3ef7.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/7ee7/live/a5e62310-d415-11f0-a892-01d657345866.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/aa82/live/3d91c5a0-00ff-11f1-8373-25a35d9e886f.png.webp"
     ],
-    "link": "https://www.bbc.com/pashto/articles/c51kk3gmvnggo?at_medium=RSS&at_campaign=rss",
+    "link": "https://www.bbc.com/pashto/articles/cmn44yxp3gpdo?at_medium=RSS&at_campaign=rss",
     "source": "بي بي سي پښتو",
     "cat": "نړۍ"
+   },
+   {
+    "title": "راستانه شوي افغان کډوال له سختو بشري ستونزو سره مخ دي",
+    "summary": "له ګاونډیو هېوادونو څخه د افغان کډوالو د جبري شړلو بهیر چټک شوی او په میلیونونه کسان هېواد ته راستانه شوي دي. تازه راستانه شوي کډوال وایي چې د سرپناه، خوراکي توکو او د ژمي لپاره د تودولو وسایلو له شدید کمښت سره مخ دي.",
+    "script": "له ګاونډیو هېوادونو د افغان کډوالو د جبري شړلو بهیر چټک شوی او په میلیونونه کسان هېواد ته راستانه شوي دي. تازه راستانه شوي کډوال وايي، چې اوسمهال د سرپناه، خوراکي توکو او د ژمي لپاره د تودولو وسایلو له سخت کمښت سره مخ دي.",
+    "img": "https://shamshadnews.com/wp-content/uploads/2026/12/کډوال-1.jpg",
+    "imgs": [
+     "https://shamshadnews.com/wp-content/uploads/2026/12/کډوال-1.jpg"
+    ],
+    "link": "https://shamshadnews.com/%d8%af-%d8%aa%d8%a7%d8%b2%d9%87-%d8%b1%d8%a7%d8%b3%d8%aa%d9%86%d9%88-%d8%b4%d9%88%db%8c%d9%88-%d9%81%d8%b1%db%8c%d8%a7%d8%af-%d9%86%d9%87-%d8%b3%d8%b1%d9%be%d9%86%d8%a7%d9%87-%d9%84%d8%b1%d9%88%d8%8c/",
+    "source": "شمشاد نیوز",
+    "cat": "ټولنه"
+   },
+   {
+    "title": "امریکا کې د تابعیت غوښتونکو لپاره نوې تګلاره اعلان شوه",
+    "summary": "د امریکا د کډوالۍ ادارې د تابعیت ترلاسه کولو په موخه نوې غوښتنپاڼه خپره کړې ده. د دې نویو مقرراتو له مخې، غوښتونکي باید خپل ټولنیز رسنیز حسابونه او پېژندې هم له ادارې سره شریکې کړي.",
+    "script": "د امریکا د کډوالۍ ادارې د تابعیت ترلاسه کولو لپاره نوې تګلاره اعلان کړې ده. د نویو مقرراتو له مخې، غوښتونکي باید خپل ټولنیز رسنیز حسابونه او پېژندې هم له یادې ادارې سره شریکې کړي. دا اقدام د تابعیت د غوښتنې پروسې د لا څېړنې او ارزونې په موخه ترسره شوی دی.",
+    "img": "https://shamshadnews.com/wp-content/uploads/2026/12/US-scaled.jpg",
+    "imgs": [
+     "https://shamshadnews.com/wp-content/uploads/2026/12/US-scaled.jpg"
+    ],
+    "link": "https://shamshadnews.com/%d8%af-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d8%ad%da%a9%d9%88%d9%85%d8%aa-%d9%87%d8%ba%d9%88-%d8%a8%d9%87%d8%b1%d9%86%db%8c%d9%88-%d9%88%da%ab%da%93%d9%88-%d8%aa%d9%87-%d9%86%d9%88%d9%8a-%d9%85%d9%82/",
+    "source": "شمشاد نیوز",
+    "cat": "نړۍ"
+   },
+   {
+    "title": "په مدرسو کې د عصري علومو تدریس",
+    "summary": "په کابل کې یوې سرچینې له یوه ترکي خبریال سره په مرکه کې څرګنده کړې، چې په دیني مدرسو کې د عصري علومو تدریس تر یوه برحیده د نجونو د زده‌کړو ستونزه هواره کړې ده. نوموړي زیاته کړې چې د زده‌کړو د مسلې د بشپړ حل لپاره له پخوا راهیسې د دیني عالمانو ترمنځ بحثونه روان دي.",
+    "script": "په کابل کې یوې سرچینې ویلي، په دیني مدرسو کې د عصري علومو تدریس تر یوه برحده د نجونو د زده‌کړو ستونزه هواره کړې ده. نوموړي زیاته کړې، چې د دې مسلې د بشپړ حل لپاره له پخوا راهیسې د دیني عالمانو ترمنځ بحثونه روان دي.",
+    "img": "https://www.ariananews.af/wp-content/uploads/2026/12/Zabihullah-Mujahid.jpg",
+    "imgs": [
+     "https://www.ariananews.af/wp-content/uploads/2026/12/Zabihullah-Mujahid.jpg"
+    ],
+    "link": "https://www.ariananews.af/ps/%d9%be%d9%87-%d8%af%db%8c%d9%86%d9%8a-%d9%85%d8%af%d8%b1%d8%b3%d9%88-%da%a9%db%90-%d8%af-%d8%b9%d8%b5%d8%b1%d9%8a-%d8%b9%d9%84%d9%88%d9%85%d9%88-%d8%aa%d8%af%d8%b1%db%8c%d8%b3-%d8%aa%d8%b1-%db%8c/",
+    "source": "اریانا نیوز پښتو",
+    "cat": "ټولنه"
+   },
+   {
+    "title": "طبیعي پېښو او ورښتونو ۴۲ کسانو ته مرګ ژوبله اړولې",
+    "summary": "د پېښو پر وړاندې د چمتووالي ادارې د معلوماتو له مخې، په تېرو دوو ورځو کې د هېواد په بېلابېلو سیمو کې د درنو واورو، بارانونو او زلزلو له امله ۱۲ کسان مړه او ۳۰ نور ټپیان شوي دي. همدارنګه، د دغو پېښو په ترڅ کې ګڼو استوګنیزو کورونو هم زیان رسېدلی دی.",
+    "script": "د پېښو پر وړاندې د چمتووالي اداره وايي چې په تېرو دوو ورځو کې د هېواد په بېلابېلو سیمو کې د درنو واورو، بارانونو او زلزلو له امله ۱۲ کسان مړه او ۳۰ نور ټپیان شوي دي. \n\nد یادو طبيعي پېښو او ورښتونو له امله ګڼ استوګنیز کورونه هم ویجاړ شوي او زیانمنو شویو ته د مرستو رسولو لړۍ روانه ده.",
+    "img": "https://shamshadnews.com/wp-content/uploads/2026/12/سالنګ.jpg",
+    "imgs": [
+     "https://shamshadnews.com/wp-content/uploads/2026/12/سالنګ.jpg"
+    ],
+    "link": "https://shamshadnews.com/%d9%88%d8%b1%d9%88%d8%b3%d8%aa%db%8c%d9%88-%d8%b7%d8%a8%db%8c%d8%b9%d9%8a-%d9%be%db%90%da%9a%d9%88-%d8%a7%d9%88-%d9%88%d8%b1%da%9a%d8%aa%d9%88%d9%86%d9%88-%d9%84%d9%87-%db%b4%db%b0-%d8%b2%db%8c%d8%a7/",
+    "source": "شمشاد نیوز",
+    "cat": "ټولنه"
+   },
+   {
+    "title": "سعودي عربستان ته د پرمختللو وسلو او توکو پلورل",
+    "summary": "د امریکا د بهرنیو چارو وزارت ویلي چې سعودي عربستان د بالستیک توغندیو د خبرداری ورکونکو سپوږمکۍ او اړوندو ارتباطي وسایلو د پېرلو غوښتنه کړې ده. امریکايي چارواکو د دې احتمالي پلور پروسه تایید کړې او په دې برخه کې يې هوکړه کړې ده.",
+    "script": "سعودي عربستان امریکا ته د بالستیک توغندیو د خبرداری ورکونکو سپوږمکۍ او اړوندو ارتباطي وسایلو د پېرلو غوښتنه کړې ده. د امریکا د بهرنیو چارو وزارت چارواکو د دې احتمالي وسلو پلور پروسه تایید کړې او په دې برخه کې يې هوکړه کړې ده.",
+    "img": "https://www.ariananews.af/wp-content/uploads/2026/12/satellite.jpg",
+    "imgs": [
+     "https://www.ariananews.af/wp-content/uploads/2026/12/satellite.jpg"
+    ],
+    "link": "https://www.ariananews.af/ps/us-approves-possible-sale-to-saudi-of-ballistic-missile-warning-satellite-communications-system/",
+    "source": "اریانا نیوز پښتو",
+    "cat": "نړۍ"
+   },
+   {
+    "title": "د امر بالمعروف وزیر: دښمنان زموږ وزارت بدناموي",
+    "summary": "د امر بالمعروف او نهی عن المنکر وزیر شیخ خالد حنفي ویلي، چې دښمنې ډلې او کړۍ هڅه کوي ترڅو د دوی وزارت د خلکو په سترګو کې بدنام کړي. نوموړي په خپلو تازه څرګندونو کې پر دغو هلو ځلو سختې نیوکې کړې دي.",
+    "script": "د امر بالمعروف او نهی عن المنکر وزیر شیخ خالد حنفي ویلي، چې دښمنې ډلې او کړۍ هڅه کوي ترڅو د دوی وزارت د خلکو په سترګو کې بدنام کړي. نوموړي په خپلو تازه څرګندونو کې پر دغو هلو ځلو سختې نیوکې کړې دي. دا وو د نن خبرونه. له موږ سره د ملګرتیا مننه، د الله په امان.",
+    "img": "https://shamshadnews.com/wp-content/uploads/2026/12/خالد-حنفي-1.jpg",
+    "imgs": [
+     "https://shamshadnews.com/wp-content/uploads/2026/12/خالد-حنفي-1.jpg"
+    ],
+    "link": "https://shamshadnews.com/%d8%ae%d8%a7%d9%84%d8%af-%d8%ad%d9%86%d9%81%d9%8a-%d8%af%da%9a%d9%85%d9%86%db%90-%da%a9%da%93%db%8d-%d8%af-%d8%a7%d9%85%d8%b1%d8%a8%d8%a7%d9%84%d9%85%d8%b9%d8%b1%d9%88%d9%81-%d9%88%d8%b2%d8%a7%d8%b1/",
+    "source": "شمشاد نیوز",
+    "cat": "ټولنه"
    }
   ],
   "voices": {},
-  "status": "done",
-  "redo": null,
-  "auto": true,
-  "render_started": 1797862354.4601538,
-  "video": "https://youtu.be/8wHjgR_WQ50"
+  "status": "waiting",
+  "redo": null
  },
  "done": [
-  "2026-12-15-evening",
   "2026-12-16-morning",
   "2026-12-16-noon",
   "2026-12-16-evening",
@@ -67,19 +132,12 @@
   "2026-12-21-morning",
   "2026-12-21-noon",
   "2026-12-21-evening",
-  "2026-12-22-morning"
+  "2026-12-22-morning",
+  "2026-12-22-noon"
  ],
  "yt_device": null,
  "yt_channel": "Bisram Tv",
  "used_links": [
-  "https://www.ariananews.af/ps/%da%af%d8%b3%d8%aa%d8%b1%d8%b4-%d8%ae%d8%b7-%d8%a2%d9%87%d9%86-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a8%d9%87-%d8%b3%d9%88%db%8c-%da%86%db%8c%d9%86%d8%9b-%d9%85%d8%b3%db%8c%d8%b1/",
-  "https://www.ariananews.af/ps/%d9%be%d9%87-%d8%b1%d8%a7%d8%aa%d9%84%d9%88%d9%86%da%a9%d9%88-%d9%88%d8%b1%da%81%d9%88-%da%a9%db%90-%d8%af-%d8%a7%d9%88%d8%b1%da%9a%d8%aa%d9%88%d9%86%d9%88-%d9%be%d9%87-%d8%a7%da%93%d9%87-%d8%ae%d8%a8/",
-  "https://www.ariananews.af/ps/%d8%aa%d8%b1%d9%85%d9%be-%d8%a8%d8%a7-%d8%a7%d8%b1%d8%a7%d8%a6%d9%87-%da%a9%d9%85%da%a9%d9%87%d8%a7%db%8c-%d9%86%d8%b8%d8%a7%d9%85%db%8c-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d8%a8%d9%87/",
-  "https://www.bbc.com/pashto/articles/cm9q8pldgdjdo?at_medium=RSS&at_campaign=rss",
-  "https://www.bbc.com/pashto/articles/cmz9dvgyzxgxo?at_medium=RSS&at_campaign=rss",
-  "https://www.bbc.com/pashto/articles/c6rmgl3ge1rvo?at_medium=RSS&at_campaign=rss",
-  "https://www.bbc.com/pashto/articles/c539g4jxz9pxo?at_medium=RSS&at_campaign=rss",
-  "https://www.bbc.com/pashto/articles/cqy0e511r8z6o?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.com/pashto/articles/ck62pn0ple75o?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.com/pashto/articles/cqx2xl8gxj4lo?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.com/pashto/articles/c5n4e0nj8ye7o?at_medium=RSS&at_campaign=rss",
@@ -191,6 +249,14 @@
   "https://www.bbc.com/pashto/articles/cmn4499pnyzno?at_medium=RSS&at_campaign=rss",
   "https://www.ariananews.af/ps/afghanistan-licenses-six-banks-for-islamic-banking-calls-for-global-financial-engagement/",
   "https://www.bbc.com/pashto/articles/cwddd7qy43p3o?at_medium=RSS&at_campaign=rss",
-  "https://www.bbc.com/pashto/articles/c51kk3gmvnggo?at_medium=RSS&at_campaign=rss"
+  "https://www.bbc.com/pashto/articles/c51kk3gmvnggo?at_medium=RSS&at_campaign=rss",
+  "https://www.ariananews.af/ps/%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d9%88-%d8%aa%d8%b1%da%a9%d9%85%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%db%b2%db%b0%db%b2%db%b7%d8%b2-%da%a9%d8%a7%d9%84-%d8%af-%d9%88%d8%a7/",
+  "https://www.bbc.com/pashto/articles/cmn44yxp3gpdo?at_medium=RSS&at_campaign=rss",
+  "https://shamshadnews.com/%d8%af-%d8%aa%d8%a7%d8%b2%d9%87-%d8%b1%d8%a7%d8%b3%d8%aa%d9%86%d9%88-%d8%b4%d9%88%db%8c%d9%88-%d9%81%d8%b1%db%8c%d8%a7%d8%af-%d9%86%d9%87-%d8%b3%d8%b1%d9%be%d9%86%d8%a7%d9%87-%d9%84%d8%b1%d9%88%d8%8c/",
+  "https://shamshadnews.com/%d8%af-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d8%ad%da%a9%d9%88%d9%85%d8%aa-%d9%87%d8%ba%d9%88-%d8%a8%d9%87%d8%b1%d9%86%db%8c%d9%88-%d9%88%da%ab%da%93%d9%88-%d8%aa%d9%87-%d9%86%d9%88%d9%8a-%d9%85%d9%82/",
+  "https://www.ariananews.af/ps/%d9%be%d9%87-%d8%af%db%8c%d9%86%d9%8a-%d9%85%d8%af%d8%b1%d8%b3%d9%88-%da%a9%db%90-%d8%af-%d8%b9%d8%b5%d8%b1%d9%8a-%d8%b9%d9%84%d9%88%d9%85%d9%88-%d8%aa%d8%af%d8%b1%db%8c%d8%b3-%d8%aa%d8%b1-%db%8c/",
+  "https://shamshadnews.com/%d9%88%d8%b1%d9%88%d8%b3%d8%aa%db%8c%d9%88-%d8%b7%d8%a8%db%8c%d8%b9%d9%8a-%d9%be%db%90%da%9a%d9%88-%d8%a7%d9%88-%d9%88%d8%b1%da%9a%d8%aa%d9%88%d9%86%d9%88-%d9%84%d9%87-%db%b4%db%b0-%d8%b2%db%8c%d8%a7/",
+  "https://www.ariananews.af/ps/us-approves-possible-sale-to-saudi-of-ballistic-missile-warning-satellite-communications-system/",
+  "https://shamshadnews.com/%d8%ae%d8%a7%d9%84%d8%af-%d8%ad%d9%86%d9%81%d9%8a-%d8%af%da%9a%d9%85%d9%86%db%90-%da%a9%da%93%db%8d-%d8%af-%d8%a7%d9%85%d8%b1%d8%a8%d8%a7%d9%84%d9%85%d8%b9%d8%b1%d9%88%d9%81-%d9%88%d8%b2%d8%a7%d8%b1/"
  ]
 }
