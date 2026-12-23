@@ -1968,9 +1968,14 @@
 "https://www.crictracker.com/cricket-news/abhishek-sharma-reveals-big-brother-advice-to-vaibhav-sooryavanshi/",
 "https://www.cricinfo.com/ci/content/story/1568112.html?ex_cid=OTC-RSS",
 "https://www.crictracker.com/cricket-match-predictions/bbl-2026-27-match-10-str-vs-thu-match-prediction-who-will-win-todays-bbl-match-between-adelaide-strikers-vs-sydney-thunder-9942/",
-"https://news.google.com/rss/articles/CBMickFVX3lxTFBZNjNwc0xkU0NSaVBYdDUwRzhSSzdDM25mZFRKTmRjQUgwLXdtMndRRFZNTlhDdDFhSlpUY1VsTVNoSTVGY0tQRHpybi1QNVlKNmhPcEpDQzA2MTRKZktPSU1wcWVJRmFTVlFxX1BLbVdPdw?oc=5"
+"https://news.google.com/rss/articles/CBMickFVX3lxTFBZNjNwc0xkU0NSaVBYdDUwRzhSSzdDM25mZFRKTmRjQUgwLXdtMndRRFZNTlhDdDFhSlpUY1VsTVNoSTVGY0tQRHpybi1QNVlKNmhPcEpDQzA2MTRKZktPSU1wcWVJRmFTVlFxX1BLbVdPdw?oc=5",
+"https://www.crictracker.com/cricket-news/is-it-sustainable-psls-cash-rich-model-questioned-amid-multi-million-overseas-player-signings/",
+"https://www.cricinfo.com/ci/content/story/1568116.html?ex_cid=OTC-RSS"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.cricinfo.com/ci/content/story/1568116.html?ex_cid=OTC-RSS": 1798010869.9090712,
+"https://www.crictracker.com/cricket-news/is-it-sustainable-psls-cash-rich-model-questioned-amid-multi-million-overseas-player-signings/": 1798010869.9090712
+},
 "fb_queue": [
 {
 "title": "تلک ورما: غواړم ټولې نړیوالې جامونه وګټم",
@@ -8405,7 +8410,7 @@
 "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBZNjNwc0xkU0NSaVBYdDUwRzhSSzdDM25mZFRKTmRjQUgwLXdtMndRRFZNTlhDdDFhSlpUY1VsTVNoSTVGY0tQRHpybi1QNVlKNmhPcEpDQzA2MTRKZktPSU1wcWVJRmFTVlFxX1BLbVdPdw?oc=5"
 }
 ],
-"last_run": "2026-12-23T07:19:47.596408+00:00",
+"last_run": "2026-12-23T07:28:08.102832+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
