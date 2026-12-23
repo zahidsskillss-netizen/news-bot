@@ -1435,7 +1435,8 @@
 "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
 "https://thenextweb.com/news/openai-chatgpt-financial-services-gpt-6-3-astra-search-update",
 "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
-"https://thenextweb.com/news/anthropic-resumable-messages-beta-claude-api-long-responses"
+"https://thenextweb.com/news/anthropic-resumable-messages-beta-claude-api-long-responses",
+"https://www.sciencedaily.com/releases/2026/12/261218221246.htm"
 ],
 "first_seen": {
 "https://9to5google.com/2026/12/22/google-finally-said-the-quiet-part-out-loud/": 1797942725.2436063,
@@ -1468,7 +1469,19 @@
 "https://www.gsmarena.com/honor_brings_its_arrituned_magic9_pro_max_to_the_middle_east-news-76023.php": 1797970004.620888,
 "https://www.gsmarena.com/redmi_note_18_pro_max_arrives_with_a_10080mah_battery-news-76022.php": 1797970004.620888,
 "https://www.gsmarena.com/honors_next_flagship_tipped_to_feature_magnetic_wireless_charging_support-news-76021.php": 1797970004.620888,
-"https://www.gsmarena.com/leak_says_the_iphone_18_will_ditch_the_sculpted_rear_glass_design-news-76016.php": 1797970004.620888
+"https://www.gsmarena.com/leak_says_the_iphone_18_will_ditch_the_sculpted_rear_glass_design-news-76016.php": 1797970004.620888,
+"https://www.engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time/": 1797997779.952899,
+"https://www.engadget.com/2347941/how-to-clear-cache-apple-tv/": 1797997779.952899,
+"https://www.engadget.com/2347938/one-ui-9-best-privacy-feature-buried/": 1797997779.952899,
+"https://www.engadget.com/2347935/why-important-regularly-clean-fitbit/": 1797997779.952899,
+"https://www.engadget.com/2347910/spam-calls-use-your-area-code-why/": 1797997779.952899,
+"https://www.engadget.com/2354185/google-admits-far-fewer-people-click-through-to-see-the-source-in-search/": 1797997779.952899,
+"https://www.engadget.com/2347693/brands-owned-by-gn-store-nord/": 1797997779.952899,
+"https://www.engadget.com/2342217/one-component-follow-you-from-one-pc-to-next/": 1797997779.952899,
+"https://www.engadget.com/2347116/how-iphone-helps-cut-app-subscription-costs/": 1797997779.952899,
+"https://www.engadget.com/2347188/protect-your-devices-before-power-outage/": 1797997779.952899,
+"https://www.engadget.com/2347151/iphone-status-bar-tfw-explained/": 1797997779.952899,
+"https://www.engadget.com/2353180/ozlo-sleepbuds-2-review/": 1797997779.952899
 },
 "fb_queue": [
 {
@@ -7674,6 +7687,6 @@
 "link": "https://thenextweb.com/news/anthropic-resumable-messages-beta-claude-api-long-responses"
 }
 ],
-"last_run": "2026-12-23T03:45:36.120433+00:00",
+"last_run": "2026-12-23T03:49:39.953877+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
