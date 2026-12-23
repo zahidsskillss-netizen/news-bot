@@ -2000,9 +2000,12 @@
 "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVGtZLWNzQnhSZkJWT0VwRGZNdGdHVmNSV2dmNDdteVJFdHZLV1Rwb3o4YXlJeTJYWDM0OUJtZzF5NWRQOFZlUFhCeXJMenIzdHlzeUYyTWs1VmpaNjNYNlVwLTE1Y0F2MUE1RVVmakZNTFFLUjlGXzRzUGxsMkE3bXRRd2d3c2g0UDhyVFdDQ3c4cXU4U1hDOUNhT2lJN3ZmZExoX2RZQ0R3YVJ4VkVyRGJYTHBwZjlFV1pSQmFPbU02bjFObUoyRkxneEFVU1M5T2c2Y25SX2diUQ?oc=5",
 "https://www.cricinfo.com/ci/content/story/1568132.html?ex_cid=OTC-RSS",
 "https://www.crictracker.com/cricket-match-predictions/india-vs-sri-lanka-match-prediction-2nd-t20i-who-will-win-todays-match-between-ind-vs-sl-1601/",
-"https://www.crictracker.com/cricket-appeal/top-5-richest-cricketers-in-the-world-in-2026/"
+"https://www.crictracker.com/cricket-appeal/top-5-richest-cricketers-in-the-world-in-2026/",
+"https://www.crictracker.com/cricket-appeal/top-5-teams-that-dominated-international-cricket-in-2026-0762/"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.crictracker.com/cricket-appeal/top-5-teams-that-dominated-international-cricket-in-2026-0762/": 1798032025.5659046
+},
 "fb_queue": [
 {
 "title": "د افغان شل اوریز غوره لیګ نېټه بدله شوه",
@@ -8422,7 +8425,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1568133.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-23T13:16:00.326345+00:00",
+"last_run": "2026-12-23T13:20:25.566438+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
