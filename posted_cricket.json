@@ -2017,9 +2017,12 @@
 "https://www.cricinfo.com/ci/content/story/1568130.html?ex_cid=OTC-RSS",
 "https://www.crictracker.com/cricket-news/i-dont-want-to-be-seen-as-someone-who-just-played-leagues-marco-jansen-on-choosing-south-africa-over-ipl-4770/",
 "https://www.bbc.co.uk/sport/cricket/articles/c5744lgegrjyo?at_medium=RSS&at_campaign=rss",
-"https://www.crictracker.com/cricket-news/t20-series-against-south-africa-crucial-for-champions-trophy-preparation-says-smriti-mandhana-0867/"
+"https://www.crictracker.com/cricket-news/t20-series-against-south-africa-crucial-for-champions-trophy-preparation-says-smriti-mandhana-0867/",
+"https://www.wisden.com/series/south-africa-vs-england-m-2026/cricket-news/jamie-smith-could-be-the-victim-of-englands-expanded-top-six-puzzle"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.wisden.com/series/south-africa-vs-england-m-2026/cricket-news/jamie-smith-could-be-the-victim-of-englands-expanded-top-six-puzzle": 1798046819.2982488
+},
 "fb_queue": [
 {
 "title": "پیوش چاولا: راجکوټ کې سپن نشته",
@@ -8435,7 +8438,7 @@
 "link": "https://www.bbc.co.uk/sport/cricket/articles/c5744lgegrjyo?at_medium=RSS&at_campaign=rss"
 }
 ],
-"last_run": "2026-12-23T17:22:45.084767+00:00",
+"last_run": "2026-12-23T17:27:15.155882+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
