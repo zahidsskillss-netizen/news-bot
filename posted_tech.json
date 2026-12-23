@@ -1511,7 +1511,6 @@
 "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
 ],
 "first_seen": {
-"https://thenextweb.com/news/trump-ai-task-force-memo-existing-laws-agencies": 1798029388.9496996,
 "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss": 1798029629.7851458,
 "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses": 1798029869.7536614,
 "https://thenextweb.com/news/pwc-jensen-huang-whiskey-griggs-nvidia-auditor": 1798033114.5997946,
@@ -1539,7 +1538,10 @@
 "https://9to5google.com/2026/12/23/deals-best-buy-last-minute-flash-sale-galaxy-watch-9/": 1798043871.7255356,
 "https://thenextweb.com/news/cloudflare-autonomous-waf-beta-ai-agent-attack-campaigns": 1798044377.2409832,
 "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration": 1798044635.8611,
-"https://9to5google.com/2026/12/23/pixel-11-pro-extended-look/": 1798045398.3078039
+"https://9to5google.com/2026/12/23/pixel-11-pro-extended-look/": 1798045398.3078039,
+"https://www.gsmarena.com/heres_when_honor_plans_to_launch_the_robot_phone_2-news-76038.php": 1798045639.8144593,
+"https://9to5google.com/2026/12/23/chromebook-best-buy-clear-out-sale/": 1798045639.8144593,
+"https://thenextweb.com/news/google-research-ai-agents-nmr-molecular-structures-gemini": 1798045639.8144593
 },
 "fb_queue": [
 {
@@ -7726,6 +7728,6 @@
 "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
 }
 ],
-"last_run": "2026-12-23T17:03:18.308456+00:00",
+"last_run": "2026-12-23T17:07:19.815269+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
