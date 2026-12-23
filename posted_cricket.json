@@ -1949,9 +1949,12 @@
 "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLTJQdER1VjZ2Z09BcEhXSlVuMVBxM3ZzUC1XMDRpWVY4NlVjSHdUNzR5dWxWLWo4eXFTR2NqemVwMm1Wa0VfYXp5c3h0U203V3hsZC1MU1M2MVVKYWFFTWVkY2hjQk9HaFRYMmJuQkN1NGp2cTRFaVBQT0ltaHhaQXhzUExWc0ZCNFZKZ09mQXdQRmJveU1LWnhxV1hDajRGTURUeEJpUmpSWlVaRVB2Q0V3?oc=5",
 "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1GUld2U0lRbXFxYXM3RkZodzd4VDhINkNEMFJOSms1VGllUEpKTTViRWJNUVZ1em9ja205TG90UnVWQzFQMDg1QVRRdURYSXNjbGs3NUN2d014Y3R1cEdGU3lBX3F1QQ?oc=5",
 "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zR1ZkTnNnbHZXQXlTUll4Q3FpUjJDMW5NeGJNT01JR19jazhzUjA1VkJxeEZOZEFXYmJiNFd3RWxRbnZBWGhQNzVaQTlvWDB0WWhNQmppZ29XaWJvb1ZwWk9CYzVaYktlb3BKOQ?oc=5",
-"https://www.cricinfo.com/ci/content/story/1568086.html?ex_cid=OTC-RSS"
+"https://www.cricinfo.com/ci/content/story/1568086.html?ex_cid=OTC-RSS",
+"https://news.google.com/rss/articles/CBMimwFBVV95cUxOOG9CYXNDeDZUUkxpa01wOUx6ZklSVE1kZjdPS1dUa1VSdFg4a2JycGtfSlhmNDJtMjQxQ3RqOWFBQ01YRzl4MVhoa0dTX0pSWERlRjZLb0N0QXV5bUlnRWpsanBzOEFxUldXQnBZZFFlVXZTRk14aVBWellnR0hsYjVVYi1TdWk2bFVFVnFqWHhZN3E2SHF1MTBtcw?oc=5"
 ],
-"first_seen": {},
+"first_seen": {
+"https://news.google.com/rss/articles/CBMimwFBVV95cUxOOG9CYXNDeDZUUkxpa01wOUx6ZklSVE1kZjdPS1dUa1VSdFg4a2JycGtfSlhmNDJtMjQxQ3RqOWFBQ01YRzl4MVhoa0dTX0pSWERlRjZLb0N0QXV5bUlnRWpsanBzOEFxUldXQnBZZFFlVXZTRk14aVBWellnR0hsYjVVYi1TdWk2bFVFVnFqWHhZN3E2SHF1MTBtcw?oc=5": 1797994639.662864
+},
 "fb_queue": [
 {
 "title": "سټېو سمیت: د منډې پر مهال تېروتنه د ستونزې لامل شوه",
@@ -8385,7 +8388,7 @@
 "link": "https://www.crictracker.com/cricket-news/yuvraj-will-breathe-a-sigh-of-relief-ravi-shastri-after-abhishek-sharma-misses-six-sixes-record/"
 }
 ],
-"last_run": "2026-12-23T02:53:09.833953+00:00",
+"last_run": "2026-12-23T02:57:20.079646+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
