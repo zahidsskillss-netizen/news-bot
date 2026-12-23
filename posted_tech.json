@@ -1535,7 +1535,6 @@
 "https://www.engadget.com/2355367/that-ai-wearable-you-dont-like-just-got-worse-again/": 1798043352.7566197,
 "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/": 1798043619.7745633,
 "https://9to5google.com/2026/12/23/deals-best-buy-last-minute-flash-sale-galaxy-watch-9/": 1798043871.7255356,
-"https://thenextweb.com/news/cloudflare-autonomous-waf-beta-ai-agent-attack-campaigns": 1798044377.2409832,
 "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration": 1798044635.8611,
 "https://9to5google.com/2026/12/23/pixel-11-pro-extended-look/": 1798045398.3078039,
 "https://www.gsmarena.com/heres_when_honor_plans_to_launch_the_robot_phone_2-news-76038.php": 1798045639.8144593,
@@ -1561,7 +1560,8 @@
 "https://thenextweb.com/news/young-jin-cho-roze-ai-fire-forecasting": 1798053500.2758203,
 "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/": 1798054239.8209968,
 "https://thenextweb.com/news/christmas-eve-spacewalk-space-station-cooling-loop-repair": 1798054723.4238372,
-"https://9to5google.com/2026/12/23/motorola-ma2-wireless-android-auto-discount/": 1798054961.6214364
+"https://9to5google.com/2026/12/23/motorola-ma2-wireless-android-auto-discount/": 1798054961.6214364,
+"https://thenextweb.com/news/palo-alto-networks-terra-security-acquisition-550m": 1798055204.121561
 },
 "fb_queue": [
 {
@@ -7741,6 +7741,6 @@
 "link": "https://thenextweb.com/news/tesla-cybercab-first-customer-delivery-austin-mkbhd-bet"
 }
 ],
-"last_run": "2026-12-23T19:42:41.622608+00:00",
+"last_run": "2026-12-23T19:46:44.122784+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
