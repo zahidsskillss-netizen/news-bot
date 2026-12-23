@@ -1976,9 +1976,12 @@
 "https://www.crictracker.com/cricket-news/new-zealand-women-complete-3-0-odi-series-sweep-over-bangladesh-1526/",
 "https://www.cricinfo.com/ci/content/story/1568119.html?ex_cid=OTC-RSS",
 "https://www.crictracker.com/cricket-appeal/top-5-players-who-dominated-ipl-2026-2808/",
-"https://www.crictracker.com/cricket-news/ollie-pope-returns-to-england-test-squad-ahead-of-boxing-day-test-5445/"
+"https://www.crictracker.com/cricket-news/ollie-pope-returns-to-england-test-squad-ahead-of-boxing-day-test-5445/",
+"https://www.wisden.com/series/south-africa-vs-india-w-2026/cricket-news/womens-odi-championship-standings-updated-table-india-beat-south-africa-3-0"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.wisden.com/series/south-africa-vs-india-w-2026/cricket-news/womens-odi-championship-standings-updated-table-india-beat-south-africa-3-0": 1798015234.3699236
+},
 "fb_queue": [
 {
 "title": "د شرییاس اییر پر خبري ناسته د رسنیو غبرګونونه",
@@ -8410,7 +8413,7 @@
 "link": "https://www.wisden.com/series/australia-vs-new-zealand-m-202627/cricket-news/the-endless-production-line-of-fast-bowlers-behind-new-zealands-test-success"
 }
 ],
-"last_run": "2026-12-23T08:36:13.257119+00:00",
+"last_run": "2026-12-23T08:40:34.370280+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
