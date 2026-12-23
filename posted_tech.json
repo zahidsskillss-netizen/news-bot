@@ -1506,7 +1506,8 @@
 "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses": 1798029869.7536614,
 "https://thenextweb.com/news/nvidia-spacex-rebates-discounts-musk-huang-nyt": 1798030112.6907566,
 "https://www.gsmarena.com/a_meta_ai_bot_tried_to_read_one_of_our_articles_over_200000_times-news-76034.php": 1798030364.211149,
-"https://thenextweb.com/news/pjm-data-centres-watchdog-halt-connections-power-shortfall": 1798030605.7882426
+"https://thenextweb.com/news/pjm-data-centres-watchdog-halt-connections-power-shortfall": 1798030605.7882426,
+"https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap": 1798030847.5804217
 },
 "fb_queue": [
 {
@@ -7691,6 +7692,6 @@
 "link": "https://thenextweb.com/news/metr-anthropic-report-861-staged-rogue-ai-attacks"
 }
 ],
-"last_run": "2026-12-23T12:56:45.788568+00:00",
+"last_run": "2026-12-23T13:00:47.580930+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
