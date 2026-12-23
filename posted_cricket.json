@@ -1993,16 +1993,15 @@
 "https://www.crictracker.com/cricket-match-predictions/bbl-2026-27-match-11-ren-vs-hur-match-prediction-who-will-win-todays-bbl-match-between-melbourne-renegades-vs-hobart-hurricanes/",
 "https://www.bbc.co.uk/sport/cricket/articles/cxm224qevg5mo?at_medium=RSS&at_campaign=rss",
 "https://www.bbc.co.uk/sport/cricket/scorecard/e-243257?at_medium=RSS&at_campaign=rss",
-"https://www.bbc.co.uk/sport/cricket/articles/ckeqqn3ne4n2o?at_medium=RSS&at_campaign=rss"
+"https://www.bbc.co.uk/sport/cricket/articles/ckeqqn3ne4n2o?at_medium=RSS&at_campaign=rss",
+"https://www.cricinfo.com/ci/content/story/1568133.html?ex_cid=OTC-RSS"
 ],
-"first_seen": {},
-"fb_queue": [
-{
-"title": "د مېلبورن لوبغالي پچ؛ هیله ده سږکال پنځه ورځنۍ لوبه وشي",
-"summary": "د مېلبورن کرکټ لوبغالي (MCG) پچ ساتونکي میټ پاګ ویلي، دوی هڅه کوي چې د تېر کال په څېر د دوو ورځو په لنډ وخت کې د ټیسټ لوبې پای ته رسېدو مخنیوی وکړي. نوموړي هیله څرګنده کړې چې د راتلونکې لوبې لپاره یو داسې معیاري او متوازن پچ چمتو کړي چې سیالي تر پنځه ورځو پورې وغځېږي او د ۲۰۲۴ کال په څېر یوه په زړه پورې او غځېدلې اتلولي نندارې ته وړاندې شي. د یادونې وړ ده چې تېر ځل په دې لوبغالي کې ټیسټ لوبه ډېر ژر پای ته رسیدلې وه، چې له امله یې سختې نیوکې شوې وې. اوس پچ ساتونکی هڅه کوي پخوانیو نیمګړتیاوو ته پام سره یوه خوندوره او اوږده لوبه وویني.",
-"img": "http://p.imgci.com/db/PICTURES/CMS/393600/393630.jpg",
-"source": "ESPNcricinfo"
+"first_seen": {
+"https://www.cricinfo.com/ci/content/story/1568133.html?ex_cid=OTC-RSS": 1798028940.6258874,
+"https://www.crictracker.com/cricket-previews/india-vs-sri-lanka-2026-2nd-t20i-preview-4841/": 1798028940.6258874,
+"https://www.crictracker.com/cricket-appeal/5-cricket-captains-who-proved-their-leadership-skills-in-2026/": 1798028940.6258874
 },
+"fb_queue": [
 {
 "title": "د افغان شل اوریز غوره لیګ نېټه بدله شوه",
 "summary": "افغانستان کرکټ بورډ اعلان وکړ چې د افغان شل اوریز غوره لیګ (APL T20) د پیل نېټه یې ځنډولې ده. د بورډ د پرېکړې له مخې، دا سیالۍ چې ټاکل شوې وه د دسمبر په ۲۷مه په متحده عربي اماراتو کې پیل شي، اوس به د جنورۍ په اوومه نېټه پیل شي. دا پرېکړه د کورنیو او بهرنیو شرایطو له ارزولو او له پانګوالو او اړوندو لوریو سره تر مشورو وروسته شوې ده. د دې لیګ موخه د ځوانو افغان لوبغاړو لپاره د غوره فرصتونو برابرول دي. تر دې مخکې هم د دې لیګ د چمتووالي په اړه بېلابېل راپورونه خپاره شوي وو. نوي تاریخ ته په پام سره به لوبډلې او مسؤلین خپل چمتووالی نور هم پیاوړی کړي.",
@@ -2176,26 +2175,16 @@
 "summary": "د انګلستان کرکټ ملي ټیم چټک توپ اچوونکي برایډن کارس د تېر اګست په میاشت کې د ډربي ښار یوې نایټ کلپ مخې ته د رامنځته شوې پېښې په ترڅ کې د انګلستان او ویلز کرکټ بورډ د مسلکي چلند مقرراتو د سرغړونو له امله د کرکټ د څارونکي بنسټ لخوا توبیخ شو. نوموړي د دې پېښې په پایله کې د نورو اضافي جریمو یا بندیزونو څخه ژغورل شوی او یوازې په همدې خبرداری اکتفا شوې ده. د کرکټ بورډ په وینا، یاد لوبغاړی باید په راتلونکي کې د خپلو کړنو په اړه ډېر احتیاط وکړي تر څو د ورته پېښو مخنیوی وشي. کارس اوسمهال تمرکز کوي تر څو د خپلو پخوانیو تېروتنو په تکرارولو سره خپل کرکټ مسلک ته زیان ونه رسوي او په راتلونکو سیالیو کې د خپلې لوبډلې لپاره په ښه توګه ولوبېږي.",
 "img": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/a66e/live/bb46e000-fec6-11f1-9636-1b6afc693e7b.jpg",
 "source": "BBC Sport"
+},
+{
+"title": "لیام سکاټ په زړه پورې لوبه وکړه",
+"summary": "د اسټرالیا په کورني شل اوریز لیګ کې د سټرایکرز لوبډلې برلاسیه لوبه وکړه. په دې سیالۍ کې لیام سکاټ په توپ اچونه کې درې وېکټې ترلاسه کړې. هغه همدارنګه په توپ وهنه کې تر ټولو زیاتې منډې جوړې کړې. د نوموړي دغه غوره کارکردګۍ د دې لامل شو چې تندر لوبډله تر پښو لاندې کړي. د سټرایکرز لوبډلې په ډاډمنه بریا سره میدان پرېښود. د دې لوبې ټولې مهمې شېبې د لیام سکاټ په نوم وځلېدې.",
+"img": "http://p.imgci.com/db/PICTURES/CMS/427100/427139.jpg",
+"source": "ESPNcricinfo"
 }
 ],
-"last_post_ts": 1798027427.5406437,
+"last_post_ts": 1798028975.072546,
 "titles": [
-[
-"Lancashire",
-"Moores",
-"deal",
-"signs",
-"wicketkeeper"
-],
-[
-"جو",
-"لانکشایر",
-"مورس",
-"پاتې",
-"پورې",
-"کېږي",
-"۲۰۲۸"
-],
 [
 "Batter",
 "England",
@@ -6366,24 +6355,26 @@
 "ناسم",
 "چلند",
 "کارس"
+],
+[
+"Liam",
+"Scott",
+"Strikers",
+"Thunder",
+"good",
+"steamroll",
+"too"
+],
+[
+"زړه",
+"سکاټ",
+"لوبه",
+"لیام",
+"وکړه",
+"پورې"
 ]
 ],
 "log": [
-{
-"t": "2026-12-18T10:01:55.053784+00:00",
-"title": "د پاتیرانا په تړاو د چوپرا څرګندونې",
-"summary": "پخواني هندي کرکټ پوه آکاش چوپرا د ممبۍ انډینز له لوري په ۲۸ کروړه کلدارو د سري لنکا د چټک توپ اچوونکي ماتیشا پاتیرانا پیرودل یو پر ځای او ګټور ګام بللی دی. نوموړي څرګنده کړې چې د ممبۍ لوبډلې په پای او وروسیو اورونو کې د توپ اچونې ضعف درلود، چې د پاتیرانا او ارشدیپ سینګ په راتګ سره به په بشپړ ډول حل شي. چوپرا باوري دی چې دا پانګونه به د یادې لوبډلې لپاره ډیره اغېزناکه تمامه شي.",
-"img": "https://media.crictracker.com/media/attachments/1747036459972_Matheesha-Pathirana.jpeg",
-"imgs": [
-"https://media.crictracker.com/media/attachments/1747036459972_Matheesha-Pathirana.jpeg",
-"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75",
-"https://media.crictracker.com/web/small/media/attachments/1776576534821_FotoJet---2026-04-19T105844.webp",
-"https://media.crictracker.com/web/small/media/attachments/1737790062017_Kieron-Pollard.webp"
-],
-"source": "CricTracker",
-"cat": "کرکټ",
-"link": "https://www.crictracker.com/cricket-news/aakash-chopra-explains-why-mumbai-indians-28-crore-pathirana-bet-could-pay-off-8582/"
-},
 {
 "t": "2026-12-18T10:14:59.048672+00:00",
 "title": "کیرون پولارډ له ممبيي انډینز فرینچایزونو د لوبغاړي په توګه تقاعد شو",
@@ -8415,9 +8406,21 @@
 "source": "BBC Sport",
 "cat": "کرکټ",
 "link": "https://www.bbc.co.uk/sport/cricket/articles/ckeqqn3ne4n2o?at_medium=RSS&at_campaign=rss"
+},
+{
+"t": "2026-12-23T12:29:35.072579+00:00",
+"title": "لیام سکاټ په زړه پورې لوبه وکړه",
+"summary": "د اسټرالیا په کورني شل اوریز لیګ کې د سټرایکرز لوبډلې برلاسیه لوبه وکړه. په دې سیالۍ کې لیام سکاټ په توپ اچونه کې درې وېکټې ترلاسه کړې. هغه همدارنګه په توپ وهنه کې تر ټولو زیاتې منډې جوړې کړې. د نوموړي دغه غوره کارکردګۍ د دې لامل شو چې تندر لوبډله تر پښو لاندې کړي. د سټرایکرز لوبډلې په ډاډمنه بریا سره میدان پرېښود. د دې لوبې ټولې مهمې شېبې د لیام سکاټ په نوم وځلېدې.",
+"img": "http://p.imgci.com/db/PICTURES/CMS/427100/427139.jpg",
+"imgs": [
+"http://p.imgci.com/db/PICTURES/CMS/427100/427139.jpg"
+],
+"source": "ESPNcricinfo",
+"cat": "کرکټ",
+"link": "https://www.cricinfo.com/ci/content/story/1568133.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-23T12:24:46.246255+00:00",
+"last_run": "2026-12-23T12:29:35.077613+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
