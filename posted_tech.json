@@ -1436,7 +1436,8 @@
 "https://thenextweb.com/news/openai-chatgpt-financial-services-gpt-6-3-astra-search-update",
 "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
 "https://thenextweb.com/news/anthropic-resumable-messages-beta-claude-api-long-responses",
-"https://www.sciencedaily.com/releases/2026/12/261218221246.htm"
+"https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
+"https://www.gsmarena.com/galaxy_s27_is_nearly_matching_the_pro_in_geekbench-news-76028.php"
 ],
 "first_seen": {
 "https://9to5google.com/2026/12/22/google-finally-said-the-quiet-part-out-loud/": 1797942725.2436063,
@@ -1469,27 +1470,9 @@
 "https://www.gsmarena.com/redmi_note_18_pro_max_arrives_with_a_10080mah_battery-news-76022.php": 1797970004.620888,
 "https://www.gsmarena.com/honors_next_flagship_tipped_to_feature_magnetic_wireless_charging_support-news-76021.php": 1797970004.620888,
 "https://www.gsmarena.com/leak_says_the_iphone_18_will_ditch_the_sculpted_rear_glass_design-news-76016.php": 1797970004.620888,
-"https://www.gsmarena.com/galaxy_s27_is_nearly_matching_the_pro_in_geekbench-news-76028.php": 1797998796.5147502,
-"https://www.engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time/": 1797999301.2834165,
-"https://www.engadget.com/2347941/how-to-clear-cache-apple-tv/": 1797999301.2834165,
-"https://www.engadget.com/2347938/one-ui-9-best-privacy-feature-buried/": 1797999301.2834165,
-"https://www.engadget.com/2347935/why-important-regularly-clean-fitbit/": 1797999301.2834165,
-"https://www.engadget.com/2347910/spam-calls-use-your-area-code-why/": 1797999301.2834165,
-"https://www.engadget.com/2354185/google-admits-far-fewer-people-click-through-to-see-the-source-in-search/": 1797999301.2834165,
-"https://www.engadget.com/2347693/brands-owned-by-gn-store-nord/": 1797999301.2834165,
-"https://www.engadget.com/2342217/one-component-follow-you-from-one-pc-to-next/": 1797999301.2834165,
-"https://www.engadget.com/2347116/how-iphone-helps-cut-app-subscription-costs/": 1797999301.2834165,
-"https://www.engadget.com/2347188/protect-your-devices-before-power-outage/": 1797999301.2834165,
-"https://www.engadget.com/2347151/iphone-status-bar-tfw-explained/": 1797999301.2834165,
-"https://www.engadget.com/2353180/ozlo-sleepbuds-2-review/": 1797999301.2834165
+"https://www.gsmarena.com/galaxy_s27_is_nearly_matching_the_pro_in_geekbench-news-76028.php": 1797998796.5147502
 },
 "fb_queue": [
-{
-"title": "د «اورا» په نوم د خلاصې سرچینې سمارټ ګوته جوړه شوه",
-"summary": "د «HeyPCB» په نوم شرکت د «اورا» (Aura) په نوم یو نوې خلاصې سرچینې (open-source) سمارټ ګوته او د هغې بې سیم چارجر قوطی له سره جوړ کړی دی، چې ډیزاین یې د «Oura Ring 4» څخه الهام اخیستی دی. دا پروژه اوس د سرکټ بورډونو په ګډون په بشپړه توګه خلاصه ده.\n\n▫️ د دې خپرې شوې پروژې په فایلونو کې د سمون وړ سرکټ بورډونه (PCBs)، د CAD فایلونه او د ګوتې او چارجر د جوړولو لارښوونې شاملې دي چې په مستقیم ډول په براوزر کې بدلېدلی شي.\n▫️ د ګوتې دننه یوه کږه شوې بیټرۍ د فضا نیمه برخه نیسي، او پاتې نیمه برخه یې یو کوچنی کمپیوټر دی چې د کار کولو او بلوتوث لپاره «Nordic nRF54L15» چپ لري.\n▫️ په دې کې د زړه ضربان، حرکت او تودوخې سینسرونه په یوه نرم بورډ کې ځای پر ځای شوي چې پر ګوته راګرځي.\n▫️ د چارج کولو قوطی د USB-C پورټ لري او ګوته په بې سیمه توګه د قوطی دننه د یوې پایې په واسطه چارج کېږي.\n▫️ کاروونکي کولی شي په ۳ ډي بڼه برخې وویني او د شرکت د مصنوعي ځیرکتیا مرستیال په مرسته خپل ځانګړی ډیزاین جوړ کړي، لکه د زنګ لپاره لړزه (vibration) ورته اضافه کول.\n\nپه پای کې، دا پروژه خلکو ته اجازه ورکوي چې د خپلو غوښتنو سره سم د سمارټ ګوتې په ډیزاین کې بدلون راولي او خپل شخصی توکی جوړ کړي.",
-"img": "https://fdn.gsmarena.com/imgroot/news/26/12/oura-ring-open-source/-952x498w6/gsmarena_000.jpg",
-"source": "GSMArena"
-},
 {
 "title": "د وی‌پی‌ان (VPN) کارولو ۵ مهم لاملونه",
 "summary": "وی‌پی‌ان یا خوندي مجازی شبکې د انټرنېټ کاروونکو ته مرسته کوي چې خپل شخصي مالومات پټ وساتي او په اسانۍ سره پر بندو شویو پاڼو او معلوماتو لاسرسی ومومي. د دې کارولو تر ټولو مهم لاملونه په لاندې ډول دي:\n\n▫️ د عامه وای فای خوندي کارونه: کله چې په ځایونو کې له عامه وای فای سره نښلئ، وی‌پی‌ان ستاسو ټول فعالیتونه پټوي او د هکرانو له لاسوهنې یې ژغوري.\n▫️ د انلاین محرمیت زیاتول: د انټرنېټ د خدمتونو شرکتونه ستاسو د لیدل شویو پاڼو تاریخچه نه شي لیدلی، ځکه چې وی‌پی‌ان ستاسو ترافیک کوډ کوي.\n▫️ د انټرنېټ د سرعت د مصنوعي کمېدو مخنیوی: ځینې وختونه د انټرنېټ شرکتونه په قصدي توګه د ویډیوګانو لیدلو پر مهال سرعت کموي، خو وی‌پی‌ان دا ستونزه هواروي.\n▫️ د سیمه‌یزو بندیزونو ماتول: د وی‌پی‌ان په مرسته کولی شئ هغه فلمونه او اپلیکېشنونه پرانیزئ چې ستاسو په هېواد کې بند دي یا یوازې په ځینو سیمو کې کار کوي.\n▫️ د محرمیت ساتنه: که څه هم وی‌پی‌ان ستاسو معلومات پټوي، خو باید یو داسې معتبر شرکت وټاکئ چې پرې باور وشي، ځکه دوی ستاسو ترافیک ته لاسرسی لري.\n\nپه پای کې، که غواړئ په انټرنېټ کې له محرمیت او خوندیتوب څخه برخمن شئ، د یو ښه او باوري وی‌پی‌ان کارول خورا ګټور دي.",
@@ -1663,29 +1646,16 @@
 "summary": "د انټراپیک شرکت د خپلې اپلیکېشن د جوړولو په برخه (API) کې یوه نوې ازمايښتي ځانګړتیا راایستې ده، چې پر مه‌لاره پاتې شوي یا نیمګړي ځوابونه بېرته له هغې ځایه پیلوي. کله چې د کلود (Claude) مصنوعي ځیرکتیا اوږده ځوابونه د وخت پای ته رسېدو یا د حجم د بريد له امله ودریږي، دا سیسټم یو ځانګړی کوډ (token) ورکوي چې د همدې لارې پخوانی ځواب بشپړېدی شي. \n\n▫️ دا نوی کوډ تر ۲۴ ساعتونو پورې د کارولو وړ وي او یوازې هغه اداره یې کارولی شي چا چې ترلاسه کړی دی.\n▫️ د ځواب بېرته پیلول په وړیا توګه نه ترسره کېږي، بلکې د هر بیا پیل لپاره لګښت راځي او پخواني ځوابونه هم د نویو په څېر حسابېږي.\n▫️ دا نوې اسانتیا د امازون، ګوګل او مایکروسافټ په ګډون په ځینو مهمو کلاوډ پلېټ‌فورمونو کې هم کار کوي.\n▫️ د دې ځانګړتیا په مرسته به سافټویر جوړونکي وکولای شي د اوږدو او پرله‌پسې کارونو پر مهال له ډېرې اسانتیا څخه کار واخلي او خپل پاتې کارونه له سره پیل نه کړي.\n\nپه پای کې، دا نوښت د هغو کسانو لپاره چې د مصنوعي ځیرکتیا په برخه کې پروګرامونه جوړوي، د وخت او لګښت په سپمولو کې ډېر مرسته کوي.",
 "img": "https://media.thenextweb.com/2026/07/claude-cowork-sandbox-escape-mac-files-sharedroot.jpg",
 "source": "The Next Web"
+},
+{
+"title": "د ګېلکسي اېس ۲۷ ځواک",
+"summary": "د سامسنګ نوی مبایل «ګېلکسي اېس ۲۷» د ګیک‌بمارک په ازموینو کې لیدل شوی چې د «اکسینوس ۲۷۰۰» پروسسر لري. په دې ازموینو کې د دې مبایل یو کورنی سکور ۲۸۸۵ او څو کورنی سکور ۱۰۷۴۵ ته رسېدلی دی. دا مبایل د پرو ماډل سره نږدې سیالي کوي او په ځینو برخو کې ورسره مساوي دی، خو د بیې له پلوه ترې ډېر ارزانه دی. \n▫️ د ګېلکسي اېس ۲۷ د مبایل بیه شاوخوا ۱۱۴۹ یورو اټکل شوې ده، چې د پرو ماډل څخه د پام وړ کمه ده.\n▫️ د دې مبایل بیټرۍ ۴۳۰۰ ملي امپیره ده او د ۲۵ واټه چارج ملاتړ کوي، په داسې حال کې چې د پرو ماډل لا غټه بیټرۍ او چټک چارج لري.\n▫️ د راپورونو له مخې، دا مبایل به په کوریا او اروپا کې د اکسینوس پروسسر سره او په امریکا او چین کې د سنيپ ډریګن چپ سره بازار ته راووځي.\nپه پای کې، که غواړئ یو پیاوړی مبایل ولرئ خو ډېرې پیسې ونه ورکوئ، د ګېلکسي اېس ۲۷ نورمال ماډل یو ښه او مناسب انتخاب دی.",
+"img": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-s27-geekbench/-952x498w6/gsmarena_000.jpg",
+"source": "GSMArena"
 }
 ],
-"last_post_ts": 1797996570.3608174,
+"last_post_ts": 1797999810.5660126,
 "titles": [
-[
-"6B",
-"AI",
-"CPUs",
-"Cloudflare",
-"company",
-"deal",
-"signs",
-"supply",
-"unnamed"
-],
-[
-"قرارداد",
-"لاسلیک",
-"لوی",
-"میلیارده",
-"ډالرو",
-"کلاوډفلېر"
-],
 [
 "Kodiak",
 "Texas",
@@ -5594,25 +5564,23 @@
 "ځانګړتیا",
 "ځوابونه",
 "کلود"
+],
+[
+"Galaxy",
+"Geekbench",
+"Pro",
+"S27",
+"matching",
+"nearly"
+],
+[
+"اېس",
+"ځواک",
+"ګېلکسي",
+"۲۷"
 ]
 ],
 "log": [
-{
-"t": "2026-12-17T02:43:40.525928+00:00",
-"title": "د آی‌کیو ۱۶ ایس موبایل ځانګړتیاوې",
-"summary": "د آی‌کیو ۱۶ ایس په نوم نوی موبایل، چې تېره اونۍ مخته شوی و، ټاکل شوې د جنوري په ۷مه له آی‌کیو ۱۶ سره یوځای په هند کې هم بازار ته راووځي. د دې موبایل په اړه مهم معلومات په لاندې توګه دي:\n\n▫️ دا موبایل د سنیپ ډرګن ۸ اس جن ۴ پروسیسر لري او په شا کې یې درې او په مخ کې یو کامره لګول شوې ده.\n▫️ د مخ کامره یې ۳۲ مېګاپکسله ده او په شا کې یې ۵۰ مېګاپکسله اصلي، ۵۰ مېګاپکسله ټیلیفوټو او ۸ مېګاپکسله پراخه کامرې شتون لري.\n▫️ د موبایل سکرین یې ۶.۵۹ انچه دی چې د ۱۴۴ هرټز لوړ سرعت او د امولید ټکنالوژۍ ملاتړ کوي.\n▫️ په دې کې لویه ۷۶۵۰ مېلي امپیره بېټۍ کارول شوې چې د ۹۰ واټه چټک چارج ملاتړ هم کوي.\n▫️ د شرکت د چارواکو په خبره، د دې موبایل بیه به په هند کې تر منځ وي او د «ایس» توری یې د هوښیار کاري وړتیا په مانا دی.\n\nپه پای کې، د دې موبایل د کامرې انځورونه په بېلابېلو حالتونو لکه د ورځې لخوا، پرترې او ماکرو کې ازمول شوي دي چې د عالي کیفیت لرونکي دي.",
-"img": "https://fdn.gsmarena.com/imgroot/news/26/12/iqoo-16s-camera-samples/-952x498w6/gsmarena_001.jpg",
-"imgs": [
-"https://fdn.gsmarena.com/imgroot/news/26/12/iqoo-16s-camera-samples/-952x498w6/gsmarena_001.jpg",
-"https://fdn.gsmarena.com/imgroot/news/26/12/iqoo-16s-camera-samples/-728x314/gsmarena_001.jpg",
-"https://fdn.gsmarena.com/imgroot/news/26/12/iqoo-16s-camera-samples/-184x111/gsmarena_001.jpg",
-"https://fdn.gsmarena.com/imgroot/news/26/12/iqoo-16s-camera-samples/inline/-1200w1/gsmarena_001.jpg",
-"https://fdn.gsmarena.com/imgroot/news/26/12/iqoo-16s-camera-samples/inline/-1200w1/gsmarena_002.jpg"
-],
-"source": "GSMArena",
-"cat": "ټکنالوژي",
-"link": "https://www.gsmarena.com/iqoo_16s_camera_samples-news-75933.php"
-},
 {
 "t": "2026-12-17T03:36:43.472558+00:00",
 "title": "مایکروسافت او امازون د ټرمپ په مصنوعي ځیرکتیا تړون کې شامل شول",
@@ -7685,8 +7653,24 @@
 "source": "The Next Web",
 "cat": "ټکنالوژي",
 "link": "https://thenextweb.com/news/anthropic-resumable-messages-beta-claude-api-long-responses"
+},
+{
+"t": "2026-12-23T04:23:30.566048+00:00",
+"title": "د ګېلکسي اېس ۲۷ ځواک",
+"summary": "د سامسنګ نوی مبایل «ګېلکسي اېس ۲۷» د ګیک‌بمارک په ازموینو کې لیدل شوی چې د «اکسینوس ۲۷۰۰» پروسسر لري. په دې ازموینو کې د دې مبایل یو کورنی سکور ۲۸۸۵ او څو کورنی سکور ۱۰۷۴۵ ته رسېدلی دی. دا مبایل د پرو ماډل سره نږدې سیالي کوي او په ځینو برخو کې ورسره مساوي دی، خو د بیې له پلوه ترې ډېر ارزانه دی. \n▫️ د ګېلکسي اېس ۲۷ د مبایل بیه شاوخوا ۱۱۴۹ یورو اټکل شوې ده، چې د پرو ماډل څخه د پام وړ کمه ده.\n▫️ د دې مبایل بیټرۍ ۴۳۰۰ ملي امپیره ده او د ۲۵ واټه چارج ملاتړ کوي، په داسې حال کې چې د پرو ماډل لا غټه بیټرۍ او چټک چارج لري.\n▫️ د راپورونو له مخې، دا مبایل به په کوریا او اروپا کې د اکسینوس پروسسر سره او په امریکا او چین کې د سنيپ ډریګن چپ سره بازار ته راووځي.\nپه پای کې، که غواړئ یو پیاوړی مبایل ولرئ خو ډېرې پیسې ونه ورکوئ، د ګېلکسي اېس ۲۷ نورمال ماډل یو ښه او مناسب انتخاب دی.",
+"img": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-s27-geekbench/-952x498w6/gsmarena_000.jpg",
+"imgs": [
+"https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-s27-geekbench/-952x498w6/gsmarena_000.jpg",
+"https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-s27-geekbench/-728x314/gsmarena_000.jpg",
+"https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-s27-geekbench/inline/-1200/gsmarena_001.jpg",
+"https://fdn.gsmarena.com/imgroot/news/26/12/galaxy-s27-series-no-memory-upgrade/-184x111/gsmarena_000.jpg",
+"https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-s27-pro-ultra-different-privacy-display-versions/-184x111/gsmarena_000.jpg"
+],
+"source": "GSMArena",
+"cat": "ټکنالوژي",
+"link": "https://www.gsmarena.com/galaxy_s27_is_nearly_matching_the_pro_in_geekbench-news-76028.php"
 }
 ],
-"last_run": "2026-12-23T04:19:06.925389+00:00",
+"last_run": "2026-12-23T04:23:30.571123+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
