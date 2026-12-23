@@ -1506,7 +1506,8 @@
 "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
 "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
 "https://9to5google.com/2026/12/23/nothing-phone-4c-ditches-transparent-design-and-sounds-cheap-in-first-leak/",
-"https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale"
+"https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
+"https://www.engadget.com/2354734/tech-biggest-winners-of-2026/"
 ],
 "first_seen": {
 "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os": 1798023203.2121027,
@@ -1523,19 +1524,13 @@
 "https://thenextweb.com/news/nvidia-investments-70bn-148-deals-credit-rating-central-bank-of-ai": 1798034881.6289809,
 "https://www.theverge.com/entertainment/1058313/werwulf-review-robert-eggers": 1798038619.0888896,
 "https://thenextweb.com/news/us-postal-service-cyber-incident-the-cabal-stolen-data-claim": 1798039097.4753199,
-"https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale": 1798039818.046485,
 "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now": 1798039818.046485,
-"https://9to5google.com/2026/12/23/nothing-phone-4c-ditches-transparent-design-and-sounds-cheap-in-first-leak/": 1798039818.046485,
-"https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/": 1798040055.2546952,
-"https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/": 1798040293.4451525
+"https://www.engadget.com/2354962/android-auto-getting-widgets-what-we-know/": 1798041145.7723248,
+"https://www.engadget.com/2354734/tech-biggest-winners-of-2026/": 1798041145.7723248,
+"https://www.engadget.com/2355057/samsung-display-bigger-and-brighter-qd-oled-ces-2027/": 1798041145.7723248,
+"https://9to5google.com/2026/12/23/this-249-smart-ring-does-everything-i-need-complete-with-google-health-connect-and-no-subscription/": 1798041145.7723248
 },
 "fb_queue": [
-{
-"title": "د رډمي نوټ ۱۷ اورا اډېشن موبایل نېټه اعلان شوه",
-"summary": "شیاومي په رسمي توګه تایید کړه چې د رډمي نوټ ۱۷ اورا اډېشن (Redmi Note 17 Aura Edition) په نوم نوی موبایل به په هند کې د جنوري په ۵مه نېټه بازار ته راووځي. د دې نوي موبایل ډیزاین هم ښودل شوی چې ششا پوښ یې په مصنوعي چرم (vegan leather) جوړ شوی او په دوو رنګونو کې به وموندل شي. \n\nد دې موبایل اصلي ځانګړتیاوې په لاندې ډول دي:\n▫️ د شا په برخه کې یې د کامرې ځای په منځ کې دی او د څلور کونجونو په څیر ځانګړی شکل لري.\n▫️ په شا کې یې دوه کامرې لګول شوې چې اصلي کامره یې ۱۰۸ میګاپکسله ده.\n▫️ مخکنۍ برخه یې کږه (curved) سکرین لري.\n▫️ اټکل کېږي چې بیه به یې په هند کې شاوخوا ۳۵ زره هندي کلدارې وي.\n\nتر دې ده پاتې تخنیکي معلومات نه دي په ډک شوي، خو تمه ده چې شیاومي به په راتلونکو ورځو کې نور جزئیات هم خپاره کړي.",
-"img": "https://fdn.gsmarena.com/imgroot/news/26/12/redmi-note-17-aura-edition-launch-design/-952x498w6/gsmarena_00.jpg",
-"source": "GSMArena"
-},
 {
 "title": "د سامسنګ اکسینوس ۲۷۰۰ پروسسر معرفي شو",
 "summary": "سامسنګ شرکت خپل نوی «اکسینوس ۲۷۰۰» (Exynos 2700) پروسسر د پرمختګونو او ډېرو ښو ځانګړتیاوو سره اعلان کړ. دا نوی چپ د دویم نسل په ۲ نانومېتره ټکنالوژۍ جوړ شوی چې په کې د پروسسر، ګرافیک او مصنوعي ځیرکتیا برخې ډېرې پیاوړې شوې دي. \n\n▫️ دا پروسسر لس کورونه (deca-core CPU) لري چې د تېر په پرتله یې د کار کولو وړتیا ۱۹ سلنه او د برښنا مصرف یې ۳۸ سلنه ښه شوی دی.\n▫️ په دې کې د «ایکسکلپس ۹۷۰» (Xclipse 970) په نوم نوی ګرافیک کارول شوی، چې د لوبې کولو پر مهال ۳۳ سلنه ښه کار کوي او برښنا هم لږ مصرفوي.\n▫️ د مصنوعي ځیرکتیا برخه (NPU) یې هم ۳۳ سلنه چټکه شوې او د برښنا مصرف یې نیمایي ته راکم شوی دی.\n▫️ د تودوخې د کنټرول لپاره په کې د «ایس‌بي‌اېس» (SbS) په نوم نوې ټکنالوژۍ کارول شوې، چې پروسسر سړه ساتي او د ډېر کار پر مهال یې د ګرمېدو مخه نیسي.\n▫️ دا پروسسر د ۸ کیلو په کیفیت د ویډیوګانو د ثبتولو وړتیا لري او د سامسنګ راتلونکو ګېلکسي ایس ۲۷ موبایلونو کې به وکارول شي.\n\nپه پای کې، سامسنګ د دې پروسسر د جوړولو چارې په لاره اچولي او تمه ده چې په نویو وسایلو کې به د پام وړ چټکتیا او اسانتیاوې رامنځته کړي.",
@@ -1709,29 +1704,16 @@
 "summary": "د «لوسیډ» شرکت په خپله لویه فابریکه کې د «ګریویټي» په نوم عادي برښنايي موټرې او د هغو بې‌سووړونکې (روباټوکسي) بې‌سټېري بڼې په یو ځای او ورته خط کې جوړوي. دا موټرې د تولید په لومړیو پړاوونو کې یو شان لار وهي، خو وروسته د بې‌سووړونکو موټرو لپاره ځینې ځانګړي بدلونونه لکه د کېمرې سوري او اضافي مزي ورته جوړېږي.\n▫️ د لوسیډ او «اوبر» ترمنځ د هوکړې له مخې، دغه شرکت وکولای شول چې پرته له دې چې د موټر په اصلي ډیزاین کې لوی بدلونونه راولي، د بې‌سووړونکو موټرو لپاره مناسب موټرونه جوړ کړي.\n▫️ د دې موټرو لومړنۍ سوداګریزې بېلګې کلیفورنیا ته لېږل شوې دي، او ټاکل شوې ده چې د ۲۰۲۷ کال په لومړیو درېیو میاشتو کې په یو شمېر سیمو کې د خلکو لپاره په وړیا توګه په کار پیل وکړي.\n▫️ د موټر دننه برخې لکه د دروازو کڅوړې او د ناستې ځایونه هم د روباټوکسي د کارونې لپاره عیار شوي دي، ترڅو د مسافرینو ښه څارنه وشي.\n▫️ د تولید له بشپړېدو وروسته، موټرونه بلې کارخانې ته لېږدول کېږي چې هلته پرې د نورو وسایلو لکه د لینسونو، کېمراوو او لیدار (Lidar) په ګډون د ځان‌چلوونې وسایل لګول کېږي.\n▫️ د دې موټرو د ځان‌چلوونې سافټویر د «نورو» شرکت لخوا جوړ شوی او اوس مهال په کلیفورنیا کې د ازموینې لاندې دي، ترڅو د راتلونکو رسمي جوازونو په تر لاسه کولو سره په نورو ښارونو لکه هوسټن کې هم پراخ شي.\n\nپه پای کې، لوسیډ غواړي د دې پروژې په ترڅ کې د اوبر لپاره په زرګونو بې‌سووړونکي موټرونه چمتو کړي او خپل تولیدات لا نور هم پراخه کړي.",
 "img": "https://techcrunch.com/wp-content/uploads/2026/12/Lucid-uber-robotaxi-finished.jpg?resize=1200,675",
 "source": "TechCrunch"
+},
+{
+"title": "د ۲۰۲۶ کال تر ټولو برالي ټکنالوژۍ",
+"summary": "د ۲۰۲۶ کال په پای ته رسېدو سره، د ټکنالوژۍ په نړۍ کې ځینې مهم محصولات او پرمختګونه د کال د تر ټولو برالیو په توګه راڅرګند شوي دي، چې په دې لړ کې د اپل ارزانه مک‌بوک (MacBook Neo)، د مېټا مصنوعي ځیرکتیا شبکې (Meta Muse) او د محرمیت ساتنې لپاره د خلکو پراخ غبرګونونه شامل دي.\n\n▫️ د مک‌بوک نيو (MacBook Neo) په ۵۹۹ ډالرو بازار ته راووت، چې د خپلې ښې ځانګړتیا او کیفیت له امله یې د ټیټې بیې لپټاپونو په بازار کې لوی بدلون رامنځته کړ.\n▫️ د مېټا موز (Meta Muse) مصنوعي ځیرکتیا پلیټ‌فورم د کاروونکو ترمنځ ډېر چټک وپلورل شو او په لنډ وخت کې یې لس ملیونه کاروونکي جذب کړل.\n▫️ په دې کال کې خلکو او ښارونو د هغو کمره لرونکو وسیلو او څارنیزو کامرو پر وړاندې کلک غبرګون وښود چې د خلکو محرمیت ته یې زیان رسوه.\n\nپه پای کې، دا نوښتونه ښيي چې سږ کال ټکنالوژي د خلکو اړتیاو او د محرمیت ساتنې غوښتنو ته په پام سره پرمختګ کړی دی.",
+"img": "https://www.engadget.com/img/gallery/techs-biggest-winners-of-2026/l-intro-1797966272.jpg",
+"source": "Engadget"
 }
 ],
-"last_post_ts": 1798037646.3819928,
+"last_post_ts": 1798041164.2464697,
 "titles": [
-[
-"AI",
-"Belfiore",
-"Former",
-"Joe",
-"Microsoft",
-"app",
-"back",
-"exec"
-],
-[
-"اپلیکېشن",
-"راغی",
-"مصنوعي",
-"نوم",
-"نوی",
-"ځیرکتیا",
-"ګالیلیو"
-],
 [
 "Apple",
 "Gemini",
@@ -5638,22 +5620,21 @@
 "فابریکه",
 "لوسیډ",
 "موټرو"
+],
+[
+"2026",
+"Tech",
+"biggest",
+"winners"
+],
+[
+"برالي",
+"ټولو",
+"ټکنالوژۍ",
+"۲۰۲۶"
 ]
 ],
 "log": [
-{
-"t": "2026-12-17T13:15:22.275891+00:00",
-"title": "ټیک ټوک د روږدونکې طراحۍ له امله جریمه شو",
-"summary": "اروپايي ټولنې د «ټیک ټوک» (TikTok) اپلیکېشن د روږدونکو ځانګړتیاو له امله په ۱.۹۱ میلیارد یورو (شاوخوا ۱.۶ میلیارد ډالره) ریکارډ جریمه کړی دی. د اروپايي کمیسیون په وینا، د دې اپلیکېشن بې‌پایه سکرول، په خپله چلېدونکې ویډیوګانې او لنډ کلپونه پر کاروونکو ناوړه اغېز کوي او د دې لامل کېږي چې خلک پرې ډېر وځالیږي. \n\nاروپايي چارواکي وايي، دغه اپلیکېشن د قمار د ماشین په څېر کار کوي چې ان کوچنیان هم ورته په اسانۍ لاسرسی لري. د دې پرېکړې له مخې، ټیک ټوک باید خپل ډیزاین بدل کړي، د کارولو اغېزمنې پولې وټاکي او د زیان رسونکو ځانګړتیاو مخه ونیسي. \n\n▫️ د کمیسیون د معلوماتو له مخې، ۱۵ سلنه ماشومان هره ورځ له څلورو ساعتونو ډېر وخت په دې اپلیکېشن کې تېروي.\n▫️ ټیک ټوک تر ۲۰۲۷ کال د مۍ تر پای پورې وخت لري چې خپلې ستونزې هوارې کړي او د بې‌پایه سکرول په څېر ځانګړتیاوې لرې کړي.\n▫️ د دې اپلیکېشن د وخت محدودولو اوسني وسایل هومره اغېزمن نه دي چې خلک پرې خپل وخت سم مدیریت کړي.\n\nپه پای کې، که ټیک ټوک پر وخت یاد شوي بندیزونه او بدلونونه ونه مني، ممکن له نورو درنو مالي جریمو سره مخ شي.",
-"img": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23951406/STK051_VRG_Illo_N_Barclay_6_tiktok.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-"imgs": [
-"https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23951406/STK051_VRG_Illo_N_Barclay_6_tiktok.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-"https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23951406/STK051_VRG_Illo_N_Barclay_6_tiktok.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-],
-"source": "The Verge",
-"cat": "ټکنالوژي",
-"link": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features"
-},
 {
 "t": "2026-12-17T14:11:28.738879+00:00",
 "title": "د سایبر امنیت کارپوهان د AI بریدونو له امله ستړي شوي",
@@ -7715,8 +7696,24 @@
 "source": "TechCrunch",
 "cat": "ټکنالوژي",
 "link": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/"
+},
+{
+"t": "2026-12-23T15:52:44.246505+00:00",
+"title": "د ۲۰۲۶ کال تر ټولو برالي ټکنالوژۍ",
+"summary": "د ۲۰۲۶ کال په پای ته رسېدو سره، د ټکنالوژۍ په نړۍ کې ځینې مهم محصولات او پرمختګونه د کال د تر ټولو برالیو په توګه راڅرګند شوي دي، چې په دې لړ کې د اپل ارزانه مک‌بوک (MacBook Neo)، د مېټا مصنوعي ځیرکتیا شبکې (Meta Muse) او د محرمیت ساتنې لپاره د خلکو پراخ غبرګونونه شامل دي.\n\n▫️ د مک‌بوک نيو (MacBook Neo) په ۵۹۹ ډالرو بازار ته راووت، چې د خپلې ښې ځانګړتیا او کیفیت له امله یې د ټیټې بیې لپټاپونو په بازار کې لوی بدلون رامنځته کړ.\n▫️ د مېټا موز (Meta Muse) مصنوعي ځیرکتیا پلیټ‌فورم د کاروونکو ترمنځ ډېر چټک وپلورل شو او په لنډ وخت کې یې لس ملیونه کاروونکي جذب کړل.\n▫️ په دې کال کې خلکو او ښارونو د هغو کمره لرونکو وسیلو او څارنیزو کامرو پر وړاندې کلک غبرګون وښود چې د خلکو محرمیت ته یې زیان رسوه.\n\nپه پای کې، دا نوښتونه ښيي چې سږ کال ټکنالوژي د خلکو اړتیاو او د محرمیت ساتنې غوښتنو ته په پام سره پرمختګ کړی دی.",
+"img": "https://www.engadget.com/img/gallery/techs-biggest-winners-of-2026/l-intro-1797966272.jpg",
+"imgs": [
+"https://www.engadget.com/img/gallery/techs-biggest-winners-of-2026/l-intro-1797966272.jpg",
+"https://www.engadget.com/img/gallery/techs-biggest-winners-of-2026/intro-1797966272.jpg",
+"https://www.engadget.com/img/gallery/techs-biggest-winners-of-2026/meta-muse-1797966274.jpg",
+"https://www.engadget.com/img/gallery/techs-biggest-winners-of-2026/squat-foldables-1797966275.jpg",
+"https://www.engadget.com/img/gallery/techs-biggest-winners-of-2026/rivian-r2-1797966276.jpg"
+],
+"source": "Engadget",
+"cat": "ټکنالوژي",
+"link": "https://www.engadget.com/2354734/tech-biggest-winners-of-2026/"
 }
 ],
-"last_run": "2026-12-23T15:48:27.394361+00:00",
+"last_run": "2026-12-23T15:52:44.251167+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
