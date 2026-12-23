@@ -990,32 +990,11 @@
 "https://www.ariananews.af/ps/tahawol-calls-for-peace-in-afghanistan-by-china-and-central-asia-discussed/",
 "https://www.ariananews.af/ps/children-among-12-people-martyred-in-pakistani-airstrikes-in-afghanistans-paktika/",
 "https://shamshadnews.com/%d9%84%d9%87-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%b3%d8%b1%d9%87-%d9%84%d8%a7%d8%b1%d9%88-%d8%aa%da%93%d9%84-%da%a9%db%90%d8%af%d9%88-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86/",
-"https://www.ariananews.af/ps/%d9%be%d9%87-%d9%be%da%a9%d8%aa%db%8c%da%a9%d8%a7-%da%a9%db%90-%d8%af-%d9%87%d9%88%d8%a7%d9%8a%d9%8a-%d8%a8%d8%b1%db%8c%d8%af%d9%88%d9%86%d9%88-%d9%84%d9%87-%da%a9%d8%a8%d9%84%d9%87-%d8%af-%da%9a/"
+"https://www.ariananews.af/ps/%d9%be%d9%87-%d9%be%da%a9%d8%aa%db%8c%da%a9%d8%a7-%da%a9%db%90-%d8%af-%d9%87%d9%88%d8%a7%d9%8a%d9%8a-%d8%a8%d8%b1%db%8c%d8%af%d9%88%d9%86%d9%88-%d9%84%d9%87-%da%a9%d8%a8%d9%84%d9%87-%d8%af-%da%9a/",
+"https://shamshadnews.com/%d9%85%d8%aa%d9%82%d9%8a-%d8%a7%d9%88-%d8%a8%d9%87%d8%b1%d8%a7%d9%85%d9%8a-%d9%be%d8%b1-%d8%af%d9%88%d9%87-%d8%a7%da%93%d8%ae%db%8c%d8%b2%d9%88-%d8%a7%da%93%db%8c%da%a9%d9%88%d8%8c-%d8%a7%d9%82%d8%aa/"
 ],
-"last_run": "2026-12-23T04:57:06.235433+00:00",
+"last_run": "2026-12-23T05:01:18.014262+00:00",
 "titles": [
-[
-"احتجاجونه",
-"الرحمان",
-"خپلو",
-"غوښتي",
-"فضل",
-"مولانا",
-"هېواد",
-"وکړي",
-"ټول",
-"پلویانو"
-],
-[
-"الرحمان",
-"غوښتنه",
-"فضل",
-"لاریونونو",
-"مولانا",
-"هېواد",
-"وکړه",
-"ټول"
-],
 [
 "امو",
 "اوبه",
@@ -5227,21 +5206,29 @@
 "لیګ",
 "وځنډېدې",
 "پریمیر"
+],
+[
+"اقتصادي",
+"اړخیزو",
+"اړیکو",
+"بدلونو",
+"بهرامي",
+"خبرې",
+"دوه",
+"سیمه",
+"متقي",
+"همکاریو",
+"کړې",
+"ییزو"
+],
+[
+"بهرامي",
+"ترمنځ",
+"لیدنه",
+"متقي"
 ]
 ],
 "log": [
-{
-"t": "2026-12-03T05:44:42.849372+00:00",
-"title": "د پاکستان پوځ او تحریک انصاف ترمنځ پټې خبرې",
-"summary": "رویترز خبر ورکړی چې د پاکستان پوځ او د عمران خان په مشرۍ تحریک انصاف ګوند استازو په وروستیو کې پټې او غیررسمي خبرې اترې کړې دي. د راپور له مخې، د دې خبرو په پایله کې عمران خان ته ځینې اسانتیاوې لکه روغتیايي خدمتونه او له کورنۍ سره لیدنه شوې او دوه خویندې یې هم له بنده خلاصې شوې دي.",
-"img": "https://www.ariananews.af/wp-content/uploads/2026/12/Imran-Khan.jpg",
-"imgs": [
-"https://www.ariananews.af/wp-content/uploads/2026/12/Imran-Khan.jpg"
-],
-"source": "اریانا نیوز پښتو",
-"cat": "سیاست",
-"link": "https://www.ariananews.af/ps/%d8%aa%d9%84%d8%a7%d8%b4-%d8%a7%d8%b1%d8%af%d9%88%db%8c-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d8%a8%d8%b1%d8%a7%db%8c-%d8%a7%db%8c%d8%ac%d8%a7%d8%af-%d8%a7%db%8c%d8%a7%d9%84%d8%aa%d9%87/"
-},
 {
 "t": "2026-12-03T06:08:31.412695+00:00",
 "title": "د نویو ایالتونو طرحه؛ د عمران خان ملاتړ مهم وباله شو",
@@ -7239,8 +7226,30 @@
 "source": "اریانا نیوز پښتو",
 "cat": "کرکټ",
 "link": "https://www.ariananews.af/ps/afghanistan-premier-league-rescheduled-to-begin-on-january-7-in-sharjah/"
+},
+{
+"t": "2026-12-23T05:01:18.009124+00:00",
+"title": "د بهرامي او متقي ترمنځ لیدنه",
+"summary": "د افغانستان د بهرنیو چارو سرپرست وزیر د ایران له ځانګړي استازي سره کتلي دي. په دې ناسته کې دواړو لورو پر دوه اړخیزو اړیکو، اقتصادي همکاریو او سیمه ییزو بدلونونو خبرې اترې کړې دي.",
+"img": "https://shamshadnews.com/wp-content/uploads/2026/12/متقي-بهرامي.jpg",
+"imgs": [
+"https://shamshadnews.com/wp-content/uploads/2026/12/متقي-بهرامي.jpg"
+],
+"source": "شمشاد نیوز",
+"cat": "سیاست",
+"link": "https://shamshadnews.com/%d9%85%d8%aa%d9%82%d9%8a-%d8%a7%d9%88-%d8%a8%d9%87%d8%b1%d8%a7%d9%85%d9%8a-%d9%be%d8%b1-%d8%af%d9%88%d9%87-%d8%a7%da%93%d8%ae%db%8c%d8%b2%d9%88-%d8%a7%da%93%db%8c%da%a9%d9%88%d8%8c-%d8%a7%d9%82%d8%aa/"
 }
 ],
-"first_seen": {},
-"last_post_ts": 1797934955.6071236
+"first_seen": {
+"https://shamshadnews.com/%d9%85%d8%aa%d9%82%d9%8a-%d8%a7%d9%88-%d8%a8%d9%87%d8%b1%d8%a7%d9%85%d9%8a-%d9%be%d8%b1-%d8%af%d9%88%d9%87-%d8%a7%da%93%d8%ae%db%8c%d8%b2%d9%88-%d8%a7%da%93%db%8c%da%a9%d9%88%d8%8c-%d8%a7%d9%82%d8%aa/": 1798002067.90388
+},
+"last_post_ts": 1798002078.0090742,
+"fb_queue": [
+{
+"title": "د بهرامي او متقي ترمنځ لیدنه",
+"summary": "د افغانستان د بهرنیو چارو سرپرست وزیر د ایران له ځانګړي استازي سره کتلي دي. په دې ناسته کې دواړو لورو پر دوه اړخیزو اړیکو، اقتصادي همکاریو او سیمه ییزو بدلونونو خبرې اترې کړې دي.",
+"img": "https://shamshadnews.com/wp-content/uploads/2026/12/متقي-بهرامي.jpg",
+"source": "شمشاد نیوز"
+}
+]
 }
