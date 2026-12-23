@@ -2,106 +2,45 @@
  "offset": 68976453,
  "owner": 440243088,
  "current": {
-  "id": "20261223-1203",
-  "slot": "noon",
-  "label": "غرمني",
-  "created": 1798011238.7807128,
+  "id": "20261223-1803",
+  "slot": "evening",
+  "label": "ماښامني",
+  "created": 1798032819.0526688,
   "segs": [
    {
-    "title": "د ترانس افغان پټلۍ لپاره نوې ګډه کاري ډله جوړه شوه",
-    "summary": "قزاقستان، ازبکستان او د متحده عربي اماراتو استازو د ترانس افغان ریل پټلۍ پروژې د پلي کولو او چټکتیا په موخه یو ګډ کاري کمېټه جوړه کړې ده. د قزاقستان د ترانسپورت وزیرې ویلي چې دا ډله به په یادې لارې تمرکز وکړي.",
-    "script": "السلام علیکم! د بصرام ټي وي غرمني خبرونو ته ښه راغلاست. نن ۲۳ دسمبر ۲۰۲۶ ده. لومړی خبر: د ترانس افغان ریل پټلۍ پروژې د پلي کولو او چټکتیا لپاره نوې ګډه کاري ډله جوړه شوه. د قزاقستان، ازبکستان او د متحده عربي اماراتو استازو دا کمېټه جوړه کړې ده. د قزاقستان د ترانسپورت وزیرې ویلي، چې دا ډله به په همدې ترانسپورتي لاره تمرکز وکړي.",
-    "img": "https://www.ariananews.af/wp-content/uploads/2022/07/trans-afghan-railway-1000x600.jpg",
+    "title": "هرات کې د صادراتو کچه لوړه شوه",
+    "summary": "د هرات ولايت چارواکي وایي چې د دې ولايت له لارې بهرنیو هېوادونو ته د صنعتي او کرنیزو توکو صادرات لس سلنه زیات شوي دي. دغه پرمختګ د سوداګرۍ په برخه کې د کورنیو تولیداتو د ودې ښکارندويي کوي.",
+    "script": "السلام علیکم! د بصرام ټي وي ماښامني خبرونو ته ښه راغلاست. نن ۲۳ دسمبر ۲۰۲۶ ده. لومړی خبر: د هرات ولايت چارواکي وايي، چې د دې ولايت له لارې بهرنیو هېوادونو ته د صنعتي او کرنیزو توکو صادرات لس سلنه زیات شوي دي. د مسوولینو په خبره، دغه پرمختګ د سوداګرۍ په برخه کې د کورنیو تولیداتو د ودې ښکارندويي کوي.",
+    "img": "https://shamshadnews.com/wp-content/uploads/2026/12/هرات.jpg",
     "imgs": [
-     "https://www.ariananews.af/wp-content/uploads/2022/07/trans-afghan-railway-1000x600.jpg",
-     "https://www.ariananews.af/wp-content/uploads/2022/07/trans-afghan-railway.jpg"
+     "https://shamshadnews.com/wp-content/uploads/2026/12/هرات.jpg"
     ],
-    "link": "https://www.ariananews.af/ps/kazakhstan-uzbekistan-and-uae-form-joint-working-group-to-develop-trans-afghan-railway/",
-    "source": "اریانا نیوز پښتو",
-    "cat": "اقتصاد"
-   },
-   {
-    "title": "کابل ته د بهر مېشتو افغانانو د ۱۵ ورځني سفر پای",
-    "summary": "کابل ته د بهر مېشتو افغان افغانانو د استازو پنځلس ورځنی رسمي سفر د بېلابېلو لیدنو او غونډو وروسته پای ته ورسېد. یاد پلاوي په دې موده کې له مسؤلینو سره په بېلابېلو مسایلو خبرې وکړې.",
-    "script": "کابل ته د بهر مېشتو افغان استازو پنځلس ورځنی رسمي سفر، د بېلابېلو لیدنو او غونډو وروسته پای ته ورسېد. یاد پلاوي په دې موده کې له مسؤلینو سره په بېلابېلو مسایلو خبرې وکړې.",
-    "img": "https://shamshadnews.com/wp-content/uploads/2026/12/بهرمېشتو-جرګه.jpg",
-    "imgs": [
-     "https://shamshadnews.com/wp-content/uploads/2026/12/بهرمېشتو-جرګه.jpg"
-    ],
-    "link": "https://shamshadnews.com/%da%a9%d8%a7%d8%a8%d9%84-%d8%aa%d9%87-%d8%af-%d8%a8%d9%87%d8%b1-%d9%85%db%90%d8%b4%d8%aa%d9%88-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%a7%d9%86%d9%88-%d8%ac%d8%b1%da%ab%db%90-%d9%be%d9%86%da%81%d9%87/",
-    "source": "شمشاد نیوز",
-    "cat": "ټولنه"
-   },
-   {
-    "title": "ټرمپ: اسرائیل به د سوریې نیول شوې سیمې بېرته وسپاري",
-    "summary": "ډونلډ ټرمپ په فلوریډا کې د اسرائیلو له نوي لومړي وزیر ګادي آیزنکوټ سره له لیدنې وروسته څرګنده کړه، چې تل‌ابیب او دمشق به راتلونکي کې ښې اړیکې ولري. نوموړي زیاته کړه چې اسرائیل به د سوریې ځینې نیول شوې برخې بېرته دغه هېواد ته وسپاري.",
-    "script": "ډونلډ ټرمپ په فلوریډا کې د اسرائیلو له نوي لومړي وزیر ګادي آیزنکوټ سره له لیدنې وروسته وویل، چې تل‌ابیب او دمشق به راتلونکي کې ښې اړیکې ولري. نوموړي زیاته کړه، چې اسرائیل به د سوریې ځینې نیول شوې برخې بېرته دغه هېواد ته وسپاري.",
-    "img": "https://www.ariananews.af/wp-content/uploads/2026/12/Trump-Eisenkot.jpg",
-    "imgs": [
-     "https://www.ariananews.af/wp-content/uploads/2026/12/Trump-Eisenkot.jpg"
-    ],
-    "link": "https://www.ariananews.af/ps/%d8%a7%d8%b3%d8%b1%d8%a7%d8%a6%db%8c%d9%84-%d8%a8%d9%87-%d8%af-%d8%b3%d9%88%d8%b1%db%8c%db%90-%da%81%db%8c%d9%86%db%90-%d9%86%db%8c%d9%88%d9%84-%d8%b4%d9%88%db%90-%d8%a8%d8%b1%d8%ae%db%90-%d8%a8%db%90/",
-    "source": "اریانا نیوز پښتو",
-    "cat": "نړۍ"
-   },
-   {
-    "title": "ملل متحد افغانستان او آسیای مرکزي ته نوی استازی وټاکه",
-    "summary": "د ملل متحد سرمنشي انتونیو ګوتریش، قزاقستانی ډیپلومات مارګولان بایموخان د افغانستان او آسیای مرکزي لپاره د دوامدارې پراختیا اهدافو په چارو کې ځانګړی استازی ټاکلی دی. نوموړی به په همدې سیمه کې د ملل متحد د سیمه ییز مرکز د فعالیتونو مشري پر غاړه ولري.",
-    "script": "د ملل متحد سرمنشي انتونیو ګوتریش، قزاقستانی ډیپلومات مارګولان بایموخان د افغانستان او آسیای مرکزي لپاره د دوامدارې پراختیا اهدافو په چارو کې ځانګړی استازی وټاکه. نوموړی به په همدې سیمه کې د ملل متحد د سیمه ییز مرکز د فعالیتونو مشري پر غاړه ولري.",
-    "img": "https://www.ariananews.af/wp-content/uploads/2026/12/Diplomat.jpg",
-    "imgs": [
-     "https://www.ariananews.af/wp-content/uploads/2026/12/Diplomat.jpg"
-    ],
-    "link": "https://www.ariananews.af/ps/%d9%85%d9%84%d9%84-%d9%85%d8%aa%d8%ad%d8%af-%d9%86%d9%85%d8%a7%db%8c%d9%86%d8%af%d9%87-%d9%88%db%8c%da%98%d9%87-%d8%a8%d8%b1%d8%a7%db%8c-%d8%a7%d9%87%d8%af%d8%a7%d9%81-%d8%aa%d9%88%d8%b3%d8%b9%d9%87/",
-    "source": "اریانا نیوز پښتو",
-    "cat": "نړۍ"
-   },
-   {
-    "title": "د افغانستان او تاجیکستان ترمنځ د هوايي دهلېز جوړېدو هڅې",
-    "summary": "د افغانستان او تاجیکستان چارواکو ترمنځ د دواړو هېوادونو ترمنځ د سوداګرۍ او ترانزیت د پراختیا په موخه د ګډ هوايي دهلېز پر پرانیستلو خبرې اترې شوې دي. هدف دا دی چې د هوا له لارې د سوداګریزو توکو د لېږد راتګ به چټک او اسانه شي.",
-    "script": "د افغانستان او تاجیکستان چارواکو د دواړو هېوادونو ترمنځ د سوداګرۍ او ترانزیت د پراختیا لپاره د یو ګډ هوايي دهلېز پر پرانیستلو خبرې کړې دي. د دغه هوايي دهلېز تر پرانیستلو وروسته به د هوا له لارې د سوداګریزو توکو لېږد راتګ چټک او اسانه شي.",
-    "img": "https://shamshadnews.com/wp-content/uploads/2026/12/ترانسپورټ.jpg",
-    "imgs": [
-     "https://shamshadnews.com/wp-content/uploads/2026/12/ترانسپورټ.jpg"
-    ],
-    "link": "https://shamshadnews.com/%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d9%88-%d8%aa%d8%a7%d8%ac%db%8c%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%da%ab%da%89-%d9%87%d9%88%d8%a7%d9%8a%d9%8a-%d8%af%d9%87%d9%84%db%90/",
+    "link": "https://shamshadnews.com/%d9%84%d9%87-%d9%87%d8%b1%d8%a7%d8%aa%d9%87-%d8%af-%d8%b5%d9%86%d8%b9%d8%aa%d9%8a-%d8%a7%d9%88-%da%a9%d8%b1%d9%86%db%8c%d8%b2%d9%88-%d8%aa%d9%88%da%a9%d9%88-%d8%b5%d8%a7%d8%af%d8%b1%d8%a7%d8%aa/",
     "source": "شمشاد نیوز",
     "cat": "اقتصاد"
    },
    {
-    "title": "اڅکزی: پاکستان لا نه و جوړ شوی",
-    "summary": "محمود خان اڅکزي ویلي، افغانانو هغه وخت د سیمې مشري کوله چې پاکستان لا تر اوسه په نقشه کې نه و موجود. نوموړي دا څرګندونې په خپلو تازه خبرو کې کړې دي.",
-    "script": "محمود خان اڅکزي ویلي، افغانانو هغه وخت د سیمې مشري کوله چې پاکستان لا تر اوسه په نقشه کې نه و موجود. نوموړي دا څرګندونې په خپلو تازه خبرو کې کړې دي.",
-    "img": "https://shamshadnews.com/wp-content/uploads/2026/12/اڅکزی.jpg",
+    "title": "د ۲۰۲۶ کال تر ټولو مهمې علمي لاسته راوړنې",
+    "summary": "په دې راپور کې د ۲۰۲۶ کال اووه تر ټولو لویې علمي لاسته راوړنې، لکه د لرغونو بېړیو پاتې شوني او فضایي سفرونه څېړل شوي دي. همدارنګه، د یوې ځانګړې او کوچنۍ نړۍ نښې نښانې هم په ګوته شوې دي.",
+    "script": "د «بصرام ټي وي» قدرمنو لیدونکو، په دې راپور کې د ۲۰۲۶ کال اووه تر ټولو لویې علمي لاسته راوړنې څېړل شوې دي. په دغو مهمو څېړنو کې د لرغونو بېړیو پاتې شوني، فضایي سفرونه او د یوې ځانګړې او کوچنۍ نړۍ نښې نښانې په ګوته شوې دي. دا وو د نن خبرونه. له موږ سره د ملګرتیا مننه، د الله په امان.",
+    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/5243/live/4dc14cf0-f872-11f1-aaf2-df08abe20933.jpg",
     "imgs": [
-     "https://shamshadnews.com/wp-content/uploads/2026/12/اڅکزی.jpg"
+     "https://ichef.bbci.co.uk/news/1200/branded_pashto/5243/live/4dc14cf0-f872-11f1-aaf2-df08abe20933.jpg",
+     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/5243/live/4dc14cf0-f872-11f1-aaf2-df08abe20933.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/f45b/live/d7503a50-f7d5-11f1-8195-9b194497d3ab.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/10a3/live/a6682c30-f7cc-11f1-a177-cdd300155b36.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/4616/live/83e96e30-fe9d-11f1-857b-116d6e26972c.png.webp"
     ],
-    "link": "https://shamshadnews.com/%d8%a7%da%85%da%a9%d8%b2%db%8c-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%a7%d9%86%d9%88-%d9%87%d8%ba%d9%87-%d9%85%d9%87%d8%a7%d9%84-%d8%af-%d8%b3%db%8c%d9%85%db%90-%d8%b1%d9%87%d8%a8%d8%b1%d9%8a-%da%a9%d9%88/",
-    "source": "شمشاد نیوز",
-    "cat": "سیاست"
-   },
-   {
-    "title": "د بهرامي او متقي ترمنځ لیدنه",
-    "summary": "د افغانستان د بهرنیو چارو سرپرست وزیر د ایران له ځانګړي استازي سره کتلي دي. په دې ناسته کې دواړو لورو پر دوه اړخیزو اړیکو، اقتصادي همکاریو او سیمه ییزو بدلونونو خبرې اترې کړې دي.",
-    "script": "د افغانستان د بهرنیو چارو سرپرست وزیر د ایران له ځانګړي استازي سره کتلي دي. په دې ناسته کې دواړو لورو پر دوه اړخیزو اړیکو، اقتصادي همکاریو او سیمه ییزو بدلونونو خبرې اترې کړې دي. دا وو د نن خبرونه. له موږ سره د ملګرتیا مننه، د الله په امان.",
-    "img": "https://shamshadnews.com/wp-content/uploads/2026/12/متقي-بهرامي.jpg",
-    "imgs": [
-     "https://shamshadnews.com/wp-content/uploads/2026/12/متقي-بهرامي.jpg"
-    ],
-    "link": "https://shamshadnews.com/%d9%85%d8%aa%d9%82%d9%8a-%d8%a7%d9%88-%d8%a8%d9%87%d8%b1%d8%a7%d9%85%d9%8a-%d9%be%d8%b1-%d8%af%d9%88%d9%87-%d8%a7%da%93%d8%ae%db%8c%d8%b2%d9%88-%d8%a7%da%93%db%8c%da%a9%d9%88%d8%8c-%d8%a7%d9%82%d8%aa/",
-    "source": "شمشاد نیوز",
-    "cat": "سیاست"
+    "link": "https://www.bbc.com/pashto/articles/c34gg5k2px5ko?at_medium=RSS&at_campaign=rss",
+    "source": "بي بي سي پښتو",
+    "cat": "ټکنالوژي"
    }
   ],
   "voices": {},
-  "status": "done",
-  "redo": null,
-  "auto": true,
-  "render_started": 1798013706.9085238,
-  "video": "https://youtu.be/SkuWA_Df7uI"
+  "status": "waiting",
+  "redo": null
  },
  "done": [
-  "2026-12-17-morning",
   "2026-12-17-noon",
   "2026-12-17-evening",
   "2026-12-18-morning",
@@ -120,13 +59,12 @@
   "2026-12-22-noon",
   "2026-12-22-evening",
   "2026-12-23-morning",
-  "2026-12-23-noon"
+  "2026-12-23-noon",
+  "2026-12-23-evening"
  ],
  "yt_device": null,
  "yt_channel": "Bisram Tv",
  "used_links": [
-  "https://www.ariananews.af/ps/%d9%be%d9%87-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%da%a9%db%90-%d8%af-%d8%a7%d9%85%d9%86%db%8c%d8%aa-%d8%a7%d8%ad%d8%b3%d8%a7%d8%b3-%d8%a7%d9%88-%d9%be%d8%b1-%d9%82%d8%b6%d8%a7%d9%8a/",
-  "https://www.ariananews.af/ps/%d8%b1%db%8c%d9%84-%d8%aa%d8%ac%d8%a7%d8%b1%db%8c-%d8%ae%d8%b7%d8%a2%d9%87%d9%86-%d9%87%d8%b1%d8%a7%d8%aa-%d8%ae%d9%88%d8%a7%d9%81-%d8%a8%d8%b1%d8%a7%db%8c-%d9%86%d8%ae%d8%b3%d8%aa/",
   "https://www.bbc.com/pashto/articles/cq4gnv395dj3o?at_medium=RSS&at_campaign=rss",
   "https://www.ariananews.af/ps/%d9%82%d8%b7%d8%b1-%d8%a8%d8%b1-%d8%a7%d8%af%d8%a7%d9%85%d9%87-%d8%aa%d9%84%d8%a7%d8%b4%d9%87%d8%a7-%d8%a8%d8%b1%d8%a7%db%8c-%d8%aa%d8%a3%d9%85%db%8c%d9%86-%d8%b5%d9%84%d8%ad-%d9%88-%d8%ab/",
   "https://www.bbc.com/pashto/articles/cqvg20npy4dro?at_medium=RSS&at_campaign=rss",
@@ -244,6 +182,8 @@
   "https://www.ariananews.af/ps/%d9%85%d9%84%d9%84-%d9%85%d8%aa%d8%ad%d8%af-%d9%86%d9%85%d8%a7%db%8c%d9%86%d8%af%d9%87-%d9%88%db%8c%da%98%d9%87-%d8%a8%d8%b1%d8%a7%db%8c-%d8%a7%d9%87%d8%af%d8%a7%d9%81-%d8%aa%d9%88%d8%b3%d8%b9%d9%87/",
   "https://shamshadnews.com/%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d9%88-%d8%aa%d8%a7%d8%ac%db%8c%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%da%ab%da%89-%d9%87%d9%88%d8%a7%d9%8a%d9%8a-%d8%af%d9%87%d9%84%db%90/",
   "https://shamshadnews.com/%d8%a7%da%85%da%a9%d8%b2%db%8c-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%a7%d9%86%d9%88-%d9%87%d8%ba%d9%87-%d9%85%d9%87%d8%a7%d9%84-%d8%af-%d8%b3%db%8c%d9%85%db%90-%d8%b1%d9%87%d8%a8%d8%b1%d9%8a-%da%a9%d9%88/",
-  "https://shamshadnews.com/%d9%85%d8%aa%d9%82%d9%8a-%d8%a7%d9%88-%d8%a8%d9%87%d8%b1%d8%a7%d9%85%d9%8a-%d9%be%d8%b1-%d8%af%d9%88%d9%87-%d8%a7%da%93%d8%ae%db%8c%d8%b2%d9%88-%d8%a7%da%93%db%8c%da%a9%d9%88%d8%8c-%d8%a7%d9%82%d8%aa/"
+  "https://shamshadnews.com/%d9%85%d8%aa%d9%82%d9%8a-%d8%a7%d9%88-%d8%a8%d9%87%d8%b1%d8%a7%d9%85%d9%8a-%d9%be%d8%b1-%d8%af%d9%88%d9%87-%d8%a7%da%93%d8%ae%db%8c%d8%b2%d9%88-%d8%a7%da%93%db%8c%da%a9%d9%88%d8%8c-%d8%a7%d9%82%d8%aa/",
+  "https://shamshadnews.com/%d9%84%d9%87-%d9%87%d8%b1%d8%a7%d8%aa%d9%87-%d8%af-%d8%b5%d9%86%d8%b9%d8%aa%d9%8a-%d8%a7%d9%88-%da%a9%d8%b1%d9%86%db%8c%d8%b2%d9%88-%d8%aa%d9%88%da%a9%d9%88-%d8%b5%d8%a7%d8%af%d8%b1%d8%a7%d8%aa/",
+  "https://www.bbc.com/pashto/articles/c34gg5k2px5ko?at_medium=RSS&at_campaign=rss"
  ]
 }
