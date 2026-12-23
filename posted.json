@@ -997,35 +997,11 @@
 "https://www.ariananews.af/ps/%d9%85%d9%84%d9%84-%d9%85%d8%aa%d8%ad%d8%af-%d9%86%d9%85%d8%a7%db%8c%d9%86%d8%af%d9%87-%d9%88%db%8c%da%98%d9%87-%d8%a8%d8%b1%d8%a7%db%8c-%d8%a7%d9%87%d8%af%d8%a7%d9%81-%d8%aa%d9%88%d8%b3%d8%b9%d9%87/",
 "https://shamshadnews.com/%da%86%db%8c%d9%86-%d8%a7%d9%88-%d9%85%d9%86%da%81%d9%86%db%8d-%d8%a7%d8%b3%db%8c%d8%a7-%d9%87%db%90%d9%88%d8%a7%d8%af%d9%88%d9%86%d9%88-%d9%84%d9%87-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7/",
 "https://www.ariananews.af/ps/%d8%a7%d8%b3%d8%b1%d8%a7%d8%a6%db%8c%d9%84-%d8%a8%d9%87-%d8%af-%d8%b3%d9%88%d8%b1%db%8c%db%90-%da%81%db%8c%d9%86%db%90-%d9%86%db%8c%d9%88%d9%84-%d8%b4%d9%88%db%90-%d8%a8%d8%b1%d8%ae%db%90-%d8%a8%db%90/",
-"https://www.bbc.com/pashto/articles/cwlyyledrzelo?at_medium=RSS&at_campaign=rss"
+"https://www.bbc.com/pashto/articles/cwlyyledrzelo?at_medium=RSS&at_campaign=rss",
+"https://shamshadnews.com/%da%a9%d8%a7%d8%a8%d9%84-%d8%aa%d9%87-%d8%af-%d8%a8%d9%87%d8%b1-%d9%85%db%90%d8%b4%d8%aa%d9%88-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%a7%d9%86%d9%88-%d8%ac%d8%b1%da%ab%db%90-%d9%be%d9%86%da%81%d9%87/"
 ],
-"last_run": "2026-12-23T06:56:07.942541+00:00",
+"last_run": "2026-12-23T07:00:23.404799+00:00",
 "titles": [
-[
-"ارمانونه",
-"روپيو",
-"لس",
-"میلیونه",
-"وتلي",
-"وګټلې",
-"پوره",
-"ځوان",
-"څنګه",
-"کوره",
-"کېږي",
-"۲۴"
-],
-[
-"افلاس",
-"خپرونه",
-"روپۍ",
-"میلیونه",
-"هند",
-"وګټلې",
-"ټلویزیوني",
-"ځوان",
-"۱۰"
-],
 [
 "بدخشان",
 "داړلي",
@@ -5217,21 +5193,32 @@
 "نیول",
 "وسپاري",
 "ټرمپ"
+],
+[
+"افغانانو",
+"بهر",
+"جرګې",
+"سفر",
+"لس",
+"مېشتو",
+"ورسېد",
+"ورځنی",
+"پای",
+"پنځه",
+"کابل"
+],
+[
+"افغانانو",
+"بهر",
+"سفر",
+"مېشتو",
+"ورځني",
+"پای",
+"کابل",
+"۱۵"
 ]
 ],
 "log": [
-{
-"t": "2026-12-03T09:52:27.392886+00:00",
-"title": "د افغانستان غوره لیګ د ICC تایید ترلاسه کړ",
-"summary": "د کرېکټ نړیوالې شورا د افغانستان شل‌آوریزه غوره لیګ په رسمي توګه منظور کړ. دغه سیالۍ به د راتلونکې ډسمبر په ۲۷مه نېټه پيل شي، چې د افغان کرېکټ لپاره یو مهم پرمختګ ګڼل کېږي.",
-"img": "https://www.ariananews.af/wp-content/uploads/2026/12/ball.jpg",
-"imgs": [
-"https://www.ariananews.af/wp-content/uploads/2026/12/ball.jpg"
-],
-"source": "اریانا نیوز پښتو",
-"cat": "کرکټ",
-"link": "https://www.ariananews.af/ps/afghanistan-premier-league-receives-official-icc-approval-set-to-begin-december-27/"
-},
 {
 "t": "2026-12-03T10:17:05.373541+00:00",
 "title": "په هېواد کې د اورښتونو او طبیعي پېښو اټکل شوی",
@@ -7225,10 +7212,30 @@
 "source": "اریانا نیوز پښتو",
 "cat": "نړۍ",
 "link": "https://www.ariananews.af/ps/%d8%a7%d8%b3%d8%b1%d8%a7%d8%a6%db%8c%d9%84-%d8%a8%d9%87-%d8%af-%d8%b3%d9%88%d8%b1%db%8c%db%90-%da%81%db%8c%d9%86%db%90-%d9%86%db%8c%d9%88%d9%84-%d8%b4%d9%88%db%90-%d8%a8%d8%b1%d8%ae%db%90-%d8%a8%db%90/"
+},
+{
+"t": "2026-12-23T07:00:23.399363+00:00",
+"title": "کابل ته د بهر مېشتو افغانانو د ۱۵ ورځني سفر پای",
+"summary": "کابل ته د بهر مېشتو افغان افغانانو د استازو پنځلس ورځنی رسمي سفر د بېلابېلو لیدنو او غونډو وروسته پای ته ورسېد. یاد پلاوي په دې موده کې له مسؤلینو سره په بېلابېلو مسایلو خبرې وکړې.",
+"img": "https://shamshadnews.com/wp-content/uploads/2026/12/بهرمېشتو-جرګه.jpg",
+"imgs": [
+"https://shamshadnews.com/wp-content/uploads/2026/12/بهرمېشتو-جرګه.jpg"
+],
+"source": "شمشاد نیوز",
+"cat": "ټولنه",
+"link": "https://shamshadnews.com/%da%a9%d8%a7%d8%a8%d9%84-%d8%aa%d9%87-%d8%af-%d8%a8%d9%87%d8%b1-%d9%85%db%90%d8%b4%d8%aa%d9%88-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%a7%d9%86%d9%88-%d8%ac%d8%b1%da%ab%db%90-%d9%be%d9%86%da%81%d9%87/"
 }
 ],
 "first_seen": {
-"https://www.bbc.com/pashto/articles/cwlyyledrzelo?at_medium=RSS&at_campaign=rss": 1798008717.0528123
+"https://shamshadnews.com/%da%a9%d8%a7%d8%a8%d9%84-%d8%aa%d9%87-%d8%af-%d8%a8%d9%87%d8%b1-%d9%85%db%90%d8%b4%d8%aa%d9%88-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%a7%d9%86%d9%88-%d8%ac%d8%b1%da%ab%db%90-%d9%be%d9%86%da%81%d9%87/": 1798009210.907282
 },
-"last_post_ts": 1798007751.1088243
+"last_post_ts": 1798009223.3993185,
+"fb_queue": [
+{
+"title": "کابل ته د بهر مېشتو افغانانو د ۱۵ ورځني سفر پای",
+"summary": "کابل ته د بهر مېشتو افغان افغانانو د استازو پنځلس ورځنی رسمي سفر د بېلابېلو لیدنو او غونډو وروسته پای ته ورسېد. یاد پلاوي په دې موده کې له مسؤلینو سره په بېلابېلو مسایلو خبرې وکړې.",
+"img": "https://shamshadnews.com/wp-content/uploads/2026/12/بهرمېشتو-جرګه.jpg",
+"source": "شمشاد نیوز"
+}
+]
 }
