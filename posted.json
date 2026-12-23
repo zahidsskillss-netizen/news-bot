@@ -993,33 +993,11 @@
 "https://www.ariananews.af/ps/%d9%be%d9%87-%d9%be%da%a9%d8%aa%db%8c%da%a9%d8%a7-%da%a9%db%90-%d8%af-%d9%87%d9%88%d8%a7%d9%8a%d9%8a-%d8%a8%d8%b1%db%8c%d8%af%d9%88%d9%86%d9%88-%d9%84%d9%87-%da%a9%d8%a8%d9%84%d9%87-%d8%af-%da%9a/",
 "https://shamshadnews.com/%d9%85%d8%aa%d9%82%d9%8a-%d8%a7%d9%88-%d8%a8%d9%87%d8%b1%d8%a7%d9%85%d9%8a-%d9%be%d8%b1-%d8%af%d9%88%d9%87-%d8%a7%da%93%d8%ae%db%8c%d8%b2%d9%88-%d8%a7%da%93%db%8c%da%a9%d9%88%d8%8c-%d8%a7%d9%82%d8%aa/",
 "https://shamshadnews.com/%d8%a7%da%85%da%a9%d8%b2%db%8c-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%a7%d9%86%d9%88-%d9%87%d8%ba%d9%87-%d9%85%d9%87%d8%a7%d9%84-%d8%af-%d8%b3%db%8c%d9%85%db%90-%d8%b1%d9%87%d8%a8%d8%b1%d9%8a-%da%a9%d9%88/",
-"https://shamshadnews.com/%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d9%88-%d8%aa%d8%a7%d8%ac%db%8c%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%da%ab%da%89-%d9%87%d9%88%d8%a7%d9%8a%d9%8a-%d8%af%d9%87%d9%84%db%90/"
+"https://shamshadnews.com/%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d9%88-%d8%aa%d8%a7%d8%ac%db%8c%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%da%ab%da%89-%d9%87%d9%88%d8%a7%d9%8a%d9%8a-%d8%af%d9%87%d9%84%db%90/",
+"https://www.ariananews.af/ps/%d9%85%d9%84%d9%84-%d9%85%d8%aa%d8%ad%d8%af-%d9%86%d9%85%d8%a7%db%8c%d9%86%d8%af%d9%87-%d9%88%db%8c%da%98%d9%87-%d8%a8%d8%b1%d8%a7%db%8c-%d8%a7%d9%87%d8%af%d8%a7%d9%81-%d8%aa%d9%88%d8%b3%d8%b9%d9%87/"
 ],
-"last_run": "2026-12-23T06:11:20.021411+00:00",
+"last_run": "2026-12-23T06:15:33.371665+00:00",
 "titles": [
-[
-"ابراهیمي",
-"اجماع",
-"اخضر",
-"بن",
-"مشر",
-"ناستې",
-"وه",
-"ټاکلو",
-"پښتون",
-"کالیزه",
-"یوه",
-"۲۵مه"
-],
-[
-"بن",
-"مشر",
-"ناستې",
-"ټاکنه",
-"پښتون",
-"کالیزه",
-"۲۵مه"
-],
 [
 "اباد",
 "اسلام",
@@ -5211,25 +5189,35 @@
 "دهلېز",
 "هوايي",
 "هڅې"
+],
+[
+"آسیای",
+"افغانستان",
+"اهداف",
+"برای",
+"تعیین",
+"توسعه",
+"در",
+"متحد",
+"مرکزی",
+"ملل",
+"نماینده",
+"ویژه",
+"پایدار",
+"کرد"
+],
+[
+"آسیای",
+"استازی",
+"افغانستان",
+"متحد",
+"مرکزي",
+"ملل",
+"نوی",
+"وټاکه"
 ]
 ],
 "log": [
-{
-"t": "2026-12-03T08:02:14.131373+00:00",
-"title": "روبیو: د اوکرایین جګړې پراخېدو خطر شته",
-"summary": "د امریکا د بهرنیو چارو وزیر مارکو روبیو خبرداری ورکړی چې د اوکرایین جګړه ښايي نورو هېوادونو ته هم وغځېږي. نوموړي په دې شخړه کې د بې‌پيلوټه الوتکو زیاتېدونکې کارونه او پر ناښکېلو هېوادونو بریدونه د اندېښنې وړ بللي دي.",
-"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/79a5/live/689335c0-ee6d-11f1-b90e-97940d1d4fba.jpg",
-"imgs": [
-"https://ichef.bbci.co.uk/news/1200/branded_pashto/79a5/live/689335c0-ee6d-11f1-b90e-97940d1d4fba.jpg",
-"https://ichef.bbci.co.uk/images/ic/512xn/p0pr0f92.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/426b/live/789f8e40-ee46-11f1-95b3-bff07e36c896.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/605a/live/02601a10-ee46-11f1-a094-5fdc692f3e33.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/49bf/live/635c9800-ee6b-11f1-b90e-97940d1d4fba.jpg.webp"
-],
-"source": "بي بي سي پښتو",
-"cat": "نړۍ",
-"link": "https://www.bbc.com/pashto/articles/cm9q8pldgdjdo?at_medium=RSS&at_campaign=rss"
-},
 {
 "t": "2026-12-03T09:04:39.743602+00:00",
 "title": "ترمپ سوریې ته د امریکايي پوځي مرستو اجازه ورکړه",
@@ -7223,10 +7211,31 @@
 "source": "شمشاد نیوز",
 "cat": "اقتصاد",
 "link": "https://shamshadnews.com/%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d9%88-%d8%aa%d8%a7%d8%ac%db%8c%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%da%ab%da%89-%d9%87%d9%88%d8%a7%d9%8a%d9%8a-%d8%af%d9%87%d9%84%db%90/"
+},
+{
+"t": "2026-12-23T06:15:33.366502+00:00",
+"title": "ملل متحد افغانستان او آسیای مرکزي ته نوی استازی وټاکه",
+"summary": "د ملل متحد سرمنشي انتونیو ګوتریش، قزاقستانی ډیپلومات مارګولان بایموخان د افغانستان او آسیای مرکزي لپاره د دوامدارې پراختیا اهدافو په چارو کې ځانګړی استازی ټاکلی دی. نوموړی به په همدې سیمه کې د ملل متحد د سیمه ییز مرکز د فعالیتونو مشري پر غاړه ولري.",
+"img": "https://www.ariananews.af/wp-content/uploads/2026/12/Diplomat.jpg",
+"imgs": [
+"https://www.ariananews.af/wp-content/uploads/2026/12/Diplomat.jpg"
+],
+"source": "اریانا نیوز پښتو",
+"cat": "نړۍ",
+"link": "https://www.ariananews.af/ps/%d9%85%d9%84%d9%84-%d9%85%d8%aa%d8%ad%d8%af-%d9%86%d9%85%d8%a7%db%8c%d9%86%d8%af%d9%87-%d9%88%db%8c%da%98%d9%87-%d8%a8%d8%b1%d8%a7%db%8c-%d8%a7%d9%87%d8%af%d8%a7%d9%81-%d8%aa%d9%88%d8%b3%d8%b9%d9%87/"
 }
 ],
 "first_seen": {
-"https://www.ariananews.af/ps/%d8%a7%d8%b3%d8%b1%d8%a7%d8%a6%db%8c%d9%84-%d8%a8%d9%87-%d8%af-%d8%b3%d9%88%d8%b1%db%8c%db%90-%da%81%db%8c%d9%86%db%90-%d9%86%db%8c%d9%88%d9%84-%d8%b4%d9%88%db%90-%d8%a8%d8%b1%d8%ae%db%90-%d8%a8%db%90/": 1798005798.220613
+"https://www.ariananews.af/ps/%d8%a7%d8%b3%d8%b1%d8%a7%d8%a6%db%8c%d9%84-%d8%a8%d9%87-%d8%af-%d8%b3%d9%88%d8%b1%db%8c%db%90-%da%81%db%8c%d9%86%db%90-%d9%86%db%8c%d9%88%d9%84-%d8%b4%d9%88%db%90-%d8%a8%d8%b1%d8%ae%db%90-%d8%a8%db%90/": 1798005798.220613,
+"https://www.ariananews.af/ps/%d9%85%d9%84%d9%84-%d9%85%d8%aa%d8%ad%d8%af-%d9%86%d9%85%d8%a7%db%8c%d9%86%d8%af%d9%87-%d9%88%db%8c%da%98%d9%87-%d8%a8%d8%b1%d8%a7%db%8c-%d8%a7%d9%87%d8%af%d8%a7%d9%81-%d8%aa%d9%88%d8%b3%d8%b9%d9%87/": 1798006520.4911692
 },
-"last_post_ts": 1798005296.3503764
+"last_post_ts": 1798006533.3664575,
+"fb_queue": [
+{
+"title": "ملل متحد افغانستان او آسیای مرکزي ته نوی استازی وټاکه",
+"summary": "د ملل متحد سرمنشي انتونیو ګوتریش، قزاقستانی ډیپلومات مارګولان بایموخان د افغانستان او آسیای مرکزي لپاره د دوامدارې پراختیا اهدافو په چارو کې ځانګړی استازی ټاکلی دی. نوموړی به په همدې سیمه کې د ملل متحد د سیمه ییز مرکز د فعالیتونو مشري پر غاړه ولري.",
+"img": "https://www.ariananews.af/wp-content/uploads/2026/12/Diplomat.jpg",
+"source": "اریانا نیوز پښتو"
+}
+]
 }
