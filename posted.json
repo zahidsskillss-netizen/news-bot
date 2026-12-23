@@ -1001,7 +1001,7 @@
 "https://shamshadnews.com/%da%a9%d8%a7%d8%a8%d9%84-%d8%aa%d9%87-%d8%af-%d8%a8%d9%87%d8%b1-%d9%85%db%90%d8%b4%d8%aa%d9%88-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%a7%d9%86%d9%88-%d8%ac%d8%b1%da%ab%db%90-%d9%be%d9%86%da%81%d9%87/",
 "https://www.ariananews.af/ps/kazakhstan-uzbekistan-and-uae-form-joint-working-group-to-develop-trans-afghan-railway/"
 ],
-"last_run": "2026-12-23T07:20:40.298286+00:00",
+"last_run": "2026-12-23T07:24:45.054439+00:00",
 "titles": [
 [
 "بریدونه",
@@ -7233,16 +7233,6 @@
 "link": "https://www.ariananews.af/ps/kazakhstan-uzbekistan-and-uae-form-joint-working-group-to-develop-trans-afghan-railway/"
 }
 ],
-"first_seen": {
-"https://www.ariananews.af/ps/kazakhstan-uzbekistan-and-uae-form-joint-working-group-to-develop-trans-afghan-railway/": 1798009473.2138512
-},
-"last_post_ts": 1798010440.295367,
-"fb_queue": [
-{
-"title": "د ترانس افغان پټلۍ لپاره نوې ګډه کاري ډله جوړه شوه",
-"summary": "قزاقستان، ازبکستان او د متحده عربي اماراتو استازو د ترانس افغان ریل پټلۍ پروژې د پلي کولو او چټکتیا په موخه یو ګډ کاري کمېټه جوړه کړې ده. د قزاقستان د ترانسپورت وزیرې ویلي چې دا ډله به په یادې لارې تمرکز وکړي.",
-"img": "https://www.ariananews.af/wp-content/uploads/2022/07/trans-afghan-railway-1000x600.jpg",
-"source": "اریانا نیوز پښتو"
-}
-]
+"first_seen": {},
+"last_post_ts": 1798010440.295367
 }
