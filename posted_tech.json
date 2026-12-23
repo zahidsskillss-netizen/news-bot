@@ -1518,9 +1518,7 @@
 "first_seen": {
 "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss": 1798029629.7851458,
 "https://9to5google.com/2026/12/23/some-gifts-that-might-be-perfect-for-the-tech-nerd-who-already-has-everything/": 1798033368.478656,
-"https://thenextweb.com/news/anthropic-shares-worst-two-day-drop-nasdaq-100-ai-debt-oracle-openai": 1798034347.46815,
 "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999": 1798034627.680253,
-"https://thenextweb.com/news/nvidia-investments-70bn-148-deals-credit-rating-central-bank-of-ai": 1798034881.6289809,
 "https://www.theverge.com/entertainment/1058313/werwulf-review-robert-eggers": 1798038619.0888896,
 "https://thenextweb.com/news/us-postal-service-cyber-incident-the-cabal-stolen-data-claim": 1798039097.4753199,
 "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now": 1798039818.046485,
@@ -1558,7 +1556,10 @@
 "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/": 1798052043.9834104,
 "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale": 1798052043.9834104,
 "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/": 1798052532.3424563,
-"https://www.gsmarena.com/new_moto_g_leaks_in_officiallooking_image-news-76039.php": 1798052774.2270741
+"https://www.gsmarena.com/new_moto_g_leaks_in_officiallooking_image-news-76039.php": 1798052774.2270741,
+"https://9to5google.com/2026/12/23/lawnchair-16-launcher-update/": 1798053500.2758203,
+"https://thenextweb.com/news/banned-nvidia-chips-alibaba-code-l20d-b300-wsj": 1798053500.2758203,
+"https://thenextweb.com/news/young-jin-cho-roze-ai-fire-forecasting": 1798053500.2758203
 },
 "fb_queue": [
 {
@@ -7741,6 +7742,6 @@
 "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
 }
 ],
-"last_run": "2026-12-23T19:14:16.585552+00:00",
+"last_run": "2026-12-23T19:18:20.276811+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
