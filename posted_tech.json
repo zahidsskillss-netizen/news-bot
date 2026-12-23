@@ -1512,12 +1512,12 @@
 "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
 "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
 "https://www.engadget.com/2355619/netflix-just-dropped-an-action-packed-trailer-for-season-two-of-3-body-problem/",
-"https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+"https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+"https://thenextweb.com/news/fake-ai-agent-skills-skills-sh-jfrog-windows-infostealer"
 ],
 "first_seen": {
 "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss": 1798029629.7851458,
 "https://9to5google.com/2026/12/23/some-gifts-that-might-be-perfect-for-the-tech-nerd-who-already-has-everything/": 1798033368.478656,
-"https://thenextweb.com/news/fidelity-data-breach-uk-finance-australia-asic-woolworths": 1798033616.6185372,
 "https://thenextweb.com/news/anthropic-shares-worst-two-day-drop-nasdaq-100-ai-debt-oracle-openai": 1798034347.46815,
 "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999": 1798034627.680253,
 "https://thenextweb.com/news/nvidia-investments-70bn-148-deals-credit-rating-central-bank-of-ai": 1798034881.6289809,
@@ -1556,7 +1556,8 @@
 "https://thenextweb.com/news/asml-lobby-match-act-servicing-machines-china": 1798051080.2759726,
 "https://thenextweb.com/news/fake-ai-citations-research-papers-cornell-nature-study": 1798051562.4698708,
 "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/": 1798052043.9834104,
-"https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale": 1798052043.9834104
+"https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale": 1798052043.9834104,
+"https://thenextweb.com/news/fake-ai-agent-skills-skills-sh-jfrog-windows-infostealer": 1798052288.5195997
 },
 "fb_queue": [
 {
@@ -7739,6 +7740,6 @@
 "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
 }
 ],
-"last_run": "2026-12-23T18:54:03.984613+00:00",
+"last_run": "2026-12-23T18:58:08.520685+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
