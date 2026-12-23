@@ -1002,31 +1002,11 @@
 "https://www.ariananews.af/ps/kazakhstan-uzbekistan-and-uae-form-joint-working-group-to-develop-trans-afghan-railway/",
 "https://shamshadnews.com/%da%a9%d8%a7%d8%a8%d9%84-%da%9a%d8%a7%d8%b1%db%8c%d8%a7%d9%86-%d8%af-%d8%a8%d8%b1%da%a9%d9%8a-%d9%be%d9%84%d9%87-%d8%af-%da%98%d8%b1-%d9%be%d8%b1%d8%a7%d9%86%db%8c%d8%b3%d8%aa%d9%84%d9%88-%d8%ba%d9%88/",
 "https://www.bbc.com/pashto/articles/c34gg5k2px5ko?at_medium=RSS&at_campaign=rss",
-"https://shamshadnews.com/%d8%af-%d8%a8%d9%84%d8%ae-%d9%85%d8%ad%d9%84%d9%8a-%d8%b1%d8%b3%d9%86%db%8d-%d9%84%d9%87-%d8%ad%da%a9%d9%88%d9%85%d8%aa-%d8%a7%d9%88-%d9%85%d9%84%d8%a7%d8%aa%da%93-%d8%a8%d9%86%d8%b3%d9%bc%d9%88%d9%86/"
+"https://shamshadnews.com/%d8%af-%d8%a8%d9%84%d8%ae-%d9%85%d8%ad%d9%84%d9%8a-%d8%b1%d8%b3%d9%86%db%8d-%d9%84%d9%87-%d8%ad%da%a9%d9%88%d9%85%d8%aa-%d8%a7%d9%88-%d9%85%d9%84%d8%a7%d8%aa%da%93-%d8%a8%d9%86%d8%b3%d9%bc%d9%88%d9%86/",
+"https://shamshadnews.com/%d9%84%d9%87-%d9%87%d8%b1%d8%a7%d8%aa%d9%87-%d8%af-%d8%b5%d9%86%d8%b9%d8%aa%d9%8a-%d8%a7%d9%88-%da%a9%d8%b1%d9%86%db%8c%d8%b2%d9%88-%d8%aa%d9%88%da%a9%d9%88-%d8%b5%d8%a7%d8%af%d8%b1%d8%a7%d8%aa/"
 ],
-"last_run": "2026-12-23T10:42:13.116596+00:00",
+"last_run": "2026-12-23T10:46:25.012198+00:00",
 "titles": [
-[
-"اسرائیلي",
-"الحیة",
-"بریدونو",
-"حماس",
-"خلیل",
-"زوی",
-"غورځنګ",
-"مشر",
-"وتلی",
-"ژوندی"
-],
-[
-"برید",
-"حماس",
-"زوی",
-"صهیونیستي",
-"مشر",
-"ووت",
-"ژوندی"
-],
 [
 "افغانستان",
 "دی",
@@ -5223,21 +5203,26 @@
 "مهمې",
 "ټولو",
 "۲۰۲۶"
+],
+[
+"توکو",
+"سلنه",
+"صادرات",
+"صنعتي",
+"لس",
+"هراته",
+"ډېر",
+"کرنیزو"
+],
+[
+"شوه",
+"صادراتو",
+"لوړه",
+"هرات",
+"کچه"
 ]
 ],
 "log": [
-{
-"t": "2026-12-03T11:09:15.599840+00:00",
-"title": "متقي او د ایکو سرمنشي د اقتصادي اړیکو په پراخه کولو غږیدلي",
-"summary": "د افغانستان د بهرنیو چارو سرپرست وزیر په تهران کې د ایکو له سرمنشي سره کتلي دي. په دې لیدنه کې دواړو لورو پر سیمه‌یزو اقتصادي همکاریو او سوداګریزو اړیکو خبرې اترې کړې دي.",
-"img": "https://www.ariananews.af/wp-content/uploads/2026/12/Muttaqi-Iran-ECO.jpg",
-"imgs": [
-"https://www.ariananews.af/wp-content/uploads/2026/12/Muttaqi-Iran-ECO.jpg"
-],
-"source": "اریانا نیوز پښتو",
-"cat": "سیاست",
-"link": "https://www.ariananews.af/ps/%d8%a7%d9%85%db%8c%d8%b1-%d8%ae%d8%a7%d9%86-%d9%85%d8%aa%d9%82%d9%8a-%d8%a7%d9%88-%d8%af-%d8%a7%db%8c%da%a9%d9%88-%d8%b3%d8%b1%d9%85%d9%86%d8%b4%d9%8a-%d9%be%d8%b1-%d8%b3%db%8c%d9%85%d9%87/"
-},
 {
 "t": "2026-12-03T11:33:05.942108+00:00",
 "title": "متقي او عراقچي د اړیکو پراخولو غوښتنه وکړه",
@@ -7236,8 +7221,30 @@
 "source": "بي بي سي پښتو",
 "cat": "ټکنالوژي",
 "link": "https://www.bbc.com/pashto/articles/c34gg5k2px5ko?at_medium=RSS&at_campaign=rss"
+},
+{
+"t": "2026-12-23T10:46:25.007206+00:00",
+"title": "هرات کې د صادراتو کچه لوړه شوه",
+"summary": "د هرات ولايت چارواکي وایي چې د دې ولايت له لارې بهرنیو هېوادونو ته د صنعتي او کرنیزو توکو صادرات لس سلنه زیات شوي دي. دغه پرمختګ د سوداګرۍ په برخه کې د کورنیو تولیداتو د ودې ښکارندويي کوي.",
+"img": "https://shamshadnews.com/wp-content/uploads/2026/12/هرات.jpg",
+"imgs": [
+"https://shamshadnews.com/wp-content/uploads/2026/12/هرات.jpg"
+],
+"source": "شمشاد نیوز",
+"cat": "اقتصاد",
+"link": "https://shamshadnews.com/%d9%84%d9%87-%d9%87%d8%b1%d8%a7%d8%aa%d9%87-%d8%af-%d8%b5%d9%86%d8%b9%d8%aa%d9%8a-%d8%a7%d9%88-%da%a9%d8%b1%d9%86%db%8c%d8%b2%d9%88-%d8%aa%d9%88%da%a9%d9%88-%d8%b5%d8%a7%d8%af%d8%b1%d8%a7%d8%aa/"
 }
 ],
-"first_seen": {},
-"last_post_ts": 1798015417.4187405
+"first_seen": {
+"https://shamshadnews.com/%d9%84%d9%87-%d9%87%d8%b1%d8%a7%d8%aa%d9%87-%d8%af-%d8%b5%d9%86%d8%b9%d8%aa%d9%8a-%d8%a7%d9%88-%da%a9%d8%b1%d9%86%db%8c%d8%b2%d9%88-%d8%aa%d9%88%da%a9%d9%88-%d8%b5%d8%a7%d8%af%d8%b1%d8%a7%d8%aa/": 1798022775.0273588
+},
+"last_post_ts": 1798022785.0071676,
+"fb_queue": [
+{
+"title": "هرات کې د صادراتو کچه لوړه شوه",
+"summary": "د هرات ولايت چارواکي وایي چې د دې ولايت له لارې بهرنیو هېوادونو ته د صنعتي او کرنیزو توکو صادرات لس سلنه زیات شوي دي. دغه پرمختګ د سوداګرۍ په برخه کې د کورنیو تولیداتو د ودې ښکارندويي کوي.",
+"img": "https://shamshadnews.com/wp-content/uploads/2026/12/هرات.jpg",
+"source": "شمشاد نیوز"
+}
+]
 }
