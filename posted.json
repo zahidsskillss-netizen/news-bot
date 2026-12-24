@@ -1019,33 +1019,11 @@
 "https://shamshadnews.com/%d9%85%d9%84%da%ab%d8%b1%d9%8a-%d9%85%d9%84%d8%aa%d9%88%d9%86%d9%87-%d9%be%d9%87-%db%b2%db%b0%db%b2%db%b7-%da%a9%d8%a7%d9%84-%d8%a8%d9%87-%d9%84%d9%87-%d9%87%d8%b1%d9%88-%d8%af%d8%b1%db%90%db%8c/",
 "https://www.bbc.com/pashto/articles/c95yymlp25zno?at_medium=RSS&at_campaign=rss",
 "https://www.ariananews.af/ps/afghan-airstrike-on-joint-pakistani-intelligence-center-in-north-waziristan-kabul-reports-complete-destruction-of-the-facility/",
-"https://shamshadnews.com/%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%aa%d9%87-%d8%af-%d8%a7%d9%88%d8%b2%d8%a8%db%90%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d8%b5%d8%a7%d8%af%d8%b1%d8%a7%d8%aa-%d8%af%d9%88%d9%87-%d9%85/"
+"https://shamshadnews.com/%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%aa%d9%87-%d8%af-%d8%a7%d9%88%d8%b2%d8%a8%db%90%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d8%b5%d8%a7%d8%af%d8%b1%d8%a7%d8%aa-%d8%af%d9%88%d9%87-%d9%85/",
+"https://shamshadnews.com/%d8%a7%d8%b1%d8%ba%d9%86%d8%af%d8%a7%d8%a8-%d8%b3%db%8c%d9%86%d8%af-%d8%af-%d9%87%d9%84%d9%85%d9%86%d8%af-%d9%be%d9%87-%d8%a8%d8%b3%d8%aa-%da%a9%d9%84%d8%a7-%da%a9%db%90-%d8%af-%d8%ae%d9%84%da%a9/"
 ],
-"last_run": "2026-12-24T10:32:39.077832+00:00",
+"last_run": "2026-12-24T10:36:51.548647+00:00",
 "titles": [
-[
-"استولو",
-"اعلان",
-"امنیت",
-"بشپړتیا",
-"حاکمیت",
-"ساتنې",
-"سرتېرو",
-"سعودي",
-"عرب",
-"ملي",
-"وکړ",
-"پاکستان",
-"ځمکنۍ"
-],
-[
-"استوي",
-"سرتېري",
-"سعودي",
-"عرب",
-"پاکستان",
-"پوځی"
-],
 [
 "افغانانو",
 "برید",
@@ -5243,25 +5221,31 @@
 "میلیارده",
 "ورسېدل",
 "ډالرو"
+],
+[
+"ارغنداب",
+"بست",
+"جرېبه",
+"خلکو",
+"سلګونه",
+"سیند",
+"هلمند",
+"وړي",
+"ځمکې",
+"کلا",
+"کورونه"
+],
+[
+"ارغنداب",
+"سیند",
+"هلمند",
+"ویجاړ",
+"ځمکې",
+"کورونه",
+"کړل"
 ]
 ],
 "log": [
-{
-"t": "2026-12-03T16:45:41.743684+00:00",
-"title": "الجزایر کې د ماشومانو د لمانځه کمپاین په سر خبریالې ته د بند غوښتنه",
-"summary": "په الجزایر کې یوې خبریالې د ماشومانو د سهار لمانځه ته د هڅونې د کمپاین او د ملا امامانو په اړه انتقادي نظر څرګند کړی و. د همدې مسلې په ترڅ کې څارنوالانو د نومبر په ۲۹مه د دغې خبریالې لپاره د دوو کلونو بند سزا غوښتنه کړې ده.",
-"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/9e4f/live/98dcc310-eefc-11f1-99a1-253766e7ad8b.jpg",
-"imgs": [
-"https://ichef.bbci.co.uk/news/1200/branded_pashto/9e4f/live/98dcc310-eefc-11f1-99a1-253766e7ad8b.jpg",
-"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/9e4f/live/98dcc310-eefc-11f1-99a1-253766e7ad8b.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/a7f5/live/8323b5a0-ef25-11f1-a094-5fdc692f3e33.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/c402/live/ce05c980-eef5-11f1-a094-5fdc692f3e33.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/79a5/live/689335c0-ee6d-11f1-b90e-97940d1d4fba.jpg.webp"
-],
-"source": "بي بي سي پښتو",
-"cat": "نړۍ",
-"link": "https://www.bbc.com/pashto/articles/cmz9dvgyzxgxo?at_medium=RSS&at_campaign=rss"
-},
 {
 "t": "2026-12-04T05:58:49.350253+00:00",
 "title": "تهران کې د اکو غونډه؛ د ایران اقتصادي هیلې",
@@ -7248,8 +7232,31 @@
 "source": "شمشاد نیوز",
 "cat": "اقتصاد",
 "link": "https://shamshadnews.com/%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%aa%d9%87-%d8%af-%d8%a7%d9%88%d8%b2%d8%a8%db%90%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d8%b5%d8%a7%d8%af%d8%b1%d8%a7%d8%aa-%d8%af%d9%88%d9%87-%d9%85/"
+},
+{
+"t": "2026-12-24T10:36:51.543499+00:00",
+"title": "هلمند کې د ارغنداب سیند ځمکې او کورونه ویجاړ کړل",
+"summary": "د هلمند ولایت ځینې اوسېدونکي وايي چې د ارغنداب سیند اوبه د دوی کورونو ته رسېدلې او سلګونه جريبه ځمکې یې تر اوبو لاندې کړې دي. د دغه سیند د څپو له امله ځینې استوګنیز کورونه هم نړېدلي او سیمه ییز خلک له جدي خطر سره مخ دي.",
+"img": "https://shamshadnews.com/wp-content/uploads/2026/12/ارغنداب-سیند.jpg",
+"imgs": [
+"https://shamshadnews.com/wp-content/uploads/2026/12/ارغنداب-سیند.jpg"
+],
+"source": "شمشاد نیوز",
+"cat": "ټولنه",
+"link": "https://shamshadnews.com/%d8%a7%d8%b1%d8%ba%d9%86%d8%af%d8%a7%d8%a8-%d8%b3%db%8c%d9%86%d8%af-%d8%af-%d9%87%d9%84%d9%85%d9%86%d8%af-%d9%be%d9%87-%d8%a8%d8%b3%d8%aa-%da%a9%d9%84%d8%a7-%da%a9%db%90-%d8%af-%d8%ae%d9%84%da%a9/"
 }
 ],
-"first_seen": {},
-"last_post_ts": 1798104189.1116033
+"first_seen": {
+"https://shamshadnews.com/%d8%a7%d8%b1%d8%ba%d9%86%d8%af%d8%a7%d8%a8-%d8%b3%db%8c%d9%86%d8%af-%d8%af-%d9%87%d9%84%d9%85%d9%86%d8%af-%d9%be%d9%87-%d8%a8%d8%b3%d8%aa-%da%a9%d9%84%d8%a7-%da%a9%db%90-%d8%af-%d8%ae%d9%84%da%a9/": 1798108600.597455,
+"https://www.ariananews.af/ps/%d8%af%d9%81%d8%a7%d8%b9-%d9%88%d8%b2%d8%a7%d8%b1%d8%aa-%d9%be%d9%87-%d8%b4%d9%85%d8%a7%d9%84%d9%8a-%d9%88%d8%b2%db%8c%d8%b1%d8%b3%d8%aa%d8%a7%d9%86-%da%a9%db%90-%d8%af-%d9%be%d8%a7%da%a9%d8%b3%d8%aa/": 1798108600.597455
+},
+"last_post_ts": 1798108611.5434585,
+"fb_queue": [
+{
+"title": "هلمند کې د ارغنداب سیند ځمکې او کورونه ویجاړ کړل",
+"summary": "د هلمند ولایت ځینې اوسېدونکي وايي چې د ارغنداب سیند اوبه د دوی کورونو ته رسېدلې او سلګونه جريبه ځمکې یې تر اوبو لاندې کړې دي. د دغه سیند د څپو له امله ځینې استوګنیز کورونه هم نړېدلي او سیمه ییز خلک له جدي خطر سره مخ دي.",
+"img": "https://shamshadnews.com/wp-content/uploads/2026/12/ارغنداب-سیند.jpg",
+"source": "شمشاد نیوز"
+}
+]
 }
