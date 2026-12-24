@@ -2043,16 +2043,13 @@
 "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTl9yQ1YtZGcwQXJIV0JUQ3prVjlndVFTaGtUbXRsTUYzRUM5cl9mYnVMU1otLWlBQTUwNVdLTHhxd2wybnYwalFIaWtiZG5pSms3QkJyeWJjTnlxdjluN2ZmSE9mQzZwRkFva0VESWVJTDVkTFpNWDFpT2FBSVlyenBJYzZmTnhrbHRNbDdxRWJUVUprV0ZXUVZ5ZkLSAaoBQVVfeXFMTnpjRElkNGFnZEJVVVp4SFlMWjEzYlNDdGNxV1h1X2Z0NFc0eTR4ZEQ0LXpRa0NlMVFfZHpFcnlIMEJ6VnpNQ2g5NllZelMzWEFUX1lHRUJJd2FJbHp3b19RbE5rRUI3M3IxNVRXSFVOZHk5cHhfaksxZ0trUGhqSGF5QkFwZmx4d2sxdTAxQ3NyM0RwcHNWaV9fOTNRVVppcjJfRUNEWkdudXc?oc=5",
 "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUGszQUN1alZBN3NNOUNjdkhIT05UeTNnQzAxRWNzdUp3M3hzc0JEYUo2Y21wUTVIckZsaC1nb2Q0cDhrZ25PUGF4TUo3b3pSOHNCeVAtZUFJNmJEcEE2aDJCaUhGSlZuRDI3QTFsWFN4UHhSakxvVld4emhPODdPYg?oc=5",
 "https://www.wisden.com/cricket-news/wisden-womens-cricket-weekly-podcast-sarah-glenn-england-contract-wbbl",
-"https://www.crictracker.com/cricket-news/india-womens-team-visits-consulate-general-in-johannesburg-ahead-of-t20i-series-9399/"
+"https://www.crictracker.com/cricket-news/india-womens-team-visits-consulate-general-in-johannesburg-ahead-of-t20i-series-9399/",
+"https://www.crictracker.com/cricket-news/jack-clayton-discusses-india-tour-preparations-ahead-of-boxing-day-test-0775/"
 ],
-"first_seen": {},
-"fb_queue": [
-{
-"title": "راوي شاستري مېچل مارش ته خبرداری ورکړ",
-"summary": "د هند کرکټ ملي لوبډلې پخواني روزونکي راوي شاستري اسټرالیایي آلراونډر مېچل مارش ته په کلکه خبرداری ورکړی دی. دا خبرداری وروسته له هغې ورکړل شو چې مارش په پاکستان غوره لیګ (پي‌اېس‌اېل) کې د حیدراباد کینګزمین ټیم سره یو تر ټولو ریکارډ جوړوونکی درې کلن قرارداد لاسلیک کړ. شاستري له نوموړي غوښتي چې په آی‌پي‌اېل کې د ګډون پر ځای دې خپلو نورو لومړیتوبونو ته پاملرنه وکړي. د دې غټ قرارداد په تر لاسه کولو سره مارش اوس په پي‌اېس‌اېل کې تر ټولو ډېرې پېسې ګټونکي لوبغاړي شو. د یادونې وړ ده چې د پي‌اېس‌اېل او آی‌پي‌اېل ترمنځ سیالي او د لوبغاړو انتخاب تل د پام وړ موضوع پاتې شوې ده. راوي شاستري په خپلو تازه څرګندونو کې د کرکټ په نړۍ کې د دې ډول لویو مالي پرېکړو پر اغېزو هم رڼا اچولې ده.",
-"img": "https://media.crictracker.com/media/attachments/1777910089741_Mitchel-Marsh-.jpeg",
-"source": "CricTracker"
+"first_seen": {
+"https://www.crictracker.com/cricket-news/jack-clayton-discusses-india-tour-preparations-ahead-of-boxing-day-test-0775/": 1798094997.9023771
 },
+"fb_queue": [
 {
 "title": "د مېلبورن ټیسټ لپاره د سانټنر د لوبېدو په اړه تازه خبر",
 "summary": "د نیوزیلنډ کرکټ لوبډلې سرروزونکي د باکسینګ ډې ټیسټ لپاره د مچل سانټنر د شتون په اړه مهم معلومات شریک کړل. نوموړی د هند پر وړاندې لوبلړۍ کې د شوې پښې د ټپ له امله تر روزنې او روغتیايي څار لاندې و. د یادونې وړ ده چې مخکې سانټنر د مېلبورن لپاره نیوزیلنډي لوبډلې ته هم ورګډ شوی و. د نیوزیلنډ کرکټ بورډ هڅه کوي چې خپلو ټپیانو لوبغاړو ته ژر تر ژره د بېرته راستنېدو زمینه برابره کړي. د دې لوبغاړي په اړه وروستۍ پرېکړه به د لوبې له پيل مخکې وشي. د ټیسټ سیالیو په دې مهم پړاو کې د سانټنر شتون د نیوزیلنډ لپاره ډېر ارزښت لري.",
@@ -2226,34 +2223,16 @@
 "summary": "د سویلي افریقا پخواني لوبمشر ګریم سمیت د آی‌پي‌اېل په ۲۰۲۷ کال سیالیو کې د ځینو بهرنیو لوبغاړو د ناڅاپي شاتګ وروسته د لوبغاړو په قراردادونو کې پر زیات مسؤلیت او رښتینولۍ ټینګار وکړ. هغه وویل چې د لوبو او قراردادونو په برخه کې باید بشپړ روڼتیا او ایمانداري وساتل شي ترڅو د ټیمونو او سیالیو نظم خراب نشي. نوموړي زیاته کړه چې د وروستیو دقیقو پرېکړې او وتنې د فرنچائزونو او لیګ په ګټه نه دي. یاد پخواني لوبغاړي د کرکټ پر مسؤلینو غږ وکړ چې د ورته ستونزو د مخنیوي لپاره دې کلک اصول او قوانین جوړ کړي. د سمیت په خبره، مسلکي لوبغاړي باید خپلو ژمنو ته ژمن پاتې شي او په وخت پرېکړې وکړي.",
 "img": "https://media.crictracker.com/media/attachments/1796046437180_FotoJet-(15)-(1).jpeg",
 "source": "CricTracker"
+},
+{
+"title": "جیک کلیټن د باکسینګ ډې ټیسټ لپاره چمتووالی نیسي",
+"summary": "اووه ویشت کلن چپ لاسی لوبغاړی جیک کلیټن د نیوزیلنډ پر وړاندې د مېلبورن په تاریخي لوبغالي کې د کېدونکې اوونۍ ټیسټ لوبې لپاره خپل تمرینات او چمتووالی روان ساتلی دی. نوموړي په پهرت کې خپله لومړنۍ لوبه کې په زړه پورې سوه او یوه بله غټه نمرې ترلاسه کړې وې، خو په اډیلېډ کې یې په دواړو اننگزونو کې کمې نمرې تر لاسه کړې. اوس دغه ځوان لوبغاړی هڅه کوي چې په راتلونکې مهمه پنځه ورځنۍ لوبه کې خپلې پخوانۍ تېروتنې سمې کړي او د خپلې لوبډلې لپاره ښه وځلېږي. د اسټرالیا کرکټ حلقې او مینه وال تمه لري چې نوموړی به د مېلبورن په پچ کې د نیوزیلنډ د لتاړولو لپاره اغېزمن ثابت شي. د دې لوبې لپاره د دواړو لورو تر منځ بشپړ چمتووالی روان دی او لوبغاړي د سخت تمرین په حال کې دي.",
+"img": "https://media.crictracker.com/media/attachments/1796796483245_FotoJet-(1).jpeg",
+"source": "CricTracker"
 }
 ],
-"last_post_ts": 1798092966.0386534,
+"last_post_ts": 1798095012.9233193,
 "titles": [
-[
-"100",
-"India",
-"ODIs",
-"against",
-"become",
-"cricket",
-"first",
-"international",
-"opponent",
-"single",
-"team",
-"win"
-],
-[
-"بریاوو",
-"جوړ",
-"ریکارډ",
-"لوبډله",
-"هند",
-"ورځنیو",
-"یوه",
-"۱۰۰"
-],
 [
 "Jaiswal",
 "Kumar",
@@ -6406,21 +6385,30 @@
 "غوښتنه",
 "پي",
 "ګریم"
+],
+[
+"Boxing",
+"Clayton",
+"Day",
+"India",
+"Jack",
+"Test",
+"ahead",
+"discusses",
+"preparations",
+"tour"
+],
+[
+"باکسینګ",
+"جیک",
+"نیسي",
+"ټیسټ",
+"چمتووالی",
+"ډې",
+"کلیټن"
 ]
 ],
 "log": [
-{
-"t": "2026-12-18T12:39:55.092170+00:00",
-"title": "ګ્લેن مېکسویل سټارز ته بریا ورکړه",
-"summary": "د مېلبورن سټارز لوبډلې په یوه خورا نندارېزه او سخته لوبه کې د ګ્લેن مېکسویل د زړه پورې نیمه‌سچرې په مرسته خپله موخه پوره کړه. په لومړۍ پاڼۍ کې، د پیټر سیډل اغېزمن توپ اچونه چې په ۲۸ منډو یې یوه وېکټ واخیسته، د اډلایډ سټارک په وړاندې یې د لوبډلې مخه ونیوله. د سټارک لپاره مېکېنزي هاروي په ۳۳ توپونو ۴۸ منډې جوړې کړې او خپلې لوبډلې ته یې د ۱۵۵ منډو هدف کېښود. خو په ځواب کې، سټارز لوبډلې د پنځو وېکټو په زیان سره په بریالیتوب سره دا هدف بشپړ کړ او د سیالۍ سر ته ورسېدل. دا لوبه د دواړو لورو ترمنځ د لوړې کچې سیالي وه چې نندارچیان یې خوښ کړل. پایله د مېلبورن سټارز په بریا پای ته ورسېده.",
-"img": "http://p.imgci.com/db/PICTURES/CMS/426800/426861.jpg",
-"imgs": [
-"http://p.imgci.com/db/PICTURES/CMS/426800/426861.jpg"
-],
-"source": "ESPNcricinfo",
-"cat": "کرکټ",
-"link": "https://www.cricinfo.com/ci/content/story/1567579.html?ex_cid=OTC-RSS"
-},
 {
 "t": "2026-12-18T13:13:15.015655+00:00",
 "title": "رغوشي له سټوکس سره پر لوبو خوښ دی",
@@ -8459,9 +8447,23 @@
 "source": "CricTracker",
 "cat": "کرکټ",
 "link": "https://www.crictracker.com/cricket-news/there-has-to-be-integrity-graeme-smith-on-late-ipl-2027-withdrawals-7019/"
+},
+{
+"t": "2026-12-24T06:50:12.923359+00:00",
+"title": "جیک کلیټن د باکسینګ ډې ټیسټ لپاره چمتووالی نیسي",
+"summary": "اووه ویشت کلن چپ لاسی لوبغاړی جیک کلیټن د نیوزیلنډ پر وړاندې د مېلبورن په تاریخي لوبغالي کې د کېدونکې اوونۍ ټیسټ لوبې لپاره خپل تمرینات او چمتووالی روان ساتلی دی. نوموړي په پهرت کې خپله لومړنۍ لوبه کې په زړه پورې سوه او یوه بله غټه نمرې ترلاسه کړې وې، خو په اډیلېډ کې یې په دواړو اننگزونو کې کمې نمرې تر لاسه کړې. اوس دغه ځوان لوبغاړی هڅه کوي چې په راتلونکې مهمه پنځه ورځنۍ لوبه کې خپلې پخوانۍ تېروتنې سمې کړي او د خپلې لوبډلې لپاره ښه وځلېږي. د اسټرالیا کرکټ حلقې او مینه وال تمه لري چې نوموړی به د مېلبورن په پچ کې د نیوزیلنډ د لتاړولو لپاره اغېزمن ثابت شي. د دې لوبې لپاره د دواړو لورو تر منځ بشپړ چمتووالی روان دی او لوبغاړي د سخت تمرین په حال کې دي.",
+"img": "https://media.crictracker.com/media/attachments/1796796483245_FotoJet-(1).jpeg",
+"imgs": [
+"https://media.crictracker.com/media/attachments/1796796483245_FotoJet-(1).jpeg",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75",
+"https://media.crictracker.com/web/small/media/attachments/1782746041115_FotoJet---2026-06-29T204047.webp"
+],
+"source": "CricTracker",
+"cat": "کرکټ",
+"link": "https://www.crictracker.com/cricket-news/jack-clayton-discusses-india-tour-preparations-ahead-of-boxing-day-test-0775/"
 }
 ],
-"last_run": "2026-12-24T06:45:47.185908+00:00",
+"last_run": "2026-12-24T06:50:12.930796+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
