@@ -1027,7 +1027,7 @@
 "https://www.ariananews.af/ps/deadly-blast-at-funeral-gathering-in-khyber-pakhtunkhwa-kills-at-least-10-injures-12/",
 "https://www.bbc.com/pashto/articles/cm799z75xe9yo?at_medium=RSS&at_campaign=rss"
 ],
-"last_run": "2026-12-24T13:38:54.499858+00:00",
+"last_run": "2026-12-24T13:42:59.391327+00:00",
 "titles": [
 [
 "افغانیو",
@@ -7252,16 +7252,6 @@
 "link": "https://www.bbc.com/pashto/articles/cm799z75xe9yo?at_medium=RSS&at_campaign=rss"
 }
 ],
-"first_seen": {
-"https://www.bbc.com/pashto/articles/cm799z75xe9yo?at_medium=RSS&at_campaign=rss": 1798119524.0818305
-},
-"last_post_ts": 1798119534.494555,
-"fb_queue": [
-{
-"title": "د امریکا او چین ترمنځ پر سوداګریز اوربند هوکړه",
-"summary": "واشنګټن او بېجینګ پرېکړه کړې چې د راتلونکو شپږو میاشتو لپاره خپلمنځي سوداګریز اختلافات او ترینګلتیاوې کمې کړي. دا پرمختګ په داسې حال کې شوی چې ډونلډ ټرامب د امریکايي چپلو پر صادراتو د سختو بندیزونو لګولو پلان تر کار لاندې لري، کوم چې د چین کلک غبرګون یې پارولی دی.",
-"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
-"source": "بي بي سي پښتو"
-}
-]
+"first_seen": {},
+"last_post_ts": 1798119534.494555
 }
