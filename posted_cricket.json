@@ -2076,10 +2076,11 @@
 "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX0d4XzMzbFlTQUhGNEVUcGgxbnFzWUNuNW1adlFsV1lTSWtxX0tkeHU1MnA5LWFqeFkydnRFNnJ5bGZFSjREanZvQWkyTVd0QTFJbC1zc1c0LUxCSnpqWG1tRGMySWw5eEpmcHNTX3FUcWRBdkwxTkZ0VExmbEY3UHBRVGlEREkyN2FpdkJGMHo2UEtJbW5xbm9KcUhvOGJHcjgxSGw3ZmtDZ9IBrwFBVV95cUxOLXRQRk1iY0dPc3ZUZjg5MXlBNHh1N1lSRmJfVmNxcnVJWUxNdGo1VS1MZllvMXZJMm52VTk1aHpscG1jd3FJY3JBek5mNVRZWVJwRWtlNUo4T3Q0UjBhSmVGVE84aXoybURuSFZFbmpwLXZ3SWoxSnAtUGhpM2VHRVlwSG4wTnh4elNVWUZJd0x1c3VFN0s0YkV5a0VFdkpicHBBSDZBRHUzNjJpaF80?oc=5",
 "https://www.crictracker.com/cricket-news/matt-renshaw-suffers-hamstring-injury-misses-third-test-against-new-zealand-1608/",
 "https://www.bbc.co.uk/sport/cricket/articles/ck0eenxq137jo?at_medium=RSS&at_campaign=rss",
-"https://www.bbc.co.uk/sport/cricket/scorecard/e-237266?at_medium=RSS&at_campaign=rss"
+"https://www.bbc.co.uk/sport/cricket/scorecard/e-237266?at_medium=RSS&at_campaign=rss",
+"https://www.cricinfo.com/ci/content/story/1568231.html?ex_cid=OTC-RSS"
 ],
 "first_seen": {
-"https://www.bbc.co.uk/sport/cricket/scorecard/e-237266?at_medium=RSS&at_campaign=rss": 1798117743.5339837
+"https://www.cricinfo.com/ci/content/story/1568231.html?ex_cid=OTC-RSS": 1798117987.3036785
 },
 "fb_queue": [
 {
@@ -8506,7 +8507,7 @@
 "link": "https://www.crictracker.com/cricket-news/for-a-league-that-gives-hair-dryer-venkatesh-prasad-takes-brutal-dig-at-psl-amid-multi-million-overseas-player-deals-6002/"
 }
 ],
-"last_run": "2026-12-24T13:09:03.534398+00:00",
+"last_run": "2026-12-24T13:13:07.327087+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
