@@ -2087,9 +2087,12 @@
 "https://www.bbc.co.uk/iplayer/episode/m0033hjn?at_mid=lFkHAWY4c2&at_campaign=Cracking_Job_Gromit_Aardman_at_50&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033hjn&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Cracking_Job_Gromit_Aardman_at_50&at_bbc_team=BBC",
 "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUFpuYVBlOHZ6OU93ZVJyWjRWdkZwcVZ3ZVhxczBxcDJwczZSd1hhY1Rwd2pXQ1p2dVppR3hvclpMVC1ZU1NINDNuT2lhZnRLLWRMaTBlRDc3MnhsdUhQVXpjM09qSjloT3ZnaTBmeFFFQzJzZjAzLXBvZmNFYjVuTEJPckZyejRfMUNHQk84Sm43MDJDOERiUUJyZnFYanFPMTJhc2lxbHJIYTlOZmFTOXRpOXJxN3ZZeGV0RU5vakNqalliUjIyZTlQTUJSS0RfTU5uamJn?oc=5",
 "https://www.crictracker.com/cricket-appeal/top-5-indian-cricketers-who-had-a-breakthrough-year-in-2026/",
-"https://www.crictracker.com/cricket-appeal/worst-11-of-2026-players-who-had-a-disappointing-year/"
+"https://www.crictracker.com/cricket-appeal/worst-11-of-2026-players-who-had-a-disappointing-year/",
+"https://www.crictracker.com/cricket-appeal/top-5-biggest-selection-surprises-in-indian-cricket-in-2026/"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.crictracker.com/cricket-appeal/top-5-biggest-selection-surprises-in-indian-cricket-in-2026/": 1798125340.9365034
+},
 "fb_queue": [
 {
 "title": "په شل اوریزو لوبو کې تر ټولو ډېرې بریاوې لرونکې لوبډلې",
@@ -8497,7 +8500,7 @@
 "link": "https://www.crictracker.com/cricket-appeal/worst-11-of-2026-players-who-had-a-disappointing-year/"
 }
 ],
-"last_run": "2026-12-24T15:11:33.329061+00:00",
+"last_run": "2026-12-24T15:15:51.394513+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
