@@ -1599,7 +1599,6 @@
 ],
 "first_seen": {
 "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/": 1798113908.6567664,
-"https://thenextweb.com/news/us-china-trade-truce-july-2027-chip-bill": 1798114147.016835,
 "https://thenextweb.com/news/microsoft-ai-agent-attack-30-dollars-hacker-chats": 1798114887.5988595,
 "https://thenextweb.com/news/openai-resumes-eim-1-goal-drift-report": 1798114887.5988595,
 "https://thenextweb.com/news/flock-executives-dismissed-police-misuse-warnings": 1798115384.6445923,
@@ -1614,7 +1613,8 @@
 "https://www.gsmarena.com/vivo_15000_mah_smartphone_battery_development-news-76050.php": 1798119292.0108502,
 "https://www.engadget.com/2356219/fcc-bans-imports-and-sales-of-rebranded-dji-drones-and-cameras/": 1798121036.0159125,
 "https://www.gsmarena.com/oppo_a7_ultra_goes_official_with_a_12000mah_battery-news-76051.php": 1798121036.0159125,
-"https://thenextweb.com/news/roblox-texas-settlement-75-million-child-safety": 1798121277.7163713
+"https://thenextweb.com/news/roblox-texas-settlement-75-million-child-safety": 1798121277.7163713,
+"https://thenextweb.com/news/openai-compute-bill-90-billion-2027-ipo": 1798122499.079677
 },
 "fb_queue": [
 {
@@ -7777,6 +7777,6 @@
 "link": "https://www.engadget.com/2356082/popular-tablets-losing-software-support-2027/"
 }
 ],
-"last_run": "2026-12-24T14:24:17.244071+00:00",
+"last_run": "2026-12-24T14:28:19.080187+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
