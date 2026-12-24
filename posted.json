@@ -1020,30 +1020,11 @@
 "https://www.bbc.com/pashto/articles/c95yymlp25zno?at_medium=RSS&at_campaign=rss",
 "https://www.ariananews.af/ps/afghan-airstrike-on-joint-pakistani-intelligence-center-in-north-waziristan-kabul-reports-complete-destruction-of-the-facility/",
 "https://shamshadnews.com/%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%aa%d9%87-%d8%af-%d8%a7%d9%88%d8%b2%d8%a8%db%90%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d8%b5%d8%a7%d8%af%d8%b1%d8%a7%d8%aa-%d8%af%d9%88%d9%87-%d9%85/",
-"https://shamshadnews.com/%d8%a7%d8%b1%d8%ba%d9%86%d8%af%d8%a7%d8%a8-%d8%b3%db%8c%d9%86%d8%af-%d8%af-%d9%87%d9%84%d9%85%d9%86%d8%af-%d9%be%d9%87-%d8%a8%d8%b3%d8%aa-%da%a9%d9%84%d8%a7-%da%a9%db%90-%d8%af-%d8%ae%d9%84%da%a9/"
+"https://shamshadnews.com/%d8%a7%d8%b1%d8%ba%d9%86%d8%af%d8%a7%d8%a8-%d8%b3%db%8c%d9%86%d8%af-%d8%af-%d9%87%d9%84%d9%85%d9%86%d8%af-%d9%be%d9%87-%d8%a8%d8%b3%d8%aa-%da%a9%d9%84%d8%a7-%da%a9%db%90-%d8%af-%d8%ae%d9%84%da%a9/",
+"https://www.ariananews.af/ps/%d8%af%d9%81%d8%a7%d8%b9-%d9%88%d8%b2%d8%a7%d8%b1%d8%aa-%d9%be%d9%87-%d8%b4%d9%85%d8%a7%d9%84%d9%8a-%d9%88%d8%b2%db%8c%d8%b1%d8%b3%d8%aa%d8%a7%d9%86-%da%a9%db%90-%d8%af-%d9%be%d8%a7%da%a9%d8%b3%d8%aa/"
 ],
-"last_run": "2026-12-24T10:52:59.129914+00:00",
+"last_run": "2026-12-24T10:57:32.772953+00:00",
 "titles": [
-[
-"افغانانو",
-"برید",
-"بلوچستان",
-"تنه",
-"سکرو",
-"وژل",
-"چارواکي",
-"ډبرو",
-"کاګرو",
-"ګډون۱۱"
-],
-[
-"افغانانو",
-"بلوچستان",
-"وژل",
-"کسان",
-"ګډون",
-"۱۱"
-],
 [
 "غبرګونونه",
 "ملتونه",
@@ -5243,25 +5224,34 @@
 "ځمکې",
 "کورونه",
 "کړل"
+],
+[
+"استخباراتو",
+"برید",
+"دفاع",
+"شمالي",
+"مرکز",
+"هوايي",
+"وزارت",
+"وزیرستان",
+"وکړ",
+"پاکستان",
+"ګډ"
+],
+[
+"استخباراتي",
+"برید",
+"دفاع",
+"شمالي",
+"مرکز",
+"هوايي",
+"وزارت",
+"وزیرستان",
+"وکړ",
+"پاکستان"
 ]
 ],
 "log": [
-{
-"t": "2026-12-04T05:58:49.350253+00:00",
-"title": "تهران کې د اکو غونډه؛ د ایران اقتصادي هیلې",
-"summary": "د اکو سازمان په غونډه کې چې د افغانستان، تاجکستان او پاکستان استازي هم په‌کې دي، ایران تمه لري چې دا ناسته به د اقتصادي بندیزونو په ماتولو کې اغېزمنه تمامه شي. ورمهال، ځینو امریکايي سناتورانو د نویو اقداماتو لپاره چمتووالی ښودلی دی.",
-"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/f1b7/live/b69abd80-efa6-11f1-99a1-253766e7ad8b.jpg",
-"imgs": [
-"https://ichef.bbci.co.uk/news/1200/branded_pashto/f1b7/live/b69abd80-efa6-11f1-99a1-253766e7ad8b.jpg",
-"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/f1b7/live/b69abd80-efa6-11f1-99a1-253766e7ad8b.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/9e4f/live/98dcc310-eefc-11f1-99a1-253766e7ad8b.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/a7f5/live/8323b5a0-ef25-11f1-a094-5fdc692f3e33.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/07ef/live/b3081760-eed6-11f1-a64f-31cf57881c52.jpg.webp"
-],
-"source": "بي بي سي پښتو",
-"cat": "نړۍ",
-"link": "https://www.bbc.com/pashto/articles/ck62pn0ple75o?at_medium=RSS&at_campaign=rss"
-},
 {
 "t": "2026-12-04T07:21:11.969378+00:00",
 "title": "د نړۍ د میلیاردرانو شمېر تاریخي ریکارډ ته ورسېد",
@@ -7244,10 +7234,30 @@
 "source": "شمشاد نیوز",
 "cat": "ټولنه",
 "link": "https://shamshadnews.com/%d8%a7%d8%b1%d8%ba%d9%86%d8%af%d8%a7%d8%a8-%d8%b3%db%8c%d9%86%d8%af-%d8%af-%d9%87%d9%84%d9%85%d9%86%d8%af-%d9%be%d9%87-%d8%a8%d8%b3%d8%aa-%da%a9%d9%84%d8%a7-%da%a9%db%90-%d8%af-%d8%ae%d9%84%da%a9/"
+},
+{
+"t": "2026-12-24T10:57:32.767734+00:00",
+"title": "دفاع وزارت په شمالي وزیرستان کې د پاکستان پر استخباراتي مرکز هوايي برید وکړ",
+"summary": "د ملي دفاع وزارت له لوري په شمالي وزیرستان کې د پاکستان د استخباراتو یو ګډ مرکز تر هوايي برید لاندې راغلی دی. د یاد وزارت د خبرپاڼې پر بنسټ، په دغه برید کې په نښه شوی مرکز په بشپړ ډول له منځه تللی او ویجاړ شوی دی.",
+"img": "https://www.ariananews.af/wp-content/uploads/2026/12/Ministry-of-Defense-MoD.jpg",
+"imgs": [
+"https://www.ariananews.af/wp-content/uploads/2026/12/Ministry-of-Defense-MoD.jpg"
+],
+"source": "اریانا نیوز پښتو",
+"cat": "امنیت",
+"link": "https://www.ariananews.af/ps/%d8%af%d9%81%d8%a7%d8%b9-%d9%88%d8%b2%d8%a7%d8%b1%d8%aa-%d9%be%d9%87-%d8%b4%d9%85%d8%a7%d9%84%d9%8a-%d9%88%d8%b2%db%8c%d8%b1%d8%b3%d8%aa%d8%a7%d9%86-%da%a9%db%90-%d8%af-%d9%be%d8%a7%da%a9%d8%b3%d8%aa/"
 }
 ],
 "first_seen": {
 "https://www.ariananews.af/ps/%d8%af%d9%81%d8%a7%d8%b9-%d9%88%d8%b2%d8%a7%d8%b1%d8%aa-%d9%be%d9%87-%d8%b4%d9%85%d8%a7%d9%84%d9%8a-%d9%88%d8%b2%db%8c%d8%b1%d8%b3%d8%aa%d8%a7%d9%86-%da%a9%db%90-%d8%af-%d9%be%d8%a7%da%a9%d8%b3%d8%aa/": 1798108600.597455
 },
-"last_post_ts": 1798108611.5434585
+"last_post_ts": 1798109852.7676919,
+"fb_queue": [
+{
+"title": "دفاع وزارت په شمالي وزیرستان کې د پاکستان پر استخباراتي مرکز هوايي برید وکړ",
+"summary": "د ملي دفاع وزارت له لوري په شمالي وزیرستان کې د پاکستان د استخباراتو یو ګډ مرکز تر هوايي برید لاندې راغلی دی. د یاد وزارت د خبرپاڼې پر بنسټ، په دغه برید کې په نښه شوی مرکز په بشپړ ډول له منځه تللی او ویجاړ شوی دی.",
+"img": "https://www.ariananews.af/wp-content/uploads/2026/12/Ministry-of-Defense-MoD.jpg",
+"source": "اریانا نیوز پښتو"
+}
+]
 }
