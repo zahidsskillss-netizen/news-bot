@@ -1598,7 +1598,6 @@
 "https://www.engadget.com/2356082/popular-tablets-losing-software-support-2027/"
 ],
 "first_seen": {
-"https://thenextweb.com/news/super-micro-board-export-warnings-2024-nyt": 1798113643.6837184,
 "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/": 1798113908.6567664,
 "https://thenextweb.com/news/us-china-trade-truce-july-2027-chip-bill": 1798114147.016835,
 "https://thenextweb.com/news/microsoft-ai-agent-attack-30-dollars-hacker-chats": 1798114887.5988595,
@@ -1614,7 +1613,8 @@
 "https://www.engadget.com/2355840/techs-biggest-losers-of-2026/": 1798118087.0444446,
 "https://www.gsmarena.com/vivo_15000_mah_smartphone_battery_development-news-76050.php": 1798119292.0108502,
 "https://www.engadget.com/2356219/fcc-bans-imports-and-sales-of-rebranded-dji-drones-and-cameras/": 1798121036.0159125,
-"https://www.gsmarena.com/oppo_a7_ultra_goes_official_with_a_12000mah_battery-news-76051.php": 1798121036.0159125
+"https://www.gsmarena.com/oppo_a7_ultra_goes_official_with_a_12000mah_battery-news-76051.php": 1798121036.0159125,
+"https://thenextweb.com/news/roblox-texas-settlement-75-million-child-safety": 1798121277.7163713
 },
 "fb_queue": [
 {
@@ -7777,6 +7777,6 @@
 "link": "https://www.engadget.com/2356082/popular-tablets-losing-software-support-2027/"
 }
 ],
-"last_run": "2026-12-24T14:03:56.016340+00:00",
+"last_run": "2026-12-24T14:07:57.717060+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
