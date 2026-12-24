@@ -2100,9 +2100,7 @@
 "https://www.cricinfo.com/ci/content/story/1568260.html?ex_cid=OTC-RSS",
 "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdnJBU3o2MUJQWTBHSEVhc3g5ZXhoS0VjSG5DSG1adENLVjd2cUdQVWNZMjZvQldMYWtiMzc0MGZIMEx6M3l5MS1fNndtbEF3THcyVEs3Zk1KaExJRW9SdzBPcmljUVA4MGx1N1IxSGVxSGdxTVR6NFpKNjNqcDlPejBIblQ0S1BVUnlqMUUwU0F3d3pmdjk2TXBMaG1WWmRWR2ZkeVlNRXg2SDRlRnc?oc=5"
 ],
-"first_seen": {
-"https://news.google.com/rss/articles/CBMirgFBVV95cUxNdnJBU3o2MUJQWTBHSEVhc3g5ZXhoS0VjSG5DSG1adENLVjd2cUdQVWNZMjZvQldMYWtiMzc0MGZIMEx6M3l5MS1fNndtbEF3THcyVEs3Zk1KaExJRW9SdzBPcmljUVA4MGx1N1IxSGVxSGdxTVR6NFpKNjNqcDlPejBIblQ0S1BVUnlqMUUwU0F3d3pmdjk2TXBMaG1WWmRWR2ZkeVlNRXg2SDRlRnc?oc=5": 1798136793.2312975
-},
+"first_seen": {},
 "fb_queue": [
 {
 "title": "برایډن کارس ته د ناسم چلند له امله توبیخ",
@@ -8524,7 +8522,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1568260.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-24T18:26:33.695837+00:00",
+"last_run": "2026-12-24T18:30:42.136071+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
