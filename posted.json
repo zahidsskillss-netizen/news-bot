@@ -1016,30 +1016,11 @@
 "https://shamshadnews.com/%d9%85%d9%84%da%ab%d8%b1%d9%88-%d9%85%d9%84%d8%aa%d9%88%d9%86%d9%88-%d9%87%d9%85-%d8%aa%d8%a7%db%8c%db%8c%d8%af-%da%a9%da%93%d9%87-%da%86%db%90-%d9%be%d8%b1-%d9%be%da%a9%d8%aa%db%8c%da%a9%d8%a7-%d8%af/",
 "https://shamshadnews.com/%d8%a8%d8%a7%db%8c%d9%85%d9%88%d8%ae%d8%a7%d9%86-%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d9%88-%d9%85%d9%86%da%81%d9%86%db%8d-%d8%a7%d8%b3%db%8c%d8%a7-%d9%84%d9%be%d8%a7/",
 "https://shamshadnews.com/%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d9%88-%d8%aa%d8%b1%da%a9%d9%85%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a8%d9%87%d8%b1%d9%86%db%8c%d9%88-%da%86%d8%a7%d8%b1%d9%88-%d9%88/",
-"https://shamshadnews.com/%d9%85%d9%84%da%ab%d8%b1%d9%8a-%d9%85%d9%84%d8%aa%d9%88%d9%86%d9%87-%d9%be%d9%87-%db%b2%db%b0%db%b2%db%b7-%da%a9%d8%a7%d9%84-%d8%a8%d9%87-%d9%84%d9%87-%d9%87%d8%b1%d9%88-%d8%af%d8%b1%db%90%db%8c/"
+"https://shamshadnews.com/%d9%85%d9%84%da%ab%d8%b1%d9%8a-%d9%85%d9%84%d8%aa%d9%88%d9%86%d9%87-%d9%be%d9%87-%db%b2%db%b0%db%b2%db%b7-%da%a9%d8%a7%d9%84-%d8%a8%d9%87-%d9%84%d9%87-%d9%87%d8%b1%d9%88-%d8%af%d8%b1%db%90%db%8c/",
+"https://www.bbc.com/pashto/articles/c95yymlp25zno?at_medium=RSS&at_campaign=rss"
 ],
-"last_run": "2026-12-24T07:55:24.760368+00:00",
+"last_run": "2026-12-24T07:59:36.823919+00:00",
 "titles": [
-[
-"خاطرو",
-"خپلو",
-"درې",
-"دی",
-"شیطان",
-"فرانسېس",
-"لیدلی",
-"ما",
-"پاپ",
-"ځله"
-],
-[
-"دی",
-"شیطان",
-"فرانسېس",
-"لیدلی",
-"مې",
-"پاپ"
-],
 [
 "آیزنکوت",
 "به",
@@ -5238,25 +5219,33 @@
 "مرستو",
 "ملتونه",
 "ملګري"
+],
+[
+"باړه",
+"جنازې",
+"خیبر",
+"دي",
+"سیمه",
+"لږ",
+"لږه",
+"مهال",
+"وژل",
+"ټپیان",
+"چاودنه",
+"کسان",
+"ګڼ",
+"۱۲"
+],
+[
+"باړې",
+"جنازه",
+"ووژل",
+"چاودنې",
+"کسان",
+"۱۲"
 ]
 ],
 "log": [
-{
-"t": "2026-12-03T14:32:03.622234+00:00",
-"title": "د ښوونځیو او مدرسو نصاب یو کېږي",
-"summary": "د طالبانو حکومت چارواکو تایید کړې چې له لومړي تر شپږم ټولګي پورې د ښوونځیو او مدرسو نصاب سره یو شوی دی. دغه نوی ګډ نصاب به په راتلونکي تعلیمي کال کې په ټولو مکتبونو او ديني مدرسو کې تطبیق شي. د یاد نصاب د کتابونو چاپولو لپاره هم ضروري بودیجه ځانګړې شوې ده.",
-"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/a7f5/live/8323b5a0-ef25-11f1-a094-5fdc692f3e33.jpg",
-"imgs": [
-"https://ichef.bbci.co.uk/news/1200/branded_pashto/a7f5/live/8323b5a0-ef25-11f1-a094-5fdc692f3e33.jpg",
-"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/a7f5/live/8323b5a0-ef25-11f1-a094-5fdc692f3e33.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/fa9c/live/95967510-ef25-11f1-a094-5fdc692f3e33.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/c402/live/ce05c980-eef5-11f1-a094-5fdc692f3e33.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e3c7/live/78bff200-ef0b-11f1-99b6-a35a62fa4264.jpg.webp"
-],
-"source": "بي بي سي پښتو",
-"cat": "ټولنه",
-"link": "https://www.bbc.com/pashto/articles/c539g4jxz9pxo?at_medium=RSS&at_campaign=rss"
-},
 {
 "t": "2026-12-03T16:02:12.657234+00:00",
 "title": "د پاکستاني بانک ونډو ارزښت ولوېد",
@@ -7247,10 +7236,34 @@
 "source": "شمشاد نیوز",
 "cat": "ټولنه",
 "link": "https://shamshadnews.com/%d9%85%d9%84%da%ab%d8%b1%d9%8a-%d9%85%d9%84%d8%aa%d9%88%d9%86%d9%87-%d9%be%d9%87-%db%b2%db%b0%db%b2%db%b7-%da%a9%d8%a7%d9%84-%d8%a8%d9%87-%d9%84%d9%87-%d9%87%d8%b1%d9%88-%d8%af%d8%b1%db%90%db%8c/"
+},
+{
+"t": "2026-12-24T07:59:36.818771+00:00",
+"title": "د باړې په جنازه کې چاودنې ۱۲ کسان ووژل",
+"summary": "د خیبر پښتونخوا په باړه کې د دوو وژل شویو ځوانانو د جنازې پر مهال چاودنه شوې ده. په دې پېښه کې لږ تر لږه ۱۲ کسان وژل شوي او ۱۵ نور ټپیان دي.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/cdbe/live/394c1950-ff6e-11f1-83aa-1be806eb3ef7.jpg",
+"imgs": [
+"https://ichef.bbci.co.uk/news/1200/branded_pashto/cdbe/live/394c1950-ff6e-11f1-83aa-1be806eb3ef7.jpg",
+"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/cdbe/live/394c1950-ff6e-11f1-83aa-1be806eb3ef7.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/13ba/live/1ecc2910-ff57-11f1-857b-116d6e26972c.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/d38d/live/c8fbb980-fed7-11f1-b462-6bbda1ac84cb.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/103AB/production/_108357466_7244d56c-1338-432b-a255-002885875968.jpg.webp"
+],
+"source": "بي بي سي پښتو",
+"cat": "امنیت",
+"link": "https://www.bbc.com/pashto/articles/c95yymlp25zno?at_medium=RSS&at_campaign=rss"
 }
 ],
 "first_seen": {
 "https://www.bbc.com/pashto/articles/c95yymlp25zno?at_medium=RSS&at_campaign=rss": 1798098924.7601132
 },
-"last_post_ts": 1798097933.5550456
+"last_post_ts": 1798099176.8187263,
+"fb_queue": [
+{
+"title": "د باړې په جنازه کې چاودنې ۱۲ کسان ووژل",
+"summary": "د خیبر پښتونخوا په باړه کې د دوو وژل شویو ځوانانو د جنازې پر مهال چاودنه شوې ده. په دې پېښه کې لږ تر لږه ۱۲ کسان وژل شوي او ۱۵ نور ټپیان دي.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/cdbe/live/394c1950-ff6e-11f1-83aa-1be806eb3ef7.jpg",
+"source": "بي بي سي پښتو"
+}
+]
 }
