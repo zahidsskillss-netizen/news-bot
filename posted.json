@@ -1025,7 +1025,7 @@
 "https://www.ariananews.af/ps/%da%85%d8%a7%d8%b1-%d9%be%d9%87-%d9%be%da%a9%d8%aa%db%8c%da%a9%d8%a7-%da%a9%db%90-%d8%af-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d9%be%d9%88%da%81%d9%8a-%d8%b1%da%98%db%8c%d9%85-%d9%87%d9%88/",
 "https://www.bbc.com/pashto/articles/c6vgg50z9ew0o?at_medium=RSS&at_campaign=rss"
 ],
-"last_run": "2026-12-24T11:55:31.251383+00:00",
+"last_run": "2026-12-24T11:59:34.199870+00:00",
 "titles": [
 [
 "انډونیزیا",
@@ -7253,15 +7253,7 @@
 }
 ],
 "first_seen": {
-"https://www.bbc.com/pashto/articles/c6vgg50z9ew0o?at_medium=RSS&at_campaign=rss": 1798113270.3798113
+"https://www.ariananews.af/ps/deadly-blast-at-funeral-gathering-in-khyber-pakhtunkhwa-kills-at-least-10-injures-12/": 1798113574.199657
 },
-"last_post_ts": 1798113331.2468793,
-"fb_queue": [
-{
-"title": "ملګرو ملتونو لومړنۍ ښځینه سرمنشي وټاکله",
-"summary": "د ګیانا پخوانۍ ډیپلوماته کاترین پولارډ د ملګرو ملتونو د لنډمهالې سرمنشۍ په توګه خپله دنده پیل کړه. د ملګرو ملتونو عمومي اسمبلۍ د چهارشنبې په ورځ د هغې دغه ټاکنه په رسمي توګه تائید کړه، چې په تاریخ کې لومړی ځل دی یوې ښځې ته دا څوکۍ سپارل کېږي.",
-"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/0e27/live/b3085530-ff8f-11f1-857b-116d6e26972c.jpg",
-"source": "بي بي سي پښتو"
-}
-]
+"last_post_ts": 1798113331.2468793
 }
