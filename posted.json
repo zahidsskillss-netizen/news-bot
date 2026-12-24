@@ -1026,33 +1026,11 @@
 "https://www.bbc.com/pashto/articles/c6vgg50z9ew0o?at_medium=RSS&at_campaign=rss",
 "https://www.ariananews.af/ps/deadly-blast-at-funeral-gathering-in-khyber-pakhtunkhwa-kills-at-least-10-injures-12/",
 "https://www.bbc.com/pashto/articles/cm799z75xe9yo?at_medium=RSS&at_campaign=rss",
-"https://www.bbc.com/pashto/articles/ckreez2x295qo?at_medium=RSS&at_campaign=rss"
+"https://www.bbc.com/pashto/articles/ckreez2x295qo?at_medium=RSS&at_campaign=rss",
+"https://www.bbc.com/pashto/articles/cmy44gqxel12o?at_medium=RSS&at_campaign=rss"
 ],
-"last_run": "2026-12-24T17:45:13.422199+00:00",
+"last_run": "2026-12-24T17:49:26.277045+00:00",
 "titles": [
-[
-"افغانیو",
-"شته",
-"قېمتي",
-"میلیونه",
-"نورستان",
-"نژدې",
-"هلته",
-"وپلورل",
-"ډبرې",
-"کومې",
-"۱۰۰"
-],
-[
-"افغانیو",
-"قیمتي",
-"میلیونه",
-"نورستان",
-"نږدې",
-"وپلورل",
-"ډبرې",
-"۱۰۰"
-],
 [
 "ترکیې",
 "دفاعي",
@@ -5254,25 +5232,27 @@
 "سوداګریز",
 "هوکړه",
 "چین"
+],
+[
+"افغانستان",
+"جرمونو",
+"حال",
+"دی",
+"سایبري",
+"مبارزې",
+"نړیواله",
+"وړاندې",
+"څه"
+],
+[
+"افغانستان",
+"انلاین",
+"درغلیو",
+"سوداګره",
+"قرباني"
 ]
 ],
 "log": [
-{
-"t": "2026-12-04T15:12:53.979208+00:00",
-"title": "ایران: تر اوو شرطونو پورې د هرمز تنګی ت تړلی دی",
-"summary": "د ایران د ملي امنیت عالي شورا منشي محسن رضایي ویلي چې د دوی د ۷ شرطونو تر پوره کېدو پورې به د هرمز تنګی تړلی وي. نوموړي د امریکا ولسمشر ډونلډ ټرمپ داسې یو څوک وباله چې د ماتې زړورتیا نه لري.",
-"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/3386/live/8df87b60-efbf-11f1-a094-5fdc692f3e33.jpg",
-"imgs": [
-"https://ichef.bbci.co.uk/news/1200/branded_pashto/3386/live/8df87b60-efbf-11f1-a094-5fdc692f3e33.jpg",
-"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/3386/live/8df87b60-efbf-11f1-a094-5fdc692f3e33.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/4584/live/cd6bc090-e6eb-11f1-838b-c7ffc4ab34eb.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/d5dc/live/e4b8e390-ef6a-11f1-9636-ad2d671f972f.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/4c19/live/c1234400-efbc-11f1-a094-5fdc692f3e33.jpg.webp"
-],
-"source": "بي بي سي پښتو",
-"cat": "نړۍ",
-"link": "https://www.bbc.com/pashto/articles/cqx2xl8gxj4lo?at_medium=RSS&at_campaign=rss"
-},
 {
 "t": "2026-12-05T10:03:35.889751+00:00",
 "title": "د روان کال تر پایه له بانکونو د پیسو ایستلو ټول محدودیتونه پای ته رسېږي",
@@ -7251,8 +7231,34 @@
 "source": "بي بي سي پښتو",
 "cat": "اقتصاد",
 "link": "https://www.bbc.com/pashto/articles/cm799z75xe9yo?at_medium=RSS&at_campaign=rss"
+},
+{
+"t": "2026-12-24T17:49:26.272782+00:00",
+"title": "په افغانستان کې د انلاین درغلیو قرباني شوې سوداګره",
+"summary": "یوې افغان انلاین سوداګرې رسنیو ته ویلي چې انټرنېټي غلو د باور تر لاسه کولو وروسته تر ۲۲ زرو زیاتې افغانۍ ترې غلا کړې دي. یاده سوداګره د خواله رسنیو له لارې جامې او نور توکي پلوري.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/c08b/live/70504bf0-ffb5-11f1-b462-6bbda1ac84cb.jpg",
+"imgs": [
+"https://ichef.bbci.co.uk/news/1200/branded_pashto/c08b/live/70504bf0-ffb5-11f1-b462-6bbda1ac84cb.jpg",
+"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/721a/live/465c77d0-ffb3-11f1-8339-b1ccc0a8b0b9.png.webp",
+"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/a19c/live/4daef0b0-ffb5-11f1-8339-b1ccc0a8b0b9.png.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/8f0d/live/fe4f8c50-ff87-11f1-b462-6bbda1ac84cb.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/13ba/live/1ecc2910-ff57-11f1-857b-116d6e26972c.jpg.webp"
+],
+"source": "بي بي سي پښتو",
+"cat": "ټکنالوژي",
+"link": "https://www.bbc.com/pashto/articles/cmy44gqxel12o?at_medium=RSS&at_campaign=rss"
 }
 ],
-"first_seen": {},
-"last_post_ts": 1798119534.494555
+"first_seen": {
+"https://www.bbc.com/pashto/articles/cmy44gqxel12o?at_medium=RSS&at_campaign=rss": 1798134553.396769
+},
+"last_post_ts": 1798134566.2727427,
+"fb_queue": [
+{
+"title": "په افغانستان کې د انلاین درغلیو قرباني شوې سوداګره",
+"summary": "یوې افغان انلاین سوداګرې رسنیو ته ویلي چې انټرنېټي غلو د باور تر لاسه کولو وروسته تر ۲۲ زرو زیاتې افغانۍ ترې غلا کړې دي. یاده سوداګره د خواله رسنیو له لارې جامې او نور توکي پلوري.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/c08b/live/70504bf0-ffb5-11f1-b462-6bbda1ac84cb.jpg",
+"source": "بي بي سي پښتو"
+}
+]
 }
