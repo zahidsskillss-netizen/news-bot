@@ -2137,16 +2137,13 @@
 "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQW16MGllQTBEcm1Ncl83WnpveGgxRU9wd1k3Ykk3R3pydG1xd2hRMGtIeHEtWWt2Um82SnU5TzZvZVh3d0VNclVYMElTS2xIVlBoVEg0N1h3WjVDV0RlOXdRbXhCTXBEbVRFQTROMVRQWlM4OUxQRjhXNjRVcXpNS3VqdjgzbzFaT1BvQnBCeEg?oc=5",
 "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYnJSamN4TVc5dEJUUG5iRUdvR1k0SkZ3LXplMU1US1VHQ0hGejlGZUhHcVotZTBycUpxbnBnRVhKUXlYTi1PZkxmMURUWjRUOWx4TjlKbklkbDV4NDJPa2NFandRak96VXE0Wl9Dc3VyZ2k2QWVKbFVzOWI3bVQ3SUJoR0tGY3RCSkJwejNNUFZrbDJMWXBkdU51T1l1Z2FaeW85VXpSTkN3aHpPcjFabHVQNGZFcWZUamFpTzhvS3BtLUZ5Vmg5Nw?oc=5",
 "https://www.crictracker.com/cricket-news/ive-got-a-bit-older-mitchell-marsh-spills-the-beans-on-why-he-ditched-ipl-for-usd-28-mn-psl-signing-5634/",
-"https://news.google.com/rss/articles/CBMickFVX3lxTE1Hbzg3enMtdEpuUXpvSzRvOGtmdzZJU3dHaDVRZkRHSV9KVmQ5V3djTlZBenIwc1BUb0FDdWFPek93MEJmaVk3MlJFTF9SMmFKTUY2M2RXTEs0OWl1c3pEODhVNXB1NExfM1NnMHpENFcyQQ?oc=5"
+"https://news.google.com/rss/articles/CBMickFVX3lxTE1Hbzg3enMtdEpuUXpvSzRvOGtmdzZJU3dHaDVRZkRHSV9KVmQ5V3djTlZBenIwc1BUb0FDdWFPek93MEJmaVk3MlJFTF9SMmFKTUY2M2RXTEs0OWl1c3pEODhVNXB1NExfM1NnMHpENFcyQQ?oc=5",
+"https://www.cricinfo.com/ci/content/story/1568276.html?ex_cid=OTC-RSS"
 ],
-"first_seen": {},
-"fb_queue": [
-{
-"title": "ګلوسسټرشایر د ډوان جانسن تړون وکړ",
-"summary": "د سویلي افریقا پخوانی او چټک توپ اچوونکی ډوان جانسن د ۲۰۲۷ ز کال کورني کرکټ موسم لپاره له ګلوسسټرشایر لوبډلې سره یوځای شو. نوموړی به په دې موسم کې د شل اوریزو بلاست، پنځوس اوریز جام او څلورو فرسټ کلاس سیالیو په لړۍ کې د برېستول لپاره میدان ته ووځي. دغه کیڼ لاسی افریقايي لوبغاړی په کورنیو لوبو کې د ښې تجربې لرلو له امله په مختلفو فارمیټونو کې د خپلې لوبډلې لپاره مهم رول لوبوي. ګلوسسټرشایر کلب هیله من دی چې د جانسن په راتګ سره به د دوی د توپ اچونې برخه نوره هم پیاوړې شي. د دې تړون له مخې به نوموړی د یاد کلب لپاره په پام کې نیول شویو ټولو مهمو سیالیو کې برخه واخلي.",
-"img": "https://media.crictracker.com/media/attachments/1767011913643_FotoJet---2025-12-29T180757.jpeg",
-"source": "CricTracker"
+"first_seen": {
+"https://www.cricinfo.com/ci/content/story/1568276.html?ex_cid=OTC-RSS": 1798173552.5254476
 },
+"fb_queue": [
 {
 "title": "برېټ رېډل د ساسکس لوبډلې ته ورګډ شو",
 "summary": "د ساسکس کرکټ کلب د نیوزیلنډ چټک توپ اچوونکی برېټ رېډل د ۲۰۲۷ ز کال د کاونټي چمپین شپ سیالیو د لومړیو شپږو پړاوونو لپاره پر خپل ترکیب کې شامل کړی دی. نوموړی به د دې دورې په ترڅ کې د یادې لوبډلې لپاره خپله لوبه ترسره کړي. د ساسکس اداره تمه لري چې رېډل به د خپلو وړتیاوو په کارولو سره د لوبډلې په چټک توپ اچونه کې مرسته وکړي. د دې تړون له مخې به د نیوزیلنډی لوبغاړی په یادو پړاوونو کې د برتانیا په کورنیو سیالیو کې بوخت وي. تر دې مخکې هم بېلابېلو کاونټي لوبډلو د بهرنیو لوبغاړو سره ورته لنډمخاله تړونونه کړي دي. د برېټ رېډل ورتګ به د ساسکس د بریاوو په لړۍ اغېز وکړي.",
@@ -2320,26 +2317,16 @@
 "summary": "د نیوزیلنډ کرکټ لوبډله په اسټرالیا کې د تاریخي او دویمې لړۍ ګټلو ته نږدې شوې ده. د دواړو لوبډلو ترمنځ راتلونکې ټیسټ لوبه د نیوزیلنډ لپاره د سرنوشت ټاکونکې او مهمه بلل شوې ده. بلخوا، د اسټرالیا کورنۍ لوبډلې په خپله پرېکړه کې څلور بدلونونه راوستلي دي. په دغو بدلونونو کې د پټ کمنز او جوش هېزل ووډ بېرته ستنېدل هم شامل دي. دغه سیالي به د دواړو ټیمونو لپاره ډېره ننګونکې او لیدو وړ وي.",
 "img": "http://p.imgci.com/db/PICTURES/CMS/427000/427038.jpg",
 "source": "ESPNcricinfo"
+},
+{
+"title": "د لیتام سل مې ټیسټ لوبه",
+"summary": "د نیوزیلنډ کرکټ لوبډلې تجربه لرونکی لوبغاړی ټام لیتام خپلې سل مې ټیسټ لوبې ته د رسېدو په اړه خبرې کړې دي. نوموړي په خپلو څرګندونو کې ویلي چې په کورني کرکټ او نړیوالو میدانونو کې تر دې ځایه راتلل او سل مې لوبې ته نږدې کېدل د ده لپاره یوه ډ൰ ځانګړې او ویاړلې شېبه ده. لیتام زیاته کړې چې په دې اوږد سفر کې یې د ستونزو پر وړاندې مقاومت کړی او د یو لوبغاړي په توګه یې خپل شخصیت پیاوړی کړی دی. هغه د خپلو دې لاسته راوړنو او تر دې دمه په کرکټ کې د پاتې کېدو له امله خوښي څرګنده کړې ده. ټام لیتام د نیوزیلنډ د بیټنګ لاین یو له مهمو او باوري ستنو څخه شمېرل کېږي. دا خبر د نیوزیلنډي کرکټ او د نوموړي د شخصي کارنامو په اړه دی.",
+"img": "http://p.imgci.com/db/PICTURES/CMS/427100/427176.jpg",
+"source": "ESPNcricinfo"
 }
 ],
-"last_post_ts": 1798164803.8223667,
+"last_post_ts": 1798173622.470745,
 "titles": [
-[
-"Ireland",
-"Pakistan",
-"historic",
-"name",
-"squad",
-"tour"
-],
-[
-"اعلان",
-"ایرلنډ",
-"سفر",
-"ټیم",
-"پاکستان",
-"کرکټ"
-],
 [
 "Elworthy",
 "Steve",
@@ -6514,22 +6501,26 @@
 "مهمه",
 "نیوزیلنډ",
 "ټیسټ"
+],
+[
+"100",
+"Latham",
+"Probably",
+"Test",
+"character",
+"journey",
+"reflects",
+"resilience"
+],
+[
+"سل",
+"لوبه",
+"لیتام",
+"مې",
+"ټیسټ"
 ]
 ],
 "log": [
-{
-"t": "2026-12-19T08:59:49.190184+00:00",
-"title": "د هند او سریلانکا په درېیمه لوبه کې د شریس ائیر د نه لوبېدو لامل",
-"summary": "د هند او سریلانکا ترمنځ د ۲۰۲۶ کال د کرکټ د یو ورځنیو سیالیو په لړ کې نن درېیمه لوبه ترسره کېږي. په دې لوبه کې د هند د لوبډلې لوبډلمشر شبمن ګېل د پچې یا ټاس ګټونکی شو. نوموړي له ځنډ پرته پرېکړه وکړه چې لومړی به د سریلانکا پر وړاندې توپ اچونه ترسره کړي. په ورته وخت کې د هند په اعلان شوې لوبډله کې د پیاوړي منځني توپوهونکي شریس ائیر نشتوالي د کرکټ د مینه والو پام ځانته اړولی دی. تر اوسه د نوموړي د نه لوبېدو او له وروستي یوولس کسریز ټیم څخه د بهر پاتې کېدو په اړه کره او پوره معلومات نه دي شریک شوي. دواړه لوبډلې هڅه کوي چې په دغه مهمه سیالۍ کې غوره لوبه نندارې ته وړاندې کړي.",
-"img": "https://media.crictracker.com/media/attachments/1767855678192_lkdklkld.jpeg",
-"imgs": [
-"https://media.crictracker.com/media/attachments/1767855678192_lkdklkld.jpeg",
-"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75"
-],
-"source": "CricTracker",
-"cat": "کرکټ",
-"link": "https://www.crictracker.com/cricket-news/ind-vs-sl-2026-why-is-shreyas-iyer-not-playing-in-the-3rd-odi-0727/"
-},
 {
 "t": "2026-12-19T09:13:12.503852+00:00",
 "title": "د ویبهاو سوریاوانشي د ځواکمنې توپوهنې په اړه د ریکي پونټینګ ستاینه",
@@ -8569,9 +8560,21 @@
 "source": "ESPNcricinfo",
 "cat": "کرکټ",
 "link": "https://www.cricinfo.com/ci/content/story/1568204.html?ex_cid=OTC-RSS"
+},
+{
+"t": "2026-12-25T04:40:22.470783+00:00",
+"title": "د لیتام سل مې ټیسټ لوبه",
+"summary": "د نیوزیلنډ کرکټ لوبډلې تجربه لرونکی لوبغاړی ټام لیتام خپلې سل مې ټیسټ لوبې ته د رسېدو په اړه خبرې کړې دي. نوموړي په خپلو څرګندونو کې ویلي چې په کورني کرکټ او نړیوالو میدانونو کې تر دې ځایه راتلل او سل مې لوبې ته نږدې کېدل د ده لپاره یوه ډ൰ ځانګړې او ویاړلې شېبه ده. لیتام زیاته کړې چې په دې اوږد سفر کې یې د ستونزو پر وړاندې مقاومت کړی او د یو لوبغاړي په توګه یې خپل شخصیت پیاوړی کړی دی. هغه د خپلو دې لاسته راوړنو او تر دې دمه په کرکټ کې د پاتې کېدو له امله خوښي څرګنده کړې ده. ټام لیتام د نیوزیلنډ د بیټنګ لاین یو له مهمو او باوري ستنو څخه شمېرل کېږي. دا خبر د نیوزیلنډي کرکټ او د نوموړي د شخصي کارنامو په اړه دی.",
+"img": "http://p.imgci.com/db/PICTURES/CMS/427100/427176.jpg",
+"imgs": [
+"http://p.imgci.com/db/PICTURES/CMS/427100/427176.jpg"
+],
+"source": "ESPNcricinfo",
+"cat": "کرکټ",
+"link": "https://www.cricinfo.com/ci/content/story/1568276.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-25T04:34:59.705012+00:00",
+"last_run": "2026-12-25T04:40:22.477070+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
