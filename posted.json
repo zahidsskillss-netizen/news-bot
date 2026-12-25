@@ -1034,9 +1034,10 @@
 "https://www.bbc.com/pashto/articles/cwp88x416m4ro?at_medium=RSS&at_campaign=rss",
 "https://www.bbc.com/pashto/articles/c9e88d8dyrzyo?at_medium=RSS&at_campaign=rss",
 "https://www.bbc.com/pashto/articles/c6lyyxl2n7xno?at_medium=RSS&at_campaign=rss",
-"https://www.bbc.com/pashto/articles/c6zxxdgwd1d0o?at_medium=RSS&at_campaign=rss"
+"https://www.bbc.com/pashto/articles/c6zxxdgwd1d0o?at_medium=RSS&at_campaign=rss",
+"https://www.bbc.com/pashto/articles/cwm22l749pn4o?at_medium=RSS&at_campaign=rss"
 ],
-"last_run": "2026-12-25T15:30:24.102016+00:00",
+"last_run": "2026-12-25T15:34:46.483160+00:00",
 "titles": [
 [
 "افغانستان",
@@ -7246,6 +7247,8 @@
 "link": "https://www.bbc.com/pashto/articles/c9e88d8dyrzyo?at_medium=RSS&at_campaign=rss"
 }
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.bbc.com/pashto/articles/cwm22l749pn4o?at_medium=RSS&at_campaign=rss": 1798212865.7084987
+},
 "last_post_ts": 1798186700.614011
 }
