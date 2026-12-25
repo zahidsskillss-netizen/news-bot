@@ -2135,9 +2135,12 @@
 "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYnVuNXl4SU5qZ0E2SXJadVY3S1p5MTdhazNsajlBcnAyQTNTWk1TT0RtR05sTDBoQk5zamtyWmRRWFhUb1VOZXlnS1VteF9PTEkzeTVmb1pfMzVqSGpnajVVZXJ2bEFoU0x3RDVlMm1EQUdHUTkyRnFEekZkQjJmNU9TeGxJdVNwLVRKNlFWQW5DOVpa?oc=5",
 "https://www.cricinfo.com/ci/content/story/1568204.html?ex_cid=OTC-RSS",
 "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQW16MGllQTBEcm1Ncl83WnpveGgxRU9wd1k3Ykk3R3pydG1xd2hRMGtIeHEtWWt2Um82SnU5TzZvZVh3d0VNclVYMElTS2xIVlBoVEg0N1h3WjVDV0RlOXdRbXhCTXBEbVRFQTROMVRQWlM4OUxQRjhXNjRVcXpNS3VqdjgzbzFaT1BvQnBCeEg?oc=5",
-"https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYnJSamN4TVc5dEJUUG5iRUdvR1k0SkZ3LXplMU1US1VHQ0hGejlGZUhHcVotZTBycUpxbnBnRVhKUXlYTi1PZkxmMURUWjRUOWx4TjlKbklkbDV4NDJPa2NFandRak96VXE0Wl9Dc3VyZ2k2QWVKbFVzOWI3bVQ3SUJoR0tGY3RCSkJwejNNUFZrbDJMWXBkdU51T1l1Z2FaeW85VXpSTkN3aHpPcjFabHVQNGZFcWZUamFpTzhvS3BtLUZ5Vmg5Nw?oc=5"
+"https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYnJSamN4TVc5dEJUUG5iRUdvR1k0SkZ3LXplMU1US1VHQ0hGejlGZUhHcVotZTBycUpxbnBnRVhKUXlYTi1PZkxmMURUWjRUOWx4TjlKbklkbDV4NDJPa2NFandRak96VXE0Wl9Dc3VyZ2k2QWVKbFVzOWI3bVQ3SUJoR0tGY3RCSkJwejNNUFZrbDJMWXBkdU51T1l1Z2FaeW85VXpSTkN3aHpPcjFabHVQNGZFcWZUamFpTzhvS3BtLUZ5Vmg5Nw?oc=5",
+"https://www.crictracker.com/cricket-news/ive-got-a-bit-older-mitchell-marsh-spills-the-beans-on-why-he-ditched-ipl-for-usd-28-mn-psl-signing-5634/"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.crictracker.com/cricket-news/ive-got-a-bit-older-mitchell-marsh-spills-the-beans-on-why-he-ditched-ipl-for-usd-28-mn-psl-signing-5634/": 1798170306.4566646
+},
 "fb_queue": [
 {
 "title": "ګلوسسټرشایر د ډوان جانسن تړون وکړ",
@@ -8569,7 +8572,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1568204.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-25T03:41:01.029232+00:00",
+"last_run": "2026-12-25T03:45:17.879303+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
