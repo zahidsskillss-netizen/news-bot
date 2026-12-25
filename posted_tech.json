@@ -1680,7 +1680,9 @@
 "https://www.engadget.com/2354480/iphone-battery-drains-while-charging-common-reasons/": 1798214290.656637,
 "https://thenextweb.com/news/ubuntu-anacron-backdoor-google-debian-linux": 1798214530.0538023,
 "https://www.gsmarena.com/vivo_teases_a_new_pro_max_phone_could_belong_to_the_y600_series-news-76065.php": 1798214765.9488351,
-"https://thenextweb.com/news/japan-chip-plan-160-trillion-yen-ai-robots-rapidus": 1798218264.6996984
+"https://thenextweb.com/news/japan-chip-plan-160-trillion-yen-ai-robots-rapidus": 1798218264.6996984,
+"https://www.engadget.com/2356416/how-much-applecare-cost-2020-vs-2026/": 1798221182.4923213,
+"https://thenextweb.com/news/andreessen-horowitz-nudify-apps-ai-companions-watchdog": 1798221182.4923213
 },
 "fb_queue": [
 {
@@ -7872,6 +7874,6 @@
 "link": "https://thenextweb.com/news/anthropic-oss-scanner-85077-bug-reports-open-source-curl"
 }
 ],
-"last_run": "2026-12-25T17:49:03.425309+00:00",
+"last_run": "2026-12-25T17:53:02.492793+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
