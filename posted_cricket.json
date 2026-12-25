@@ -2183,9 +2183,12 @@
 "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVEtYYWwzejNXanlWZXhEUGtZTnN6cXN5YWlxUm10M2FRRUVON010dUpKekhndGI3UVYyaUFqSk0zRG1xOGlHOWdRZ0lJWUFScXRsZjlxMjMwRUJiNkMySDZtdjJaZXcyTE05YnBzQm9xNk01bV83VEtxZ2puRHNtRFVUTQ?oc=5",
 "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUmJWYzZrQV9mT0FURzk0d0lHRHRhZy0wLVBua0VKZUt1YmhYZDJhYndvbzB3WG5jYjY0Nkdwbl9saUNPbUJvXzYzYmx4cWpYRmZzY2pLOFloX2NFbE5kOFU5UmhiV210bUVTOXo2X2JMaUcyNncyRm8yVEhkS0JaMDZudGtGY0xsX0syMnhHb0RyYjFUMlRWNC1YVlhJX3RCOVFSTFlWMjN6Qlg3MTJNdmU3Zw?oc=5",
 "https://www.wisden.com/series/india-vs-sri-lanka-m-2026/cricket-news/shreyas-iyers-short-ball-woes-resurface-and-india-need-to-address-it",
-"https://www.crictracker.com/cricket-appeal/top-5-players-who-experienced-a-dip-in-form-between-2025-and-2026/"
+"https://www.crictracker.com/cricket-appeal/top-5-players-who-experienced-a-dip-in-form-between-2025-and-2026/",
+"https://www.wisden.com/cricket-news/cricket-explained-how-does-the-lbw-law-actually-work"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.wisden.com/cricket-news/cricket-explained-how-does-the-lbw-law-actually-work": 1798208481.5842063
+},
 "fb_queue": [
 {
 "title": "چینمای سوتار په لیست الف سیالیو کې لومړنۍ دوه سیزه ووهله",
@@ -8661,7 +8664,7 @@
 "link": "https://www.wisden.com/series/india-vs-sri-lanka-m-2026/cricket-news/shreyas-iyers-short-ball-woes-resurface-and-india-need-to-address-it"
 }
 ],
-"last_run": "2026-12-25T14:17:12.904674+00:00",
+"last_run": "2026-12-25T14:21:31.215270+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
