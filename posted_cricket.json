@@ -2141,16 +2141,13 @@
 "https://www.cricinfo.com/ci/content/story/1568276.html?ex_cid=OTC-RSS",
 "https://www.crictracker.com/cricket-news/arshdeep-singh-sets-record-for-most-t20i-wickets-in-a-calendar-year-in-2026/",
 "https://www.crictracker.com/cricket-news/ex-csk-star-mohit-sharma-urges-gautam-gambhir-rest-ishan-kishan-pune-t20i/",
-"https://www.crictracker.com/social-tracker-cricket/this-innings-of-ishan-kishan-will-give-him-immense-satisfaction-irfan-pathan-after-wicketkeepers-heroics-vs-sri-lanka-in-2nd-t20i/"
+"https://www.crictracker.com/social-tracker-cricket/this-innings-of-ishan-kishan-will-give-him-immense-satisfaction-irfan-pathan-after-wicketkeepers-heroics-vs-sri-lanka-in-2nd-t20i/",
+"https://www.crictracker.com/cricket-news/should-not-even-play-such-a-series-kris-srikkanth-after-indias-convincing-t20i-series-win-against-sri-lanka/"
 ],
-"first_seen": {},
-"fb_queue": [
-{
-"title": "مارکو یانسن د آی‌پي‌اېل پر ځای خپله ملي لوبډله غوره کړه",
-"summary": "د سویلي افریقا چټک توپ اچوونکي مارکو یانسن د روان کال په وروستیو نومبر میاشت کې د پنجاب کینګز لوبډلې اووه کروړه هندي کلدارې ارزښت لرونکی قرارداد رد کړ. نوموړي د دې پرېکړې لامل پر خپل بدن د زیات بار کمول او د رواني روغتیا ساتنه ښودلې ده. یانسن زیاتوي، هغه نه غواړي چې یوازې د سوداګریزو لیګونو د یو لوبغاړي په توګه یاد شي، بلکې لومړیتوب یې خپله ملي لوبډله ده. د سویلي افریقا دې لوبغاړي په خپلو وروستیو څرګندونو کې په ډاګه کړې چې د هېواد لپاره لوبېدل ورته تر هرڅه مهم دي. د یادونې وړ ده چې د نوموړي دې پرېکړې په کرکټ نړۍ کې پراخ غبرګونونه راپارولي دي.",
-"img": "https://media.crictracker.com/media/attachments/1793508998129_Marco-Jansen.jpeg",
-"source": "CricTracker"
+"first_seen": {
+"https://www.crictracker.com/cricket-news/should-not-even-play-such-a-series-kris-srikkanth-after-indias-convincing-t20i-series-win-against-sri-lanka/": 1798177895.755914
 },
+"fb_queue": [
 {
 "title": "لانکشایر لوبډلې ادم فنچ واخیست",
 "summary": "لانکشایر کرکټ کلب د ورسیسټرشایر چټک توپ اچوونکی ادم فنچ د خپلې لوبډلې لپاره جذب کړی دی. دا په دغه کلب کې د لویو بدلونونو او تر ناامنه شویو پرسونل وروسته لومړنی نوی لوبغاړی دی چې راځي. ادم فنچ چې مخکې د انګلستان «ل‌یونز» لپاره هم لوبیدلی، تمه کیږي چې د لانکشایر د توپ اچونې کرښه پیاوړې کړي. د کلب چارواکو د دې نوي تړون هرکلی کړی او په راتلونکو سیالیو کې ورڅخه د ښو لاسته راوړنو تمه لري. دغه چټک توپ اچوونکی به په کورنیو سیالیو کې د لانکشایر لپاره مهم روب ولوبوي. لانکشایر هڅه کوي چې د نویو لوبغاړو په ورگډولو سره خپله لوبډله د راتلونکو ننګونو لپاره چمتو کړي.",
@@ -2324,27 +2321,16 @@
 "summary": "د هند پخواني کرکټ ستوري ګوتم ګمبیر ته مشوره ورکړې چې د پونې په راتلونکې شل اوریزه لوبه کې دې ایشان کشن ته آرام ورکړل شي. کشن په تېره پنجشنبه په کټک شل اوریزه لوبه کې په زړه پورې توپ وهنه وکړه او د ۳۰ منډو په بریا سره یې خپله لوبډله بریا ته ورسوله. نوموړي د همدې ځلیدونکي عملکرد له امله د پچی لوبغاړي یا (من او د میچ) جایزه هم ترلاسه کړه. د دې لوبې په ګټلو سره هند د درېیو لوبو لړۍ هم په خپل نوم کړه. د پخواني ستوري په باور، کشن اوسمهال په ښه حالت کې دی او په راتلونکې لوبه کې د هغه آرامول کومه ستونزه نه جوړوي.",
 "img": "https://media.crictracker.com/media/attachments/1783181160265_FotoJet-(1)-(1).jpeg",
 "source": "CricTracker"
+},
+{
+"title": "د هند او سریلانکا پر شل اوریزو سیالیو د سریکانت نیوکه",
+"summary": "د هند پخواني کرکټ کپتان کرېشنامچاري سریکانت د هغو شل اوریزو لړیو په ګټورتوب سختې نیوکې کړې چې د هند ملي لوبډله یې د سریلانکا، افغانستان او زبابوې په څیر لوبډلو پر وړاندې ترسره کوي. دغه څرګندونې وروسته له هغې وشوې چې د شریاس ایر په مشرۍ هندۍ لوبډلې په کټک ښار کې د سریلانکا پر وړاندې په خپله بریا سره په درېیو شل اوریزو لوبو کې دوه پر صفر مخکښ شو او لړۍ یې خپله کړه. سریکانت په دې باور دی چې د دغو لوبډلو پر وړاندې لوبېدل د هند د لوبډلې لپاره کوم ځانګړی تخنیکي ارزښت نه لري. د نوموړي په اند، کرکټ بورډ باید د لا پیاوړو سیالیو د برابرولو په برخه کې جدي پاملرنه وکړي ترڅو د لوبغاړو وړتیاوې نورې هم ننګولې شي. د هند کرکټ مینه والو او ځینو کارپوهانو هم د نوموړې دې څرګندونو ته بېلابېل غبرګونونه ښودلي دي. دا په داسې حال کې ده چې هندۍ لوبډلې په دې وروستیو لوبو کې په زړه پورې غوڅې بریاوې خپلې کړې دي.",
+"img": "https://media.crictracker.com/media/attachments/1765799216430_Krishnamachari-Srikkanth.jpeg",
+"source": "CricTracker"
 }
 ],
-"last_post_ts": 1798176370.7230358,
+"last_post_ts": 1798177908.0167897,
 "titles": [
-[
-"Test",
-"Tribe",
-"all",
-"bat",
-"bruises",
-"debut",
-"raise",
-"relishes"
-],
-[
-"زړه",
-"ټرایب",
-"ټېسټ",
-"پورې",
-"ډېبو"
-],
 [
 "2026",
 "7th",
@@ -6532,22 +6518,35 @@
 "غوښتنه",
 "وشوه",
 "کشن"
+],
+[
+"India",
+"Kris",
+"Lanka",
+"Should",
+"Sri",
+"Srikkanth",
+"T20I",
+"against",
+"convincing",
+"even",
+"not",
+"play",
+"series",
+"such",
+"win"
+],
+[
+"اوریزو",
+"سریلانکا",
+"سریکانت",
+"سیالیو",
+"شل",
+"نیوکه",
+"هند"
 ]
 ],
 "log": [
-{
-"t": "2026-12-19T09:56:49.134535+00:00",
-"title": "جېمز انډرسن په آی‌پي‌اېل کې د سوني بېکر د ګډون ملاتړ وکړ",
-"summary": "د انګلستان وتلي چټک توپ اچوونکي جېمز انډرسن له ډیلي کپیټلز لوبډلې سره د سوني بېکر د یوولس اونیو د تړون ننګه کړې ده. که څه هم مایکل ایترټن د راتلونکو ایشز سیالیو د چمتووالي او وخت په اړه اندېښنې راپورته کړې وې، خو انډرسن دا ګام د ځوان لوبغاړي لپاره خورا ګټور وباله. د نوموړي په باور، د هند په غوره لیګ کې لوبه کول د بېکر د سپین بال د کرکټ د مهارتونو په وده کې مرسته کوي. د کرکټ څارونکي په دې نظر و چې ښایي د آی‌پي‌اېل له امله د یاد لوبغاړي اوږد فارمټ اغېزمن شي. دا دفاع داسې مهال کېږي چې په دې وروستیو کې انګلستاني مبصرینو د خپلو لوبغاړو پر بهرنیو لیګونو بحثونه زیات کړي دي.",
-"img": "https://media.crictracker.com/media/attachments/1763529142151_James-Anderson.jpeg",
-"imgs": [
-"https://media.crictracker.com/media/attachments/1763529142151_James-Anderson.jpeg",
-"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75"
-],
-"source": "CricTracker",
-"cat": "کرکټ",
-"link": "https://www.crictracker.com/cricket-news/james-anderson-backs-sonny-bakers-ipl-move-despite-ashes-concerns-raised-by-atherton-2409/"
-},
 {
 "t": "2026-12-19T10:38:57.698822+00:00",
 "title": "د روټ سېزه؛ انګلستان ته لویه بریا",
@@ -8585,9 +8584,23 @@
 "source": "CricTracker",
 "cat": "کرکټ",
 "link": "https://www.crictracker.com/cricket-news/ex-csk-star-mohit-sharma-urges-gautam-gambhir-rest-ishan-kishan-pune-t20i/"
+},
+{
+"t": "2026-12-25T05:51:48.016834+00:00",
+"title": "د هند او سریلانکا پر شل اوریزو سیالیو د سریکانت نیوکه",
+"summary": "د هند پخواني کرکټ کپتان کرېشنامچاري سریکانت د هغو شل اوریزو لړیو په ګټورتوب سختې نیوکې کړې چې د هند ملي لوبډله یې د سریلانکا، افغانستان او زبابوې په څیر لوبډلو پر وړاندې ترسره کوي. دغه څرګندونې وروسته له هغې وشوې چې د شریاس ایر په مشرۍ هندۍ لوبډلې په کټک ښار کې د سریلانکا پر وړاندې په خپله بریا سره په درېیو شل اوریزو لوبو کې دوه پر صفر مخکښ شو او لړۍ یې خپله کړه. سریکانت په دې باور دی چې د دغو لوبډلو پر وړاندې لوبېدل د هند د لوبډلې لپاره کوم ځانګړی تخنیکي ارزښت نه لري. د نوموړي په اند، کرکټ بورډ باید د لا پیاوړو سیالیو د برابرولو په برخه کې جدي پاملرنه وکړي ترڅو د لوبغاړو وړتیاوې نورې هم ننګولې شي. د هند کرکټ مینه والو او ځینو کارپوهانو هم د نوموړې دې څرګندونو ته بېلابېل غبرګونونه ښودلي دي. دا په داسې حال کې ده چې هندۍ لوبډلې په دې وروستیو لوبو کې په زړه پورې غوڅې بریاوې خپلې کړې دي.",
+"img": "https://media.crictracker.com/media/attachments/1765799216430_Krishnamachari-Srikkanth.jpeg",
+"imgs": [
+"https://media.crictracker.com/media/attachments/1765799216430_Krishnamachari-Srikkanth.jpeg",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fverified_badge.d38dfdcb.png&amp;w=40&amp;q=75",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75"
+],
+"source": "CricTracker",
+"cat": "کرکټ",
+"link": "https://www.crictracker.com/cricket-news/should-not-even-play-such-a-series-kris-srikkanth-after-indias-convincing-t20i-series-win-against-sri-lanka/"
 }
 ],
-"last_run": "2026-12-25T05:47:21.173585+00:00",
+"last_run": "2026-12-25T05:51:48.023935+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
