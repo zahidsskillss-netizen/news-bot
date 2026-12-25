@@ -2182,9 +2182,12 @@
 "https://news.google.com/rss/articles/CBMifkFVX3lxTE5Vd3pNNThyZklxZkhxZFNycjdpZ1FsLXBQOXBtZ2pndTJYMlFIQXZwUWwzdFVBb1Jyc3hJeFBOTHlTTE10X3gyQnJibkQtVmY2NWhXZWV5enNYM3lYbUU1WTVneUNYUkxuQ0JFUVN1YU9qMjBqSVJlVVNaVkx4UQ?oc=5",
 "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVEtYYWwzejNXanlWZXhEUGtZTnN6cXN5YWlxUm10M2FRRUVON010dUpKekhndGI3UVYyaUFqSk0zRG1xOGlHOWdRZ0lJWUFScXRsZjlxMjMwRUJiNkMySDZtdjJaZXcyTE05YnBzQm9xNk01bV83VEtxZ2puRHNtRFVUTQ?oc=5",
 "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUmJWYzZrQV9mT0FURzk0d0lHRHRhZy0wLVBua0VKZUt1YmhYZDJhYndvbzB3WG5jYjY0Nkdwbl9saUNPbUJvXzYzYmx4cWpYRmZzY2pLOFloX2NFbE5kOFU5UmhiV210bUVTOXo2X2JMaUcyNncyRm8yVEhkS0JaMDZudGtGY0xsX0syMnhHb0RyYjFUMlRWNC1YVlhJX3RCOVFSTFlWMjN6Qlg3MTJNdmU3Zw?oc=5",
-"https://www.wisden.com/series/india-vs-sri-lanka-m-2026/cricket-news/shreyas-iyers-short-ball-woes-resurface-and-india-need-to-address-it"
+"https://www.wisden.com/series/india-vs-sri-lanka-m-2026/cricket-news/shreyas-iyers-short-ball-woes-resurface-and-india-need-to-address-it",
+"https://www.crictracker.com/cricket-appeal/top-5-players-who-experienced-a-dip-in-form-between-2025-and-2026/"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.crictracker.com/cricket-appeal/top-5-players-who-experienced-a-dip-in-form-between-2025-and-2026/": 1798206728.354789
+},
 "fb_queue": [
 {
 "title": "چینمای سوتار په لیست الف سیالیو کې لومړنۍ دوه سیزه ووهله",
@@ -8660,7 +8663,7 @@
 "link": "https://www.wisden.com/series/india-vs-sri-lanka-m-2026/cricket-news/shreyas-iyers-short-ball-woes-resurface-and-india-need-to-address-it"
 }
 ],
-"last_run": "2026-12-25T13:47:45.537197+00:00",
+"last_run": "2026-12-25T13:52:08.355282+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
