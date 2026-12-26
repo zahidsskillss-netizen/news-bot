@@ -2287,9 +2287,12 @@
 "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVXIxczJ0ZTYxbjlSUzNQWmRTcUg0V0tzTWdNUnVyb3JUcDJ6N29qVFpZZkplVXJibjRKYXJYZ2ZodkVlLVprRTBHbjhmNkNjSVN6VUFwa2pFV1ZUSVh0bnBLYmFNQnh3ZXFlZmZXZzhnUHBGNENOeXVlVXo1Vzl4N3NBcG1FNm9UYjloTjZ2WV9yNTI5OXV0NGV2Zw?oc=5",
 "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSVBMT1NiOFhRVTBXcURwM2ZhaEVMY0d5Z0drZVltOXpFdllJTkkxQ251VGRfVlZ1MEM0UG9aWks1Z1lPZDVuWGUwQjEyTXNRcHdqcm5lUm1EWl9VVkxQSV92TG9tVjVTMEVRSjB0bi1oWTVuclZyaG1aZjJ4aWRNZEpqZDdPdVh0OU15NUF4NGx5ejJuYmJ6d0ZzdF9haVVGV2dUdUszVUtXTmMyNER2QkVLOWRsaEJrSExKcmI5N1YyNVlob0hYWjFBM0Y2VXEtbGowME56WVU?oc=5",
 "https://www.cricinfo.com/ci/content/story/1568405.html?ex_cid=OTC-RSS",
-"https://news.google.com/rss/articles/CBMiowFBVV95cUxPWnhkcEQ5ZkMtc2V4cUFkYzFXV0RwMWo4ak1pTHgxVXZEMzhaanpId1o5MkN3M2Zqa0FjcnlCSHBiX0JWU3E5ZHBrQkhzVzFmZEhRYjRFYmNIVE5FTFZDN0ZZbU13TnZWSE9CNDhab1pjdk96UnQ0c0M3NHd6UjBtdktVWHpCY1E4UldWbFduMmhUVHdobU8wY1h4SGZmX2JZWDBN?oc=5"
+"https://news.google.com/rss/articles/CBMiowFBVV95cUxPWnhkcEQ5ZkMtc2V4cUFkYzFXV0RwMWo4ak1pTHgxVXZEMzhaanpId1o5MkN3M2Zqa0FjcnlCSHBiX0JWU3E5ZHBrQkhzVzFmZEhRYjRFYmNIVE5FTFZDN0ZZbU13TnZWSE9CNDhab1pjdk96UnQ0c0M3NHd6UjBtdktVWHpCY1E4UldWbFduMmhUVHdobU8wY1h4SGZmX2JZWDBN?oc=5",
+"https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcS14anFTMWxJWHdMRmhjbm5iNFB6YWl3dHpuZnQxZHM1cjFFUzZCQk1lQ2FILWVfb0pRNFNGNjRfSWNfYTFqVXdocjVQRTF2a1VDUjkybUdwNFR3eDg3OWtSNERiXy10ekNqMmxjRDhlNVFRMGRpMlozU3FWOThhUnB1ZmtmVzkyU1d1N3pmaGl4T3FJOW5DY1Q2czF3RzUzZ1A2T29Ral8yYUVoRGxnY1VUc1hqSlZDemozeFA4bnljdw?oc=5"
 ],
-"first_seen": {},
+"first_seen": {
+"https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcS14anFTMWxJWHdMRmhjbm5iNFB6YWl3dHpuZnQxZHM1cjFFUzZCQk1lQ2FILWVfb0pRNFNGNjRfSWNfYTFqVXdocjVQRTF2a1VDUjkybUdwNFR3eDg3OWtSNERiXy10ekNqMmxjRDhlNVFRMGRpMlozU3FWOThhUnB1ZmtmVzkyU1d1N3pmaGl4T3FJOW5DY1Q2czF3RzUzZ1A2T29Ral8yYUVoRGxnY1VUc1hqSlZDemozeFA4bnljdw?oc=5": 1798321098.9085233
+},
 "fb_queue": [
 {
 "title": "د سریلانکا روزونکي د هند پر وړاندې د ماتې لاملونه وویل",
@@ -8791,7 +8794,7 @@
 "link": "https://www.bbc.co.uk/sounds/play/p0pw73fy?at_medium=RSS&at_campaign=rss"
 }
 ],
-"last_run": "2026-12-26T21:34:11.736064+00:00",
+"last_run": "2026-12-26T21:38:19.143177+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
