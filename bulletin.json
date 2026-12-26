@@ -2,63 +2,49 @@
  "offset": 68976453,
  "owner": 440243088,
  "current": {
-  "id": "20261225-0601",
-  "slot": "morning",
-  "label": "سهارني",
-  "created": 1798162307.010025,
+  "id": "20261226-1802",
+  "slot": "evening",
+  "label": "ماښامني",
+  "created": 1798291938.9828382,
   "segs": [
    {
-    "title": "په افغانستان کې د انلاین درغلیو قرباني شوې سوداګره",
-    "summary": "یوې افغان انلاین سوداګرې رسنیو ته ویلي چې انټرنېټي غلو د باور تر لاسه کولو وروسته تر ۲۲ زرو زیاتې افغانۍ ترې غلا کړې دي. یاده سوداګره د خواله رسنیو له لارې جامې او نور توکي پلوري.",
-    "script": "السلام علیکم! د بصرام ټي وي سهارني خبرونو ته ښه راغلاست. نن ۲۵ دسمبر ۲۰۲۶ ده. لومړی خبر: «بصرام ټي وي» ته یوه افغان انلاین سوداګرې ویلي چې انټرنېټي غلو د باور تر لاسه کولو وروسته، تر ۲۲ زرو زیاتې افغانۍ ترې غلا کړې دي. \n\nدغه سوداګره د خواله رسنیو له لارې جامې او نور توکي پلوري.",
-    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/c08b/live/70504bf0-ffb5-11f1-b462-6bbda1ac84cb.jpg",
+    "title": "چاد کې د بوکو حرام برید ۵۶ سرتېري وژلي",
+    "summary": "د چاد پوځ چارواکي وایي چې د بوکو حرام ډلې سره په نښته کې یې ۵۶ امنیتي سرتېري وژل شوي او له سل زیات ټپیان دي. د پوځ په خبره، په دې نښته کې د یادې ډلې د څلورو مشرانو په ګډون له دوو سونو ډېر وسله‌وال هم وژل شوي دي.",
+    "script": "السلام علیکم! د بصرام ټي وي ماښامني خبرونو ته ښه راغلاست. نن ۲۶ دسمبر ۲۰۲۶ ده. لومړی خبر: د چاد پوځ چارواکي وايي، د بوکو حرام ډلې سره په نښته کې ۵۶ امنیتي سرتېري وژل شوي او له سلو ډېر ټپیان دي. د پوځ په خبره، په دې نښته کې د یادې ډلې د څلورو مشرانو په ګډون له دوو سوو ډېر وسله‌وال هم وژل شوي دي.",
+    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
     "imgs": [
-     "https://ichef.bbci.co.uk/news/1200/branded_pashto/c08b/live/70504bf0-ffb5-11f1-b462-6bbda1ac84cb.jpg",
-     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/721a/live/465c77d0-ffb3-11f1-8339-b1ccc0a8b0b9.png.webp",
-     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/a19c/live/4daef0b0-ffb5-11f1-8339-b1ccc0a8b0b9.png.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/8f0d/live/fe4f8c50-ff87-11f1-b462-6bbda1ac84cb.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/13ba/live/1ecc2910-ff57-11f1-857b-116d6e26972c.jpg.webp"
+     "https://ichef.bbci.co.uk/news/1200/branded_pashto/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
+     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/3814/live/54fed330-0104-11f2-9db5-ed6319a9baa4.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/8a3f/live/fd59be30-fd64-11f1-9a65-0bf1ce1069b4.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/aff4/live/58487270-0060-11f2-83aa-1be806eb3ef7.jpg.webp"
     ],
-    "link": "https://www.bbc.com/pashto/articles/cmy44gqxel12o?at_medium=RSS&at_campaign=rss",
+    "link": "https://www.bbc.com/pashto/articles/cm4gg2530dq7o?at_medium=RSS&at_campaign=rss",
     "source": "بي بي سي پښتو",
-    "cat": "ټکنالوژي"
+    "cat": "نړۍ"
    },
    {
-    "title": "د امریکا او چین ترمنځ پر سوداګریز اوربند هوکړه",
-    "summary": "واشنګټن او بېجینګ پرېکړه کړې چې د راتلونکو شپږو میاشتو لپاره خپلمنځي سوداګریز اختلافات او ترینګلتیاوې کمې کړي. دا پرمختګ په داسې حال کې شوی چې ډونلډ ټرامب د امریکايي چپلو پر صادراتو د سختو بندیزونو لګولو پلان تر کار لاندې لري، کوم چې د چین کلک غبرګون یې پارولی دی.",
-    "script": "د امریکا او چین ترمنځ پر سوداګریز اوربند هوکړه شوې ده. واشنګټن او بېجینګ پرېکړه کړې، چې د راتلونکو شپږو میاشتو لپاره خپل خپلمنځي سوداګریز اختلافات او ترینګلتیاوې کمې کړي. دا پرمختګ په داسې حال کې شوی، چې ډونلډ ټرامب د امریکايي چپلو پر صادراتو د سختو بندیزونو لګولو پلان لري، کوم چې د چین کلک غبرګون پارولی دی.",
-    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
+    "title": "الجزیرې په پاکستان کې د خپل دفتر تړل وغندل",
+    "summary": "د الجزیرې رسنیزې شبکې په اسلام‌اباد کې د خپل دفتر تړل کېدل د بیان د ازادۍ پرضد یو ګام بللی دی. یادې شبکې له پاکستاني چارواکو غوښتي چې ژر تر ژره دې دا پرېکړه بېرته واخلي.",
+    "script": "الجزیرې رسنیزې شبکې په اسلام‌اباد کې د خپل دفتر تړل کېدل د بیان د ازادۍ پرضد یو ګام بللی دی. یادې شبکې له پاکستاني چارواکو غوښتي، چې ژر تر ژره دې دا پرېکړه بېرته واخلي او د فعالیت زمینه یې وبرابره کړي. دا وو د نن خبرونه. له موږ سره د ملګرتیا مننه، د الله په امان.",
+    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/5f0b/live/f94d7120-00fb-11f2-9fda-af631b32ebf6.jpg",
     "imgs": [
-     "https://ichef.bbci.co.uk/news/1200/branded_pashto/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
-     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/c361/live/c42e6440-ff2a-11f1-871c-55ca9bec1c4d.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/8f0d/live/fe4f8c50-ff87-11f1-b462-6bbda1ac84cb.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/13ba/live/1ecc2910-ff57-11f1-857b-116d6e26972c.jpg.webp"
+     "https://ichef.bbci.co.uk/news/1200/branded_pashto/5f0b/live/f94d7120-00fb-11f2-9fda-af631b32ebf6.jpg",
+     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/a4c9/live/00277090-00fc-11f2-83aa-1be806eb3ef7.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/aff4/live/58487270-0060-11f2-83aa-1be806eb3ef7.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/8a3f/live/fd59be30-fd64-11f1-9a65-0bf1ce1069b4.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6684/live/fca8dd20-0077-11f2-83aa-1be806eb3ef7.jpg.webp"
     ],
-    "link": "https://www.bbc.com/pashto/articles/cm799z75xe9yo?at_medium=RSS&at_campaign=rss",
+    "link": "https://www.bbc.com/pashto/articles/cry44p7yykg2o?at_medium=RSS&at_campaign=rss",
     "source": "بي بي سي پښتو",
-    "cat": "اقتصاد"
-   },
-   {
-    "title": "په یوه اونۍ کې زرګونه افغان مهاجرین هېواد ته راستانه شول",
-    "summary": "د مهاجرینو د ستونزو د هواري عالي کمیسیون د راپور له مخې، په تېرې یوې اونۍ کې ۲۹۱ کورنۍ چې ۱۲۸۰ تنه کېږي، له بېلابېلو پولو هېواد ته راستانه شوي دي. همدارنګه، په همدې موده کې زرګونو ناروغانو ته روغتیايي خدمتونه وړاندې شوي دي.",
-    "script": "د مهاجرینو د ستونزو د هواري عالي کمیسیون د راپور له مخې، په تېرې یوې اونۍ کې دوه سوره یو نوي کورنۍ، چې په کې دولس سوره اتیا تنه شامل دي، له بېلابېلو پولو هېواد ته راستانه شوي دي. همدارنګه, په همدې موده کې زرګونو ناروغانو ته روغتیايي خدمتونه هم وړاندې شوي دي. دا وو د نن خبرونه. له موږ سره د ملګرتیا مننه، د الله په امان.",
-    "img": null,
-    "imgs": [],
-    "link": "https://www.ariananews.af/ps/291-families-return-to-afghanistan-in-one-week-as-more-than-6500-patients-receive-medical-treatment/",
-    "source": "اریانا نیوز پښتو",
-    "cat": "ټولنه"
+    "cat": "نړۍ"
    }
   ],
   "voices": {},
-  "status": "done",
-  "redo": null,
-  "auto": true,
-  "render_started": 1798164722.598064,
-  "video": "https://youtu.be/_HCH7nnI19M"
+  "status": "waiting",
+  "redo": null
  },
  "done": [
-  "2026-12-20-morning",
   "2026-12-20-noon",
   "2026-12-20-evening",
   "2026-12-21-morning",
@@ -77,13 +63,12 @@
   "2026-12-25-noon",
   "2026-12-25-evening",
   "2026-12-26-morning",
-  "2026-12-26-noon"
+  "2026-12-26-noon",
+  "2026-12-26-evening"
  ],
  "yt_device": null,
  "yt_channel": "Bisram Tv",
  "used_links": [
-  "https://shamshadnews.com/%d8%af-%d8%b2%d8%b1-%d9%bc%d9%86%d9%87-%d8%b3%d9%85%d9%86%d9%bc%d9%88-%d9%85%d8%ad%d9%85%d9%88%d9%84%d9%87-%d9%be%d9%87-%d9%84%d9%88%d9%85%da%93%d9%8a-%da%81%d9%84-%d8%af-%d9%87%d8%b1%d8%a7%d8%aa/",
-  "https://www.ariananews.af/ps/%d9%87%d9%86%d8%af-%d8%af%db%90-%d8%af-%d9%88%d9%84%d8%b3%d9%88%d8%a7%d9%84%db%8c%d9%88-%d8%af-%d8%b1%d9%88%d8%ba%d8%aa%d9%88%d9%86%d9%88%d9%86%d9%88-%d9%be%d9%87-%d8%b3%d9%85%d8%a8%d8%a7%d9%84%d9%88/",
   "https://www.ariananews.af/ps/%d9%88%d8%b2%db%8c%d8%b1-%d8%aa%d8%ac%d8%a7%d8%b1%d8%aa-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a8%d9%86%d8%af%d8%b1-%da%86%d8%a7%d8%a8%d9%87%d8%a7%d8%b1-%d8%a8%d8%a7%db%8c%d8%af/",
   "https://www.ariananews.af/ps/%d8%a7%d8%af%d8%a7%d8%b1%d9%87-%d9%85%d9%84%db%8c-%d9%87%d9%88%d8%a7%d9%86%d9%88%d8%b1%d8%af%db%8c-%d9%88-%d9%81%d8%b6%d8%a7%db%8c%db%8c-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d9%86%d8%a7%d8%b3%d8%a7/",
   "https://www.bbc.com/pashto/articles/cmwy024kwv9lo?at_medium=RSS&at_campaign=rss",
@@ -201,6 +186,8 @@
   "https://shamshadnews.com/%d9%be%d8%b1-%d9%be%da%a9%d8%aa%db%8c%da%a9%d8%a7-%d8%af-%d9%be%d9%88%da%81%d9%8a-%d8%b1%da%98%db%8c%d9%85-%d9%87%d9%88%d8%a7%d9%8a%d9%8a-%d8%a8%d8%b1%db%8c%d8%af-%d9%bc%d9%88%d9%84-%d9%82%d8%b1%d8%a8/",
   "https://www.bbc.com/pashto/articles/cmy44gqxel12o?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.com/pashto/articles/cm799z75xe9yo?at_medium=RSS&at_campaign=rss",
-  "https://www.ariananews.af/ps/291-families-return-to-afghanistan-in-one-week-as-more-than-6500-patients-receive-medical-treatment/"
+  "https://www.ariananews.af/ps/291-families-return-to-afghanistan-in-one-week-as-more-than-6500-patients-receive-medical-treatment/",
+  "https://www.bbc.com/pashto/articles/cm4gg2530dq7o?at_medium=RSS&at_campaign=rss",
+  "https://www.bbc.com/pashto/articles/cry44p7yykg2o?at_medium=RSS&at_campaign=rss"
  ]
 }
