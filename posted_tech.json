@@ -1709,7 +1709,9 @@
 "https://www.engadget.com/2352426/ring-camera-surprising-uses/"
 ],
 "first_seen": {
-"https://thenextweb.com/news/claude-opus-protein-data-removed-stanford-fang-wu": 1798292225.7638881
+"https://thenextweb.com/news/claude-opus-protein-data-removed-stanford-fang-wu": 1798292225.7638881,
+"https://www.engadget.com/2352323/why-are-spam-calls-getting-worse/": 1798292719.0106864,
+"https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj": 1798292719.0106864
 },
 "fb_queue": [
 {
@@ -7889,6 +7891,6 @@
 "link": "https://www.engadget.com/2352426/ring-camera-surprising-uses/"
 }
 ],
-"last_run": "2026-12-26T13:41:16.099093+00:00",
+"last_run": "2026-12-26T13:45:19.010979+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
