@@ -2228,16 +2228,13 @@
 "https://www.wisden.com/series/australia-vs-new-zealand-m-202627/cricket-news/no-ball-controversy-erupts-at-mcg-after-contrasting-calls-across-two-tests",
 "https://www.cricinfo.com/ci/content/story/1568350.html?ex_cid=OTC-RSS",
 "https://www.crictracker.com/cricket-news/siraj-has-been-in-and-out-for-a-long-time-agarkar-urges-india-to-test-bench-strength-in-3rd-t20i-0775/",
-"https://news.google.com/rss/articles/CBMixgFBVV95cUxOX1VlTzFoUExjbTBJdUlqczA5T3RWVVR2WFZsaHVkQjhnTUZOcTN4VTI1YWEwOGw4RF9EQVZkTVVRck1OY2ZKeUZ2cXQzUjJUWFVSdHI1a1VRZmdIYm04cEVuVkg1U3ZPclUtMW5rVUVMMlZFdEtLREFieFY0VTV2WFFDWEc0Sm5vSTdZelU1UGRVOFZOZGltWklJZkMzLWR1b0UwSWwyT0VvbDFIb3Z0WGhQRzNZSkVJdE50YTV4VlRhNHdUSWc?oc=5"
+"https://news.google.com/rss/articles/CBMixgFBVV95cUxOX1VlTzFoUExjbTBJdUlqczA5T3RWVVR2WFZsaHVkQjhnTUZOcTN4VTI1YWEwOGw4RF9EQVZkTVVRck1OY2ZKeUZ2cXQzUjJUWFVSdHI1a1VRZmdIYm04cEVuVkg1U3ZPclUtMW5rVUVMMlZFdEtLREFieFY0VTV2WFFDWEc0Sm5vSTdZelU1UGRVOFZOZGltWklJZkMzLWR1b0UwSWwyT0VvbDFIb3Z0WGhQRzNZSkVJdE50YTV4VlRhNHdUSWc?oc=5",
+"https://www.crictracker.com/cricket-appeal/3-players-india-must-look-at-for-the-2027-odi-world-cup-5941/"
 ],
-"first_seen": {},
-"fb_queue": [
-{
-"title": "د اګارکر څرګندونې د سوریاکمار د کپتانۍ په اړه",
-"summary": "د هند کرکټ بورډ پخواني مشر ټاکونکي اجیت اګارکر د ۲۰۲۶ کال نړیوال جام له بریا وروسته د شل اوریزې ملي لوبډلې د مشرۍ څخه د سوریاکمار یادو د لیرې کولو په اړه خبرې کړې دي. نوموړي دا پریکړه د لوبډلې لپاره یوه مهمه او خورا سخته پریکړه بللې ده. اګارکر څرګنده کړه چې دا ډول بدلونونه د راتلونکي لپاره د ملي لوبډلې د ګټو په پام کې نیولو سره ترسره کیږي. د یادونې وړ ده چې سوریاکمار یادو په وروستیو سیالیو کې د لوبډلې مشري کړې وه او د هغه تر مشرۍ لاندې هندي لوبډلې ښې لاسته راوړنې لرلې وې. پخواني مشر ټاکونکي زیاته کړه چې د لوبډلې د جوړښت او توازن ساتلو لپاره ځینې وختونه داسې سختو ګامونو پورته کولو ته اړتیا لیدل کیږي.",
-"img": "https://media.crictracker.com/media/attachments/1755596950017_Suryakumar-Yadav-and-Ajit-Agarkar.jpeg",
-"source": "CricTracker"
+"first_seen": {
+"https://www.crictracker.com/cricket-appeal/3-players-india-must-look-at-for-the-2027-odi-world-cup-5941/": 1798274782.7295794
 },
+"fb_queue": [
 {
 "title": "د کشن په زړه پورې نیمه سده؛ هند لړۍ وګټله",
 "summary": "د هند کرکټ ملي لوبډلې یو ځل بیا په شل اوریزو کورنیو سیالیو کې خپله برترۍ ثابته کړه او سریلانکا ته یې ماتې ورکړه. په دې لوبه کې سریلانکايي لوبډله د کور کوربه لوبډلې د قوي توپ اچونې پر وړاندې په ډېر کم امتیاز (۲۷ منډو) خپله څلورم ویکټې له لاسه ورکړې او نوره ونه توانېده چې له دغه بحرانه ځان خلاص کړي. د هند لپاره په دې بریا کې د ایشان کشن ۸۲ منډو مهم رول ولوباوه او لوبډله یې بریا ته ورسوله. د دې بریا په تر لاسه کولو سره هندي لوبډلې په کور دننه د شل اوریزو لړیو نه بایللو اوه کلن پرله‌پسې ریکارډ ساتلی دی. سریلانکايي لوبډله د لوبې په پيل کې د سخت فشار سره مخ شوه او د هند د بریا مخه ونه نیول شوه.",
@@ -2411,24 +2408,16 @@
 "summary": "د میلبورن کرکټ په لوبغالي کې د اسټرالیا او نوي زیلینډ ترمنځ د باکسینګ ډې ټیسټ لوبې په لومړي سهار د نو بال پر سر جنجال رامنځته شو. دا پېښه هغه مهال وشوه چې د نوي زیلینډ توپ اچونکي میټ هینري لخوا اسټرالیايي توپ وهونکي جک کلیټن ته توپ واچول شو. د ټلویزیوني امپایر له لوري دغه بال سم او قانوني وګڼل شو، چې له امله یې بحثونه راپورته شول. نندارچیانو او کارپوهانو د دوو ټیسټ لوبو ترمنځ د امپایرانو د متضادو پرېکړو پر بنسټ په دغه قضاوت نیوکې وکړې. دا لانجه د میلبورن په مشهور لوبغالي کې د لوبې په خورا حساس پړاو کې رامنځته شوه. د امپایر دغه جنجالي پرېکړه اوس مهال د کرکټ د مینه والو او شنونکو ترمنځ تر بحث لاندې ده.",
 "img": "https://www.wisden.com/static-assets/waf-images/83/c6/98/16-9/BsDYspSrVM.png",
 "source": "Wisden"
+},
+{
+"title": "د ۲۰۲۷ کال نړیوال جام لپاره درې هندي لوبغاړي",
+"summary": "د ۲۰۲۷ کال د یوه ورځنیو سیالیو نړیوال جام ته په کتلو سره، د هند کرکټ لپاره ځینې نومونه تر پام لاندې نیول شوي دي. ځوانو لوبغاړو یشوي جیسوال، نامن دهیر او نتیش کمار رېډي په کورنیو او نړیوالو لوبو کې د خپلو ښو پرمختګونو په ترڅ کې د پام وړ وړتیا ښودلې ده. دغه لوبغاړي کولای شي په راتلونکي نړیوال جام کې د ملي لوبډلې لپاره مهم رول ولوبوي. د دوی پرله‌پسې ښه فوم او ترینګلې لوبې د دې لامل شوې چې د انتخاب کونکو پام ځان ته راواړوي. د یادو لوبغاړو حضور به د هند په توپ وهنه او هم په همغږۍ کې د پام وړ بدلونونه رامنځته کړي. د کرکټ څارونکي تمه لري چې دوی به په راتلونکو مهمو سیالیو کې هم خپل ځلیدونکی او اغېزمن رول ته دوام ورکړي.",
+"img": "https://media.crictracker.com/media/attachments/1790323901872_Yashasvi-Jaiswal,-Dhruv-Jurel,-Mohammed-Siraj.jpeg",
+"source": "CricTracker"
 }
 ],
-"last_post_ts": 1798272937.500999,
+"last_post_ts": 1798274894.1407292,
 "titles": [
-[
-"Blast",
-"Fisher",
-"Leicestershire",
-"T20",
-"paceman",
-"sign"
-],
-[
-"فیشر",
-"لسترشایر",
-"متیو",
-"یوځای"
-],
 [
 "Ahmedabad",
 "Lanka",
@@ -6659,25 +6648,27 @@
 "نو",
 "ټیسټ",
 "پرېکړې"
+],
+[
+"2027",
+"Cup",
+"India",
+"ODI",
+"World",
+"look",
+"must",
+"players"
+],
+[
+"جام",
+"درې",
+"لوبغاړي",
+"نړیوال",
+"هندي",
+"۲۰۲۷"
 ]
 ],
 "log": [
-{
-"t": "2026-12-20T05:04:40.567555+00:00",
-"title": "سریلانکا کرکټ بورډ د فرنچایز لیګونو لپاره نوي قوانین اعلان کړل",
-"summary": "د سریلانکا کرکټ بورډ د بدلونونو کمېټې په احمدآباد کې د یوې نوې تګلارې د پلي کولو خبر ورکړی دی. د دغو تازه شویو اصولو له مخې، هغه لوبغاړي چې د کوم فرنچایز لیګ په بولۍ کې نوم لیکنه وکړي خو وروسته له خپله پلمه شاتګ وکړي، د راتلونکې بولۍ لپاره به د «این او سي» یا د لوبېدو د اجازه‌لیک له حق څخه محروم شي. دغه ګام د دې لپاره اخیستل شوی ترڅو د فرنچایز لیګونو په پروسه کې نظم رامنځته شي او لوبغاړي خپلو ژمنو ته ژمن پاتې شي. یاد بورډ په دې باور دی چې دا پرېکړه به د کورنیو او نړیوالو لیګونو پر مهال د لوبغاړو د ناڅاپي تګ راتګ مخه ونیسي. د سریلانکا کرکټ چارواکو په وینا، دا نوي قوانین به په نږدې راتلونکي کې په رسمي توګه عملي شي.",
-"img": "https://media.crictracker.com/media/attachments/1797182321227_Kusal-Mendis-and-Pavan-Rathnayake.jpeg",
-"imgs": [
-"https://media.crictracker.com/media/attachments/1797182321227_Kusal-Mendis-and-Pavan-Rathnayake.jpeg",
-"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fverified_badge.d38dfdcb.png&amp;w=40&amp;q=75",
-"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75",
-"https://media.crictracker.com/web/small/media/attachments/1779513021227_Untitled-design---2026-05-23T103951.webp",
-"https://media.crictracker.com/web/small/media/attachments/1797698110460_FotoJet-(3)-(1).webp"
-],
-"source": "CricTracker",
-"cat": "کرکټ",
-"link": "https://www.crictracker.com/cricket-news/slc-to-introduce-rules-stopping-players-from-hopping-between-franchise-leagues/"
-},
 {
 "t": "2026-12-20T05:29:44.680479+00:00",
 "title": "د هند او زیمبابوې یوورځنۍ لوبې",
@@ -8723,9 +8714,24 @@
 "source": "Wisden",
 "cat": "کرکټ",
 "link": "https://www.wisden.com/series/australia-vs-new-zealand-m-202627/cricket-news/no-ball-controversy-erupts-at-mcg-after-contrasting-calls-across-two-tests"
+},
+{
+"t": "2026-12-26T08:48:14.140767+00:00",
+"title": "د ۲۰۲۷ کال نړیوال جام لپاره درې هندي لوبغاړي",
+"summary": "د ۲۰۲۷ کال د یوه ورځنیو سیالیو نړیوال جام ته په کتلو سره، د هند کرکټ لپاره ځینې نومونه تر پام لاندې نیول شوي دي. ځوانو لوبغاړو یشوي جیسوال، نامن دهیر او نتیش کمار رېډي په کورنیو او نړیوالو لوبو کې د خپلو ښو پرمختګونو په ترڅ کې د پام وړ وړتیا ښودلې ده. دغه لوبغاړي کولای شي په راتلونکي نړیوال جام کې د ملي لوبډلې لپاره مهم رول ولوبوي. د دوی پرله‌پسې ښه فوم او ترینګلې لوبې د دې لامل شوې چې د انتخاب کونکو پام ځان ته راواړوي. د یادو لوبغاړو حضور به د هند په توپ وهنه او هم په همغږۍ کې د پام وړ بدلونونه رامنځته کړي. د کرکټ څارونکي تمه لري چې دوی به په راتلونکو مهمو سیالیو کې هم خپل ځلیدونکی او اغېزمن رول ته دوام ورکړي.",
+"img": "https://media.crictracker.com/media/attachments/1790323901872_Yashasvi-Jaiswal,-Dhruv-Jurel,-Mohammed-Siraj.jpeg",
+"imgs": [
+"https://media.crictracker.com/media/attachments/1790323901872_Yashasvi-Jaiswal,-Dhruv-Jurel,-Mohammed-Siraj.jpeg",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fverified_badge.d38dfdcb.png&amp;w=40&amp;q=75",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75",
+"https://media.crictracker.com/media/attachments/1792842417743_Tilak-Varma-and-Nitish-Kumar-Reddy.jpeg"
+],
+"source": "CricTracker",
+"cat": "کرکټ",
+"link": "https://www.crictracker.com/cricket-appeal/3-players-india-must-look-at-for-the-2027-odi-world-cup-5941/"
 }
 ],
-"last_run": "2026-12-26T08:42:15.299794+00:00",
+"last_run": "2026-12-26T08:48:14.147576+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
