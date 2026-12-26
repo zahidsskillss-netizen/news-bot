@@ -1037,34 +1037,11 @@
 "https://www.bbc.com/pashto/articles/c6zxxdgwd1d0o?at_medium=RSS&at_campaign=rss",
 "https://www.bbc.com/pashto/articles/cwm22l749pn4o?at_medium=RSS&at_campaign=rss",
 "https://www.bbc.com/pashto/articles/cqkgg8rjkzdyo?at_medium=RSS&at_campaign=rss",
-"https://www.bbc.com/pashto/watch/cmy009dplk5ro?at_medium=RSS&at_campaign=rss"
+"https://www.bbc.com/pashto/watch/cmy009dplk5ro?at_medium=RSS&at_campaign=rss",
+"https://www.bbc.com/pashto/articles/cry44p7yykg2o?at_medium=RSS&at_campaign=rss"
 ],
-"last_run": "2026-12-26T07:18:03.265499+00:00",
+"last_run": "2026-12-26T07:22:17.259784+00:00",
 "titles": [
-[
-"افغانستان",
-"اوسپنې",
-"توکي",
-"زره",
-"شاوخوا",
-"لارې",
-"میاشت",
-"وارد",
-"ټنه",
-"پټلۍ",
-"یوه",
-"۹۰۰"
-],
-[
-"اوسپنې",
-"توکو",
-"زره",
-"لارې",
-"واردات",
-"ټنو",
-"پټلۍ",
-"۹۰۰"
-],
 [
 "ابونصر",
 "بندر",
@@ -5254,25 +5231,31 @@
 "لیدنه",
 "وروستي",
 "پاچا"
+],
+[
+"اخیستو",
+"الجزیرې",
+"بېرته",
+"تړل",
+"خپل",
+"دفتر",
+"سملاسي",
+"غوښتنه",
+"وغندل",
+"وکړه",
+"پاکستان",
+"پرېکړې"
+],
+[
+"الجزیرې",
+"تړل",
+"خپل",
+"دفتر",
+"وغندل",
+"پاکستان"
 ]
 ],
 "log": [
-{
-"t": "2026-12-05T20:57:24.286609+00:00",
-"title": "د امریکا پوځ نضال حسن اعدام کړ",
-"summary": "د امریکا پوځ ویلي چې د شنبې په ورځ یې د تکساس په یوه پوځي اډه کې پخوانی پوځي ډاکټر نضال حسن په اعدام ورساوه. نوموړي په ۲۰۰۹ کال کې په همدې اډه کې ۱۳ کسان وژلي وو. دا له ۱۹۶۱ کال راهیسې لومړی ځل دی چې د امریکا پوځ دغه ډول سزا پلې کوي.",
-"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/7c8f/live/2538ed30-c40e-11f1-bc2e-018d645d8d21.png",
-"imgs": [
-"https://ichef.bbci.co.uk/news/1200/branded_pashto/7c8f/live/2538ed30-c40e-11f1-bc2e-018d645d8d21.png",
-"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/7c8f/live/2538ed30-c40e-11f1-bc2e-018d645d8d21.png.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/f930/live/730502b0-ec90-11f1-99b6-a35a62fa4264.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/20f2/live/27fdb470-f0ae-11f1-99a1-253766e7ad8b.png.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/2fa2/live/f6b6bf70-f08e-11f1-99a1-253766e7ad8b.jpg.webp"
-],
-"source": "بي بي سي پښتو",
-"cat": "نړۍ",
-"link": "https://www.bbc.com/pashto/articles/c699ejkjkzyko?at_medium=RSS&at_campaign=rss"
-},
 {
 "t": "2026-12-06T06:14:35.085431+00:00",
 "title": "د نړۍ بې‌وزلو هېوادونو ته د ۱ زيار تر لاسه کولو هڅې",
@@ -7245,8 +7228,34 @@
 "source": "بي بي سي پښتو",
 "cat": "نړۍ",
 "link": "https://www.bbc.com/pashto/articles/cqkgg8rjkzdyo?at_medium=RSS&at_campaign=rss"
+},
+{
+"t": "2026-12-26T07:22:17.254687+00:00",
+"title": "الجزیرې په پاکستان کې د خپل دفتر تړل وغندل",
+"summary": "د الجزیرې رسنیزې شبکې په اسلام‌اباد کې د خپل دفتر تړل کېدل د بیان د ازادۍ پرضد یو ګام بللی دی. یادې شبکې له پاکستاني چارواکو غوښتي چې ژر تر ژره دې دا پرېکړه بېرته واخلي.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/5f0b/live/f94d7120-00fb-11f2-9fda-af631b32ebf6.jpg",
+"imgs": [
+"https://ichef.bbci.co.uk/news/1200/branded_pashto/5f0b/live/f94d7120-00fb-11f2-9fda-af631b32ebf6.jpg",
+"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/a4c9/live/00277090-00fc-11f2-83aa-1be806eb3ef7.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/aff4/live/58487270-0060-11f2-83aa-1be806eb3ef7.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/8a3f/live/fd59be30-fd64-11f1-9a65-0bf1ce1069b4.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6684/live/fca8dd20-0077-11f2-83aa-1be806eb3ef7.jpg.webp"
+],
+"source": "بي بي سي پښتو",
+"cat": "نړۍ",
+"link": "https://www.bbc.com/pashto/articles/cry44p7yykg2o?at_medium=RSS&at_campaign=rss"
 }
 ],
-"first_seen": {},
-"last_post_ts": 1798224099.9164999
+"first_seen": {
+"https://www.bbc.com/pashto/articles/cry44p7yykg2o?at_medium=RSS&at_campaign=rss": 1798269723.7825572
+},
+"last_post_ts": 1798269737.254647,
+"fb_queue": [
+{
+"title": "الجزیرې په پاکستان کې د خپل دفتر تړل وغندل",
+"summary": "د الجزیرې رسنیزې شبکې په اسلام‌اباد کې د خپل دفتر تړل کېدل د بیان د ازادۍ پرضد یو ګام بللی دی. یادې شبکې له پاکستاني چارواکو غوښتي چې ژر تر ژره دې دا پرېکړه بېرته واخلي.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/5f0b/live/f94d7120-00fb-11f2-9fda-af631b32ebf6.jpg",
+"source": "بي بي سي پښتو"
+}
+]
 }
