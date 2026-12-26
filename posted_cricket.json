@@ -2217,9 +2217,7 @@
 "https://www.cricinfo.com/ci/content/story/1568344.html?ex_cid=OTC-RSS",
 "https://www.crictracker.com/cricket-news/kyle-jamieson-reaches-100-test-wickets-in-25-matches-equalling-sir-richard-hadlees-new-zealand-record-3153/"
 ],
-"first_seen": {
-"https://www.crictracker.com/cricket-news/kyle-jamieson-reaches-100-test-wickets-in-25-matches-equalling-sir-richard-hadlees-new-zealand-record-3153/": 1798265550.4776404
-},
+"first_seen": {},
 "fb_queue": [
 {
 "title": "ممعین علي او الیکس هیلز استیناف غوښتنه رد شوه",
@@ -8707,7 +8705,7 @@
 "link": "https://www.crictracker.com/cricket-news/kyle-jamieson-reaches-100-test-wickets-in-25-matches-equalling-sir-richard-hadlees-new-zealand-record-3153/"
 }
 ],
-"last_run": "2026-12-26T06:12:40.662768+00:00",
+"last_run": "2026-12-26T06:16:46.038067+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
