@@ -1715,7 +1715,6 @@
 "first_seen": {
 "https://www.engadget.com/2352323/why-are-spam-calls-getting-worse/": 1798292719.0106864,
 "https://www.engadget.com/2352505/android-phones-upcoming-changes-2027/": 1798293678.0103729,
-"https://thenextweb.com/news/distrust-ai-companies-yougov-poll-europe-us-regulation": 1798293919.1757543,
 "https://www.gsmarena.com/honors_first_wide_foldable_may_borrow_a_familiar_camera_island_design-news-76064.php": 1798294153.7786286,
 "https://www.engadget.com/2352512/avoid-fully-discharging-phone-laptop-battery/": 1798294632.8883855,
 "https://www.engadget.com/2352519/home-appliances-can-power-with-3000-wh-solar-generator/": 1798295472.7363725,
@@ -1729,7 +1728,8 @@
 "https://thenextweb.com/news/supre-card-skimmer-32462-customers-fake-checkout": 1798298689.1724339,
 "https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft": 1798299191.3814778,
 "https://www.engadget.com/2352558/smart-heaters-warm-home-pros-and-cons/": 1798299932.5046477,
-"https://thenextweb.com/news/konecta-debt-deal-founders-icg-call-centre-ai": 1798299932.5046477
+"https://thenextweb.com/news/konecta-debt-deal-founders-icg-call-centre-ai": 1798299932.5046477,
+"https://thenextweb.com/news/musk-panetta-traitor-starlink-ukraine-investigation": 1798300414.8580093
 },
 "fb_queue": [
 {
@@ -7901,6 +7901,6 @@
 "link": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/"
 }
 ],
-"last_run": "2026-12-26T15:49:30.737742+00:00",
+"last_run": "2026-12-26T15:53:34.858624+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
