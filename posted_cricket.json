@@ -2271,9 +2271,7 @@
 "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o?at_medium=RSS&at_campaign=rss",
 "https://www.cricinfo.com/ci/content/story/1568395.html?ex_cid=OTC-RSS"
 ],
-"first_seen": {
-"https://www.cricinfo.com/ci/content/story/1568395.html?ex_cid=OTC-RSS": 1798300313.1449325
-},
+"first_seen": {},
 "fb_queue": [
 {
 "title": "د هند او سریلانکا پر شل اوریزو سیالیو د سریکانت نیوکه",
@@ -8768,7 +8766,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1568384.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-26T15:52:02.310024+00:00",
+"last_run": "2026-12-26T15:56:11.131382+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
