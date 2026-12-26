@@ -1714,7 +1714,6 @@
 ],
 "first_seen": {
 "https://www.engadget.com/2352323/why-are-spam-calls-getting-worse/": 1798292719.0106864,
-"https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj": 1798292719.0106864,
 "https://thenextweb.com/news/nexi-data-breach-card-details-cvv-42000-transactions": 1798293199.1945586,
 "https://www.engadget.com/2352505/android-phones-upcoming-changes-2027/": 1798293678.0103729,
 "https://thenextweb.com/news/distrust-ai-companies-yougov-poll-europe-us-regulation": 1798293919.1757543,
@@ -1728,7 +1727,8 @@
 "https://www.engadget.com/2352546/usb-ports-stop-working-pc-wakes-from-sleep/": 1798298161.691523,
 "https://www.engadget.com/2352433/firefox-tweaks-more-secure-than-google-chrome/": 1798298689.1724339,
 "https://www.engadget.com/2352550/most-helpful-updates-windows-11-december-patch/": 1798298689.1724339,
-"https://thenextweb.com/news/supre-card-skimmer-32462-customers-fake-checkout": 1798298689.1724339
+"https://thenextweb.com/news/supre-card-skimmer-32462-customers-fake-checkout": 1798298689.1724339,
+"https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft": 1798299191.3814778
 },
 "fb_queue": [
 {
@@ -7900,6 +7900,6 @@
 "link": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/"
 }
 ],
-"last_run": "2026-12-26T15:28:53.475233+00:00",
+"last_run": "2026-12-26T15:33:11.381817+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
