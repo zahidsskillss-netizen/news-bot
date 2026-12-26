@@ -2267,9 +2267,12 @@
 "https://www.cricinfo.com/ci/content/story/1568384.html?ex_cid=OTC-RSS",
 "https://www.bbc.co.uk/sport/cricket/scorecard/e-243260?at_medium=RSS&at_campaign=rss",
 "https://www.wisden.com/cricket-news/is-he-gonna-chop-my-neck-off-an-audience-with-shoaib-akhtar",
-"https://www.crictracker.com/cricket-match-predictions/india-vs-sri-lanka-match-prediction-3rd-t20i-who-will-win-todays-match-between-ind-vs-sl/"
+"https://www.crictracker.com/cricket-match-predictions/india-vs-sri-lanka-match-prediction-3rd-t20i-who-will-win-todays-match-between-ind-vs-sl/",
+"https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o?at_medium=RSS&at_campaign=rss"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o?at_medium=RSS&at_campaign=rss": 1798299505.6295104
+},
 "fb_queue": [
 {
 "title": "د هند او سریلانکا پر شل اوریزو سیالیو د سریکانت نیوکه",
@@ -8764,7 +8767,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1568384.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-26T15:34:14.695098+00:00",
+"last_run": "2026-12-26T15:39:25.601419+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
