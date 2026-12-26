@@ -2256,9 +2256,12 @@
 "https://www.bbc.co.uk/sport/cricket/articles/cvwyy4k056plo?at_medium=RSS&at_campaign=rss",
 "https://www.crictracker.com/social-tracker-cricket/watch-sixers-players-collide-in-frightening-incident-jafer-chohan-taken-to-hospital-8360/",
 "https://www.crictracker.com/cricket-appeal/5-indian-batters-who-improved-the-most-from-2025-to-2026-7469/",
-"https://www.bbc.co.uk/sport/cricket/articles/cx244n8z0m82o?at_medium=RSS&at_campaign=rss"
+"https://www.bbc.co.uk/sport/cricket/articles/cx244n8z0m82o?at_medium=RSS&at_campaign=rss",
+"https://www.crictracker.com/cricket-match-predictions/bbl-2026-27-match-14-thu-vs-ren-match-prediction-who-will-win-todays-bbl-match-between-sydney-thunder-vs-melbourne-renegades/"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.crictracker.com/cricket-match-predictions/bbl-2026-27-match-14-thu-vs-ren-match-prediction-who-will-win-todays-bbl-match-between-sydney-thunder-vs-melbourne-renegades/": 1798292885.458404
+},
 "fb_queue": [
 {
 "title": "د ایشان کشن د آرامولو غوښتنه وشوه",
@@ -8755,7 +8758,7 @@
 "link": "https://www.bbc.co.uk/sport/cricket/articles/cvwyy4k056plo?at_medium=RSS&at_campaign=rss"
 }
 ],
-"last_run": "2026-12-26T13:43:58.293888+00:00",
+"last_run": "2026-12-26T13:48:05.459109+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
