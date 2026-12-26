@@ -2288,9 +2288,7 @@
 "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSVBMT1NiOFhRVTBXcURwM2ZhaEVMY0d5Z0drZVltOXpFdllJTkkxQ251VGRfVlZ1MEM0UG9aWks1Z1lPZDVuWGUwQjEyTXNRcHdqcm5lUm1EWl9VVkxQSV92TG9tVjVTMEVRSjB0bi1oWTVuclZyaG1aZjJ4aWRNZEpqZDdPdVh0OU15NUF4NGx5ejJuYmJ6d0ZzdF9haVVGV2dUdUszVUtXTmMyNER2QkVLOWRsaEJrSExKcmI5N1YyNVlob0hYWjFBM0Y2VXEtbGowME56WVU?oc=5",
 "https://www.cricinfo.com/ci/content/story/1568405.html?ex_cid=OTC-RSS"
 ],
-"first_seen": {
-"https://www.cricinfo.com/ci/content/story/1568405.html?ex_cid=OTC-RSS": 1798314560.458001
-},
+"first_seen": {},
 "fb_queue": [
 {
 "title": "د سریلانکا روزونکي د هند پر وړاندې د ماتې لاملونه وویل",
@@ -8792,7 +8790,7 @@
 "link": "https://www.bbc.co.uk/sounds/play/p0pw73fy?at_medium=RSS&at_campaign=rss"
 }
 ],
-"last_run": "2026-12-26T19:49:28.316440+00:00",
+"last_run": "2026-12-26T19:53:33.085281+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
