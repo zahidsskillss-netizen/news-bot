@@ -2204,9 +2204,12 @@
 "https://news.google.com/rss/articles/CBMifEFVX3lxTE9MaVFscGpvQmJaUGJTLU1MVFpBM29YbUtZWUJtV0pzdmJYempsMjY1aVJTcVppRHEtM2cxaEdmcjE1LWdPNk8wVXBIdUZ2eW8tRHF0bmt0WmtkaG9WTnZaaEI0SjdVSGtkYndUQzMzVVZ4U3A3VXdWeDR2Qjg?oc=5",
 "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56M1B6MjE0UjIybnFQX2RoMEpwYVN3MlhfWTZHb1NRN0ZtVGg5a1V6cHJvT0VZZTRkejJxb05ac3ZueVQ1Vk03S0ZjWFU5X1NadjJiZzI4NjB3NUFzMkZPb0FabVgxaThs?oc=5",
 "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FUzVDMFNJLUxNN1I5Q0gtZ3ZXS1FxNk10eHkwQXhlU0RBUVFST3B3ZG9UMDUtOWVkcjViTWpRcld0WnY3UlIzR1NUSU9kNm05bHJPOHZ1X3JQc3FtbG1aa2NVS054R1d2?oc=5",
-"https://www.cricinfo.com/ci/content/story/1568328.html?ex_cid=OTC-RSS"
+"https://www.cricinfo.com/ci/content/story/1568328.html?ex_cid=OTC-RSS",
+"https://news.google.com/rss/articles/CBMirAFBVV95cUxNYjQ2UWhKaVpjR2F6SkR4M1VxbTNqTXpjMHpoTnBib1JIWE1kb2ZDbEpxTE5MUkE1NXd5T3dvM1hpNFZaaWtTX21XWldqUEExSDVsSGlwdTRHcFBHb2V3cG40dEZaOFhfOWtTU1FRUVVvaVBMV1BTTlk0ZVljVkxUTjlfV3VtMnh2bjZEdzlhRC1WMVQzcGhqa29hNXBySzhTaTA4RDM4LXBWR2gy?oc=5"
 ],
-"first_seen": {},
+"first_seen": {
+"https://news.google.com/rss/articles/CBMirAFBVV95cUxNYjQ2UWhKaVpjR2F6SkR4M1VxbTNqTXpjMHpoTnBib1JIWE1kb2ZDbEpxTE5MUkE1NXd5T3dvM1hpNFZaaWtTX21XWldqUEExSDVsSGlwdTRHcFBHb2V3cG40dEZaOFhfOWtTU1FRUVVvaVBMV1BTTlk0ZVljVkxUTjlfV3VtMnh2bjZEdzlhRC1WMVQzcGhqa29hNXBySzhTaTA4RDM4LXBWR2gy?oc=5": 1798243303.8572936
+},
 "fb_queue": [
 {
 "title": "د انګلستان د ۲۰۲۷ کال کرکټ مهالویش اعلان شو",
@@ -8681,7 +8684,7 @@
 "link": "https://www.crictracker.com/cricket-news/psl-deals-are-like-retirement-packages-says-delhi-capitals-co-owner-parth-jindal-0067/"
 }
 ],
-"last_run": "2026-12-25T23:57:41.523047+00:00",
+"last_run": "2026-12-26T00:01:43.857463+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
