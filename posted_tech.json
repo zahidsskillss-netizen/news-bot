@@ -1702,9 +1702,12 @@
 "https://www.gsmarena.com/iqoo_16r_shows_up_in_a_carrier_listing_with_a_huge_battery-news-76067.php",
 "https://www.gsmarena.com/the_honor_tablet_x10_note_is_going_on_sale_before_the_year_ends-news-76063.php",
 "https://www.gsmarena.com/deal_the_samsung_galaxy_z_fold8_ultra_is_a_470_off_right_now-news-76066.php",
-"https://www.gsmarena.com/x_long_form_articles_free_users-news-76073.php"
+"https://www.gsmarena.com/x_long_form_articles_free_users-news-76073.php",
+"https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs": 1798286718.3111749
+},
 "fb_queue": [
 {
 "title": "په ۲۰۲۷ کال کې د کومو ټابلیټونو اپډېټونه درېږي؟",
@@ -7891,6 +7894,6 @@
 "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/"
 }
 ],
-"last_run": "2026-12-26T12:01:16.989857+00:00",
+"last_run": "2026-12-26T12:07:09.620149+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
