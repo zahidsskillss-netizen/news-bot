@@ -2,53 +2,54 @@
  "offset": 68976453,
  "owner": 440243088,
  "current": {
-  "id": "20261226-1802",
-  "slot": "evening",
-  "label": "ماښامني",
-  "created": 1798291938.9828382,
+  "id": "20261227-1202",
+  "slot": "noon",
+  "label": "غرمني",
+  "created": 1798356733.168081,
   "segs": [
    {
-    "title": "چاد کې د بوکو حرام برید ۵۶ سرتېري وژلي",
-    "summary": "د چاد پوځ چارواکي وایي چې د بوکو حرام ډلې سره په نښته کې یې ۵۶ امنیتي سرتېري وژل شوي او له سل زیات ټپیان دي. د پوځ په خبره، په دې نښته کې د یادې ډلې د څلورو مشرانو په ګډون له دوو سونو ډېر وسله‌وال هم وژل شوي دي.",
-    "script": "السلام علیکم! د بصرام ټي وي ماښامني خبرونو ته ښه راغلاست. نن ۲۶ دسمبر ۲۰۲۶ ده. لومړی خبر: د چاد پوځ چارواکي وايي، د بوکو حرام ډلې سره په نښته کې ۵۶ امنیتي سرتېري وژل شوي او له سلو ډېر ټپیان دي. د پوځ په خبره، په دې نښته کې د یادې ډلې د څلورو مشرانو په ګډون له دوو سوو ډېر وسله‌وال هم وژل شوي دي.",
-    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
+    "title": "د شوروي یرغل ۴۷مه کلیزه؛ افغانانو د هېواد ازادي ولمانځله",
+    "summary": "د ۱۳۵۸ کال د مرغومي په شپږمه د پخواني شوروي اتحاد ځواکونو پر افغانستان برید وکړ او هېواد ته یې زرګونه سرتېري راوویستل. افغان ولس د دغه ځواک پر وړاندې په مقاومت سره هېواد له اشغال څخه آزاد کړ.",
+    "script": "السلام علیکم! د بصرام ټي وي غرمني خبرونو ته ښه راغلاست. نن ۲۷ دسمبر ۲۰۲۶ ده. لومړی خبر: نن د پخواني شوروي اتحاد د پوځي یرغل ۴۷مه کلیزه ده. د ۱۳۵۸ کال د مرغومي په شپږمه شوروي ځواکونو پر افغانستان برید وکړ او زرګونه سرتېري یې هېواد ته راوویستل. افغان ولس د دغه ځواک پر وړاندې په پرېکنده مقاومت سره، وروسته هېواد له اشغال څخه آزاد کړ.",
+    "img": "https://www.ariananews.af/wp-content/uploads/2026/07/IEA.png",
     "imgs": [
-     "https://ichef.bbci.co.uk/news/1200/branded_pashto/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
-     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/3814/live/54fed330-0104-11f2-9db5-ed6319a9baa4.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/8a3f/live/fd59be30-fd64-11f1-9a65-0bf1ce1069b4.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/aff4/live/58487270-0060-11f2-83aa-1be806eb3ef7.jpg.webp"
+     "https://www.ariananews.af/wp-content/uploads/2026/07/IEA.png"
     ],
-    "link": "https://www.bbc.com/pashto/articles/cm4gg2530dq7o?at_medium=RSS&at_campaign=rss",
-    "source": "بي بي سي پښتو",
+    "link": "https://www.ariananews.af/ps/%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%a7%d9%86%d9%88-%d8%af-%d8%b4%d9%88%d8%b1%d9%88%d9%8a-%d8%a7%d8%aa%d8%ad%d8%a7%d8%af-%d9%84%da%9a%da%a9%d8%b1-%d9%85%d8%a7%d8%aa-%d8%a7%d9%88-%d9%87%db%90%d9%88%d8%a7/",
+    "source": "اریانا نیوز پښتو",
+    "cat": "ټولنه"
+   },
+   {
+    "title": "د کیوبا اوبو ته نږدې د امریکا جنګي بېړۍ ځای پر ځای کېدل",
+    "summary": "د امریکا یوه جنګي بېړۍ د کیوبا ساحل ته نږدې لیدل شوې ده. دغه اقدام په داسې حال کې شوی چې د واشنګټن او هاوانا ترمنځ اړیکې ترینګلې شوې او د احتمالي برید په اړه اندېښنې پیدا شوې دي.",
+    "script": "د کیوبا اوبو ته نږدې د امریکا یوه جنګي بېړۍ ځای پر ځای شوې ده. دا اقدام د واشنګټن او هاوانا ترمنځ د خرابو شویو اړیکو په ترڅ کې شوی دی. د دې پرمختګ سره هممهاله، د احتمالي برید په اړه اندېښنې هم زیاتې شوې دي.",
+    "img": "https://www.ariananews.af/wp-content/uploads/2026/12/Warship.jpg",
+    "imgs": [
+     "https://www.ariananews.af/wp-content/uploads/2026/12/Warship.jpg"
+    ],
+    "link": "https://www.ariananews.af/ps/%d8%a7%d8%b3%d8%aa%d9%82%d8%b1%d8%a7%d8%b1-%da%a9%d8%b4%d8%aa%db%8c-%d8%ac%d9%86%da%af%db%8c-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d8%af%d8%b1-%d9%86%d8%b2%d8%af%db%8c%da%a9%db%8c-%d8%b3%d9%88%d8%a7/",
+    "source": "اریانا نیوز پښتو",
     "cat": "نړۍ"
    },
    {
-    "title": "الجزیرې په پاکستان کې د خپل دفتر تړل وغندل",
-    "summary": "د الجزیرې رسنیزې شبکې په اسلام‌اباد کې د خپل دفتر تړل کېدل د بیان د ازادۍ پرضد یو ګام بللی دی. یادې شبکې له پاکستاني چارواکو غوښتي چې ژر تر ژره دې دا پرېکړه بېرته واخلي.",
-    "script": "الجزیرې رسنیزې شبکې په اسلام‌اباد کې د خپل دفتر تړل کېدل د بیان د ازادۍ پرضد یو ګام بللی دی. یادې شبکې له پاکستاني چارواکو غوښتي، چې ژر تر ژره دې دا پرېکړه بېرته واخلي او د فعالیت زمینه یې وبرابره کړي. دا وو د نن خبرونه. له موږ سره د ملګرتیا مننه، د الله په امان.",
-    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/5f0b/live/f94d7120-00fb-11f2-9fda-af631b32ebf6.jpg",
+    "title": "د سوداګریزو جوازونو د اسانه کېدو لپاره نوی فرمان",
+    "summary": "د اسلامي امارت مشر د سوداګریزو جوازونو د وېش پروسې د ساده کولو او ځینو شرایطو د لغوه کولو امر کړی دی. د دغه فرمان له مخې، د ریاست‌الوزرا اداره مسووله شوې چې د اړوندو بنسټونو په همکارۍ په هره برخه کې د جوازونو د ورکړې ځانګړي او روښانه مرجع مشخصې کړي.",
+    "script": "د اسلامي امارت مشر د سوداګریزو جوازونو د وېش پروسې د ساده کولو او ځینو شرایطو د لغوه کولو امر کړی دی. د دغه فرمان له مخې، ریاست‌الوزرا اداره مسووله شوې چې د اړوندو بنسټونو په همکارۍ، په هره برخه کې د جوازونو د ورکړې ځانګړي او روښانه مرجع مشخصې کړي. دا وو د نن خبرونه. له موږ سره د ملګرتیا مننه، د الله په امان.",
+    "img": "https://www.ariananews.af/wp-content/uploads/2023/01/IEA-Leader-1000x600.jpg",
     "imgs": [
-     "https://ichef.bbci.co.uk/news/1200/branded_pashto/5f0b/live/f94d7120-00fb-11f2-9fda-af631b32ebf6.jpg",
-     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/a4c9/live/00277090-00fc-11f2-83aa-1be806eb3ef7.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/aff4/live/58487270-0060-11f2-83aa-1be806eb3ef7.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/8a3f/live/fd59be30-fd64-11f1-9a65-0bf1ce1069b4.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6684/live/fca8dd20-0077-11f2-83aa-1be806eb3ef7.jpg.webp"
+     "https://www.ariananews.af/wp-content/uploads/2023/01/IEA-Leader-1000x600.jpg",
+     "https://www.ariananews.af/wp-content/uploads/2023/01/IEA-Leader.jpg"
     ],
-    "link": "https://www.bbc.com/pashto/articles/cry44p7yykg2o?at_medium=RSS&at_campaign=rss",
-    "source": "بي بي سي پښتو",
-    "cat": "نړۍ"
+    "link": "https://www.ariananews.af/ps/%d8%b1%d9%87%d8%a8%d8%b1-%d8%a7%d9%85%d8%a7%d8%b1%d8%aa-%d8%a7%d8%b3%d9%84%d8%a7%d9%85%db%8c-%d8%b1%d9%88%d9%86%d8%af-%d8%b5%d8%af%d9%88%d8%b1-%d8%ac%d9%88%d8%a7%d8%b2%d9%87%d8%a7%db%8c-%d8%aa%d8%ac/",
+    "source": "اریانا نیوز پښتو",
+    "cat": "اقتصاد"
    }
   ],
   "voices": {},
-  "status": "done",
-  "redo": null,
-  "auto": true,
-  "render_started": 1798294351.2504208,
-  "video": "https://youtu.be/vl07iGKVJBo"
+  "status": "waiting",
+  "redo": null
  },
  "done": [
-  "2026-12-20-evening",
   "2026-12-21-morning",
   "2026-12-21-noon",
   "2026-12-21-evening",
@@ -67,14 +68,12 @@
   "2026-12-26-morning",
   "2026-12-26-noon",
   "2026-12-26-evening",
-  "2026-12-27-morning"
+  "2026-12-27-morning",
+  "2026-12-27-noon"
  ],
  "yt_device": null,
  "yt_channel": "Bisram Tv",
  "used_links": [
-  "https://www.ariananews.af/ps/%d9%88%d8%b2%db%8c%d8%b1-%d8%aa%d8%ac%d8%a7%d8%b1%d8%aa-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a8%d9%86%d8%af%d8%b1-%da%86%d8%a7%d8%a8%d9%87%d8%a7%d8%b1-%d8%a8%d8%a7%db%8c%d8%af/",
-  "https://www.ariananews.af/ps/%d8%a7%d8%af%d8%a7%d8%b1%d9%87-%d9%85%d9%84%db%8c-%d9%87%d9%88%d8%a7%d9%86%d9%88%d8%b1%d8%af%db%8c-%d9%88-%d9%81%d8%b6%d8%a7%db%8c%db%8c-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d9%86%d8%a7%d8%b3%d8%a7/",
-  "https://www.bbc.com/pashto/articles/cmwy024kwv9lo?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.com/pashto/articles/cx62pd0v43z9o?at_medium=RSS&at_campaign=rss",
   "https://www.ariananews.af/ps/afghanistans-retaliatory-strikes-on-pakistan-intelligence-site-killed-or-wounded-24-mod/",
   "https://www.ariananews.af/ps/more-than-400-people-diagnosed-with-hiv-in-afghanistan-this-year/",
@@ -191,6 +190,9 @@
   "https://www.bbc.com/pashto/articles/cm799z75xe9yo?at_medium=RSS&at_campaign=rss",
   "https://www.ariananews.af/ps/291-families-return-to-afghanistan-in-one-week-as-more-than-6500-patients-receive-medical-treatment/",
   "https://www.bbc.com/pashto/articles/cm4gg2530dq7o?at_medium=RSS&at_campaign=rss",
-  "https://www.bbc.com/pashto/articles/cry44p7yykg2o?at_medium=RSS&at_campaign=rss"
+  "https://www.bbc.com/pashto/articles/cry44p7yykg2o?at_medium=RSS&at_campaign=rss",
+  "https://www.ariananews.af/ps/%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%a7%d9%86%d9%88-%d8%af-%d8%b4%d9%88%d8%b1%d9%88%d9%8a-%d8%a7%d8%aa%d8%ad%d8%a7%d8%af-%d9%84%da%9a%da%a9%d8%b1-%d9%85%d8%a7%d8%aa-%d8%a7%d9%88-%d9%87%db%90%d9%88%d8%a7/",
+  "https://www.ariananews.af/ps/%d8%a7%d8%b3%d8%aa%d9%82%d8%b1%d8%a7%d8%b1-%da%a9%d8%b4%d8%aa%db%8c-%d8%ac%d9%86%da%af%db%8c-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d8%af%d8%b1-%d9%86%d8%b2%d8%af%db%8c%da%a9%db%8c-%d8%b3%d9%88%d8%a7/",
+  "https://www.ariananews.af/ps/%d8%b1%d9%87%d8%a8%d8%b1-%d8%a7%d9%85%d8%a7%d8%b1%d8%aa-%d8%a7%d8%b3%d9%84%d8%a7%d9%85%db%8c-%d8%b1%d9%88%d9%86%d8%af-%d8%b5%d8%af%d9%88%d8%b1-%d8%ac%d9%88%d8%a7%d8%b2%d9%87%d8%a7%db%8c-%d8%aa%d8%ac/"
  ]
 }
