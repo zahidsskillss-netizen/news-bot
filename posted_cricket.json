@@ -2316,9 +2316,12 @@
 "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdmRDOFc4R29BeF8xWDlvdnJEM1Y4TUFfWUxqcTdoSW5uNHRRUklXaUI1c0lhMlptVVFiMjdndmZXRFNYNnIyVFI4ZjVpN2dDUHlqOFM1X3FucVV6NXN6MTk5Rjd6bGVidGJ5cUR6VG9RV1FnRDZaWXdvR05mLW4yNXZTSTkxR2FmNVJZSi1RYVJHZjRpdEdvQ2lkdlE4ZG83c2NsdGpCX24tdHIydDR3NGNSeGZhcVQ1bjdMX2FGOA?oc=5",
 "https://www.crictracker.com/cricket-news/they-are-not-even-going-to-miss-him-aakash-chopra-on-gurnoor-brars-gt-exit/",
 "https://www.crictracker.com/cricket-news/lets-respect-the-knowledge-he-has-kapil-dev-backs-harsha-bhogle-amid-gambhir-row-7067/",
-"https://www.crictracker.com/cricket-news/we-have-seen-the-trailer-aakash-chopra-urges-vaibhav-sooryavanshi-to-score-big-in-ind-vs-sl-3rd-t20i/"
+"https://www.crictracker.com/cricket-news/we-have-seen-the-trailer-aakash-chopra-urges-vaibhav-sooryavanshi-to-score-big-in-ind-vs-sl-3rd-t20i/",
+"https://www.wisden.com/series/south-africa-vs-india-w-2026/cricket-news/shafali-verma-achieves-historic-first-womens-t20is"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.wisden.com/series/south-africa-vs-india-w-2026/cricket-news/shafali-verma-achieves-historic-first-womens-t20is": 1798357699.3895113
+},
 "fb_queue": [
 {
 "title": "د شریاس ایر لنډو توپونو پر وړاندې ستونزې",
@@ -8831,7 +8834,7 @@
 "link": "https://www.crictracker.com/cricket-news/we-have-seen-the-trailer-aakash-chopra-urges-vaibhav-sooryavanshi-to-score-big-in-ind-vs-sl-3rd-t20i/"
 }
 ],
-"last_run": "2026-12-27T07:42:59.233172+00:00",
+"last_run": "2026-12-27T07:48:20.162885+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
