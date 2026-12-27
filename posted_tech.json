@@ -1761,9 +1761,12 @@
 "https://www.gsmarena.com/honors_first_wide_foldable_may_borrow_a_familiar_camera_island_design-news-76064.php",
 "https://www.gsmarena.com/ulefone_armor_35_pro_handson-news-76075.php",
 "https://thenextweb.com/news/interpol-fraud-operation-haechi-142m-seized",
-"https://thenextweb.com/news/nscale-data-centre-collapse-anthropic-monarch"
+"https://thenextweb.com/news/nscale-data-centre-collapse-anthropic-monarch",
+"https://thenextweb.com/news/european-unicorns-2026-57-new-techcrunch-atomico"
 ],
-"first_seen": {},
+"first_seen": {
+"https://thenextweb.com/news/european-unicorns-2026-57-new-techcrunch-atomico": 1798370129.5579348
+},
 "fb_queue": [
 {
 "title": "کلود اوس ستاسو پټ نومونه ساتي او په ویب پاڼو کې په خپله ننوځي",
@@ -7888,6 +7891,6 @@
 "link": "https://thenextweb.com/news/japan-government-hack-mynaportal-300000-people"
 }
 ],
-"last_run": "2026-12-27T11:11:29.829781+00:00",
+"last_run": "2026-12-27T11:15:41.324181+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
