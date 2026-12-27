@@ -2363,9 +2363,7 @@
 "https://www.cricinfo.com/ci/content/story/1568549.html?ex_cid=OTC-RSS",
 "https://www.bbc.co.uk/sport/cricket/articles/cm4ggxdxr5rpo?at_medium=RSS&at_campaign=rss"
 ],
-"first_seen": {
-"https://www.bbc.co.uk/sport/cricket/articles/cm4ggxdxr5rpo?at_medium=RSS&at_campaign=rss": 1798385900.4148514
-},
+"first_seen": {},
 "fb_queue": [
 {
 "title": "په ۲۰۲۵ او ۲۰۲۶ کلونو کې د هند کرکټ ملي ټیم",
@@ -8866,7 +8864,7 @@
 "link": "https://www.bbc.co.uk/sport/cricket/articles/cm4ggxdxr5rpo?at_medium=RSS&at_campaign=rss"
 }
 ],
-"last_run": "2026-12-27T15:38:31.017544+00:00",
+"last_run": "2026-12-27T15:42:40.427827+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
