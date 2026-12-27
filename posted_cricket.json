@@ -2339,7 +2339,10 @@
 "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MNmFMZ3RHdXJ0NGFidFBuNTA3aXlYVlA2c0RIS3pGbUpIZG90b1RKS0N5YjB1Qk9fTTNZbGRkcVp6SXU4Ynh0anRvT05YLVFQaDV4dThmWXlLa2EyZ2tNQ2R3ZEJNS011?oc=5",
 "https://www.crictracker.com/cricket-appeal/5-new-cricket-tournaments-announced-in-2026-1922/"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.bbc.co.uk/sport/cricket/articles/cqlyy553xed5o?at_medium=RSS&at_campaign=rss": 1798370730.9206002,
+"https://www.crictracker.com/cricket-news/oshadee-weerasinghe-former-sri-lanka-test-cricketer-and-coach-passes-away-at-63/": 1798370730.9206002
+},
 "fb_queue": [
 {
 "title": "وسیم اکرم: روی شاستري زما تر ټولو نژدی ملګری دی",
@@ -8841,7 +8844,7 @@
 "link": "https://www.crictracker.com/cricket-appeal/5-new-cricket-tournaments-announced-in-2026-1922/"
 }
 ],
-"last_run": "2026-12-27T11:21:23.099136+00:00",
+"last_run": "2026-12-27T11:25:30.920846+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
