@@ -1043,7 +1043,7 @@
 "https://www.bbc.com/pashto/articles/cjn5549k1gk9o?at_medium=RSS&at_campaign=rss",
 "https://www.ariananews.af/ps/%d8%b1%d9%87%d8%a8%d8%b1-%d8%a7%d9%85%d8%a7%d8%b1%d8%aa-%d8%a7%d8%b3%d9%84%d8%a7%d9%85%db%8c-%d8%b1%d9%88%d9%86%d8%af-%d8%b5%d8%af%d9%88%d8%b1-%d8%ac%d9%88%d8%a7%d8%b2%d9%87%d8%a7%db%8c-%d8%aa%d8%ac/"
 ],
-"last_run": "2026-12-27T04:51:36.304431+00:00",
+"last_run": "2026-12-27T04:55:43.954616+00:00",
 "titles": [
 [
 "دوو",
@@ -7251,16 +7251,6 @@
 "link": "https://www.ariananews.af/ps/%d8%b1%d9%87%d8%a8%d8%b1-%d8%a7%d9%85%d8%a7%d8%b1%d8%aa-%d8%a7%d8%b3%d9%84%d8%a7%d9%85%db%8c-%d8%b1%d9%88%d9%86%d8%af-%d8%b5%d8%af%d9%88%d8%b1-%d8%ac%d9%88%d8%a7%d8%b2%d9%87%d8%a7%db%8c-%d8%aa%d8%ac/"
 }
 ],
-"first_seen": {
-"https://www.ariananews.af/ps/%d8%b1%d9%87%d8%a8%d8%b1-%d8%a7%d9%85%d8%a7%d8%b1%d8%aa-%d8%a7%d8%b3%d9%84%d8%a7%d9%85%db%8c-%d8%b1%d9%88%d9%86%d8%af-%d8%b5%d8%af%d9%88%d8%b1-%d8%ac%d9%88%d8%a7%d8%b2%d9%87%d8%a7%db%8c-%d8%aa%d8%ac/": 1798347085.2779126
-},
-"last_post_ts": 1798347096.2747312,
-"fb_queue": [
-{
-"title": "د سوداګریزو جوازونو د اسانه کېدو لپاره نوی فرمان",
-"summary": "د اسلامي امارت مشر د سوداګریزو جوازونو د وېش پروسې د ساده کولو او ځینو شرایطو د لغوه کولو امر کړی دی. د دغه فرمان له مخې، د ریاست‌الوزرا اداره مسووله شوې چې د اړوندو بنسټونو په همکارۍ په هره برخه کې د جوازونو د ورکړې ځانګړي او روښانه مرجع مشخصې کړي.",
-"img": "https://www.ariananews.af/wp-content/uploads/2023/01/IEA-Leader-1000x600.jpg",
-"source": "اریانا نیوز پښتو"
-}
-]
+"first_seen": {},
+"last_post_ts": 1798347096.2747312
 }
