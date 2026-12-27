@@ -2369,11 +2369,19 @@
 "https://www.crictracker.com/cricket-news/uday-saharan-smashes-record-18-sixes-in-a-vijay-hazare-trophy-innings-against-goa-0953/",
 "https://www.cricinfo.com/ci/content/story/1568558.html?ex_cid=OTC-RSS",
 "https://www.bbc.co.uk/sport/cricket/articles/ckz66p30z2gpo?at_medium=RSS&at_campaign=rss",
-"https://www.cricinfo.com/ci/content/story/1568565.html?ex_cid=OTC-RSS"
+"https://www.cricinfo.com/ci/content/story/1568565.html?ex_cid=OTC-RSS",
+"https://www.cricinfo.com/ci/content/story/1568570.html?ex_cid=OTC-RSS",
+"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPalk3QWNob2FELVNibjNha2UyTUJGcFpFaWwtNDV1TmJVd2dDOU1nUi1Cal9OdEhpWUZLb2Rqckd2M2tEZE84NXZseDFIdmJmQk50eTc0QnpsOS00ZjRCa0FJLTZGcUFBZXVMSURNSFdHV0VOWHctMTRIMHRpZF8yWXZsa1JIemt2S1ZWcnNlOVMzT01NNU9rMkNTT20xRkJmMVV0NlBVM0pCUVJlRkdaRUVzajFJLUNWeTFtWHdxZGM?oc=5",
+"https://www.crictracker.com/cricket-news/ind-vs-sl-2026-india-vs-sri-lanka-highlights-review-3rd-t20i-4050/",
+"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5COTZURGZfTkwyV3ZqOG5xTS01UnRhUW5DRzhwTnZnRjlSejBXTW9ILVVJR1drSHdiM3htRVRHS01mMWIteURvdUtPOGJGeFFQSW90bFp4TEs5N3BJVzlR?oc=5",
+"https://news.google.com/rss/articles/CBMingFBVV95cUxPLWdBTDJ2UzQwTXZUUUE4WFpOWmY4M0NZY2phdVBNWGwxcDJpUnpNc3phS1RPenRyZ2FheE5lUlZBdVd1cGZveDF5SUVXbFJobXZucTFGMFVfczNlYnFfQ1dBSmZld1Y2Rmozdk9QT0pmUzRMOHBaNUxZWlhLNmNDQ1ltcVBKNElTMklFY0h1eTIyZ1lKOXVrdXVBVEhDUQ?oc=5"
 ],
 "first_seen": {
 "https://www.crictracker.com/cricket-news/ind-vs-sl-2026-india-vs-sri-lanka-highlights-review-3rd-t20i-4050/": 1798393420.398915,
-"https://www.cricinfo.com/ci/content/story/1568570.html?ex_cid=OTC-RSS": 1798393671.2847464
+"https://www.cricinfo.com/ci/content/story/1568570.html?ex_cid=OTC-RSS": 1798393671.2847464,
+"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5COTZURGZfTkwyV3ZqOG5xTS01UnRhUW5DRzhwTnZnRjlSejBXTW9ILVVJR1drSHdiM3htRVRHS01mMWIteURvdUtPOGJGeFFQSW90bFp4TEs5N3BJVzlR?oc=5": 1798393916.307095,
+"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPalk3QWNob2FELVNibjNha2UyTUJGcFpFaWwtNDV1TmJVd2dDOU1nUi1Cal9OdEhpWUZLb2Rqckd2M2tEZE84NXZseDFIdmJmQk50eTc0QnpsOS00ZjRCa0FJLTZGcUFBZXVMSURNSFdHV0VOWHctMTRIMHRpZF8yWXZsa1JIemt2S1ZWcnNlOVMzT01NNU9rMkNTT20xRkJmMVV0NlBVM0pCUVJlRkdaRUVzajFJLUNWeTFtWHdxZGM?oc=5": 1798393916.307095,
+"https://news.google.com/rss/articles/CBMingFBVV95cUxPLWdBTDJ2UzQwTXZUUUE4WFpOWmY4M0NZY2phdVBNWGwxcDJpUnpNc3phS1RPenRyZ2FheE5lUlZBdVd1cGZveDF5SUVXbFJobXZucTFGMFVfczNlYnFfQ1dBSmZld1Y2Rmozdk9QT0pmUzRMOHBaNUxZWlhLNmNDQ1ltcVBKNElTMklFY0h1eTIyZ1lKOXVrdXVBVEhDUQ?oc=5": 1798393916.307095
 },
 "fb_queue": [
 {
@@ -8869,7 +8877,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1568565.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-27T17:47:51.284954+00:00",
+"last_run": "2026-12-27T17:52:31.421979+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
