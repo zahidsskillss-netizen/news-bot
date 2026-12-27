@@ -2,58 +2,94 @@
  "offset": 68976453,
  "owner": 440243088,
  "current": {
-  "id": "20261227-1202",
-  "slot": "noon",
-  "label": "غرمني",
-  "created": 1798356733.168081,
+  "id": "20261227-1802",
+  "slot": "evening",
+  "label": "ماښامني",
+  "created": 1798378345.8546047,
   "segs": [
    {
-    "title": "د شوروي یرغل ۴۷مه کلیزه؛ افغانانو د هېواد ازادي ولمانځله",
-    "summary": "د ۱۳۵۸ کال د مرغومي په شپږمه د پخواني شوروي اتحاد ځواکونو پر افغانستان برید وکړ او هېواد ته یې زرګونه سرتېري راوویستل. افغان ولس د دغه ځواک پر وړاندې په مقاومت سره هېواد له اشغال څخه آزاد کړ.",
-    "script": "السلام علیکم! د بصرام ټي وي غرمني خبرونو ته ښه راغلاست. نن ۲۷ دسمبر ۲۰۲۶ ده. لومړی خبر: نن د پخواني شوروي اتحاد د پوځي یرغل ۴۷مه کلیزه ده. د ۱۳۵۸ کال د مرغومي په شپږمه شوروي ځواکونو پر افغانستان برید وکړ او زرګونه سرتېري یې هېواد ته راوویستل. افغان ولس د دغه ځواک پر وړاندې په پرېکنده مقاومت سره، وروسته هېواد له اشغال څخه آزاد کړ.",
-    "img": "https://www.ariananews.af/wp-content/uploads/2026/07/IEA.png",
+    "title": "د برښنا او اوبو په اړه د پزشکیان څرګندونې",
+    "summary": "د ایران ولسمشر مسعود پزشکیان ویلي چې افغانستان ته د برښنا د لېږد مسله به د اوبو د دوه اړخیزو خبرو اترو په ترڅ کې وڅېړل شي. نوموړي همدارنګه د اوبو د سرچینو پر ښه مدیریت او د غیرقانوني څاه‌ګانو پر مخنیوي ټینګار کړی دی.",
+    "script": "السلام علیکم! د بصرام ټي وي ماښامني خبرونو ته ښه راغلاست. نن ۲۷ دسمبر ۲۰۲۶ ده. لومړی خبر: د ایران ولسمشر مسعود پزشکیان ویلي، افغانستان ته د برښنا د لېږد مسله به د اوبو په اړه د دوه اړخیزو خبرو پر مهال وڅېړل شي. نوموړي د اوبو پر ښه مدیریت او د غیرقانوني څاه‌ګانو پر مخنیوي هم ټینګار کړی دی.",
+    "img": "https://www.ariananews.af/wp-content/uploads/2026/12/Iran-president.jpg",
     "imgs": [
-     "https://www.ariananews.af/wp-content/uploads/2026/07/IEA.png"
+     "https://www.ariananews.af/wp-content/uploads/2026/12/Iran-president.jpg"
     ],
-    "link": "https://www.ariananews.af/ps/%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%a7%d9%86%d9%88-%d8%af-%d8%b4%d9%88%d8%b1%d9%88%d9%8a-%d8%a7%d8%aa%d8%ad%d8%a7%d8%af-%d9%84%da%9a%da%a9%d8%b1-%d9%85%d8%a7%d8%aa-%d8%a7%d9%88-%d9%87%db%90%d9%88%d8%a7/",
+    "link": "https://www.ariananews.af/ps/%d9%be%d8%b2%d8%b4%da%a9%db%8c%d8%a7%d9%86-%d8%aa%d8%a3%d9%85%db%8c%d9%86-%d8%a8%d8%b1%d9%82-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af%d8%b1-%da%86%d8%a7%d8%b1%da%86%d9%88%d8%a8/",
+    "source": "اریانا نیوز پښتو",
+    "cat": "اقتصاد"
+   },
+   {
+    "title": "کابل کې د شاه‌وعروس بند د اوبو لېږد پروژه پیل شوه",
+    "summary": "د امارتي شرکتونو عمومي رئیس د شاه‌وعروس بند څخه د کابل ښار ۱۷مې ناحیې ته د اوبو رسولو د پروژې د پیل کېدو خبر ورکړ. دغه پروژه به په دریو کلونو کې د نږدې یو میلیارد افغانیو په لګښت بشپړه شي، چې تر ۵۰ زرو پورې کورنۍ به ترې ګټه پورته کړي.",
+    "script": "په کابل کې د شاه‌وعروس بند څخه د اوبو لېږد پروژه پیل شوه. د امارتي شرکتونو عمومي رئیس وایي، دغه پروژه د یو میلیارد افغانیو په لګښت په دریو کلونو کې بشپړه کیږي. د یادې پروژې په بشپړېدو سره به د کابل ښار ۱۷مې ناحیې تر پنځوس زرو پورې کورنۍ د څښاک پاکو اوبو ته لاسرسی ومومي.",
+    "img": "https://www.ariananews.af/wp-content/uploads/2026/12/Dam.jpg",
+    "imgs": [
+     "https://www.ariananews.af/wp-content/uploads/2026/12/Dam.jpg"
+    ],
+    "link": "https://www.ariananews.af/ps/%d9%be%d8%b1%d9%88%da%98%d9%87-%d8%a7%d9%86%d8%aa%d9%82%d8%a7%d9%84-%d8%a2%d8%a8-%d8%a7%d8%b2-%d8%a8%d9%86%d8%af-%d8%b4%d8%a7%d9%87%d9%88%d8%b9%d8%b1%d9%88%d8%b3-%d8%a8%d9%87-%d9%86%d8%a7/",
     "source": "اریانا نیوز پښتو",
     "cat": "ټولنه"
    },
    {
-    "title": "د کیوبا اوبو ته نږدې د امریکا جنګي بېړۍ ځای پر ځای کېدل",
-    "summary": "د امریکا یوه جنګي بېړۍ د کیوبا ساحل ته نږدې لیدل شوې ده. دغه اقدام په داسې حال کې شوی چې د واشنګټن او هاوانا ترمنځ اړیکې ترینګلې شوې او د احتمالي برید په اړه اندېښنې پیدا شوې دي.",
-    "script": "د کیوبا اوبو ته نږدې د امریکا یوه جنګي بېړۍ ځای پر ځای شوې ده. دا اقدام د واشنګټن او هاوانا ترمنځ د خرابو شویو اړیکو په ترڅ کې شوی دی. د دې پرمختګ سره هممهاله، د احتمالي برید په اړه اندېښنې هم زیاتې شوې دي.",
-    "img": "https://www.ariananews.af/wp-content/uploads/2026/12/Warship.jpg",
+    "title": "په ارزګان او پکتیا کې مخابراتي سایټونه جوړېږي",
+    "summary": "د افغانستان د مخابراتي خدمتونو د تنظیم ادارې (اترا) له افغان بیسیم شرکت سره د یو تړون له مخې، په ارزګان او پکتیا ولایتونو کې د دوو نویو مخابراتي سایټونو د جوړولو هوکړه وکړه. د دې هوکړې پر بنسټ به یوه پایه په ارزګان کې او بله په پکتیا کې ودریدل شي.",
+    "script": "د افغانستان د مخابراتي خدمتونو د تنظیم ادارې (اترا) له افغان بیسیم شرکت سره د یو تړون له مخې، په ارزګان او پکتیا ولایتونو کې د دوو نویو مخابراتي سایټونو د جوړولو هوکړه وکړه. د دې هوکړې پر بنسټ به یوه مخابراتي پایه په ارزګان او بله هم په پکتیا کې ودریدل شي.",
+    "img": "https://www.ariananews.af/wp-content/uploads/2026/12/AWCC-ATRA.jpg",
     "imgs": [
-     "https://www.ariananews.af/wp-content/uploads/2026/12/Warship.jpg"
+     "https://www.ariananews.af/wp-content/uploads/2026/12/AWCC-ATRA.jpg"
     ],
-    "link": "https://www.ariananews.af/ps/%d8%a7%d8%b3%d8%aa%d9%82%d8%b1%d8%a7%d8%b1-%da%a9%d8%b4%d8%aa%db%8c-%d8%ac%d9%86%da%af%db%8c-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d8%af%d8%b1-%d9%86%d8%b2%d8%af%db%8c%da%a9%db%8c-%d8%b3%d9%88%d8%a7/",
+    "link": "https://www.ariananews.af/ps/awcc-atra-sign-contract-to-build-two-telecom-sites-in-uruzgan-and-paktia/",
     "source": "اریانا نیوز پښتو",
-    "cat": "نړۍ"
+    "cat": "ټکنالوژي"
    },
    {
-    "title": "د سوداګریزو جوازونو د اسانه کېدو لپاره نوی فرمان",
-    "summary": "د اسلامي امارت مشر د سوداګریزو جوازونو د وېش پروسې د ساده کولو او ځینو شرایطو د لغوه کولو امر کړی دی. د دغه فرمان له مخې، د ریاست‌الوزرا اداره مسووله شوې چې د اړوندو بنسټونو په همکارۍ په هره برخه کې د جوازونو د ورکړې ځانګړي او روښانه مرجع مشخصې کړي.",
-    "script": "د اسلامي امارت مشر د سوداګریزو جوازونو د وېش پروسې د ساده کولو او ځینو شرایطو د لغوه کولو امر کړی دی. د دغه فرمان له مخې، ریاست‌الوزرا اداره مسووله شوې چې د اړوندو بنسټونو په همکارۍ، په هره برخه کې د جوازونو د ورکړې ځانګړي او روښانه مرجع مشخصې کړي. دا وو د نن خبرونه. له موږ سره د ملګرتیا مننه، د الله په امان.",
-    "img": "https://www.ariananews.af/wp-content/uploads/2023/01/IEA-Leader-1000x600.jpg",
+    "title": "د نشه‌يي توکو کښت په اړه ادعا بې‌بساسته ده",
+    "summary": "د افغانستان لپاره د ملګرو ملتونو د پرمختیایي پروګرام استازي منیر ویلي، چې په هېواد کې د نشه‌يي توکو د کښت د زیاتوالي په اړه د یوې بلې ادارې ادعاوې هېڅ حقیقت نه لري. نوموړي دا څرګندونې په داسې حال کې کړي چې مخکې د نشه‌يي توکو پر وړاندې د مبارزې په برخه کې ځینو راپورونو اندېښنې راپورته کړې وې.",
+    "script": "د افغانستان لپاره د ملګرو ملتونو د پرمختیایي پروګرام استازي منیر ویلي، چې په هېواد کې د نشه‌يي توکو د کښت د زیاتوالي په اړه د یوې بلې ادارې ادعاوې هېڅ حقیقت نه لري. نوموړي دا څرګندونې په داسې حال کې کړي، چې مخکې د نشه‌يي توکو پر وړاندې د مبارزې په برخه کې ځینو راپورونو اندېښنې راپورته کړې وې.",
+    "img": "https://shamshadnews.com/wp-content/uploads/2026/12/شیخ-عبدالرحمان-منیر.png",
     "imgs": [
-     "https://www.ariananews.af/wp-content/uploads/2023/01/IEA-Leader-1000x600.jpg",
-     "https://www.ariananews.af/wp-content/uploads/2023/01/IEA-Leader.jpg"
+     "https://shamshadnews.com/wp-content/uploads/2026/12/شیخ-عبدالرحمان-منیر.png"
     ],
-    "link": "https://www.ariananews.af/ps/%d8%b1%d9%87%d8%a8%d8%b1-%d8%a7%d9%85%d8%a7%d8%b1%d8%aa-%d8%a7%d8%b3%d9%84%d8%a7%d9%85%db%8c-%d8%b1%d9%88%d9%86%d8%af-%d8%b5%d8%af%d9%88%d8%b1-%d8%ac%d9%88%d8%a7%d8%b2%d9%87%d8%a7%db%8c-%d8%aa%d8%ac/",
+    "link": "https://shamshadnews.com/%d9%85%d9%86%db%8c%d8%b1-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%da%a9%db%90-%d8%af-%d9%86%d8%b4%d9%87-%d9%8a%d9%8a-%d8%aa%d9%88%da%a9%d9%88-%da%a9%da%9a%d8%aa-%d8%b2%db%8c%d8%a7/",
+    "source": "شمشاد نیوز",
+    "cat": "ټولنه"
+   },
+   {
+    "title": "د افغانستان او ایران ترمنځ د تحصیلي همکاریو پراخېدو هوکړه",
+    "summary": "د افغانستان او ایران چارواکو په یوه ګډه انلاین غونډه کې د علمي، تحصیلي او څېړنیزو اړیکو پر پراختیا ټینګار وکړ. په دې ناسته کې هوکړه وشوه چې ایراني استادان به افغانستان ته استول کېږي او د مشهد فردوسي پوهنتون په کوربتوب به د «علم او ټکنالوژۍ ورځ» هم ونمانځل شي. د یادونې وړ ده چې په دې غونډه کې د افغان لوري مشري مولوي حماد کوله.",
+    "script": "د افغانستان او ایران چارواکو په یوه ګډه انلاین غونډه کې د علمي او تحصیلي اړیکو پر پراختیا ټینګار وکړ. \n\nپه دې ناسته کې, چې مشري یې مولوي حماد کوله، هوکړه وشوه چې ایراني استادان به افغانستان ته استول کېږي. \n\nهمدارنګه پرېکړه وشوه، چې د مشهد فردوسي پوهنتون په کوربتوب به د «علم او ټکنالوژۍ ورځ» هم ونمانځل شي.",
+    "img": "https://www.ariananews.af/wp-content/uploads/2026/01/education-1000x599.jpg",
+    "imgs": [
+     "https://www.ariananews.af/wp-content/uploads/2026/01/education-1000x599.jpg",
+     "https://www.ariananews.af/wp-content/uploads/2026/01/education.jpg"
+    ],
+    "link": "https://www.ariananews.af/ps/%d8%aa%d9%88%d8%a7%d9%81%d9%82-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d9%88-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%a8%d8%b1-%da%af%d8%b3%d8%aa%d8%b1%d8%b4-%d9%87%d9%85%da%a9%d8%a7%d8%b1/",
     "source": "اریانا نیوز پښتو",
-    "cat": "اقتصاد"
+    "cat": "ټولنه"
+   },
+   {
+    "title": "د حزب‌الله پوځي مشر په بیروت کې وژل شو",
+    "summary": "لبنان کې حزب‌الله تصدیق کړې چې لوړ پوړی پوځي قوماندان یې ابو عیسی د اسراییلي ځواکونو په هوايي برید کې وژل شوی دی. اسراییلي پوځ مخکې ادعا کړې وه چې دغه مشر یې په جبل لبنان سیمه کې په نښه کړی دی. د حزب‌الله رسنیز دفتر د یوې رسمي اعلامیې په خپرولو سره د محمد علي شرف (ابو عیسی) مړینه تایید کړه.",
+    "script": "د حزب‌الله پوځي مشر په بیروت کې وژل شو. \nلبنان کې حزب‌الله تصدیق کړه چې لوړ پوړی پوځي قوماندان یې، ابو عیسی، د اسراییلي ځواکونو په هوايي برید کې وژل شوی دی. اسراییلي پوځ مخکې ادعا کړې وه چې دغه مشر یې په جبل لبنان سیمه کې په نښه کړی و. د حزب‌الله رسنیز دفتر د یوې رسمي اعلامیې په خپرولو سره د محمد علي شرف، چې په ابو عیسی هم یادېده، مړینه تایید کړه. دا وو د نن خبرونه. له موږ سره د ملګرتیا مننه، د الله په امان.",
+    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/a6cf/live/ce43c980-01a4-11f2-83aa-1be806eb3ef7.jpg",
+    "imgs": [
+     "https://ichef.bbci.co.uk/news/1200/branded_pashto/a6cf/live/ce43c980-01a4-11f2-83aa-1be806eb3ef7.jpg",
+     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/a6cf/live/ce43c980-01a4-11f2-83aa-1be806eb3ef7.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/58f7/live/ea01a680-0143-11f2-a84a-8b8cbb0ee789.png.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/9260/live/6083ec40-989a-11f1-9ae7-1bd1ccf14171.jpg.webp"
+    ],
+    "link": "https://www.bbc.com/pashto/articles/cm8997vjky2no?at_medium=RSS&at_campaign=rss",
+    "source": "بي بي سي پښتو",
+    "cat": "امنیت"
    }
   ],
   "voices": {},
-  "status": "done",
-  "redo": null,
-  "auto": true,
-  "render_started": 1798359294.4188173,
-  "video": "https://youtu.be/USKSIW2L8_4"
+  "status": "waiting",
+  "redo": null
  },
  "done": [
-  "2026-12-21-morning",
   "2026-12-21-noon",
   "2026-12-21-evening",
   "2026-12-22-morning",
@@ -72,17 +108,12 @@
   "2026-12-26-noon",
   "2026-12-26-evening",
   "2026-12-27-morning",
-  "2026-12-27-noon"
+  "2026-12-27-noon",
+  "2026-12-27-evening"
  ],
  "yt_device": null,
  "yt_channel": "Bisram Tv",
  "used_links": [
-  "https://www.bbc.com/pashto/articles/cx62pd0v43z9o?at_medium=RSS&at_campaign=rss",
-  "https://www.ariananews.af/ps/afghanistans-retaliatory-strikes-on-pakistan-intelligence-site-killed-or-wounded-24-mod/",
-  "https://www.ariananews.af/ps/more-than-400-people-diagnosed-with-hiv-in-afghanistan-this-year/",
-  "https://www.bbc.com/pashto/articles/cmedqpeejd7do?at_medium=RSS&at_campaign=rss",
-  "https://www.ariananews.af/ps/deadly-attacks-on-journalists-fall-worldwide-although-protest-related-violence-surges-in-france/",
-  "https://www.bbc.com/pashto/articles/cqrmgpznjx9zo?at_medium=RSS&at_campaign=rss",
   "https://shamshadnews.com/%d8%af-%da%a9%d8%a7%d8%a8%d9%84-%d8%b3%db%8c%d9%86%d8%af-%d9%be%d8%a7%da%a9%d9%88%d9%84%d9%88%d8%8c-%d8%a8%db%8c%d8%a7%d8%b1%d8%ba%d9%88%d9%86%db%90-%d8%a7%d9%88-%d8%b3%d8%a7%d8%aa%d9%86%db%90-%d9%86/",
   "https://www.ariananews.af/ps/%d9%be%d9%87-%da%a9%d8%a7%d8%a8%d9%84-%da%a9%db%90-%d8%af-%da%a9%d8%a7%d8%b1%d9%85%d9%88%d9%86%d8%af%d9%86%db%90-%d9%84%d9%88%d9%85%da%93%d9%86%db%8c-%d9%86%d9%86%d8%af%d8%a7%d8%b1%d8%aa%d9%88%d9%86/",
   "https://www.ariananews.af/ps/%d9%be%d9%87-%da%a9%d8%a7%d8%a8%d9%84-%da%a9%db%90-%d8%af%d8%b1%db%90-%d9%88%d8%b3%d9%84%d9%87%d9%88%d8%a7%d9%84-%d8%ba%d9%84%d9%87-%d9%88%d9%88%da%98%d9%84-%d8%b4%d9%88%d9%84/",
@@ -196,6 +227,12 @@
   "https://www.bbc.com/pashto/articles/cry44p7yykg2o?at_medium=RSS&at_campaign=rss",
   "https://www.ariananews.af/ps/%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%a7%d9%86%d9%88-%d8%af-%d8%b4%d9%88%d8%b1%d9%88%d9%8a-%d8%a7%d8%aa%d8%ad%d8%a7%d8%af-%d9%84%da%9a%da%a9%d8%b1-%d9%85%d8%a7%d8%aa-%d8%a7%d9%88-%d9%87%db%90%d9%88%d8%a7/",
   "https://www.ariananews.af/ps/%d8%a7%d8%b3%d8%aa%d9%82%d8%b1%d8%a7%d8%b1-%da%a9%d8%b4%d8%aa%db%8c-%d8%ac%d9%86%da%af%db%8c-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d8%af%d8%b1-%d9%86%d8%b2%d8%af%db%8c%da%a9%db%8c-%d8%b3%d9%88%d8%a7/",
-  "https://www.ariananews.af/ps/%d8%b1%d9%87%d8%a8%d8%b1-%d8%a7%d9%85%d8%a7%d8%b1%d8%aa-%d8%a7%d8%b3%d9%84%d8%a7%d9%85%db%8c-%d8%b1%d9%88%d9%86%d8%af-%d8%b5%d8%af%d9%88%d8%b1-%d8%ac%d9%88%d8%a7%d8%b2%d9%87%d8%a7%db%8c-%d8%aa%d8%ac/"
+  "https://www.ariananews.af/ps/%d8%b1%d9%87%d8%a8%d8%b1-%d8%a7%d9%85%d8%a7%d8%b1%d8%aa-%d8%a7%d8%b3%d9%84%d8%a7%d9%85%db%8c-%d8%b1%d9%88%d9%86%d8%af-%d8%b5%d8%af%d9%88%d8%b1-%d8%ac%d9%88%d8%a7%d8%b2%d9%87%d8%a7%db%8c-%d8%aa%d8%ac/",
+  "https://www.ariananews.af/ps/%d9%be%d8%b2%d8%b4%da%a9%db%8c%d8%a7%d9%86-%d8%aa%d8%a3%d9%85%db%8c%d9%86-%d8%a8%d8%b1%d9%82-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af%d8%b1-%da%86%d8%a7%d8%b1%da%86%d9%88%d8%a8/",
+  "https://www.ariananews.af/ps/%d9%be%d8%b1%d9%88%da%98%d9%87-%d8%a7%d9%86%d8%aa%d9%82%d8%a7%d9%84-%d8%a2%d8%a8-%d8%a7%d8%b2-%d8%a8%d9%86%d8%af-%d8%b4%d8%a7%d9%87%d9%88%d8%b9%d8%b1%d9%88%d8%b3-%d8%a8%d9%87-%d9%86%d8%a7/",
+  "https://www.ariananews.af/ps/awcc-atra-sign-contract-to-build-two-telecom-sites-in-uruzgan-and-paktia/",
+  "https://shamshadnews.com/%d9%85%d9%86%db%8c%d8%b1-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%da%a9%db%90-%d8%af-%d9%86%d8%b4%d9%87-%d9%8a%d9%8a-%d8%aa%d9%88%da%a9%d9%88-%da%a9%da%9a%d8%aa-%d8%b2%db%8c%d8%a7/",
+  "https://www.ariananews.af/ps/%d8%aa%d9%88%d8%a7%d9%81%d9%82-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d9%88-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%a8%d8%b1-%da%af%d8%b3%d8%aa%d8%b1%d8%b4-%d9%87%d9%85%da%a9%d8%a7%d8%b1/",
+  "https://www.bbc.com/pashto/articles/cm8997vjky2no?at_medium=RSS&at_campaign=rss"
  ]
 }
