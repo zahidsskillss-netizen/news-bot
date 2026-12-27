@@ -1048,31 +1048,11 @@
 "https://www.ariananews.af/ps/%d8%af-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d8%ac%d9%86%da%ab%d9%8a-%d8%a8%db%90%da%93%db%8d-%d8%af-%da%a9%db%8c%d9%88%d8%a8%d8%a7-%d8%b3%d8%a7%d8%ad%d9%84%d9%88%d9%86%d9%88-%d8%aa%d9%87-%d9%86%da%96/",
 "https://www.bbc.com/pashto/articles/cm8997vjky2no?at_medium=RSS&at_campaign=rss",
 "https://www.ariananews.af/ps/%d8%ad%d8%b2%d8%a8%d8%a7%d9%84%d9%84%d9%87-%d8%af-%d8%a7%d8%b3%d8%b1%d8%a7%d8%a6%db%8c%d9%84%d9%88-%d9%be%d9%87-%d8%a8%d8%b1%db%8c%d8%af-%da%a9%db%90-%d8%af-%d8%ae%d9%be%d9%84-%d9%84%d9%88/",
-"https://shamshadnews.com/%d8%af-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d9%be%d9%88%da%81%d9%8a-%d8%ad%da%a9%d9%88%d9%85%d8%aa-%d8%af-%d8%a7%d9%84%d8%ac%d8%b2%db%8c%d8%b2%db%90-%d8%a7%d9%88-%d8%ae%db%8c%d8%a8%d8%b1-%d9%86/"
+"https://shamshadnews.com/%d8%af-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d9%be%d9%88%da%81%d9%8a-%d8%ad%da%a9%d9%88%d9%85%d8%aa-%d8%af-%d8%a7%d9%84%d8%ac%d8%b2%db%8c%d8%b2%db%90-%d8%a7%d9%88-%d8%ae%db%8c%d8%a8%d8%b1-%d9%86/",
+"https://www.ariananews.af/ps/%d8%aa%d9%88%d8%a7%d9%81%d9%82-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d9%88-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%a8%d8%b1-%da%af%d8%b3%d8%aa%d8%b1%d8%b4-%d9%87%d9%85%da%a9%d8%a7%d8%b1/"
 ],
-"last_run": "2026-12-27T09:45:06.436282+00:00",
+"last_run": "2026-12-27T09:50:05.021122+00:00",
 "titles": [
-[
-"افغان",
-"خیبرپښتونخوا",
-"دیر",
-"زره",
-"زور",
-"شاوخوا",
-"شړل",
-"ولسوالۍ",
-"کډوال",
-"۴۰"
-],
-[
-"افغان",
-"زره",
-"شاوخوا",
-"شړل",
-"ډيره",
-"کډوال",
-"۴۰"
-],
 [
 "افغان",
 "دي",
@@ -5264,25 +5244,28 @@
 "مشر",
 "وژل",
 "پوځي"
+],
+[
+"افغانستان",
+"ایران",
+"بر",
+"تحصیلی",
+"توافق",
+"های",
+"همکاری",
+"گسترش"
+],
+[
+"افغانستان",
+"ایران",
+"تحصیلي",
+"ترمنځ",
+"همکاریو",
+"هوکړه",
+"پراخېدو"
 ]
 ],
 "log": [
-{
-"t": "2026-12-07T07:56:27.719980+00:00",
-"title": "ایزنکوټ په اسرائیل کې د حکومت جوړولو غوښتنه وکړه",
-"summary": "د اسرائیل د پوځ پخواني لوی درستیز او د یاشار ګوند مشر ګادي ایزنکوټ ویلي، چې د حکومت جوړولو ته چمتو دی. نوموړي زیاته کړې چې د بحران د پای ته رسولو لپاره د بیړني حکومت جوړول اړین دي، کوم چې کولای شي د بنیامین نتنیاهو پر ځای د لومړي وزیر څوکۍ ته ورسوي.",
-"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg",
-"imgs": [
-"https://ichef.bbci.co.uk/news/1200/branded_pashto/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg",
-"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/3269/live/f6026040-f212-11f1-99a1-253766e7ad8b.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/605b/live/163d7280-f166-11f1-8477-69f8b8f099c0.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6571/live/aadb1bf0-efa3-11f1-a094-5fdc692f3e33.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/ea5f/live/75c91a80-7167-11f1-b1db-af71d47507d6.jpg.webp"
-],
-"source": "بي بي سي پښتو",
-"cat": "سیاست",
-"link": "https://www.bbc.com/pashto/articles/cqvg20npy4dro?at_medium=RSS&at_campaign=rss"
-},
 {
 "t": "2026-12-07T08:20:37.705517+00:00",
 "title": "قطر د افغانستان د ثبات لپاره پر دوامداره هلو ځلو ټینګار وکړ",
@@ -7263,8 +7246,31 @@
 "source": "بي بي سي پښتو",
 "cat": "امنیت",
 "link": "https://www.bbc.com/pashto/articles/cm8997vjky2no?at_medium=RSS&at_campaign=rss"
+},
+{
+"t": "2026-12-27T09:50:05.017888+00:00",
+"title": "د افغانستان او ایران ترمنځ د تحصیلي همکاریو پراخېدو هوکړه",
+"summary": "د افغانستان او ایران چارواکو په یوه ګډه انلاین غونډه کې د علمي، تحصیلي او څېړنیزو اړیکو پر پراختیا ټینګار وکړ. په دې ناسته کې هوکړه وشوه چې ایراني استادان به افغانستان ته استول کېږي او د مشهد فردوسي پوهنتون په کوربتوب به د «علم او ټکنالوژۍ ورځ» هم ونمانځل شي. د یادونې وړ ده چې په دې غونډه کې د افغان لوري مشري مولوي حماد کوله.",
+"img": "https://www.ariananews.af/wp-content/uploads/2026/01/education-1000x599.jpg",
+"imgs": [
+"https://www.ariananews.af/wp-content/uploads/2026/01/education-1000x599.jpg",
+"https://www.ariananews.af/wp-content/uploads/2026/01/education.jpg"
+],
+"source": "اریانا نیوز پښتو",
+"cat": "ټولنه",
+"link": "https://www.ariananews.af/ps/%d8%aa%d9%88%d8%a7%d9%81%d9%82-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d9%88-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%a8%d8%b1-%da%af%d8%b3%d8%aa%d8%b1%d8%b4-%d9%87%d9%85%da%a9%d8%a7%d8%b1/"
 }
 ],
-"first_seen": {},
-"last_post_ts": 1798358799.8830147
+"first_seen": {
+"https://www.ariananews.af/ps/%d8%aa%d9%88%d8%a7%d9%81%d9%82-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d9%88-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%a8%d8%b1-%da%af%d8%b3%d8%aa%d8%b1%d8%b4-%d9%87%d9%85%da%a9%d8%a7%d8%b1/": 1798364944.1613262
+},
+"last_post_ts": 1798365005.0178514,
+"fb_queue": [
+{
+"title": "د افغانستان او ایران ترمنځ د تحصیلي همکاریو پراخېدو هوکړه",
+"summary": "د افغانستان او ایران چارواکو په یوه ګډه انلاین غونډه کې د علمي، تحصیلي او څېړنیزو اړیکو پر پراختیا ټینګار وکړ. په دې ناسته کې هوکړه وشوه چې ایراني استادان به افغانستان ته استول کېږي او د مشهد فردوسي پوهنتون په کوربتوب به د «علم او ټکنالوژۍ ورځ» هم ونمانځل شي. د یادونې وړ ده چې په دې غونډه کې د افغان لوري مشري مولوي حماد کوله.",
+"img": "https://www.ariananews.af/wp-content/uploads/2026/01/education-1000x599.jpg",
+"source": "اریانا نیوز پښتو"
+}
+]
 }
