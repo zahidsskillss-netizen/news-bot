@@ -2329,7 +2329,9 @@
 "https://www.crictracker.com/cricket-news/dushmantha-chameera-binura-fernando-ruled-out-of-third-t20i-against-india-in-pune/",
 "https://www.crictracker.com/cricket-appeal/3-major-cricket-sponsorship-deals-that-ended-in-2026-5108/",
 "https://www.crictracker.com/social-tracker-cricket/watch-new-video-showing-virat-kohlis-car-being-mobbed-by-fans-surfaces-6743/",
-"https://www.crictracker.com/social-tracker-cricket/watch-glenn-phillips-stunning-one-handed-catch-ends-steve-smiths-stay-on-day-2-of-aus-vs-nz-3rd-test/"
+"https://www.crictracker.com/social-tracker-cricket/watch-glenn-phillips-stunning-one-handed-catch-ends-steve-smiths-stay-on-day-2-of-aus-vs-nz-3rd-test/",
+"https://www.cricinfo.com/ci/content/story/1568522.html?ex_cid=OTC-RSS",
+"https://www.crictracker.com/cricket-news/watch-warnie-chants-floppy-hats-and-gold-chains-as-mcg-turns-into-shane-warne-tribute-3444/"
 ],
 "first_seen": {
 "https://www.wisden.com/cricket-news/colonial-and-racist-psl-owner-tears-into-ecb-chief-over-players-spending-remarks": 1798366771.994293,
@@ -2337,12 +2339,6 @@
 "https://www.cricinfo.com/ci/content/story/1568522.html?ex_cid=OTC-RSS": 1798367285.5311747
 },
 "fb_queue": [
-{
-"title": "د ډیلي کپیټلز مالک د پي‌ايس‌اېل تړونونه پرتله کړل",
-"summary": "د ډیلي کپیټلز لوبډلې مرستیال مالک پارټ جندل د پي‌ايس‌اېل لیګ ته د مېچل مارش او لিয়াম لېوینګسټون تګ د هغو فوټبالرانو په څېر بللی، چې په خپلو وروستیو کلونو کې سعودي پرو لیګ یا د امریکا لویو لیګونو ته ځي. نوموړي په خپلو تازه څرګندونو کې د یادو لوبغاړو پر پرېکړه داسې تبصره کړې ده. د کرکټ په نړۍ کې د دې ډول تړونونو په اړه هرکلی او نیوکې روانې دي. دا خبر د کرکټ د سوداګریز اړخ او د لوبغاړو د انتخابونو په تړاو خپور شوی دی.",
-"img": "https://media.crictracker.com/media/attachments/1681038955739_Parth-Jindal.jpeg",
-"source": "CricTracker"
-},
 {
 "title": "د اسټرالیا د سپن توپ اچونې ستونزې؛ کلارک خبرداری ورکړ",
 "summary": "د اسټرالیا پخواني پاتې شوي لوبمشر مایکل کلارک هېوادوالو ته د هند په وړاندې د راتلونکې پنځو ټیسټ لوبو لړۍ په اړه خبرداری ورکړی دی. دغه سیالۍ د ۲۰۲۷ کال د جنوري په ۲۱ نېټه پیل کېږي. کلارک ویلي چې اسټرالیايي لوبغاړي وروستیو کې د سپن توپ اچونې پر وړاندې له سختو ستونزو سره مخ دي. نوموړي پر دې ټینګار کړی چې د بریا لپاره باید خپله توپ وهنه پیاوړې کړي. د هند په سختو پچونو کې د سپن پر وړاندې مقابله د اسټرالیا لپاره لویه ننګونه بلل شوې ده. کلارک هیله څرګنده کړې چې لوبډله به د دې مهم سفر لپاره پوره چمتووالی ونیسي.",
@@ -2516,37 +2512,16 @@
 "summary": "د اسټرالیا او نیوزیلینډ ترمنځ د دریم ټیسټ لوبې په دوهمه ورځ، ګلن فلپس یو په زړه پورې او حیرانوونکی کیچ ترسره کړ. هغه د میلبورن په لوبغالي کې د میټ هنري په توپ اچونه کې په یوه لاس سره د سټیو سمیت توپ په هوا کې ونیو. سمیت په دې لوبه کې ۲۷ منډې جوړې کړې وې چې د فلپس دغه exceptionnelle او ځیرک فیلډنګ په ترڅ کې وسوځېد. د نیوزیلینډ دغه لوبغاړي په ښي لوري ته په ځان ویشتلو سره وکړای شول چې د اسټرالیا مخکښ لوبغاړی له میدانه بهر کړي. د نوموړي دغه زړه راښکونکي حرکت د لوبې پر مهال د نندارچیانو او پخپله د لوبغاړو پاملرنه ځان ته واړوله. دا پېښه د دواړو ټیمونو ترمنځ د روانې سیالۍ یوه تر ټولو په زړه پورې او مهمه شیبه بلل کیږي.",
 "img": "https://media.crictracker.com/media/attachments/1774443165457_FotoJet---2026-03-25T182237.jpeg",
 "source": "CricTracker"
+},
+{
+"title": "په مېلبورن کې د شین وارن په یاد ځانګړي مراسم ترسره شول",
+"summary": "د مېلبورن په مشهور لوبغالي (MCG) کې د ۲۰۲۶ کال د باکسینګ ډې پر مهال د مرحوم اسټرالیایی سپن جنګیالي شین وارن په یاد په زړه پورې او احساساتي مراسم جوړ شول. په دې ستاینغونډه کې ګڼو مینه والو د هغه په څېر پراخې خولۍ او طلايي ځنځیرونه په غاړه کړي وو. نندارچیانو د لوبې په ترڅ کې د «وارني» په نارو سره د یاد نامتو لوبغاړي هڅې او کارنامې ولمانځلې. دغه مراسم د کرکټ د نړۍ د یو تر ټولو لوی او اغېزناک توپ اچونکي د درناوي په موخه په لاره اچول شوي وو. د لوبې پر مهال د لوبغالي فضا په بشپړه توګه د شین وارن په یادونو سنګین شوې وه. مینه والو او نندارچیانو په دې سره د هغه ستر او نه هېرېدونکی تاریخ تازه کړ.",
+"img": "https://media.crictracker.com/media/attachments/1798356781130_Tribute-to-Share-Warne-.jpeg",
+"source": "CricTracker"
 }
 ],
-"last_post_ts": 1798366785.4394724,
+"last_post_ts": 1798367604.0429125,
 "titles": [
-[
-"2026",
-"27",
-"79",
-"Delhi",
-"Hazare",
-"Pant",
-"Rajasthan",
-"Rishabh",
-"Trophy",
-"Vijay",
-"against",
-"ball",
-"century",
-"hits"
-],
-[
-"ریشابه",
-"سلیزه",
-"لوبه",
-"هزاري",
-"ووهله",
-"ویجي",
-"ټرافي",
-"پنټ",
-"چټکه"
-],
 [
 "India",
 "Kamindu",
@@ -6782,21 +6757,33 @@
 "کیچ",
 "ګلن",
 "یوه"
+],
+[
+"MCG",
+"Shane",
+"WATCH",
+"Warne",
+"Warnie",
+"chains",
+"chants",
+"floppy",
+"gold",
+"hats",
+"tribute",
+"turns"
+],
+[
+"ترسره",
+"شول",
+"شین",
+"مراسم",
+"مېلبورن",
+"وارن",
+"ځانګړي",
+"یاد"
 ]
 ],
 "log": [
-{
-"t": "2026-12-21T03:00:19.623460+00:00",
-"title": "فشر نیوزیلنډ ته د بریا هیلې پیدا کړې",
-"summary": "د نیوزیلنډ او اسټرالیا ترمنځ په روانه ټیسټ لوبه کې د غرمې ډوډۍ مخکې فشر دوه مهمې وېکټې واخیستې، چې په کې د ټرېوس هېډ چټکه سلیزه او ۵۵ منډې هم شاملې وې. د دې په ترڅ کې اسټرالیا اوس هم د بریا لپاره ۲۴۹ منډو ته اړتیا لري، په داسې حال کې چې نیوزیلنډ د لوبې د ګټلو لپاره یوازې اتو نورو وېکټو ته اړتیا لري. دواړه لوبډلې د یوې سختې او نندارې وړ پای پر لور روانې دي او کوربه لوبډلې په ښه بالینګ سره په لوبه کې خپله واکمني نوره هم پیاوړې کړې ده.",
-"img": "http://p.imgci.com/db/PICTURES/CMS/427000/427009.jpg",
-"imgs": [
-"http://p.imgci.com/db/PICTURES/CMS/427000/427009.jpg"
-],
-"source": "ESPNcricinfo",
-"cat": "کرکټ",
-"link": "https://www.cricinfo.com/ci/content/story/1567849.html?ex_cid=OTC-RSS"
-},
 {
 "t": "2026-12-21T05:18:30.516736+00:00",
 "title": "شاردول ঠাকুর د ټپ له امله له ویجي هزاري ټرافي پاتې شو",
@@ -8837,9 +8824,22 @@
 "source": "CricTracker",
 "cat": "کرکټ",
 "link": "https://www.crictracker.com/social-tracker-cricket/watch-glenn-phillips-stunning-one-handed-catch-ends-steve-smiths-stay-on-day-2-of-aus-vs-nz-3rd-test/"
+},
+{
+"t": "2026-12-27T10:33:24.042962+00:00",
+"title": "په مېلبورن کې د شین وارن په یاد ځانګړي مراسم ترسره شول",
+"summary": "د مېلبورن په مشهور لوبغالي (MCG) کې د ۲۰۲۶ کال د باکسینګ ډې پر مهال د مرحوم اسټرالیایی سپن جنګیالي شین وارن په یاد په زړه پورې او احساساتي مراسم جوړ شول. په دې ستاینغونډه کې ګڼو مینه والو د هغه په څېر پراخې خولۍ او طلايي ځنځیرونه په غاړه کړي وو. نندارچیانو د لوبې په ترڅ کې د «وارني» په نارو سره د یاد نامتو لوبغاړي هڅې او کارنامې ولمانځلې. دغه مراسم د کرکټ د نړۍ د یو تر ټولو لوی او اغېزناک توپ اچونکي د درناوي په موخه په لاره اچول شوي وو. د لوبې پر مهال د لوبغالي فضا په بشپړه توګه د شین وارن په یادونو سنګین شوې وه. مینه والو او نندارچیانو په دې سره د هغه ستر او نه هېرېدونکی تاریخ تازه کړ.",
+"img": "https://media.crictracker.com/media/attachments/1798356781130_Tribute-to-Share-Warne-.jpeg",
+"imgs": [
+"https://media.crictracker.com/media/attachments/1798356781130_Tribute-to-Share-Warne-.jpeg",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75"
+],
+"source": "CricTracker",
+"cat": "کرکټ",
+"link": "https://www.crictracker.com/cricket-news/watch-warnie-chants-floppy-hats-and-gold-chains-as-mcg-turns-into-shane-warne-tribute-3444/"
 }
 ],
-"last_run": "2026-12-27T10:28:05.531462+00:00",
+"last_run": "2026-12-27T10:33:24.050517+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
