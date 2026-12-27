@@ -2297,9 +2297,7 @@
 "https://www.cricinfo.com/ci/content/story/1568415.html?ex_cid=OTC-RSS",
 "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdVJiRVZSNzdTcGk3Ym53STA3WTd2YmgxWG1JckduV3ZPMTFpZEEzV1NPVE43di04X2E5VV84amtUc2Jqek5xN3BiczA5VkUtQVRnM2tySllrT1FQaGN4U1VwcGdKVUtUeFZYeFZDZElsU3dKcEJEaXdRVDhIN0xpR3VfcExGc05ubmVHUHl3aGR3bTBNQ2JvamxXWlVuMmNPb0k0SkZwcUJBd3hkVDQ5UHlsQ29oZXRZZnptXw?oc=5"
 ],
-"first_seen": {
-"https://news.google.com/rss/articles/CBMivAFBVV95cUxQdVJiRVZSNzdTcGk3Ym53STA3WTd2YmgxWG1JckduV3ZPMTFpZEEzV1NPVE43di04X2E5VV84amtUc2Jqek5xN3BiczA5VkUtQVRnM2tySllrT1FQaGN4U1VwcGdKVUtUeFZYeFZDZElsU3dKcEJEaXdRVDhIN0xpR3VfcExGc05ubmVHUHl3aGR3bTBNQ2JvamxXWlVuMmNPb0k0SkZwcUJBd3hkVDQ5UHlsQ29oZXRZZnptXw?oc=5": 1798341698.3990784
-},
+"first_seen": {},
 "fb_queue": [
 {
 "title": "د سکرچرز او سټارز لوبه",
@@ -8798,7 +8796,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1568415.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-27T03:21:38.790790+00:00",
+"last_run": "2026-12-27T03:25:49.514204+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
