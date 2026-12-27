@@ -2343,9 +2343,12 @@
 "https://www.crictracker.com/cricket-appeal/5-cricket-teams-that-appointed-new-captains-in-2026-4829/",
 "https://www.wisden.com/series/vijay-hazare-trophy-2026-27/cricket-news/lsg-recruit-uday-saharan-breaks-vijay-hazare-trophy-record-with-whirlwind-196-off-107",
 "https://www.crictracker.com/cricket-news/i-have-no-idea-how-they-are-funding-that-ecb-chief-on-psls-spending-spree-6167/",
-"https://news.google.com/rss/articles/CBMirgFBVV95cUxQTjZBMGotOWwzUjVWaGROOGtDS2pkYk92eE1wRkQxMWNJSXByZEZpVmpiVENqUjFRS3M3c0hCUy10bk14MWdwTjN5SVVmY3pVa3lZTjV6N080a0JkYkNpUGVsOHNwNmxhRGtsaW1SZklORkdCcWxFTGNMS1czT21WMFk5QlNlb0I0WXBlMUhCRHlTTGVuRXlBWWFWXzhlaVVFMWJSNzJKZVZaNHNlN1E?oc=5"
+"https://news.google.com/rss/articles/CBMirgFBVV95cUxQTjZBMGotOWwzUjVWaGROOGtDS2pkYk92eE1wRkQxMWNJSXByZEZpVmpiVENqUjFRS3M3c0hCUy10bk14MWdwTjN5SVVmY3pVa3lZTjV6N080a0JkYkNpUGVsOHNwNmxhRGtsaW1SZklORkdCcWxFTGNMS1czT21WMFk5QlNlb0I0WXBlMUhCRHlTTGVuRXlBWWFWXzhlaVVFMWJSNzJKZVZaNHNlN1E?oc=5",
+"https://www.bbc.co.uk/sport/cricket/scorecard/e-243261?at_medium=RSS&at_campaign=rss"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.bbc.co.uk/sport/cricket/scorecard/e-243261?at_medium=RSS&at_campaign=rss": 1798374265.7784293
+},
 "fb_queue": [
 {
 "title": "د میلبورن په ټیسټ لوبه کې د نو بال پر پرېکړې جنجال راپورته شو",
@@ -8854,7 +8857,7 @@
 "link": "https://www.wisden.com/series/vijay-hazare-trophy-2026-27/cricket-news/lsg-recruit-uday-saharan-breaks-vijay-hazare-trophy-record-with-whirlwind-196-off-107"
 }
 ],
-"last_run": "2026-12-27T12:20:13.485952+00:00",
+"last_run": "2026-12-27T12:25:23.872988+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
