@@ -1043,28 +1043,11 @@
 "https://www.bbc.com/pashto/articles/cjn5549k1gk9o?at_medium=RSS&at_campaign=rss",
 "https://www.ariananews.af/ps/%d8%b1%d9%87%d8%a8%d8%b1-%d8%a7%d9%85%d8%a7%d8%b1%d8%aa-%d8%a7%d8%b3%d9%84%d8%a7%d9%85%db%8c-%d8%b1%d9%88%d9%86%d8%af-%d8%b5%d8%af%d9%88%d8%b1-%d8%ac%d9%88%d8%a7%d8%b2%d9%87%d8%a7%db%8c-%d8%aa%d8%ac/",
 "https://www.ariananews.af/ps/%d8%af-%d8%a7%d8%b3%d9%84%d8%a7%d9%85%d9%8a-%d8%a7%d9%85%d8%a7%d8%b1%d8%aa-%d8%b1%d9%87%d8%a8%d8%b1-%d8%af-%d8%b3%d9%88%d8%af%d8%a7%da%ab%d8%b1%db%8c%d8%b2%d9%88-%d8%ac%d9%88%d8%a7%d8%b2%d9%88%d9%86/",
-"https://www.ariananews.af/ps/%d8%a7%d8%b3%d8%aa%d9%82%d8%b1%d8%a7%d8%b1-%da%a9%d8%b4%d8%aa%db%8c-%d8%ac%d9%86%da%af%db%8c-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d8%af%d8%b1-%d9%86%d8%b2%d8%af%db%8c%da%a9%db%8c-%d8%b3%d9%88%d8%a7/"
+"https://www.ariananews.af/ps/%d8%a7%d8%b3%d8%aa%d9%82%d8%b1%d8%a7%d8%b1-%da%a9%d8%b4%d8%aa%db%8c-%d8%ac%d9%86%da%af%db%8c-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d8%af%d8%b1-%d9%86%d8%b2%d8%af%db%8c%da%a9%db%8c-%d8%b3%d9%88%d8%a7/",
+"https://www.ariananews.af/ps/%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%a7%d9%86%d9%88-%d8%af-%d8%b4%d9%88%d8%b1%d9%88%d9%8a-%d8%a7%d8%aa%d8%ad%d8%a7%d8%af-%d9%84%da%9a%da%a9%d8%b1-%d9%85%d8%a7%d8%aa-%d8%a7%d9%88-%d9%87%db%90%d9%88%d8%a7/"
 ],
-"last_run": "2026-12-27T06:09:57.513417+00:00",
+"last_run": "2026-12-27T06:18:24.287295+00:00",
 "titles": [
-[
-"الوتنې",
-"ایرعربیه",
-"بیا",
-"ترمنځ",
-"شترجه",
-"ورځنۍ",
-"پیلوي",
-"کابل"
-],
-[
-"الوتنې",
-"ایرعربیه",
-"ترمنځ",
-"شارجه",
-"پیلېږي",
-"کابل"
-],
 [
 "اړیکو",
 "بیجینګ",
@@ -5255,21 +5238,29 @@
 "ځای",
 "کیوبا",
 "کېدل"
+],
+[
+"آزاد",
+"اتحاد",
+"اشغال",
+"افغانانو",
+"شوروي",
+"لښکر",
+"مات",
+"هېواد"
+],
+[
+"ازادي",
+"افغانانو",
+"شوروي",
+"هېواد",
+"ولمانځله",
+"کلیزه",
+"یرغل",
+"۴۷مه"
 ]
 ],
 "log": [
-{
-"t": "2026-12-06T10:32:13.444534+00:00",
-"title": "په هېواد کې د بشپړ امنیت ټینګېدو خبر ورکړ شو",
-"summary": "د هېواد په کچه د بشپړ امنیت د ټینګښت خبر ورکړل شو. مسؤلینو په دې اړه تازه څرګندونې کړې دي.",
-"img": "https://shamshadnews.com/wp-content/uploads/2026/12/صدیق-نصرت.png",
-"imgs": [
-"https://shamshadnews.com/wp-content/uploads/2026/12/صدیق-نصرت.png"
-],
-"source": "شمشاد نیوز",
-"cat": "امنیت",
-"link": "https://shamshadnews.com/%d9%86%d8%b5%d8%b1%d8%aa-%d9%87%db%90%d9%88%d8%a7%d8%af-%da%a9%db%90-%d8%a8%d8%b4%d9%be%da%93-%d8%a7%d9%85%d9%86%db%8c%d8%aa-%d9%bc%d9%8a%d9%86%da%ab-%d8%b4%d9%88%db%8c/"
-},
 {
 "t": "2026-12-06T11:20:21.337648+00:00",
 "title": "افغانستان د منځنۍ آسیا مهمه برخه ده؛ ازبکستان",
@@ -7250,10 +7241,31 @@
 "source": "اریانا نیوز پښتو",
 "cat": "نړۍ",
 "link": "https://www.ariananews.af/ps/%d8%a7%d8%b3%d8%aa%d9%82%d8%b1%d8%a7%d8%b1-%da%a9%d8%b4%d8%aa%db%8c-%d8%ac%d9%86%da%af%db%8c-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d8%af%d8%b1-%d9%86%d8%b2%d8%af%db%8c%da%a9%db%8c-%d8%b3%d9%88%d8%a7/"
+},
+{
+"t": "2026-12-27T06:18:24.245028+00:00",
+"title": "د شوروي یرغل ۴۷مه کلیزه؛ افغانانو د هېواد ازادي ولمانځله",
+"summary": "د ۱۳۵۸ کال د مرغومي په شپږمه د پخواني شوروي اتحاد ځواکونو پر افغانستان برید وکړ او هېواد ته یې زرګونه سرتېري راوویستل. افغان ولس د دغه ځواک پر وړاندې په مقاومت سره هېواد له اشغال څخه آزاد کړ.",
+"img": "https://www.ariananews.af/wp-content/uploads/2026/07/IEA.png",
+"imgs": [
+"https://www.ariananews.af/wp-content/uploads/2026/07/IEA.png"
+],
+"source": "اریانا نیوز پښتو",
+"cat": "ټولنه",
+"link": "https://www.ariananews.af/ps/%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%a7%d9%86%d9%88-%d8%af-%d8%b4%d9%88%d8%b1%d9%88%d9%8a-%d8%a7%d8%aa%d8%ad%d8%a7%d8%af-%d9%84%da%9a%da%a9%d8%b1-%d9%85%d8%a7%d8%aa-%d8%a7%d9%88-%d9%87%db%90%d9%88%d8%a7/"
 }
 ],
 "first_seen": {
-"https://www.ariananews.af/ps/%d8%af-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d8%ac%d9%86%da%ab%d9%8a-%d8%a8%db%90%da%93%db%8d-%d8%af-%da%a9%db%8c%d9%88%d8%a8%d8%a7-%d8%b3%d8%a7%d8%ad%d9%84%d9%88%d9%86%d9%88-%d8%aa%d9%87-%d9%86%da%96/": 1798351552.5980465
+"https://www.ariananews.af/ps/%d8%af-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d8%ac%d9%86%da%ab%d9%8a-%d8%a8%db%90%da%93%db%8d-%d8%af-%da%a9%db%8c%d9%88%d8%a8%d8%a7-%d8%b3%d8%a7%d8%ad%d9%84%d9%88%d9%86%d9%88-%d8%aa%d9%87-%d9%86%da%96/": 1798351552.5980465,
+"https://www.ariananews.af/ps/%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%a7%d9%86%d9%88-%d8%af-%d8%b4%d9%88%d8%b1%d9%88%d9%8a-%d8%a7%d8%aa%d8%ad%d8%a7%d8%af-%d9%84%da%9a%da%a9%d8%b1-%d9%85%d8%a7%d8%aa-%d8%a7%d9%88-%d9%87%db%90%d9%88%d8%a7/": 1798352293.6653953
 },
-"last_post_ts": 1798351048.4823718
+"last_post_ts": 1798352304.2449841,
+"fb_queue": [
+{
+"title": "د شوروي یرغل ۴۷مه کلیزه؛ افغانانو د هېواد ازادي ولمانځله",
+"summary": "د ۱۳۵۸ کال د مرغومي په شپږمه د پخواني شوروي اتحاد ځواکونو پر افغانستان برید وکړ او هېواد ته یې زرګونه سرتېري راوویستل. افغان ولس د دغه ځواک پر وړاندې په مقاومت سره هېواد له اشغال څخه آزاد کړ.",
+"img": "https://www.ariananews.af/wp-content/uploads/2026/07/IEA.png",
+"source": "اریانا نیوز پښتو"
+}
+]
 }
