@@ -2328,16 +2328,14 @@
 "https://www.cricinfo.com/ci/content/story/1568518.html?ex_cid=OTC-RSS",
 "https://www.crictracker.com/cricket-news/dushmantha-chameera-binura-fernando-ruled-out-of-third-t20i-against-india-in-pune/",
 "https://www.crictracker.com/cricket-appeal/3-major-cricket-sponsorship-deals-that-ended-in-2026-5108/",
-"https://www.crictracker.com/social-tracker-cricket/watch-new-video-showing-virat-kohlis-car-being-mobbed-by-fans-surfaces-6743/"
+"https://www.crictracker.com/social-tracker-cricket/watch-new-video-showing-virat-kohlis-car-being-mobbed-by-fans-surfaces-6743/",
+"https://www.crictracker.com/social-tracker-cricket/watch-glenn-phillips-stunning-one-handed-catch-ends-steve-smiths-stay-on-day-2-of-aus-vs-nz-3rd-test/"
 ],
-"first_seen": {},
-"fb_queue": [
-{
-"title": "د بشار له لوري د لیتان داس ملاتړ",
-"summary": "د بنګله‌دېش کرکټ بورډ پخواني او لوړپوړي چارواکي حبیب البشار څرګنده کړې ده چې لیتان داس باید په یو ورځنیو سیالیو کې د پرانیستې توپ وهونکي په توګه میدان ته راشي. نوموړي خبرداری ورکړی چې د دې باصلاحیته لوبغاړي د توپ وهنې په برخه کې بدلون راوستل او په وروستیو نمبرو کې ورته د لوبېدو بلنه ورکول د هغه له وړتیاوو سره انصاف نه دی. د شار په خبره، بنګله‌دېش هغه وخت د لیتان داس له لوري تر ټولو ښه او اغېزمن کار اخیستلی شي چې هغه په خپله اصلي او پیلونکې دنده کې وکارول شي. د دې تجربه لرونکي لوبغاړي حضور د بنګله‌دېش د توپ وهنې کرښه پیاوړې کوي او د نوموړي د ځځېدو لپاره باید د پخوانیو په څیر مناسب فرصتونه برابر شي.",
-"img": "https://media.crictracker.com/media/attachments/1719292339115_Litton-Das.jpeg",
-"source": "CricTracker"
+"first_seen": {
+"https://www.wisden.com/cricket-news/colonial-and-racist-psl-owner-tears-into-ecb-chief-over-players-spending-remarks": 1798366771.994293,
+"https://www.crictracker.com/social-tracker-cricket/watch-glenn-phillips-stunning-one-handed-catch-ends-steve-smiths-stay-on-day-2-of-aus-vs-nz-3rd-test/": 1798366771.994293
 },
+"fb_queue": [
 {
 "title": "د ډیلي کپیټلز مالک د پي‌ايس‌اېل تړونونه پرتله کړل",
 "summary": "د ډیلي کپیټلز لوبډلې مرستیال مالک پارټ جندل د پي‌ايس‌اېل لیګ ته د مېچل مارش او لিয়াম لېوینګسټون تګ د هغو فوټبالرانو په څېر بللی، چې په خپلو وروستیو کلونو کې سعودي پرو لیګ یا د امریکا لویو لیګونو ته ځي. نوموړي په خپلو تازه څرګندونو کې د یادو لوبغاړو پر پرېکړه داسې تبصره کړې ده. د کرکټ په نړۍ کې د دې ډول تړونونو په اړه هرکلی او نیوکې روانې دي. دا خبر د کرکټ د سوداګریز اړخ او د لوبغاړو د انتخابونو په تړاو خپور شوی دی.",
@@ -2511,35 +2509,16 @@
 "summary": "د ۲۰۲۶ کال په ترڅ کې د هند په کرکټ بورډ او د آی پي ایل په سوداګریزو چارو کې د پام وړ بدلونونه رامنځته شول. پدې کال کې د هندي کرکټ ملي ټیم د کورنیو لوبو د سرلیک حق ترڅنګ، د ځینو آی پي ایل لوبډلو د کټ او جرسیو مهم سپانسرشپ تړونونه هم پای ته ورسېدل. دغه بدلونونو د هند د کرکټ په مالي او سوداګري ډګر کې پرمختیاوې او نوي بحثونه راپورته کړل. د راپور له مخې، یادو سوداګریزو تړونونو د هندي کرکټ پر مالي عوایدو او راتلونکو ستراتیژیو ژور اغېز وکړ. د کرکټ تجاري ماهرین وایي چې دا ډول بدلونونه د نویو مالي پړاوونو او په سوداګریزه برخه کې د لویو بدلونونو ښکارندويي کوي. بورډ او اړوندې فرېنچایزې اوس هڅه کوي چې د نویو او لا ګټورو سپانسرانو په موندلو سره خپل مالي بنسټونه نور هم پیاوړي کړي.",
 "img": "https://media.crictracker.com/media/attachments/1796984089956_RCB-Pre-Auction-Camp-.jpeg",
 "source": "CricTracker"
+},
+{
+"title": "ګلن فلپس په یوه لاس زړه راښکونکی کیچ واخیست",
+"summary": "د اسټرالیا او نیوزیلینډ ترمنځ د دریم ټیسټ لوبې په دوهمه ورځ، ګلن فلپس یو په زړه پورې او حیرانوونکی کیچ ترسره کړ. هغه د میلبورن په لوبغالي کې د میټ هنري په توپ اچونه کې په یوه لاس سره د سټیو سمیت توپ په هوا کې ونیو. سمیت په دې لوبه کې ۲۷ منډې جوړې کړې وې چې د فلپس دغه exceptionnelle او ځیرک فیلډنګ په ترڅ کې وسوځېد. د نیوزیلینډ دغه لوبغاړي په ښي لوري ته په ځان ویشتلو سره وکړای شول چې د اسټرالیا مخکښ لوبغاړی له میدانه بهر کړي. د نوموړي دغه زړه راښکونکي حرکت د لوبې پر مهال د نندارچیانو او پخپله د لوبغاړو پاملرنه ځان ته واړوله. دا پېښه د دواړو ټیمونو ترمنځ د روانې سیالۍ یوه تر ټولو په زړه پورې او مهمه شیبه بلل کیږي.",
+"img": "https://media.crictracker.com/media/attachments/1774443165457_FotoJet---2026-03-25T182237.jpeg",
+"source": "CricTracker"
 }
 ],
-"last_post_ts": 1798363768.657791,
+"last_post_ts": 1798366785.4394724,
 "titles": [
-[
-"2027",
-"Ashwin",
-"Hetmyer",
-"Hope",
-"IPL",
-"SRH",
-"Shai",
-"That",
-"auction",
-"better",
-"duo",
-"massive",
-"much",
-"option",
-"remark",
-"than"
-],
-[
-"اشوین",
-"دی",
-"غوره",
-"هوپ",
-"هېټمایر"
-],
 [
 "2026",
 "27",
@@ -6773,21 +6752,38 @@
 "پای",
 "کرکټ",
 "۲۰۲۶"
+],
+[
+"3rd",
+"AUS",
+"Day",
+"Glenn",
+"NZ",
+"Phillips",
+"Smith",
+"Steve",
+"Test",
+"Watch",
+"catch",
+"ends",
+"handed",
+"one",
+"stay",
+"stunning",
+"vs"
+],
+[
+"راښکونکی",
+"زړه",
+"فلپس",
+"لاس",
+"واخیست",
+"کیچ",
+"ګلن",
+"یوه"
 ]
 ],
 "log": [
-{
-"t": "2026-12-21T01:57:33.170574+00:00",
-"title": "اسټرالیايي سپنرماتئو کوهنیمان ټپی شو",
-"summary": "د اسټرالیا کیڼ لاس سپن بالر ماتئو کوهنیمان د اډلیډ په میدان کې د فیلډینګ پر مهال د ورون له ټپ سره مخ شو او د ټیم د ټپیانو په لړۍ کې شامل شو. نوموړی اوس مهال د روغتیا په حال کې دی ترڅو خپلې درملنې ته ادامه ورکړي. بلخوا، بل سپن بالر روچيچولي هیله لري چې د هند پر وړاندې د راتلونکې لوبلړۍ په ځینو پړاوونو کې د لوبېدو جوګه شي. د اسټرالیا کرکټ بورډ چارواکي د دغو لوبغاړو د روغتیايي حالت په اړه جدي څارنه کوي. دغه ټپونه کولی شي د اسټرالیا په راتلونکو سترو سیالیو کې د دوی پر تګلاره اغېز وکړي. ټیم هڅه کوي چې د هند پر وړاندې د مهمو لوبو لپاره بدیل او اماده لوبغاړي چمتو کړي.",
-"img": "http://p.imgci.com/db/PICTURES/CMS/427000/427007.jpg",
-"imgs": [
-"http://p.imgci.com/db/PICTURES/CMS/427000/427007.jpg"
-],
-"source": "ESPNcricinfo",
-"cat": "کرکټ",
-"link": "https://www.cricinfo.com/ci/content/story/1567843.html?ex_cid=OTC-RSS"
-},
 {
 "t": "2026-12-21T03:00:19.623460+00:00",
 "title": "فشر نیوزیلنډ ته د بریا هیلې پیدا کړې",
@@ -8827,9 +8823,22 @@
 "source": "CricTracker",
 "cat": "کرکټ",
 "link": "https://www.crictracker.com/cricket-appeal/3-major-cricket-sponsorship-deals-that-ended-in-2026-5108/"
+},
+{
+"t": "2026-12-27T10:19:45.439530+00:00",
+"title": "ګلن فلپس په یوه لاس زړه راښکونکی کیچ واخیست",
+"summary": "د اسټرالیا او نیوزیلینډ ترمنځ د دریم ټیسټ لوبې په دوهمه ورځ، ګلن فلپس یو په زړه پورې او حیرانوونکی کیچ ترسره کړ. هغه د میلبورن په لوبغالي کې د میټ هنري په توپ اچونه کې په یوه لاس سره د سټیو سمیت توپ په هوا کې ونیو. سمیت په دې لوبه کې ۲۷ منډې جوړې کړې وې چې د فلپس دغه exceptionnelle او ځیرک فیلډنګ په ترڅ کې وسوځېد. د نیوزیلینډ دغه لوبغاړي په ښي لوري ته په ځان ویشتلو سره وکړای شول چې د اسټرالیا مخکښ لوبغاړی له میدانه بهر کړي. د نوموړي دغه زړه راښکونکي حرکت د لوبې پر مهال د نندارچیانو او پخپله د لوبغاړو پاملرنه ځان ته واړوله. دا پېښه د دواړو ټیمونو ترمنځ د روانې سیالۍ یوه تر ټولو په زړه پورې او مهمه شیبه بلل کیږي.",
+"img": "https://media.crictracker.com/media/attachments/1774443165457_FotoJet---2026-03-25T182237.jpeg",
+"imgs": [
+"https://media.crictracker.com/media/attachments/1774443165457_FotoJet---2026-03-25T182237.jpeg",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75"
+],
+"source": "CricTracker",
+"cat": "کرکټ",
+"link": "https://www.crictracker.com/social-tracker-cricket/watch-glenn-phillips-stunning-one-handed-catch-ends-steve-smiths-stay-on-day-2-of-aus-vs-nz-3rd-test/"
 }
 ],
-"last_run": "2026-12-27T10:15:20.621201+00:00",
+"last_run": "2026-12-27T10:19:45.447094+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
