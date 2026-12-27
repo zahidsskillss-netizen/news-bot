@@ -2312,9 +2312,12 @@
 "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOX0Ewa2JrNVpjdjg3VC02U2dlUDVyOTN5YmFSeE9TeW5DS2dOVng2c3otUTdoUml4aXVfYzM5a3lsNUtfWmpUVjdwWUNmbERzM205bXFia3dWLWNvVzNrZmhSZHhvZDNIT1gxVTBzV3VENTdBbjlkTE10em0weExVTnctc25nTHhSQUJtWVlpZFJycGlRanh5SGNhRGxMMnA2X0F2ZExMb3ZkUEJ3dkxCbm1nSXFRN2RTRkJJQ0NkMW5CYkxWY0JtVWpjNnlWZzV3UHF5c1MxbXpkM2lBcnlLOEFVbVlYVmg2M2lZZmZpNVhHbnVQTVBN0gH8AUFVX3lxTE5DZnQ0UnN1c0ppYnB6aVhmcFdyd1k1MW9OVm5UeWpUNGtJcVhfeXhOTE9POTJzOEwtZWhXbF9zbTc0Y09LQ01uaHhtX2hZVGVMMTkzTUV3b0RESExsY1lNYVBmc080VHMzeHRKbDdpY2tUR2xNTE1HUEYxRElFM2RPT3o0NnJfMVE3TU9lenA2VWloc0ViNmVBU1ZpbUl0bENKWDBDa2N6QjdoaDl4eVM2SGt2WllvdTVXU3dpU1VxWHR4OWNiU3FmNFhmRWpYR3pOblZkMnZqRmVQNEM2RE9fUjZaZXJMdlVvQkgxMjJ3dVhqYmJscVIxTXpZQQ?oc=5",
 "https://www.cricinfo.com/ci/content/story/1568431.html?ex_cid=OTC-RSS",
 "https://www.crictracker.com/cricket-news/shafali-verma-becomes-first-woman-to-score-1000-t20i-runs-in-a-calendar-year-joins-suryakumar-yadav-in-elite-list-9331/",
-"https://www.crictracker.com/cricket-news/its-tracking-all-right-mitchell-starc-provides-injury-update-ahead-of-sydney-test-1175/"
+"https://www.crictracker.com/cricket-news/its-tracking-all-right-mitchell-starc-provides-injury-update-ahead-of-sydney-test-1175/",
+"https://news.google.com/rss/articles/CBMivwFBVV95cUxQdmRDOFc4R29BeF8xWDlvdnJEM1Y4TUFfWUxqcTdoSW5uNHRRUklXaUI1c0lhMlptVVFiMjdndmZXRFNYNnIyVFI4ZjVpN2dDUHlqOFM1X3FucVV6NXN6MTk5Rjd6bGVidGJ5cUR6VG9RV1FnRDZaWXdvR05mLW4yNXZTSTkxR2FmNVJZSi1RYVJHZjRpdEdvQ2lkdlE4ZG83c2NsdGpCX24tdHIydDR3NGNSeGZhcVQ1bjdMX2FGOA?oc=5"
 ],
-"first_seen": {},
+"first_seen": {
+"https://news.google.com/rss/articles/CBMivwFBVV95cUxQdmRDOFc4R29BeF8xWDlvdnJEM1Y4TUFfWUxqcTdoSW5uNHRRUklXaUI1c0lhMlptVVFiMjdndmZXRFNYNnIyVFI4ZjVpN2dDUHlqOFM1X3FucVV6NXN6MTk5Rjd6bGVidGJ5cUR6VG9RV1FnRDZaWXdvR05mLW4yNXZTSTkxR2FmNVJZSi1RYVJHZjRpdEdvQ2lkdlE4ZG83c2NsdGpCX24tdHIydDR3NGNSeGZhcVQ1bjdMX2FGOA?oc=5": 1798351545.4862552
+},
 "fb_queue": [
 {
 "title": "د ۲۰۲۸ اولمپیک کرکټ لپاره د پنځو لوبډلو مستقیم غوړېدنه",
@@ -8817,7 +8820,7 @@
 "link": "https://www.crictracker.com/cricket-news/its-tracking-all-right-mitchell-starc-provides-injury-update-ahead-of-sydney-test-1175/"
 }
 ],
-"last_run": "2026-12-27T06:01:39.135272+00:00",
+"last_run": "2026-12-27T06:05:45.919013+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
