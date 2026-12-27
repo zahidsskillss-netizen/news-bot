@@ -2291,9 +2291,12 @@
 "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcS14anFTMWxJWHdMRmhjbm5iNFB6YWl3dHpuZnQxZHM1cjFFUzZCQk1lQ2FILWVfb0pRNFNGNjRfSWNfYTFqVXdocjVQRTF2a1VDUjkybUdwNFR3eDg3OWtSNERiXy10ekNqMmxjRDhlNVFRMGRpMlozU3FWOThhUnB1ZmtmVzkyU1d1N3pmaGl4T3FJOW5DY1Q2czF3RzUzZ1A2T29Ral8yYUVoRGxnY1VUc1hqSlZDemozeFA4bnljdw?oc=5",
 "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQazJHZ3BJcUhVUFVIT3ptZ0gybEpWcFdtRW4xZlJVeEtNcVRqWDhlMEc3TENQbnBrandYZUVtN3VJeHhUVTBBMkYya3QtTmw4QU5mNU0zXzBpVmtFOXYzalhpNUtxYjNIeUZyeGM5NHFxQ1JJS0hnUjFLeDZxSWpZdnNtODA3aXZ4Q09GeUhRLU9YcVNLdEV5SnZwUkVNWVFaNmVpeThXVUtIUU9IUHhDSm5yazNaNkZOQ2pTWUFCWUpNdw?oc=5",
 "https://www.cricinfo.com/ci/content/story/1568406.html?ex_cid=OTC-RSS",
-"https://www.cricinfo.com/ci/content/story/1568414.html?ex_cid=OTC-RSS"
+"https://www.cricinfo.com/ci/content/story/1568414.html?ex_cid=OTC-RSS",
+"https://news.google.com/rss/articles/CBMivgFBVV95cUxPalBRaGhFdEt3RE1GM2ZvQ01YZ09vd3NPRndsUHVrSElCQVpCUy03WjRwZ19GUGtoWUd4aC1qQzVwa0hkbS11b2NRVF9qSGJKVlFiWDVRaE10TVYxYWpiOXk5Y01KcDdrOGVMNjk1QURpeHpuZ1Q2dll5NW1pUmY2QjFMelRsVFhZRUxqNkFYYjVyRTU3SEM1eC1DeUtIQkZ2Yko1N3IwcVBDd25mQ2FnSWE3ajFIQlpuUk9aOEFB?oc=5"
 ],
-"first_seen": {},
+"first_seen": {
+"https://news.google.com/rss/articles/CBMivgFBVV95cUxPalBRaGhFdEt3RE1GM2ZvQ01YZ09vd3NPRndsUHVrSElCQVpCUy03WjRwZ19GUGtoWUd4aC1qQzVwa0hkbS11b2NRVF9qSGJKVlFiWDVRaE10TVYxYWpiOXk5Y01KcDdrOGVMNjk1QURpeHpuZ1Q2dll5NW1pUmY2QjFMelRsVFhZRUxqNkFYYjVyRTU3SEM1eC1DeUtIQkZ2Yko1N3IwcVBDd25mQ2FnSWE3ajFIQlpuUk9aOEFB?oc=5": 1798332543.7765112
+},
 "fb_queue": [
 {
 "title": "د سریلانکا روزونکي د هند پر وړاندې د ماتې لاملونه وویل",
@@ -8795,7 +8798,7 @@
 "link": "https://www.bbc.co.uk/sounds/play/p0pw73fy?at_medium=RSS&at_campaign=rss"
 }
 ],
-"last_run": "2026-12-27T00:44:55.004715+00:00",
+"last_run": "2026-12-27T00:49:03.777191+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
