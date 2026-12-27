@@ -2294,9 +2294,12 @@
 "https://www.cricinfo.com/ci/content/story/1568414.html?ex_cid=OTC-RSS",
 "https://news.google.com/rss/articles/CBMivgFBVV95cUxPalBRaGhFdEt3RE1GM2ZvQ01YZ09vd3NPRndsUHVrSElCQVpCUy03WjRwZ19GUGtoWUd4aC1qQzVwa0hkbS11b2NRVF9qSGJKVlFiWDVRaE10TVYxYWpiOXk5Y01KcDdrOGVMNjk1QURpeHpuZ1Q2dll5NW1pUmY2QjFMelRsVFhZRUxqNkFYYjVyRTU3SEM1eC1DeUtIQkZ2Yko1N3IwcVBDd25mQ2FnSWE3ajFIQlpuUk9aOEFB?oc=5",
 "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZ0l2R0ozeUc3LWlZb1JGZnh0TXhOS2tLQjdJNERUM01JQ0tPd1RacmxPLV9ISzhiTWYzZTFGaTVuZ19OVHNXUGdwTDdzdEc4OTlQNnlpb29uUG9MdVEyTkFtaXVwX1ZuNEdQZzVBM3lxQzFzOFN1bWFHWUN6dVBIREhoUlNwTC1fdDFxRmoyR2FrdjhjNGJaYU8ySm1oQUJLMmdrRVM4blFmT0NhcDhVLXQtcWJnWlpaRG9PdGYtSndWdlF3Y2tF?oc=5",
-"https://www.cricinfo.com/ci/content/story/1568415.html?ex_cid=OTC-RSS"
+"https://www.cricinfo.com/ci/content/story/1568415.html?ex_cid=OTC-RSS",
+"https://news.google.com/rss/articles/CBMivAFBVV95cUxQdVJiRVZSNzdTcGk3Ym53STA3WTd2YmgxWG1JckduV3ZPMTFpZEEzV1NPVE43di04X2E5VV84amtUc2Jqek5xN3BiczA5VkUtQVRnM2tySllrT1FQaGN4U1VwcGdKVUtUeFZYeFZDZElsU3dKcEJEaXdRVDhIN0xpR3VfcExGc05ubmVHUHl3aGR3bTBNQ2JvamxXWlVuMmNPb0k0SkZwcUJBd3hkVDQ5UHlsQ29oZXRZZnptXw?oc=5"
 ],
-"first_seen": {},
+"first_seen": {
+"https://news.google.com/rss/articles/CBMivAFBVV95cUxQdVJiRVZSNzdTcGk3Ym53STA3WTd2YmgxWG1JckduV3ZPMTFpZEEzV1NPVE43di04X2E5VV84amtUc2Jqek5xN3BiczA5VkUtQVRnM2tySllrT1FQaGN4U1VwcGdKVUtUeFZYeFZDZElsU3dKcEJEaXdRVDhIN0xpR3VfcExGc05ubmVHUHl3aGR3bTBNQ2JvamxXWlVuMmNPb0k0SkZwcUJBd3hkVDQ5UHlsQ29oZXRZZnptXw?oc=5": 1798341698.3990784
+},
 "fb_queue": [
 {
 "title": "د سکرچرز او سټارز لوبه",
@@ -8795,7 +8798,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1568415.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-27T03:17:29.964258+00:00",
+"last_run": "2026-12-27T03:21:38.790790+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
