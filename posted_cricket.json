@@ -2450,9 +2450,12 @@
 "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNd2Nnem1MMkNwbEFSYkpuTlJIWjExdmJNUnNxQkNJb3V2ZEhWWVMtbWtHQmQ0T2dUaDdDRGIydVhMWkJjUm44VVdVNndhNWJLR19GbGZrUGFtZllBQi1kaU9tSm43N0dMUTJ3dzZJcExra3Yyb2k3SUtZUlJRYVRmVmpNSzZaWEpvWEtUMWh3cTIwMVUyZjVVWDZkR0NxTXlGbUVHNml4Z0djTVYyZFh4aVJJMk5tcGc4ZjV0cF9idjNvaVBRTGhVUHdxWmJuR2NMelpyR2F4bw?oc=5",
 "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNnJoNXVZNm5kZFdwTlZjam5NQVJXY1kyWlMxZXlVaUtkMzloWXE5Y3FHclkzUThsV2QyRFp2VHVnUnF0WUMxbHU0LTZTVVpZaFhURmxJU2FPby1MMWV2VDVfZVc1NFFUcTFkUDNzekRzUThWZlgxT1drV2pQU0RqU0FLVQ?oc=5",
 "https://www.crictracker.com/social-tracker-cricket/ben-langley-appointed-head-of-sports-science-and-medicine-at-bcci-centre-of-excellence-2945/",
-"https://news.google.com/rss/articles/CBMi-wFBVV95cUxQaldDNEJYb3F4R19vUHdRTWRGTll0eGZXTGJkVk5UdS1lQmNvSkthMlA1Rk1NNEJENlQ0MDlTRkRlWXJ0NDhRRjhOTG5aQ0dEOS1sdjN2c3ZVSVNmdlJJU19uRXRKUkM3VlBlUl9DaGtCdEt2cTZNRlZMbVhhd1o5VG1sYWtnR3BGbWY3WG9YOVZ0c2ZyUmVrVm5MQ2VGaFExNjhfdXg2bml4MnBDaU1TSTZVRnZPQkE5alF6cHFVcUxrR0hJRUo4OGRYMUFpalZiUlJ4aUFCRW56NS1hd1NlRXo0d25oVGpMN3NCRGhLRTJfdXlUdlZ2LV8taw?oc=5"
+"https://news.google.com/rss/articles/CBMi-wFBVV95cUxQaldDNEJYb3F4R19vUHdRTWRGTll0eGZXTGJkVk5UdS1lQmNvSkthMlA1Rk1NNEJENlQ0MDlTRkRlWXJ0NDhRRjhOTG5aQ0dEOS1sdjN2c3ZVSVNmdlJJU19uRXRKUkM3VlBlUl9DaGtCdEt2cTZNRlZMbVhhd1o5VG1sYWtnR3BGbWY3WG9YOVZ0c2ZyUmVrVm5MQ2VGaFExNjhfdXg2bml4MnBDaU1TSTZVRnZPQkE5alF6cHFVcUxrR0hJRUo4OGRYMUFpalZiUlJ4aUFCRW56NS1hd1NlRXo0d25oVGpMN3NCRGhLRTJfdXlUdlZ2LV8taw?oc=5",
+"https://www.cricinfo.com/ci/content/story/1568688.html?ex_cid=OTC-RSS"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.cricinfo.com/ci/content/story/1568688.html?ex_cid=OTC-RSS": 1798477818.3841367
+},
 "fb_queue": [
 {
 "title": "د مارکرم بټ په نندارچي لګېدو؛ سویلي افریقا بښنه وغوښته",
@@ -8996,7 +8999,7 @@
 "link": "https://www.crictracker.com/social-tracker-cricket/ben-langley-appointed-head-of-sports-science-and-medicine-at-bcci-centre-of-excellence-2945/"
 }
 ],
-"last_run": "2026-12-28T17:06:12.385810+00:00",
+"last_run": "2026-12-28T17:10:25.790804+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
