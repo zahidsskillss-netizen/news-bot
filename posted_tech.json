@@ -1829,9 +1829,12 @@
 "https://thenextweb.com/news/china-degree-programmes-cut-12200-universities-ai",
 "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
 "https://9to5google.com/2026/12/27/android-2026-year-in-review/",
-"https://www.gsmarena.com/nothing_phone_4c_is_official_with_a_667inch_display_and_5200mah_battery-news-76076.php"
+"https://www.gsmarena.com/nothing_phone_4c_is_official_with_a_667inch_display_and_5200mah_battery-news-76076.php",
+"https://thenextweb.com/news/trump-refuses-sign-ai-chip-bill-become-law-taiwan"
 ],
-"first_seen": {},
+"first_seen": {
+"https://thenextweb.com/news/trump-refuses-sign-ai-chip-bill-become-law-taiwan": 1798447049.060346
+},
 "fb_queue": [
 {
 "title": "د مایکروسافټ ایج براوزر په زړه پورې غږیزه ځانګړتیا",
@@ -7950,6 +7953,6 @@
 "link": "https://www.engadget.com/2354114/how-change-home-screen-notification-gesture-galaxy-phone/"
 }
 ],
-"last_run": "2026-12-28T08:33:26.561381+00:00",
+"last_run": "2026-12-28T08:37:29.061061+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
