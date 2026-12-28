@@ -1868,7 +1868,6 @@
 "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/": 1798470073.0744548,
 "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act": 1798470807.236206,
 "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/": 1798471303.5487688,
-"https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic": 1798471786.413471,
 "https://thenextweb.com/news/proofpoint-varonis-acquisition-completed-6-3bn": 1798472265.7289758,
 "https://9to5google.com/2026/12/28/nothing-phone-4c-specs-price/": 1798472506.149895,
 "https://www.engadget.com/2354287/iphone-locked-screen-features-things-can-do/": 1798473243.0617502,
@@ -1891,7 +1890,9 @@
 "https://www.engadget.com/2354293/costco-tv-models-different-than-anywhere-else/": 1798480604.8506935,
 "https://www.gsmarena.com/samsung_galaxy_xcover8_renders_leak_showing_a_new_design-news-76083.php": 1798481333.5473084,
 "https://9to5google.com/2026/12/28/motorola-razr-flex-iphone-duo-size-teaser/": 1798481333.5473084,
-"https://thenextweb.com/news/thales-quantum-safe-hardware-security-modules-refresh-cycle": 1798481333.5473084
+"https://thenextweb.com/news/thales-quantum-safe-hardware-security-modules-refresh-cycle": 1798481333.5473084,
+"https://www.engadget.com/2343353/disadvantages-of-using-oled-monitor/": 1798482086.4706452,
+"https://thenextweb.com/news/ansible-galaxy-breach-lava-security-red-hat-offline": 1798482086.4706452
 },
 "fb_queue": [
 {
@@ -8016,6 +8017,6 @@
 "link": "https://9to5google.com/2026/12/28/samsung-galaxy-ai-photos-content-credentials-one-ui-9-5/"
 }
 ],
-"last_run": "2026-12-28T18:17:08.188768+00:00",
+"last_run": "2026-12-28T18:21:26.471314+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
