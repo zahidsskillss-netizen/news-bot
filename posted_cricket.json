@@ -2385,16 +2385,13 @@
 "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT25sV2Vmb0xBRl9QdHlqWEFqTGNLT0RVd1dEZG0yS3ZGc3BPSk1RWlNHVDBSNUl1MGFlWUdtejRSVDRsNDFxWjdjQWRERHhtQ250UV9laUlPeU15cFd4Vm5Pb0xYSEZIaVQ4TzJVTl8xX3o0RHAtLVhVLUtENXl5dzBjdld3LWZnUEp6UU5sQlI4Zm10cURHYXFndXNqcDhtUFUteDREcHp5eHN4bVE?oc=5",
 "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQjF5WWJHaDd6cnd1eUJwMndFQ2ZubWY3UkpONmdadlhFREZIR0dPR1o2R3lBWkcxM1FIQXVTWDdiM2xIWXVaZko2WWpGTjE5UUZpaXphdkJxMDM2X05CdDFmc19hTEliVTRJMVR2S2tPck9VOFBJaVVZUXBQT25kVFBtT3NrLU9DeVhVaHhuTmxza3c?oc=5",
 "https://news.google.com/rss/articles/CBMirAFBVV95cUxOS09pM1RmMWxMQml5ZlV3RU9NWG5iNXoxR0UzRUhKeGhHVmpobTVDZ2ZpMzhocUNZNmY1OG1VUlc4a3Fza0FpM2FVSFlET21ZM1B1NWxaMmNEemJCUFdoSGhXbkQybjBMUDJWSlhiSzlabzAxTVhaYWdGbE8xbjc0bVJORC1xSHpVTERUeHAyajVIZnVpeTlyQ1B5RHRISzk5UU9QUk5IRW1KcG1N?oc=5",
-"https://news.google.com/rss/articles/CBMiSEFVX3lxTE51Z1ZTS3B4VE5oNmhwRUFfekhXam9JREV4b1pNLUpxalBIcEFqRFJ2R05NZDExTTBVVEVSanBhNTY1YVY4dXI0aA?oc=5"
+"https://news.google.com/rss/articles/CBMiSEFVX3lxTE51Z1ZTS3B4VE5oNmhwRUFfekhXam9JREV4b1pNLUpxalBIcEFqRFJ2R05NZDExTTBVVEVSanBhNTY1YVY4dXI0aA?oc=5",
+"https://www.cricinfo.com/ci/content/story/1568596.html?ex_cid=OTC-RSS"
 ],
-"first_seen": {},
-"fb_queue": [
-{
-"title": "سای سدرشان د کورني کرکټ له لوبو پاتې شو",
-"summary": "د تامل ناډو لوبډلې ۲۵ کلن کپتان سای سدرشان د شا د تېرې درد له امله د وجې هزاره ټرافي د ګروپي پړاو په وروستیو دوو لوبو کې د ګډون جوګه نه دی پاتې شوی. د هغه پر ځای ایس آر اتیش د تامل ناډو په لوبډله کې شامل شوی دی. سدرشان د همدې فزیکي ستونزې له کبله د روانو سیالیو په وروستیو مهمو پړاوونو کې له خپلو ملګرو سره مرسته نشي کولی. د تامل ناډو کرکټ بورډ چارواکو د نوموړي د ژر روغېدو هیله څرګنده کړې ده. د یادونې وړ ده چې د دې ځوان لوبغاړي نشتوالی به د تامل ناډو پر batting لاین یو څه اغېز وکړي. ټاکل شوې چې ایس آر اتیش د هغه په تش ځای کې په میدان کې ښه ځلیدو هڅه وکړي.",
-"img": "https://media.crictracker.com/media/attachments/1780136358481_Untitled-design---2026-05-30T154835.jpeg",
-"source": "CricTracker"
+"first_seen": {
+"https://www.cricinfo.com/ci/content/story/1568596.html?ex_cid=OTC-RSS": 1798422741.7246885
 },
+"fb_queue": [
 {
 "title": "د مېلبورن رینیګاډز پیرلو لپاره د آی پي ایل او پي ایس ایل سیالۍ",
 "summary": "د هند غوره لیګ (آی پي ایل) د سنرايزرز حيدراباد ډلې او د پاکستان سوپر لیګ (پي ایس ایل) د حيدراباد کينګزمن فرنچايز ترمنځ د اسټرالیا د بېګ بش لېګ د مېلبورن رینیګاډز لوبډلې د بشپړ پیرلو لپاره سیالي پیل شوې ده. دواړه پانګوال غواړي چې د یادې اسټرالیايي لوبډلې واک په بشپړ ډول ترلاسه کړي. دغه پرمختګ د دواړو لویو لېګونو ترمنځ د سوداګریزې سیالۍ نوې څپرکی پرانیزي. د مېلبورن رینیګاډز لوبډلې د راتلونکي مالکیت په اړه به پرېکړه په راتلونکو ورځو کې وشي. د دې هڅو موخه په نړیواله کچه د سوداګریزو پانګونو پراخول دي.",
@@ -2568,32 +2565,16 @@
 "summary": "د سېډني تندر لوبډلې په یوه مهمه لوبه کې د خپلو لوبغاړو په ښه پله بریا خپله کړه. کوربه لوبډلې په تکړه تګلاره د کیمرون بانکرافت د میدان پرېښودلو پرېکړه وکړه، چې دا پرېکړه ډیره بریا ووهله. لوبډلې د لوبې په وروستیو پړاوونو کې په چټکۍ سره منډې جوړې کړې او سیالي یې په خپله ګټه پای ته ورسوله. په دې بریا کې د کیمرون ګرین او سمز ټولګړي او په زړه پورې هنر لوبډلې ته مهمه لاسته راوړنه ورسوله.",
 "img": "http://p.imgci.com/db/PICTURES/CMS/427300/427318.jpg",
 "source": "ESPNcricinfo"
+},
+{
+"title": "د نیوزی‌لنډ سست او محتاط او د مورفي بریا",
+"summary": "د نیوزی‌لنډ کرکټ لوبډلې د لوبې په دریم سهار کې د پام وړ محتاطانه لوبه وکړه او د هر اور په بدل کې یې له دوو څخه هم کمې منډې جوړې کړې. په دې مهال مېلمنو لوبډلې یو اصلي لوبغاړی او شپږم نوبت لوبغاړی مایکل ری له لاسه ورکړل. بل لور ته، مورفي په دې پړاو کې په خپله ښه توپ اچونه سره پام ځان ته راواړوه او د انګلستان لپاره یې اغېزمنه ونډه ولوبوله. د دواړو لورو ترمنځ دا سیالي په پوره پام او ننګونکي ډول روانه ده.",
+"img": "http://p.imgci.com/db/PICTURES/CMS/427300/427353.jpg",
+"source": "ESPNcricinfo"
 }
 ],
-"last_post_ts": 1798407774.13709,
+"last_post_ts": 1798422754.2635467,
 "titles": [
-[
-"As",
-"Bow",
-"Celebration",
-"Gill",
-"Hearts",
-"Kohli",
-"Mimics",
-"Shubman",
-"Signature",
-"Virat",
-"Watch",
-"Wholesome",
-"Wins"
-],
-[
-"سټایل",
-"لخوا",
-"ننداره",
-"کوهلي",
-"ګېل"
-],
 [
 "Gill",
 "India",
@@ -6825,23 +6806,26 @@
 "وځلیدل",
 "پورې",
 "ګرین"
+],
+[
+"Murphy",
+"New",
+"Zealand",
+"grind",
+"impresses",
+"parity",
+"towards"
+],
+[
+"بریا",
+"سست",
+"لنډ",
+"محتاط",
+"مورفي",
+"نیوزی"
 ]
 ],
 "log": [
-{
-"t": "2026-12-21T11:47:40.840005+00:00",
-"title": "محمد سراج ښايي د اسټرالیا پر وړاندې ټیسټ لوبلړۍ له لاسه ورکړي",
-"summary": "د راپورونو له مخې، د هند چټک بریدګر توپ اچوونکی محمد سراج د اسټرالیا پر وړاندې په راتوونکې پنځه پړاوېزه ټیسټ لوبلړۍ کې په پاره توګه په لومړي سر کې د لوبېدو چانس کم لري. د هند د کرکټ ټیم مدیریت پلان لري چې د جنوري په ۲۱مه نېټه په ناګپور کې پیل کېدونکو سیالیو لپاره د سراج پر ځای په بومرا، اکاش دیپ، پرسید کرشنا او ګورنور برار باندې ډېر باور وکړي. دغه مهم پرېکړې د ټیم د ستراتیژۍ او اوسني فارم پر بنسټ شوې دي، ترڅو د اسټرالیا پر وړاندې په کورنیو لوبو کې پیاوړی ترکیب ولري. د یادولو وړ ده چې سراج مخکې په ورته سیالیو کې ښه ځلیدلی و، خو اوسنیو شرایطو د ټیم مدیریت اړ کړی چې نورو لوبغاړو ته لومړیتوب ورکړي. راتلونکې روزنیزې ناستې به څرګنده کړي چې د وروستي ترکیب لپاره کوم لوبغاړي په بشپړ ډول چمتو دي.",
-"img": "https://media.crictracker.com/media/attachments/1786265001001_Mohammed-Siraj.jpeg",
-"imgs": [
-"https://media.crictracker.com/media/attachments/1786265001001_Mohammed-Siraj.jpeg",
-"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fverified_badge.d38dfdcb.png&amp;w=40&amp;q=75",
-"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75"
-],
-"source": "CricTracker",
-"cat": "کرکټ",
-"link": "https://www.crictracker.com/cricket-news/reports-mohammed-siraj-unlikely-to-be-automatic-choice-in-indias-squad-for-border-gavaskar-trophy-2027/"
-},
 {
 "t": "2026-12-21T12:00:36.500140+00:00",
 "title": "څلورو لوبډلو د کرکټ نړیوال جام غوراوي ته لاره پيدا کړه",
@@ -8885,9 +8869,21 @@
 "source": "ESPNcricinfo",
 "cat": "کرکټ",
 "link": "https://www.cricinfo.com/ci/content/story/1568582.html?ex_cid=OTC-RSS"
+},
+{
+"t": "2026-12-28T01:52:34.263588+00:00",
+"title": "د نیوزی‌لنډ سست او محتاط او د مورفي بریا",
+"summary": "د نیوزی‌لنډ کرکټ لوبډلې د لوبې په دریم سهار کې د پام وړ محتاطانه لوبه وکړه او د هر اور په بدل کې یې له دوو څخه هم کمې منډې جوړې کړې. په دې مهال مېلمنو لوبډلې یو اصلي لوبغاړی او شپږم نوبت لوبغاړی مایکل ری له لاسه ورکړل. بل لور ته، مورفي په دې پړاو کې په خپله ښه توپ اچونه سره پام ځان ته راواړوه او د انګلستان لپاره یې اغېزمنه ونډه ولوبوله. د دواړو لورو ترمنځ دا سیالي په پوره پام او ننګونکي ډول روانه ده.",
+"img": "http://p.imgci.com/db/PICTURES/CMS/427300/427353.jpg",
+"imgs": [
+"http://p.imgci.com/db/PICTURES/CMS/427300/427353.jpg"
+],
+"source": "ESPNcricinfo",
+"cat": "کرکټ",
+"link": "https://www.cricinfo.com/ci/content/story/1568596.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-28T01:48:08.707934+00:00",
+"last_run": "2026-12-28T01:52:34.268820+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
