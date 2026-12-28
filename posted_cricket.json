@@ -2456,9 +2456,12 @@
 "https://www.cricinfo.com/ci/content/story/1568687.html?ex_cid=OTC-RSS",
 "https://www.crictracker.com/cricket-news/shadab-khan-to-lead-islamabad-united-in-psl-2027-as-captain-2942/",
 "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo?at_medium=RSS&at_campaign=rss",
-"https://news.google.com/rss/articles/CBMinAFBVV95cUxQbVBWTXZtZWM4anJMdUJhNUNHcVBjQmFaQkhKbFJvMG9sR2l0Wk00MjlwSnhXZkg3NUxRTEdINGVOWkE4bkVzY0MyZVBhYTR3VExXR2pPcy1RV1MxWVlNYW5lU0phdUVzTGpoWk04eS1PRzBaemhmNUFwZnNrbG15OXo0WjhNeTg3OHBLQl9mNkhhalhqaGltMndESlQ?oc=5"
+"https://news.google.com/rss/articles/CBMinAFBVV95cUxQbVBWTXZtZWM4anJMdUJhNUNHcVBjQmFaQkhKbFJvMG9sR2l0Wk00MjlwSnhXZkg3NUxRTEdINGVOWkE4bkVzY0MyZVBhYTR3VExXR2pPcy1RV1MxWVlNYW5lU0phdUVzTGpoWk04eS1PRzBaemhmNUFwZnNrbG15OXo0WjhNeTg3OHBLQl9mNkhhalhqaGltMndESlQ?oc=5",
+"https://news.google.com/rss/articles/CBMirgFBVV95cUxPQ1hBM0tlcVBLRGUwdlpCSEpzWmZ5czhxTjdNS2M1V0VBbHBoZHRGSGZYeDJwR2EtOXZ4RG1RQXg2aHd3aTB4TzNHTFU3R0xQcTFlN05FQ21OZFVDQkxHMUVIaGhKMGtaM1FHbFM4Nl9zRGx0alJMUXFFdlZDUkdHMnNkekNJVU1ER0JJYjI1WTlGaTFHZkllNG5GVGJNQzdmR2lHUnRCalNGa1JwMnc?oc=5"
 ],
-"first_seen": {},
+"first_seen": {
+"https://news.google.com/rss/articles/CBMirgFBVV95cUxPQ1hBM0tlcVBLRGUwdlpCSEpzWmZ5czhxTjdNS2M1V0VBbHBoZHRGSGZYeDJwR2EtOXZ4RG1RQXg2aHd3aTB4TzNHTFU3R0xQcTFlN05FQ21OZFVDQkxHMUVIaGhKMGtaM1FHbFM4Nl9zRGx0alJMUXFFdlZDUkdHMnNkekNJVU1ER0JJYjI1WTlGaTFHZkllNG5GVGJNQzdmR2lHUnRCalNGa1JwMnc?oc=5": 1798491339.639046
+},
 "fb_queue": [
 {
 "title": "افغان ملي ټوبډله له سریلانکا سره لوبېږي",
@@ -8993,7 +8996,7 @@
 "link": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo?at_medium=RSS&at_campaign=rss"
 }
 ],
-"last_run": "2026-12-28T20:51:29.065082+00:00",
+"last_run": "2026-12-28T20:55:40.142773+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
