@@ -2445,9 +2445,7 @@
 "https://www.cricinfo.com/ci/content/story/1568677.html?ex_cid=OTC-RSS",
 "https://www.crictracker.com/cricket-news/heat-hold-nerve-to-eke-out-strikers-by-3-runs-in-final-over-thriller-at-gabba-8824/"
 ],
-"first_seen": {
-"https://www.crictracker.com/cricket-news/heat-hold-nerve-to-eke-out-strikers-by-3-runs-in-final-over-thriller-at-gabba-8824/": 1798471394.8679616
-},
+"first_seen": {},
 "fb_queue": [
 {
 "title": "د پاکستان ملي لوبغاړي په ملي ټي‌ټوي سيور لیګ کې",
@@ -8998,7 +8996,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1568677.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-28T15:31:54.725775+00:00",
+"last_run": "2026-12-28T15:36:04.534871+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
