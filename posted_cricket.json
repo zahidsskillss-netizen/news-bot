@@ -2385,9 +2385,7 @@
 "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT25sV2Vmb0xBRl9QdHlqWEFqTGNLT0RVd1dEZG0yS3ZGc3BPSk1RWlNHVDBSNUl1MGFlWUdtejRSVDRsNDFxWjdjQWRERHhtQ250UV9laUlPeU15cFd4Vm5Pb0xYSEZIaVQ4TzJVTl8xX3o0RHAtLVhVLUtENXl5dzBjdld3LWZnUEp6UU5sQlI4Zm10cURHYXFndXNqcDhtUFUteDREcHp5eHN4bVE?oc=5",
 "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQjF5WWJHaDd6cnd1eUJwMndFQ2ZubWY3UkpONmdadlhFREZIR0dPR1o2R3lBWkcxM1FIQXVTWDdiM2xIWXVaZko2WWpGTjE5UUZpaXphdkJxMDM2X05CdDFmc19hTEliVTRJMVR2S2tPck9VOFBJaVVZUXBQT25kVFBtT3NrLU9DeVhVaHhuTmxza3c?oc=5"
 ],
-"first_seen": {
-"https://news.google.com/rss/articles/CBMikwFBVV95cUxQQjF5WWJHaDd6cnd1eUJwMndFQ2ZubWY3UkpONmdadlhFREZIR0dPR1o2R3lBWkcxM1FIQXVTWDdiM2xIWXVaZko2WWpGTjE5UUZpaXphdkJxMDM2X05CdDFmc19hTEliVTRJMVR2S2tPck9VOFBJaVVZUXBQT25kVFBtT3NrLU9DeVhVaHhuTmxza3c?oc=5": 1798416956.243939
-},
+"first_seen": {},
 "fb_queue": [
 {
 "title": "سای سدرشان د کورني کرکټ له لوبو پاتې شو",
@@ -8887,7 +8885,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1568582.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-28T00:15:56.610570+00:00",
+"last_run": "2026-12-28T00:20:05.198582+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
