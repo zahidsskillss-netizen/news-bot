@@ -1847,7 +1847,6 @@
 "first_seen": {
 "https://www.gsmarena.com/vivo_y700_pro_max_to_debut_next_week_with_a_12300mah_battery_pro_lite_also_confirmed-news-76077.php": 1798449824.8271215,
 "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/": 1798453109.8238223,
-"https://thenextweb.com/news/byd-city-driving-free-3-million-cars-gods-eye-c-crash-cover": 1798459126.3406594,
 "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win": 1798459872.7186425,
 "https://thenextweb.com/news/south-korea-ai-agents-privacy-guide-user-approval": 1798461517.9851127,
 "https://thenextweb.com/news/maybank-singapore-cyberattack-customers-refund": 1798462733.7511995,
@@ -1863,7 +1862,9 @@
 "https://thenextweb.com/news/tencent-enflame-ai-chips-322-million-86-percent-sales": 1798466391.4395704,
 "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display": 1798466631.5951385,
 "https://9to5google.com/2026/12/28/wyze-muscle-scale-glp-1-users/": 1798466631.5951385,
-"https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/": 1798466631.5951385
+"https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/": 1798466631.5951385,
+"https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/": 1798466872.564447,
+"https://thenextweb.com/news/airbus-sap-systems-sovereign-cloud-10-years": 1798466872.564447
 },
 "fb_queue": [
 {
@@ -7986,6 +7987,6 @@
 "link": "https://www.engadget.com/2347926/samsung-feature-make-want-to-keep-older-galaxy-phones/"
 }
 ],
-"last_run": "2026-12-28T14:03:51.595720+00:00",
+"last_run": "2026-12-28T14:07:52.564881+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
