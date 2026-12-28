@@ -2426,16 +2426,13 @@
 "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYkpzRkRqYlpJNDE2cVZnYWVIQjlKRm55d3QzVEN0M1lrbkF1Qlc4TEU2NVNBcTIwTkpETEhaQTNXcG9iMlE1dllrdkdTNl9JcThIeUtUeWZjVDhaaGI5bEJSdmVPWlBzVkU4TDlWdV9TX1UwMmgwZUR5TGFHTXFBU3pTSWpKbkhVLVI3N2txWUUzc1VYZ29VRkhqUlBZalJjaFFUTm9PVEVSY21UV0cwU0pMN01HQUctNVdXWk9QMXBQc01mdjNPYzR5dFRTZw?oc=5",
 "https://www.crictracker.com/cricket-news/shreyas-iyer-reveals-2027-plan-for-vaibhav-sooryavanshi-but-admits-he-cant-control-him-2402/",
 "https://www.bbc.co.uk/sport/cricket/scorecard/e-243262?at_medium=RSS&at_campaign=rss",
-"https://www.crictracker.com/cricket-appeal/worst-t20i-xi-of-2026-11-players-who-struggled-the-most-8149/"
+"https://www.crictracker.com/cricket-appeal/worst-t20i-xi-of-2026-11-players-who-struggled-the-most-8149/",
+"https://www.cricinfo.com/ci/content/story/1568340.html?ex_cid=OTC-RSS"
 ],
-"first_seen": {},
-"fb_queue": [
-{
-"title": "په ۲۰۲۶ کال کې تبصرې ته پنځه نوي مخونه",
-"summary": "د ۲۰۲۶ کال په ترڅ کې یو شمېر نامتو لوبغاړو د کرکټ په ډګر کې له خپلو لوبو وروسته د تبصرې او ویاندۍ نوی پړاو پیل کړ. په دغو تازه کارپوهانو کې رویچندرن اشوین شامل دی چې په هندۍ ژبه یې په ډیجیټل خپرونو کې برخه واخیسته. همدارنګه، د انګلستان چټک توپ اچوونکي مارک وډ هم په ډرهم کې د تبصرې لپاره مایکروفون پورته کړ. دا بدلونونه ښيي چې لوبغاړي د لوبغاړۍ تر څنگ د رسنیو او تبصرې برخې ته هم مخه کوي. په دې لړۍ کې د څو نورو وتلو لوبغاړو نومونه هم شامل دي چې په بریالیتوب سره یې په دې برخه کې خپله نوې تجربه پیل کړه. یادو لوبغاړو په خپلو تازه تبصرو سره د کرکټ مینه والو ته په زړه پورې معلومات وړاندې کړل.",
-"img": "https://media.crictracker.com/media/attachments/1776771484646_Ravi-Ashwin.jpeg",
-"source": "CricTracker"
+"first_seen": {
+"https://www.cricinfo.com/ci/content/story/1568340.html?ex_cid=OTC-RSS": 1798460274.9279504
 },
+"fb_queue": [
 {
 "title": "د کیکেকে‌آر لوبډلې سره د نهال وډهرا ژمنه",
 "summary": "د هند غوره لیګ په تېر ډسمبر میاشت کې ترسره شوې بولۍ کې، نهال وډهرا د ۶ کروړه هندي کلدارو په بدل کې د کلکتې نایټ رایډرز لخوا وپېرل شو. د دې لوبډلې منځني قطار دې ځوان توپ وهونکي له خپلې نوې فرنسایز سره په بشپړ ژمنتیا ټینګار وکړ. نوموړي څرګنده کړه چې دوی به خپله ټول پام او هڅې وکړي ترڅو د آی پي ایل اتلولي کور ته ورسوي. نهال وډهرا همدارنګه د روزونکي ابهیشک نایر تر لاس لاندې په کار کولو خوښي وښوده او دا یې یو مهم فرصت وباله.",
@@ -2609,33 +2606,16 @@
 "summary": "د هندوستان د شل اوریزو لوبډلې مشر شریاس ائیر د ۱۵ کلن ځوان لوبغاړي ویبهو سوریاوانشي د ازادې لوبې ملاتړ وکړ. ائیر وویل چې سوریاوانشي د ۲۰۲۷ کال لپاره یوه ځانګړې تګلاره لري او په ډګر کې د هغه د کنټرولولو هڅه نه کوي. د یادونې وړ ده چې دې ځوان لوبغاړي د سریلانکا پر وړاندې په یوه لوبه کې په یوازې ۲۵ توپونو د ۶۶ منډو په کولو سره د خپلې لوبډلې بریا او په لړۍ کې د ۳-۰ په توپیر کلکه بریا تضمین کړه. د ائیر په خبره، د دغه ځوان ستوري د ځلیدو او مخکې تګ لپاره مناسب چاپیریال برابر شوی دی.",
 "img": "https://media.crictracker.com/media/attachments/1784815965751_FotoJet-(16)-(1).jpeg",
 "source": "CricTracker"
+},
+{
+"title": "رینیګاډز هوریکینز ته ماتې ورکړه",
+"summary": "په یوه بله سیالۍ کې د هوریکینز لوبډلې ضعیفې بنټ‌دبۍ دوام وکړ او شای هوپ په ۴۵ توپونو ۷۴ منډې جوړې کړې. د هوریکینز ټیم په دې لوبه کې هم تر خپلې وروستۍ اندازې ټیټې منډې وکړې. د رینیګاډز لوبډلې وکولای شول چې په اسانۍ سره د ډي‌ایل‌اېس د قانون له مخې ټاکل شوی هدف پوره کړي. د هوریکینز په دې ماتې سره د دوی بریاوو لړۍ لا هم بې‌پایله پاتې شوه. رینیګاډز د ښې لوبې په کولو سره په دې سیالۍ کې بریا خپله کړه. په دې لوبه کې د لوبغاړو ترمنځ ښه رقابتي فضا لیدل کېده.",
+"img": "http://p.imgci.com/db/PICTURES/CMS/427100/427155.jpg",
+"source": "ESPNcricinfo"
 }
 ],
-"last_post_ts": 1798458292.1255596,
+"last_post_ts": 1798460287.9422052,
 "titles": [
-[
-"India",
-"Jain",
-"Kamlesh",
-"ends",
-"four",
-"half",
-"physio",
-"stint",
-"year"
-],
-[
-"جاین",
-"خپله",
-"دنده",
-"روزونکي",
-"هند",
-"ورسوله",
-"ټپونو",
-"پای",
-"کاملیش",
-"کرکټ"
-],
 [
 "Baker",
 "England",
@@ -6905,22 +6885,24 @@
 "راتلونکې",
 "سوریاوانشي",
 "لوري"
+],
+[
+"Bairstow",
+"Fraser",
+"Hennig",
+"Hurricanes",
+"McGurk",
+"keep",
+"winless"
+],
+[
+"رینیګاډز",
+"ماتې",
+"هوریکینز",
+"ورکړه"
 ]
 ],
 "log": [
-{
-"t": "2026-12-22T05:39:58.830407+00:00",
-"title": "تلک ورما: غواړم ټولې نړیوالې جامونه وګټم",
-"summary": "د هند شل اوریزه ملي لوبډلې مرستیال کپتان تلک ورما په خپلو وروستیو څرګندونو کې د خپل کرکټ راتلونکو موخو او اهدافو په اړه خبرې کړې دي. نوموړي په ډجوکړې چې د ده تر ټولو لویه هیله او موخه د هند لپاره د کرکټ د نړیوالې شورا یا آی سي سي ټولې اتلولۍ او جامونه ګټل دي. تلک ورما همدارنګه د پاکستان پر وړاندې د خپلو اغېزناکو او بریا تر لاسه کوونکو لوبغاړو په توګه د مهمو منډو او هغو ننګونو په اړه هم یادونه وکړه چې د لوبې په بېلابېلو پړاوونو او توپ وهنې پوستونو کې ورسره مخ شوی دی. د هند ځوان او ژمن لوبغاړی هڅه کوي چې په راتلونکي کې هم د خپل هېواد لپاره په نړیوالو سیالیو کې غوره او پرله‌پسې بریاوې خپلې کړي.",
-"img": "https://media.crictracker.com/media/attachments/1759086180132_Tilak-Varma.jpeg",
-"imgs": [
-"https://media.crictracker.com/media/attachments/1759086180132_Tilak-Varma.jpeg",
-"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75"
-],
-"source": "CricTracker",
-"cat": "کرکټ",
-"link": "https://www.crictracker.com/cricket-news/i-want-to-win-every-icc-trophy-tilak-varma-outlines-future-career-goals-with-india-8179/"
-},
 {
 "t": "2026-12-22T06:05:10.100092+00:00",
 "title": "د شرییاس اییر پر خبري ناسته د رسنیو غبرګونونه",
@@ -8987,9 +8969,21 @@
 "source": "CricTracker",
 "cat": "کرکټ",
 "link": "https://www.crictracker.com/cricket-news/shreyas-iyer-reveals-2027-plan-for-vaibhav-sooryavanshi-but-admits-he-cant-control-him-2402/"
+},
+{
+"t": "2026-12-28T12:18:07.942244+00:00",
+"title": "رینیګاډز هوریکینز ته ماتې ورکړه",
+"summary": "په یوه بله سیالۍ کې د هوریکینز لوبډلې ضعیفې بنټ‌دبۍ دوام وکړ او شای هوپ په ۴۵ توپونو ۷۴ منډې جوړې کړې. د هوریکینز ټیم په دې لوبه کې هم تر خپلې وروستۍ اندازې ټیټې منډې وکړې. د رینیګاډز لوبډلې وکولای شول چې په اسانۍ سره د ډي‌ایل‌اېس د قانون له مخې ټاکل شوی هدف پوره کړي. د هوریکینز په دې ماتې سره د دوی بریاوو لړۍ لا هم بې‌پایله پاتې شوه. رینیګاډز د ښې لوبې په کولو سره په دې سیالۍ کې بریا خپله کړه. په دې لوبه کې د لوبغاړو ترمنځ ښه رقابتي فضا لیدل کېده.",
+"img": "http://p.imgci.com/db/PICTURES/CMS/427100/427155.jpg",
+"imgs": [
+"http://p.imgci.com/db/PICTURES/CMS/427100/427155.jpg"
+],
+"source": "ESPNcricinfo",
+"cat": "کرکټ",
+"link": "https://www.cricinfo.com/ci/content/story/1568340.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-28T12:09:55.516634+00:00",
+"last_run": "2026-12-28T12:18:07.976677+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
