@@ -1872,7 +1872,6 @@
 "https://9to5google.com/2026/12/28/nothing-phone-4c-specs-price/": 1798472506.149895,
 "https://www.engadget.com/2354287/iphone-locked-screen-features-things-can-do/": 1798473243.0617502,
 "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack": 1798474253.6303213,
-"https://thenextweb.com/news/run-finance-agentic-finance-platform-commerce-brands": 1798474253.6303213,
 "https://thenextweb.com/news/byd-stella-li-ford-farley-tariffs-us-ban": 1798474742.6045527,
 "https://www.engadget.com/2354288/car-gadget-laser-jammer-might-be-illegal-in-your-state/": 1798474987.2162254,
 "https://thenextweb.com/news/greece-cyberattacks-dias-snappi-cash-stournaras": 1798475473.645359,
@@ -1897,7 +1896,8 @@
 "https://thenextweb.com/news/rysen-robotics-dexterous-robotic-hand-ces-2027-apex-hand": 1798482575.8843935,
 "https://9to5google.com/2026/12/28/galaxy-z-fold-9-seems-likely-to-revive-s-pen-support-samsung-app-hints/": 1798482815.9635835,
 "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/": 1798485037.0047789,
-"https://www.engadget.com/2354192/simple-way-stop-autoplay-video-any-browser/": 1798485037.0047789
+"https://www.engadget.com/2354192/simple-way-stop-autoplay-video-any-browser/": 1798485037.0047789,
+"https://thenextweb.com/news/munters-record-data-centre-cooling-orders-us-colocation": 1798485521.6131754
 },
 "fb_queue": [
 {
@@ -8029,6 +8029,6 @@
 "link": "https://thenextweb.com/news/aws-bedrock-managed-agents-openai-codex-preview"
 }
 ],
-"last_run": "2026-12-28T19:14:45.055861+00:00",
+"last_run": "2026-12-28T19:18:41.613822+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
