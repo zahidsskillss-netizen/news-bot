@@ -1868,10 +1868,8 @@
 "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/": 1798470073.0744548,
 "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act": 1798470807.236206,
 "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/": 1798471303.5487688,
-"https://thenextweb.com/news/proofpoint-varonis-acquisition-completed-6-3bn": 1798472265.7289758,
 "https://9to5google.com/2026/12/28/nothing-phone-4c-specs-price/": 1798472506.149895,
 "https://www.engadget.com/2354287/iphone-locked-screen-features-things-can-do/": 1798473243.0617502,
-"https://thenextweb.com/news/eleutherai-claude-gemini-anthropic-research-limits": 1798473484.3726065,
 "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack": 1798474253.6303213,
 "https://thenextweb.com/news/run-finance-agentic-finance-platform-commerce-brands": 1798474253.6303213,
 "https://thenextweb.com/news/byd-stella-li-ford-farley-tariffs-us-ban": 1798474742.6045527,
@@ -1893,7 +1891,9 @@
 "https://thenextweb.com/news/thales-quantum-safe-hardware-security-modules-refresh-cycle": 1798481333.5473084,
 "https://www.engadget.com/2343353/disadvantages-of-using-oled-monitor/": 1798482086.4706452,
 "https://thenextweb.com/news/ansible-galaxy-breach-lava-security-red-hat-offline": 1798482086.4706452,
-"https://9to5google.com/2026/12/28/samsung-galaxy-studio-headphones-leaked-images/": 1798482335.473043
+"https://9to5google.com/2026/12/28/samsung-galaxy-studio-headphones-leaked-images/": 1798482335.473043,
+"https://thenextweb.com/news/meta-muse-terms-germany-consumer-group-legal-warning": 1798482575.8843935,
+"https://thenextweb.com/news/rysen-robotics-dexterous-robotic-hand-ces-2027-apex-hand": 1798482575.8843935
 },
 "fb_queue": [
 {
@@ -8018,6 +8018,6 @@
 "link": "https://9to5google.com/2026/12/28/samsung-galaxy-ai-photos-content-credentials-one-ui-9-5/"
 }
 ],
-"last_run": "2026-12-28T18:25:35.474084+00:00",
+"last_run": "2026-12-28T18:29:35.885471+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
