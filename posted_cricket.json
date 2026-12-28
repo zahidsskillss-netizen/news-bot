@@ -2459,9 +2459,12 @@
 "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbVBWTXZtZWM4anJMdUJhNUNHcVBjQmFaQkhKbFJvMG9sR2l0Wk00MjlwSnhXZkg3NUxRTEdINGVOWkE4bkVzY0MyZVBhYTR3VExXR2pPcy1RV1MxWVlNYW5lU0phdUVzTGpoWk04eS1PRzBaemhmNUFwZnNrbG15OXo0WjhNeTg3OHBLQl9mNkhhalhqaGltMndESlQ?oc=5",
 "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQ1hBM0tlcVBLRGUwdlpCSEpzWmZ5czhxTjdNS2M1V0VBbHBoZHRGSGZYeDJwR2EtOXZ4RG1RQXg2aHd3aTB4TzNHTFU3R0xQcTFlN05FQ21OZFVDQkxHMUVIaGhKMGtaM1FHbFM4Nl9zRGx0alJMUXFFdlZDUkdHMnNkekNJVU1ER0JJYjI1WTlGaTFHZkllNG5GVGJNQzdmR2lHUnRCalNGa1JwMnc?oc=5",
 "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVzJ3ekJWWUI3Z3NhQnFKNXFPUHQ2N3FBUWxNdkFPUFlmdXNVdW4tdVRnai1HZG1xQ1NzTGtDRjdLLS1CUXc1ckgwczI3SmlDS05nVkZucW1TWEFGSV93YWM2dXNiek1xNkJNM0ZfV1I4LW1hOTd0Sy03NFBfU096eUJkY0xLblJKa0xLWnZUcUprbnhfNWEtTmFuYWpJeDZnbVA2TjRqZk9hOTBPby1aNGs1ck1GSm8ybUpqMVBXV0p2MmVpSVg5VEw1WWdWeTFVX1NDOHNR?oc=5",
-"https://www.cricinfo.com/ci/content/story/1568692.html?ex_cid=OTC-RSS"
+"https://www.cricinfo.com/ci/content/story/1568692.html?ex_cid=OTC-RSS",
+"https://news.google.com/rss/articles/CBMiU0FVX3lxTFA5a2dhU3FnQWZud3dJWExRRk5yeVNBMkRRRmZHR0Z4NXQ5VHlJU1BHWWRlZ2xQamt2ME9mTWt2Nk5jb0pCd1cwUzJ2Q0lEQ1NPdS1B?oc=5"
 ],
-"first_seen": {},
+"first_seen": {
+"https://news.google.com/rss/articles/CBMiU0FVX3lxTFA5a2dhU3FnQWZud3dJWExRRk5yeVNBMkRRRmZHR0Z4NXQ5VHlJU1BHWWRlZ2xQamt2ME9mTWt2Nk5jb0pCd1cwUzJ2Q0lEQ1NPdS1B?oc=5": 1798498588.2432237
+},
 "fb_queue": [
 {
 "title": "د سېډني تندر بریا؛ ګرین او سمز په زړه پورې وځلیدل",
@@ -8989,7 +8992,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1568692.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-28T22:52:21.292777+00:00",
+"last_run": "2026-12-28T22:56:28.243473+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
