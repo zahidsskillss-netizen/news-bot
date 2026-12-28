@@ -2430,7 +2430,9 @@
 "https://www.cricinfo.com/ci/content/story/1568340.html?ex_cid=OTC-RSS",
 "https://www.crictracker.com/cricket-news/pay-your-domestic-heroes-more-money-jindal-urges-psl-franchises-5100/"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.crictracker.com/cricket-match-predictions/bbl-2026-27-match-16-hur-vs-sta-match-prediction-who-will-win-todays-bbl-match-between-hobart-hurricanes-vs-melbourne-stars-0095/": 1798461554.9551566
+},
 "fb_queue": [
 {
 "title": "انمول شرما په لیسټ اې ډېبو کې طوفاني سلیزه ووهله",
@@ -8984,7 +8986,7 @@
 "link": "https://www.crictracker.com/cricket-news/pay-your-domestic-heroes-more-money-jindal-urges-psl-franchises-5100/"
 }
 ],
-"last_run": "2026-12-28T12:35:03.474167+00:00",
+"last_run": "2026-12-28T12:39:14.955486+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
