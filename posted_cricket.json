@@ -2391,9 +2391,7 @@
 "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWXJyOG1CWFhIUlJMUjQ0d0VtUngweFVhQVk5Yzhfc2k5V1hYblJGVXUwMWJDcDRUNUdpN200c0dOSGt1dnk4UTRTb2hiLXQxdnVaNFgtMDNuYnYtLUV3X3RXeEpSRFZnZTNzd1RyUGEyYm8wLTdrbUlnSzdWU25JM1J6MjBxTURKYmpGLUltc1Bkdw?oc=5",
 "https://news.google.com/rss/articles/CBMirgFBVV95cUxOXzIyUWlEamNqTC1vd1BMUG94UVhZbmRTQ29ZR1lJaXNUTjNkb3B1d3lsZElPd0Fkamd1MEFGUjFLeHZBUXZTREdIT2JLTmNQVHZGaFQ3dC1fMEtUbG5SWE9YeXRFUlZ5SGxLSXU1cVE2Rl9waE5EbDFCaEJ0b3Z6a1paejRiMEN2S0tsNHVQaU9GQTNYWTJsUWJ1S1pmZGtDa2Zjbnd5TGNFNFh4VlE?oc=5"
 ],
-"first_seen": {
-"https://news.google.com/rss/articles/CBMirgFBVV95cUxOXzIyUWlEamNqTC1vd1BMUG94UVhZbmRTQ29ZR1lJaXNUTjNkb3B1d3lsZElPd0Fkamd1MEFGUjFLeHZBUXZTREdIT2JLTmNQVHZGaFQ3dC1fMEtUbG5SWE9YeXRFUlZ5SGxLSXU1cVE2Rl9waE5EbDFCaEJ0b3Z6a1paejRiMEN2S0tsNHVQaU9GQTNYWTJsUWJ1S1pmZGtDa2Zjbnd5TGNFNFh4VlE?oc=5": 1798427247.4297073
-},
+"first_seen": {},
 "fb_queue": [
 {
 "title": "د مېلبورن رینیګاډز پیرلو لپاره د آی پي ایل او پي ایس ایل سیالۍ",
@@ -8886,7 +8884,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1568596.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-28T03:07:27.775520+00:00",
+"last_run": "2026-12-28T03:11:32.571669+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
