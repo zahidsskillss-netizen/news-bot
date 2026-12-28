@@ -1804,7 +1804,10 @@
 "https://www.engadget.com/2354146/one-ui-9-features-missing-samsung-galaxy-s24-ultra/",
 "https://www.gsmarena.com/my_top_5_phones_of_2026__kaloyan-news-75996.php",
 "https://www.engadget.com/2352447/best-small-ereaders/",
-"https://www.engadget.com/2354129/apple-airpods-warn-you-before-leaving-them-behind/"
+"https://www.engadget.com/2354129/apple-airpods-warn-you-before-leaving-them-behind/",
+"https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+"https://www.engadget.com/2353332/samsung-remote-four-colored-dots-button-purpose/",
+"https://www.engadget.com/2354124/pros-cons-using-dual-sim-instead-two-separate-phones/"
 ],
 "first_seen": {
 "https://9to5google.com/2026/12/27/android-2026-year-in-review/": 1798380213.734396,
@@ -1832,12 +1835,6 @@
 "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss": 1798426308.7321856
 },
 "fb_queue": [
-{
-"title": "د سامسنګ په One UI 9 کې د امنیت مهم تنظیمات",
-"summary": "د سامسنګ په نوي One UI 9 سافټویر کې ډېر داسې امنیتي ځانګړتیاوې شته چې ستاسو موبایل د هیکرانو او خطرونو پر وړاندې ساتي. که څه هم ډېری خلک امنیتي تنظیماتو ته پام نه کوي، خو د سایبري بریدونو د زیاتېدو له امله د دغو برخو فعالول ډېر مهم دي. دلته ځینې هغه مهم امنیتي تنظیمات دي چې باید په خپل سامسنګ موبایل کې یې فعال کړئ.\n▫️ اتومات بندوونکی (Auto Blocker): دا ځانګړتیا ستاسو موبایل د ویروسونو او خطرناکو عکسونو څخه ساتي. دا د نامعلومو کیبلونو او USB پورټونو له لارې د هیک مخه نیسي، او د ګوګل پلی سټور یا سامسنګ سټور پرته د نورو سرچینو څخه د اپلیکېشنونو د نصبولو مخنیوی کوي.\n▫️ اعظمي بندیزونه (Maximum Restrictions): د ژورنالیستانو او سیاسي فعالانو په څیر د هغو کسانو لپاره چې ډېر تر خطر لاندې دي، دا برخه نور هم کلک امنیت جوړوي؛ چې د ناامنه وای فای، 2G شبکو او په عکسونو کې د ځای د معلوماتو د شریکولو مخنیوی کوي.\n▫️ د ناستې له امله بیا پیلول (Inactivity Restart): که ستاسو موبایل تر ۷۲ ساعتونو پورې ونه کارول شي، په خپله بیا چالانېږي. دا د دې لپاره دی چې که موبایل چا یووړ، د هغې ډېټا ته لاسرسی ورته سخت شي او د پولیسو یا غلو په لاس کې د معلوماتو د وتلو خطر کم کړي.\n▫️ د غلا ضد ځانګړتیاوې (Theft Protection): د امنیت په برخه کې د غلا پر مهال د موبایل ساتنې څو نوي تنظیمات شته. د «Identity Check» په مرسته څوک نشي کولای ستاسو له ګوتې نښان پرته مهم رمزونه بدل کړي، او «Theft Detection Lock» بیا د غلا پر مهال د موبایل سینسرونه کاروي چې سمدستي سکرین قفل کړي.\nپایله کې، د دې امنیتي لارو چارو کارول او د موبایل وخت په وخت تازه ساتل ستاسو شخصي مالومات خوندي ساتي.",
-"img": "https://www.engadget.com/img/gallery/the-one-ui-9-security-settings-you-may-want-to-have-on/l-intro-1796837441.jpg",
-"source": "Engadget"
-},
 {
 "title": "د سفاري بروزر ۵ غوره بدیلونه",
 "summary": "▫️ که څه هم په اپل وسیلو کې د سفاري بروزر کارول اسانه دي، خو ځینې کاروونکي د محدودو اضافو (extensions)، کمو ځانګړنو او په نورو پلیټ فارمونو کې د نه کارېدو له امله د دې بروزر بدیلونه لټوي.\n▫️ اوریون (Orion): دا بروزر د سفاري په څیر په ورته انجن جوړ شوی، چې سرعت یې ښه دی، پټنتیا ساتي او د سفاري، فایرفاکس او کروم اضافې ملاتړ کوي.\n▫️ ډک ډک ګو (DuckDuckGo): که پټنتیا ستاسو لومړیتوب وي، دا بروزر ستاسو لومړني معلومات نه ټولوي او په اتوماتيک ډول د تعقیب کوونکو مخه نیسي.\n▫️ اوپرا (Opera): دا بروزر د شخصي کولو او بڼې بدلولو لپاره ډېرې لارې لري، مختلف موضوعات او ځانګړې بڼې وړاندې کوي، خو د ډېرو ځانګړنو له امله زیات حافظه کاروي.\n▫️ ډیا (Dia): دا یو په مصنوعي ځیرکتیا سمبال بروزر دی چې د کار د اسانتیا لپاره جوړ شوی، خو د مصنوعي ځیرکتیا ځینې پرمختللې برخې یې فیس لري.\n▫️ زین بروزر (Zen Browser): دا بروزر د فایرفاکس په انجن ولاړ دی، چې د کار پر مهال د ذهني تمرکز ساتلو او د بې‌ځایه شیانو د کمولو لپاره ګټور دی.\n▫️ په پایله کې، د خپلو اړتیاوو او خوښې له مخې کولای شئ د سفاري پر ځای له دې بدیلونو څخه یو وټاکئ تر څو انټرنېټي لټون مو لا اسانه شي.",
@@ -2011,26 +2008,16 @@
 "summary": "ډېری کسان خپل ایرپوډز (AirPods) هېروي یا یې تر شا پرېږدي، خو د اپل شرکت د «Find My» په اپلیکېشن کې یو داسې کارنده ځانګړتیا شته چې پر مټ یې کولی شئ خپل ورک شوي ایرپوډز ژر پیدا کړئ او یا هم د پاتې کېدو پر مهال سمدستي خبردارۍ ترلاسه کړئ. دا سیسټم د بلوتوث او د اپل د وسایلو د شبکې له لارې کار کوي. د دې لپاره چې کله خپل ایرپوډز هېر کړئ، موبایل مو خبرداری درکړي، لاندې ګامونه تعقیب کړئ:\n\n▫️ د فایڼډ مای (Find My) اپلیکېشن پرانیزئ او خپل ایرپوډز پکې پیدا کړئ.\n▫️ د خپل ایرپوډز پر نوم او بیا په څلورو ټکو (ellipsis) کلیک وکړئ.\n▫️ د خبرتیاو په برخه کې پر «When Left Behind» کلیک وکړئ.\n▫️ یاد شوی اختیار (Notify When Left Behind) فعال کړئ او د خوندي کولو لپاره د چک نښه کېښودل کلیک کړئ.\n\nهمدارنګه، که غواړئ په ځانګړو ځایونو لکه کور یا دفتر کې چې ایرپوډز پرېښودل ستونزمن نه وي، بې‌ځایه خبرداری ونه مومئ، د باور وړ ځایونه (Trusted Locations) هم ټاکلی شئ، ترڅو په هغه ساحه کې زنګ ونه وهل شي. د دې ترڅنګ، د فایڼډ مای په مرسته کولی شئ غږ پورته کړئ (Play Sound) ترڅو نږدې وي او پیدا یې کړئ، یا د ورک شوي وسایل حالت (Lost Accessory mode) فعال کړئ ترڅو بل څوک ستاسو اړیکه وویني.",
 "img": "https://www.engadget.com/img/gallery/your-apple-airpods-can-warn-you-when-you-leave-them-behind-heres-how/l-intro-1796939174.jpg",
 "source": "Engadget"
+},
+{
+"title": "په یو موبایل کې د دوو سیم کارتونو ګټې او زیانونه",
+"summary": "په یوه موبایل کې د دوو سیم کارتونو کارولای شي ستاسو ورځني کارونه اسانه کړي، خو ځینې تخنیکي ستونزې او ننګونې هم لري. پخوا به خلکو د دوو نمبرونو لپاره دوه جلا موبایلونه لوړول، خو اوس په یو موبایل کې د دوو سیم کارتونو کارولو اسانتیا شته. \n\n▫️ لومړی ګام دا دی چې ډاډ ترلاسه کړئ چې ستاسو موبایل خلاص (Unlocked) دی او د شبکې بندیزونه نه لري.\n▫️ د کارونې لپاره باید خپل موبایل او سیم کارتونه د هغې له ترتیباتو سره برابر کړئ، تر څو د اړتیا پر مهال د مخابراتي خدمتونو او انټرنېټ لپاره مشخص سیم کارت وټاکئ.\n▫️ د دواړو سیم کارتونو د یو ځای کارولو پر مهال ممکن د بیټرۍ مصرف ډېر شي، ځکه چې موبایل باید په یو وخت کې له دوو شبکو سره وصل پاتې شي.\n▫️ کله چې په یو سیم کارت خبرې کوئ، احتمال شته چې بل سیم کارت ته راغلې زنګونه وځنډېږي او یا هم مس کاپ شي.\n\nپه پای کې، که څه هم د دوو موبایلونو پر ځای د یو موبایل کارول اسانه دي، خو د بیټرۍ ژر خلاصېدو او د ځینو تخنیکي ستونزو په اړه باید پوه شئ.",
+"img": "https://www.engadget.com/img/gallery/the-pros-and-cons-of-using-dual-sim-instead-of-two-separate-phones/l-intro-1797014008.jpg",
+"source": "Engadget"
 }
 ],
-"last_post_ts": 1798423662.1474488,
+"last_post_ts": 1798426827.3697107,
 "titles": [
-[
-"Chemists",
-"air",
-"carbon",
-"dioxide",
-"plastic",
-"recyclable",
-"turn"
-],
-[
-"جوړولو",
-"لار",
-"نوې",
-"هوا",
-"پلاستيک"
-],
 [
 "Android",
 "Gemini",
@@ -5850,24 +5837,29 @@
 "لار",
 "موندلو",
 "هېر"
+],
+[
+"SIM",
+"The",
+"cons",
+"dual",
+"instead",
+"phones",
+"pros",
+"separate",
+"two",
+"using"
+],
+[
+"دوو",
+"زیانونه",
+"سیم",
+"موبایل",
+"کارتونو",
+"ګټې"
 ]
 ],
 "log": [
-{
-"t": "2026-12-21T02:12:55.681354+00:00",
-"title": "سامسنګ د سکرین لرونکو XR عینکو جوړولو په لل لل کې دی",
-"summary": "سامسنګ غواړي چې د ۲۰۱۷ کال په اکتوبر میاشت کې خپلې لومړنۍ انډرایډ XR عینکې چې سکرین هم لري، بازار ته راوسوي. \n▫️ د دې عینکو کوډ نوم «Haean» دی او په راپورونو کې تر دې پخوا هم یادې شوې دي. \n▫️ تر اوسه دا نه ده معلومه چې سامسنګ به د سکرین لپاره د OLEDoS ټکنالوژۍ کاروي که د LEDoS، او نه هم دا مالومه ده چې عینکې به یو که دواړه شیشې (سکرینونه) لري. \n▫️ ګوګل هم تر دې وړاندې د دې ټکنالوژۍ نمونې ازمویلې وې او غوښتل یې چې په ۲۰۲۶ کال کې عینکې بازار ته راوباسي، خو اوس به سامسنګ او شریکان یې په دې برخه کې کار کوي. په پای کې، دا نوې عینکې به د ټکنالوژۍ په نړۍ کې یو بل مهم بدلون وي چې په راتلونکو کلونو کې به ترې کار واخل شي.",
-"img": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/android-xr-intelligent-eyewear-warby-parker-1.jpg?quality=82&strip=all&resize=1200,628",
-"imgs": [
-"https://9to5google.com/wp-content/uploads/sites/4/2026/11/android-xr-intelligent-eyewear-warby-parker-1.jpg?quality=82&strip=all&resize=1200,628",
-"https://9to5google.com/wp-content/themes/ninetofive/dist/images/google-preferred-source-badge-dark.png",
-"https://9to5google.com/wp-content/themes/ninetofive/dist/images/google-preferred-source-badge-light.png",
-"https://9to5google.com/wp-content/uploads/sites/4/2026/11/android-xr-intelligent-eyewear-warby-parker-1.jpg?quality=82&#038;strip=all&#038;w=1600"
-],
-"source": "9to5Google",
-"cat": "ټکنالوژي",
-"link": "https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/"
-},
 {
 "t": "2026-12-21T03:05:51.395368+00:00",
 "title": "د سامسنګ نوي غوږۍ او هدفونونه بلوتوث تصدیق ترلاسه کړ",
@@ -7949,8 +7941,24 @@
 "source": "Engadget",
 "cat": "ټکنالوژي",
 "link": "https://www.engadget.com/2354129/apple-airpods-warn-you-before-leaving-them-behind/"
+},
+{
+"t": "2026-12-28T03:00:27.369753+00:00",
+"title": "په یو موبایل کې د دوو سیم کارتونو ګټې او زیانونه",
+"summary": "په یوه موبایل کې د دوو سیم کارتونو کارولای شي ستاسو ورځني کارونه اسانه کړي، خو ځینې تخنیکي ستونزې او ننګونې هم لري. پخوا به خلکو د دوو نمبرونو لپاره دوه جلا موبایلونه لوړول، خو اوس په یو موبایل کې د دوو سیم کارتونو کارولو اسانتیا شته. \n\n▫️ لومړی ګام دا دی چې ډاډ ترلاسه کړئ چې ستاسو موبایل خلاص (Unlocked) دی او د شبکې بندیزونه نه لري.\n▫️ د کارونې لپاره باید خپل موبایل او سیم کارتونه د هغې له ترتیباتو سره برابر کړئ، تر څو د اړتیا پر مهال د مخابراتي خدمتونو او انټرنېټ لپاره مشخص سیم کارت وټاکئ.\n▫️ د دواړو سیم کارتونو د یو ځای کارولو پر مهال ممکن د بیټرۍ مصرف ډېر شي، ځکه چې موبایل باید په یو وخت کې له دوو شبکو سره وصل پاتې شي.\n▫️ کله چې په یو سیم کارت خبرې کوئ، احتمال شته چې بل سیم کارت ته راغلې زنګونه وځنډېږي او یا هم مس کاپ شي.\n\nپه پای کې، که څه هم د دوو موبایلونو پر ځای د یو موبایل کارول اسانه دي، خو د بیټرۍ ژر خلاصېدو او د ځینو تخنیکي ستونزو په اړه باید پوه شئ.",
+"img": "https://www.engadget.com/img/gallery/the-pros-and-cons-of-using-dual-sim-instead-of-two-separate-phones/l-intro-1797014008.jpg",
+"imgs": [
+"https://www.engadget.com/img/gallery/the-pros-and-cons-of-using-dual-sim-instead-of-two-separate-phones/l-intro-1797014008.jpg",
+"https://www.engadget.com/img/gallery/the-pros-and-cons-of-using-dual-sim-instead-of-two-separate-phones/intro-1797014008.jpg",
+"https://www.engadget.com/img/gallery/the-pros-and-cons-of-using-dual-sim-instead-of-two-separate-phones/one-phone-two-sims-cant-lose-1797014010.jpg",
+"https://www.engadget.com/img/gallery/the-pros-and-cons-of-using-dual-sim-instead-of-two-separate-phones/the-conditional-pros-to-dual-sim-settings-1797014012.jpg",
+"https://www.engadget.com/img/gallery/the-pros-and-cons-of-using-dual-sim-instead-of-two-separate-phones/the-clear-cons-of-dual-sim-phone-use-1797014013.jpg"
+],
+"source": "Engadget",
+"cat": "ټکنالوژي",
+"link": "https://www.engadget.com/2354124/pros-cons-using-dual-sim-instead-two-separate-phones/"
 }
 ],
-"last_run": "2026-12-28T02:55:51.424435+00:00",
+"last_run": "2026-12-28T03:00:27.377414+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
