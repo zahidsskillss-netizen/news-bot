@@ -1837,7 +1837,11 @@
 "https://thenextweb.com/news/sk-hynix-hbm4e-mass-production-8-layer",
 "https://www.gsmarena.com/samsung_galaxy_s27_ultra_colors_leak-news-76079.php",
 "https://thenextweb.com/news/china-banks-cybersecurity-ai-hackers-payment-firms",
-"https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/"
+"https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+"https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+"https://thenextweb.com/news/samsung-data-leak-chip-division-supplier-stolen-certificate",
+"https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
+"https://www.theverge.com/tech/1059189/google-pixel-tag-review"
 ],
 "first_seen": {
 "https://thenextweb.com/news/mistral-vibe-sandbox-security-incident": 1798448868.0638874,
@@ -1850,15 +1854,10 @@
 "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/": 1798459608.5428581,
 "https://www.theverge.com/tech/1059189/google-pixel-tag-review": 1798459872.7186425,
 "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win": 1798459872.7186425,
-"https://thenextweb.com/news/samsung-data-leak-chip-division-supplier-stolen-certificate": 1798460954.5224135
+"https://thenextweb.com/news/samsung-data-leak-chip-division-supplier-stolen-certificate": 1798460954.5224135,
+"https://www.theverge.com/tech/1062023/pangram-ai-writing-2026": 1798461202.5048008
 },
 "fb_queue": [
-{
-"title": "په انډرایډ موبایل کې د انټرنېټ د مصرف بندولو لارې",
-"summary": "ډېری وخت اپلیکېشنونه په پټه او شاليد (background) کې زموږ موبایل انټرنېټ کاروي، چې له امله یې زموږ د انټرنېټ بستې ژر ختمېږي. د دې ستونزې د حل لپاره په انډرایډ موبایلونو کې څو اسانه لارې شته چې په لاندې ډول دي:\n\n▫️ د ډېټا سیور (Data Saver) فعالول: په ګوګل پېکسل کې Settings > Network & internet > Data Saver ته لاړ شئ او په سامسنګ کې Settings > Connections > Data usage > Data saver ته په تلو سره دا بڼه فعاله کړئ، ترڅو اپلیکېشنونه په پټه انټرنېټ ونه کاروي.\n▫️ د ځانګړو اپلیکېشنونو شاليد انټرنېټ بندول: په ګوګل پېکسل کې Settings > Apps ته لاړ شئ، اپلیکېشن وټاکئ، پر Mobile data usage کلیک وکړئ او Background data بند کړئ. په سامسنګ کې د Settings > Connections > Data usage > Mobile data usage له لارې همدا کار کولی شئ.\n▫️ یوازې د وای فای کارولو ته اجازه ورکول: د سامسنګ کاروونکي کولی شي د Settings > Connections > Data usage > Allowed networks for apps له لارې یو اپلیکېشن یوازې وای فای ته محدود کړي. د نورو موبایلونو لپاره بیا د NetGuard په څیر وړیا فایروال اپلیکېشنونه کارېدای شي.\n▫️ د انټرنېټ د مصرف حد ټاکل: په ګوګل پېکسل کې د Settings > Network & internet > SIMs او په سامسنګ کې د Settings > Connections > Data usage > Billing cycle and data warning له لارې د انټرنېټ د مصرف لپاره حد (limit) وټاکئ.\n\nپه پای کې، د انټرنېټ د دې ترتیباتو په پام کې نیولو سره کولی شئ خپل د انټرنېټ لګښت کنټرول کړئ او بستې یې اوږدې وساتئ.",
-"img": "https://www.engadget.com/img/gallery/how-to-block-apps-from-using-mobile-data-on-your-android-phone/l-intro-1797635585.jpg",
-"source": "Engadget"
-},
 {
 "title": "د کمپیوټر په اپګرېډ کې د خپلو پيسو د ضایع کېدو مخنیوی",
 "summary": "د شخصي کمپیوټر جوړولو او پرمختګ پر مهال د نویو پرزو پېرلو او زیاتو لګښتونو مخنیوی ډېر مهم دی ترڅو بې ځایه پيسې ضایع نه شي.\n▫️ د اضافي او ځلا لرونکو پرزو په پېرلو کې بېړه مه کوئ او لومړی خپلو اړتیاوو ته وګورئ.\n▫️ د لوبو لپاره جوړې شوې مېن‌بورډ (motherboard) په ځانګړنو مه تېرېږئ؛ اصلي پاملرنه دې خپلو اړینو پورټونو او کیبلونو ته وي.\n▫️ د حافظې (RAM) په برخه کې احتیاط وکړئ؛ د عام کار لپاره ۱۶ جیګابایټه او د لوبو لپاره تر ۳۲ جیګابایټه زیاته حافظه په کار نه ده.\n▫️ د کورنۍ حافظې (SSD) لپاره له ۱ ترېبایټ څخه زیاتې پيسې مه مصرفوئ، او لوی فایلونه په بهرنیو حافظو کې وساتئ.\n▫️ د برښنا رسولو (power supply) او سړولو سیسټمونو په انتخاب کې هم مناسبه اندازه وټاکئ او ډېر قیمتي وسایل مه اخلئ.\n▫️ خپله اصلي پانګونه په ګرافیک کارت (GPU) او پروسسر (CPU) وکئ ترڅو ستاسو د کار او لوبو چټکتیا برابره کړي.\n▫️ په پای کې د مانیټر، ماوس او کیبورډ په ښه کیفیت هم پاملرنه وکړئ ترڅو کار مو اسانه شي.\nد سمو پرزو په پېرلو سره کولی شئ د پام وړ پيسې وسپموئ او خپل کمپیوټر ته پوره ځواک ورکړئ.",
@@ -2032,31 +2031,16 @@
 "summary": "په کورونو او بنسټونو کې د هوا د پاکولو او د ویروسونو د له‌منځه وړلو لپاره د «فار-یو وي سي» په نوم نوې بڼه رڼا یا څراغونه جوړ شوي دي، چې کولی شي په هوا کې موجود مکروبونه او ویروسونه په دوامداره توګه له منځه یوسي. \n\n▫️ د پخوانیو الټراویلیټ څراغونو برعکس چې ۲۵۴ نانومتره اوږدوالی لري او پوستکي او سترګو ته زیان رسوي، دا نوي څراغونه د ۲۲۲ نانومتره په اوږدوالي سره لږ ژور نفوذ کوي او د زیان خطر یې کم دی.\n▫️ ساینس پوهان په دې باور دي چې د دې څراغونو د اغېزمنتیا لپاره لا زیاتو ازموینو ته اړتیا ده، ځکه د ځینو څیړنو پایلې مختلطې دي او د هوا جریان او د څراغونو سم ځای پرځای کول خورا مهم دي.\n▫️ د بایوسکورټي شرکتونه په دې برخه کې پانګونه کوي او په بازار کې د دې وسایلو بېلابېل ډولونه لکه د ۲۰۰ ډالرو څخه تر زرګونو ډالرو پورې وسایل پلور ته وړاندې شوي دي.\n▫️ د دې ټکنالوژۍ یو بل ننګونه د اوزون او نورو کیمیاوي موادو تولید دی، چې باید د هوا د ښه جریان او معیارونو په واسطه یې مخنیوی وشي.\n\nپه پای کې، که څه هم دا څراغونه د هوا په پاکولو کې مرسته کولی شي، خو یوازې د یو څراغ په کارولو سره بشپړ انقلاب نه شي رامنځته کېدی، بلکې هوا ته د روغتیايي معیارونو برابرول او د وینټیلیشن نورې لارې هم اړینې دي.",
 "img": "https://wp.technologyreview.com/wp-content/uploads/2026/12/jinhwajang_f1.jpg?resize=1200,600",
 "source": "MIT Technology Review"
+},
+{
+"title": "د ګوګل «پکسل ټګ» سمارټ ټریکر",
+"summary": "ګوګل بالاخره د «پکسل ټګ» په نوم خپل لومړنی سمارټ ټریکر وسیله بازار ته وړاندې کړه، چې د انډرایډ کاروونکو لپاره په زړه پورې ځانګړتیاوې لري. که څه هم دا وسیله په بازار کې د نورو ورته وسایلو په څېر نوې خبره نه ده، خو د پرمختګونو او ښکلي ډیزاین له امله د پام وړ ده. \n\n▫️ د پکسل ټګ تر ټولو مهم پرمختګ د بلوتوث ۶.۰ چنل ساونډنګ (Channel Sounding) او یوډبلیوډي (UWB) ټکنالوژیو کارول دي، چې د نږدې واټن په موندلو کې مرسته کوي.\n▫️ دغه وسیله د ګوګل د «فاینډ هب» شبکې په مرسته کار کوي، چې په ټوله نړۍ کې د انډرایډ وسایلو له لارې گم شوي شيان په نښه کوي.\n▫️ د دې وسیله بیټرۍ د بدلولو وړ ده او په اسانۍ سره تر یو کال پورې کار کوي.\n▫️ د IP67 درجه بندي لري، چې د اوبو او دوړو په وړاندې یې تر یوې اندازې ساتي.\n▫️ د هغې بڼه نری او د ګوګل د پکسل موبایلونو په شان ده، خو په مستقیم ډول د کلیلې ځړولو لپاره سوري نه لري.\n▫️ بیه یې شاوخوا ۳۰ ډالره ده او د هر انډرایډ موبایل سره کار کوي.\n\nپه پای کې، که څه هم د موټرو ټګ ۲ ځینې واړه برتري لري، خو د پکسل ټګ د ګوګل د مینه والو لپاره یو مناسب او ګټور انتخاب دی.",
+"img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/google-pixel-tag-7.jpg?quality=90&strip=all&crop=0%2C10.741906587151%2C100%2C78.516186825698&w=1200",
+"source": "The Verge"
 }
 ],
-"last_post_ts": 1798458163.5890527,
+"last_post_ts": 1798461275.7395716,
 "titles": [
-[
-"Drone",
-"comms",
-"dolphins",
-"hide",
-"hunting",
-"like",
-"military",
-"subs",
-"swarm",
-"talks",
-"while"
-],
-[
-"اوبو",
-"غږېدونکي",
-"لاندې",
-"څېر",
-"ډرونونه",
-"ډلفين"
-],
 [
 "Governments",
 "Luxembourg",
@@ -5873,24 +5857,26 @@
 "ناروغیو",
 "نوي",
 "څراغونه"
+],
+[
+"Android",
+"Pixel",
+"Tag",
+"The",
+"almost",
+"around",
+"best",
+"tracker"
+],
+[
+"سمارټ",
+"ټریکر",
+"ټګ",
+"پکسل",
+"ګوګل"
 ]
 ],
 "log": [
-{
-"t": "2026-12-21T13:27:35.045716+00:00",
-"title": "د ګوګل مېسجز پټ تڼۍ لرې کېږي",
-"summary": "د ګوګل مېسجز اپلیکېشن پلان لري چې هغه ګټوره پټه تڼۍ لرې کړي، کوم چې کاروونکو ته اجازه ورکه تر څو د آر سي اس (RCS) پیغامونو پر ځای يوازې معمولي ایس ایم اېس (SMS) یا اېم اېم اېس (MMS) پیغامونه واستوي. \n\n▫️ اوس مهال کاروونکي کولی شي په انفرادي چټونو کې د «Details» پاڼې له لارې دا وټاکي چې یوازې ایس ایم اېس ولیږي.\n▫️ د ګوګل مېسجز په نویو نسخه کې ځینو کاروونکو ته یو خبرداری ښودل شوی چې دا تڼۍ ژر له منځه ځي او په خپله به بنده شي.\n▫️ تر اوسه ګوګل په ډیره روښانه توګه نه ده په ډاګه کړې چې ولې دا ځانګړتیا لیرې کوي او نه هم یې د دې کار دقیق وخت اعلان کړی دی.\n▫️ کله چې دا تڼۍ په بشپړه توګه لرې شي، اپلیکېشن به په اتوماتیک ډول د ممکنه ځایونو لپاره پر آر سي اس (RCS) تکیه وکړي.\n\nپه پای کې، که تاسو غواړئ د خپلو ځینو ځانګړو پيغامونو لپاره د ایس ایم اېس تګلاره وکاروئ، نو باید د دې بدلون تر پلي کېدو وړاندې خپل اړین چمتووالی ونیسئ، ځکه ګوګل په چټکۍ سره د آر سي اس (RCS) ټکنالوژۍ ته مخه کوي.",
-"img": "https://9to5google.com/wp-content/uploads/sites/4/2026/02/google-messages-galaxy-s26-.jpg?quality=82&strip=all&resize=1200,628",
-"imgs": [
-"https://9to5google.com/wp-content/uploads/sites/4/2026/02/google-messages-galaxy-s26-.jpg?quality=82&strip=all&resize=1200,628",
-"https://9to5google.com/wp-content/themes/ninetofive/dist/images/google-preferred-source-badge-dark.png",
-"https://9to5google.com/wp-content/themes/ninetofive/dist/images/google-preferred-source-badge-light.png",
-"https://9to5google.com/wp-content/uploads/sites/4/2026/02/google-messages-galaxy-s26-.jpg?quality=82&#038;strip=all&#038;w=1600"
-],
-"source": "9to5Google",
-"cat": "ټکنالوژي",
-"link": "https://9to5google.com/2026/12/21/google-messages-only-send-sms-toggle/"
-},
 {
 "t": "2026-12-21T14:20:41.760828+00:00",
 "title": "د انسټنټ مصنوعي ځیرکتیا او امازون ترمنځ نوې همکاري",
@@ -7969,8 +7955,21 @@
 "source": "MIT Technology Review",
 "cat": "روغتیا",
 "link": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/"
+},
+{
+"t": "2026-12-28T12:34:35.739613+00:00",
+"title": "د ګوګل «پکسل ټګ» سمارټ ټریکر",
+"summary": "ګوګل بالاخره د «پکسل ټګ» په نوم خپل لومړنی سمارټ ټریکر وسیله بازار ته وړاندې کړه، چې د انډرایډ کاروونکو لپاره په زړه پورې ځانګړتیاوې لري. که څه هم دا وسیله په بازار کې د نورو ورته وسایلو په څېر نوې خبره نه ده، خو د پرمختګونو او ښکلي ډیزاین له امله د پام وړ ده. \n\n▫️ د پکسل ټګ تر ټولو مهم پرمختګ د بلوتوث ۶.۰ چنل ساونډنګ (Channel Sounding) او یوډبلیوډي (UWB) ټکنالوژیو کارول دي، چې د نږدې واټن په موندلو کې مرسته کوي.\n▫️ دغه وسیله د ګوګل د «فاینډ هب» شبکې په مرسته کار کوي، چې په ټوله نړۍ کې د انډرایډ وسایلو له لارې گم شوي شيان په نښه کوي.\n▫️ د دې وسیله بیټرۍ د بدلولو وړ ده او په اسانۍ سره تر یو کال پورې کار کوي.\n▫️ د IP67 درجه بندي لري، چې د اوبو او دوړو په وړاندې یې تر یوې اندازې ساتي.\n▫️ د هغې بڼه نری او د ګوګل د پکسل موبایلونو په شان ده، خو په مستقیم ډول د کلیلې ځړولو لپاره سوري نه لري.\n▫️ بیه یې شاوخوا ۳۰ ډالره ده او د هر انډرایډ موبایل سره کار کوي.\n\nپه پای کې، که څه هم د موټرو ټګ ۲ ځینې واړه برتري لري، خو د پکسل ټګ د ګوګل د مینه والو لپاره یو مناسب او ګټور انتخاب دی.",
+"img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/google-pixel-tag-7.jpg?quality=90&strip=all&crop=0%2C10.741906587151%2C100%2C78.516186825698&w=1200",
+"imgs": [
+"https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/google-pixel-tag-7.jpg?quality=90&strip=all&crop=0%2C10.741906587151%2C100%2C78.516186825698&w=1200",
+"https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/google-pixel-tag-7.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+],
+"source": "The Verge",
+"cat": "ټکنالوژي",
+"link": "https://www.theverge.com/tech/1059189/google-pixel-tag-review"
 }
 ],
-"last_run": "2026-12-28T12:29:14.522850+00:00",
+"last_run": "2026-12-28T12:34:35.747317+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
