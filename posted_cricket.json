@@ -2461,16 +2461,13 @@
 "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVzJ3ekJWWUI3Z3NhQnFKNXFPUHQ2N3FBUWxNdkFPUFlmdXNVdW4tdVRnai1HZG1xQ1NzTGtDRjdLLS1CUXc1ckgwczI3SmlDS05nVkZucW1TWEFGSV93YWM2dXNiek1xNkJNM0ZfV1I4LW1hOTd0Sy03NFBfU096eUJkY0xLblJKa0xLWnZUcUprbnhfNWEtTmFuYWpJeDZnbVA2TjRqZk9hOTBPby1aNGs1ck1GSm8ybUpqMVBXV0p2MmVpSVg5VEw1WWdWeTFVX1NDOHNR?oc=5",
 "https://www.cricinfo.com/ci/content/story/1568692.html?ex_cid=OTC-RSS",
 "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA5a2dhU3FnQWZud3dJWExRRk5yeVNBMkRRRmZHR0Z4NXQ5VHlJU1BHWWRlZ2xQamt2ME9mTWt2Nk5jb0pCd1cwUzJ2Q0lEQ1NPdS1B?oc=5",
-"https://news.google.com/rss/articles/CBMipgFBVV95cUxNSjVIbUN4aTVXUVdnX0RiTVdxellnUnJnWUNDRW90b0lSZXdYZGR4RTgtTHdydjZBbl9lOUZTVEg4WFlFc3JWUmRiQ0Y0TGQ2cl9UN0ZuMG8yTG9TRkJNMEU5a2p1MGM4RmJMVVlqZTI3TGV3ZWs2eHpLV19UWjNmWklnR0QzbU92T0hHdHdULXdBZS1OREk4enk3V0dZMDI3OTZJcUxn?oc=5"
+"https://news.google.com/rss/articles/CBMipgFBVV95cUxNSjVIbUN4aTVXUVdnX0RiTVdxellnUnJnWUNDRW90b0lSZXdYZGR4RTgtTHdydjZBbl9lOUZTVEg4WFlFc3JWUmRiQ0Y0TGQ2cl9UN0ZuMG8yTG9TRkJNMEU5a2p1MGM4RmJMVVlqZTI3TGV3ZWs2eHpLV19UWjNmWklnR0QzbU92T0hHdHdULXdBZS1OREk4enk3V0dZMDI3OTZJcUxn?oc=5",
+"https://www.cricinfo.com/ci/content/story/1568698.html?ex_cid=OTC-RSS"
 ],
-"first_seen": {},
-"fb_queue": [
-{
-"title": "د نیوزی‌لنډ سست او محتاط او د مورفي بریا",
-"summary": "د نیوزی‌لنډ کرکټ لوبډلې د لوبې په دریم سهار کې د پام وړ محتاطانه لوبه وکړه او د هر اور په بدل کې یې له دوو څخه هم کمې منډې جوړې کړې. په دې مهال مېلمنو لوبډلې یو اصلي لوبغاړی او شپږم نوبت لوبغاړی مایکل ری له لاسه ورکړل. بل لور ته، مورفي په دې پړاو کې په خپله ښه توپ اچونه سره پام ځان ته راواړوه او د انګلستان لپاره یې اغېزمنه ونډه ولوبوله. د دواړو لورو ترمنځ دا سیالي په پوره پام او ننګونکي ډول روانه ده.",
-"img": "http://p.imgci.com/db/PICTURES/CMS/427300/427353.jpg",
-"source": "ESPNcricinfo"
+"first_seen": {
+"https://www.cricinfo.com/ci/content/story/1568698.html?ex_cid=OTC-RSS": 1798504266.9389842
 },
+"fb_queue": [
 {
 "title": "د بنګلا‌دېش کرکټ بورډ درې اړخیزه لړۍ وړاندیز کړه",
 "summary": "د بنګلا‌دېش کرکټ بورډ د یوه نوي پلان له مخې پاکستان او سریلانکا ته د یو ورځنیو سیالیو د یوې درې اړخیزه لوبلړۍ وړاندیز کړی دی. دغه وړاندیز د کرکټ د لا پیاوړتیا او ترمنځ یې د سیالیو د زیاتولو په موخه شوی دی. تر اوسه پورې پاکستان او سریلانکا کرکټ بورډونو په دې اړه خپله وروستۍ پرېکړه نه ده رسنیزه کړې. تمه ده چې د یادو هېوادونو ترمنځ به په دې هکله په راتلونکو ورځو کې ناستې وشي. که دغه درې اړخیزه لړۍ تایید شي، نو د درواړو هېوادونو لوبغاړو ته به د لا زیاتې لوبې چانس په برخه شي.",
@@ -2644,35 +2641,16 @@
 "summary": "د افغانستان کرکټ بورډ د زیمبابوې پر وړاندې د راتلونکو یوورځنیو درې اړخیزو سیالیو، ټیسټ او شل اوریزو لوبو لپاره د ملي لوبډلو نوملړونه په رسمي توګه اعلان کړل. په دې لړۍ کې به افغان لوبډله له زیمبابوې سره په مختلفو فارمیټونو کې سیالۍ ترسره کړي. د کرکټ بورډ چارواکو په خبره، لوبډلې د کورنیو لوبو د ښو نمرو او چمتووالي پر بنسټ په پام کې نیول شوې دي. تمه کیږي چې دا سیالۍ به د دواړو لوبډلو ترمنځ خورا په زړه پورې او غاښ ماتونکې وي. د دې مهمو لوبو لپاره د تمریناتو لړۍ هم ژر تر ژره پیلیږي.",
 "img": "https://3-mob.com/wp-content/uploads/2026/03/pexels-photo-34563722.jpg",
 "source": "3-mob.com"
+},
+{
+"title": "د نیوزی‌لنډ پر وړاندې د اسټرالیا ښه توپ اچونه؛ کوربه لوبډله ۱۴۶ منډې مخکې ده",
+"summary": "د اسټرالیا کرکټ لوبډلې د نیوزی‌لنډ پر وړاندې لوبه کې د توپ اچونې په برخه کې غوره کارکردګي وښوده او سیاله لوبډله یې تر فشار لاندې راوسته. په دې سیالۍ کې کیمرون ګرین ډېر اغېزمن وځلېد او د سیالې لوبډلې لوبغاړي یې ژر وسوځول. بلخوا ټام بلنډل چې په تېره ورځ یې سلیزه وهلې وه، نن یوازې یوه منډه زیاته کړه او وسوځېد. اسټرالیا وکولای شول چې په یوه ساعت کې د نیوزی‌لنډ درې مهمې وېکټې ترلاسه کړي. له دې سره سره، مېلمه لوبډله وتوانېده چې د ۱۴۶ منډو مخکښوالی وساتي. دا لوبه لا هم په خورا حساس پړاو کې روانه ده.",
+"img": "http://p.imgci.com/db/PICTURES/CMS/427400/427419.jpg",
+"source": "ESPNcricinfo"
 }
 ],
-"last_post_ts": 1798502182.0454466,
+"last_post_ts": 1798504274.248342,
 "titles": [
-[
-"218",
-"Africa",
-"England",
-"India",
-"South",
-"Updated",
-"WTC",
-"find",
-"hope",
-"points",
-"ray",
-"run",
-"table",
-"vs",
-"win"
-],
-[
-"انګلستان",
-"بدلون",
-"بریا",
-"جدول",
-"ټیسټ",
-"چمپینشپ"
-],
 [
 "Multan",
 "PSL",
@@ -6899,22 +6877,36 @@
 "لوبډلې",
 "وړاندې",
 "کړې"
+],
+[
+"146",
+"Green",
+"New",
+"Zealand",
+"but",
+"impresses",
+"lead",
+"up",
+"visitors",
+"wrap"
+],
+[
+"اسټرالیا",
+"اچونه",
+"توپ",
+"ده",
+"لنډ",
+"لوبډله",
+"مخکې",
+"منډې",
+"نیوزی",
+"وړاندې",
+"ښه",
+"کوربه",
+"۱۴۶"
 ]
 ],
 "log": [
-{
-"t": "2026-12-22T10:53:33.817264+00:00",
-"title": "پارتیو پټیل د سوریوانشي ملاتړ وکړ",
-"summary": "د هند پخواني وېکټ ساتونکي پارتیو پټیل ۱۵ کلن ویهایب سوریوانشي د یوه ځانګړي او استثنايي استعداد په توګه یاد کړی دی. هغه د هند او سریلانکا ترمنځ د راتلونکې درې پړاوه شل اوریزې لوبلړۍ په تړاو څرګنده کړه چې دې ځوان لوبغاړي ته باید د لوبې پر مهال هېڅ ډول وېره ونه لری. پټیل باوري دی چې دا ځوان کولی شي پهنړیواله کچه خپله وړتیا ښکاره کړي او په راتلونکي کې د هند لپاره ستر خدمتونه ترسره کړي. د نوموړي په خبره، سوریوانشي په خپل عمر کې د پام وړ مهارتونه لري چې د هرې لویې لوبې فشار زغملی شي. د یادولو وړ ده چې دغه ځوان لوبغاړی اوس مهال د هند په کرکټ کې د پام وړ مرکز ګرځیدلی دی.",
-"img": "https://media.crictracker.com/media/attachments/1785074546401_FotoJet-(20)-(1).jpeg",
-"imgs": [
-"https://media.crictracker.com/media/attachments/1785074546401_FotoJet-(20)-(1).jpeg",
-"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75"
-],
-"source": "CricTracker",
-"cat": "کرکټ",
-"link": "https://www.crictracker.com/cricket-news/parthiv-patel-backs-sooryavanshi-ahead-of-sri-lanka-t20is-says-youngster-has-nothing-to-fear-0278/"
-},
 {
 "t": "2026-12-22T11:06:25.507328+00:00",
 "title": "د انګلستان او سویلي افریقا دویم ټیسټ؛ د جیمي سمېټ راستنېدل",
@@ -8983,9 +8975,21 @@
 "source": "3-mob.com",
 "cat": "کرکټ",
 "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSjVIbUN4aTVXUVdnX0RiTVdxellnUnJnWUNDRW90b0lSZXdYZGR4RTgtTHdydjZBbl9lOUZTVEg4WFlFc3JWUmRiQ0Y0TGQ2cl9UN0ZuMG8yTG9TRkJNMEU5a2p1MGM4RmJMVVlqZTI3TGV3ZWs2eHpLV19UWjNmWklnR0QzbU92T0hHdHdULXdBZS1OREk4enk3V0dZMDI3OTZJcUxn?oc=5"
+},
+{
+"t": "2026-12-29T00:31:14.248378+00:00",
+"title": "د نیوزی‌لنډ پر وړاندې د اسټرالیا ښه توپ اچونه؛ کوربه لوبډله ۱۴۶ منډې مخکې ده",
+"summary": "د اسټرالیا کرکټ لوبډلې د نیوزی‌لنډ پر وړاندې لوبه کې د توپ اچونې په برخه کې غوره کارکردګي وښوده او سیاله لوبډله یې تر فشار لاندې راوسته. په دې سیالۍ کې کیمرون ګرین ډېر اغېزمن وځلېد او د سیالې لوبډلې لوبغاړي یې ژر وسوځول. بلخوا ټام بلنډل چې په تېره ورځ یې سلیزه وهلې وه، نن یوازې یوه منډه زیاته کړه او وسوځېد. اسټرالیا وکولای شول چې په یوه ساعت کې د نیوزی‌لنډ درې مهمې وېکټې ترلاسه کړي. له دې سره سره، مېلمه لوبډله وتوانېده چې د ۱۴۶ منډو مخکښوالی وساتي. دا لوبه لا هم په خورا حساس پړاو کې روانه ده.",
+"img": "http://p.imgci.com/db/PICTURES/CMS/427400/427419.jpg",
+"imgs": [
+"http://p.imgci.com/db/PICTURES/CMS/427400/427419.jpg"
+],
+"source": "ESPNcricinfo",
+"cat": "کرکټ",
+"link": "https://www.cricinfo.com/ci/content/story/1568698.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-29T00:26:50.415444+00:00",
+"last_run": "2026-12-29T00:31:14.252979+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
