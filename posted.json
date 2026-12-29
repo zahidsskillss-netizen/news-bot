@@ -1079,27 +1079,11 @@
 "https://www.ariananews.af/ps/nearly-10000-foreign-nationals-enter-and-leave-afghanistan-in-three-months/",
 "https://www.ariananews.af/ps/%d9%be%d9%87-%d8%aa%db%90%d8%b1%d9%88-%d8%af%d8%b1%db%90-%d9%85%db%8c%d8%a7%d8%b4%d8%aa%d9%88-%da%a9%db%90-%d9%86%da%96%d8%af%db%90-%db%b1%db%b0-%d8%b2%d8%b1%d9%87-%d8%a8%d9%87%d8%b1%d9%86%d9%8a/",
 "https://www.ariananews.af/ps/%d8%af-%da%a9%db%8c%d9%88%d8%a8%d8%a7-%d8%af-%d9%be%d9%84%d8%a7%d8%b2%d9%85%db%90%d9%86%db%90-%d9%87%d8%a7%d9%88%d8%a7%d9%86%d8%a7-%d9%be%d9%88%da%81%d9%8a-%d8%aa%d8%a7%d8%b3%db%8c%d8%b3%d8%a7%d8%aa/",
-"https://www.bbc.com/pashto/articles/cm933lxwqqevo?at_medium=RSS&at_campaign=rss"
+"https://www.bbc.com/pashto/articles/cm933lxwqqevo?at_medium=RSS&at_campaign=rss",
+"https://shamshadnews.com/%d8%af-%da%86%db%8c%d9%86-%d9%86%d9%88%d9%8a-%d8%b3%d9%81%db%8c%d8%b1-%d8%ae%d9%be%d9%84-%d8%a8%d8%a7%d9%88%d8%b1%d9%84%db%8c%da%a9-%d8%a8%d9%87%d8%b1%d9%86%db%8c%d9%88-%da%86%d8%a7%d8%b1%d9%88-%d9%88/"
 ],
-"last_run": "2026-12-29T04:14:58.166956+00:00",
+"last_run": "2026-12-29T04:19:21.026365+00:00",
 "titles": [
-[
-"امریکايي",
-"بافیټ",
-"عمر",
-"مړ",
-"میلیارډر",
-"وارن",
-"کلنۍ",
-"۹۶"
-],
-[
-"امریکايي",
-"بافیټ",
-"میلیارډر",
-"وارن",
-"وفات"
-],
 [
 "آذربایجان",
 "امریکا",
@@ -5305,25 +5289,28 @@
 "راغلي",
 "زرګونه",
 "میاشتو"
+],
+[
+"باورلیک",
+"بهرنیو",
+"خپل",
+"سفیر",
+"نوي",
+"وزیر",
+"وسپاره",
+"چارو",
+"چین"
+],
+[
+"باورلیک",
+"سفیر",
+"نوي",
+"وسپارله",
+"چین",
+"کاپي"
 ]
 ],
 "log": [
-{
-"t": "2026-12-08T08:00:01.352524+00:00",
-"title": "په غزه کې د یو قبرکیندونکي دردونکې کیسه",
-"summary": "د غزې یو ۶۱ کلن اوسېدونکی یوسف احمد سلیم ابو حطب وايي چې له تېرو ۳۸ کلونو راهیسې په دې چارې بوخت دی. هغه زیاتوي چې د روانو جګړو په ترڅ کې یې په تېرو درېیو کلونو کې تر ۱۸ زرو ډېر کسان خاورو ته سپارلي دي.",
-"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/c8d3/live/03328bd0-ec02-11f1-869f-09f725991889.png",
-"imgs": [
-"https://ichef.bbci.co.uk/news/1200/branded_pashto/c8d3/live/03328bd0-ec02-11f1-869f-09f725991889.png",
-"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/c8d3/live/03328bd0-ec02-11f1-869f-09f725991889.png.webp",
-"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/eeff/live/7e0347f0-ec02-11f1-99b6-a35a62fa4264.png.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/90c3/live/eeec5ea0-f2d5-11f1-99b6-a35a62fa4264.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e80f/live/a34e84d0-f255-11f1-a094-5fdc692f3e33.jpg.webp"
-],
-"source": "بي بي سي پښتو",
-"cat": "نړۍ",
-"link": "https://www.bbc.com/pashto/articles/cmwy024kwv9lo?at_medium=RSS&at_campaign=rss"
-},
 {
 "t": "2026-12-08T08:25:52.157151+00:00",
 "title": "د ناسا فضايي تلسکوپ لومړني حیرانوونکي انځورونه خپاره کړل",
@@ -7289,8 +7276,30 @@
 "source": "اریانا نیوز پښتو",
 "cat": "ټولنه",
 "link": "https://www.ariananews.af/ps/nearly-10000-foreign-nationals-enter-and-leave-afghanistan-in-three-months/"
+},
+{
+"t": "2026-12-29T04:19:21.022781+00:00",
+"title": "د چین نوي سفیر د باورلیک کاپي وسپارله",
+"summary": "د چین نوي استازي د خپل ماموریت د پیل په لړ کې د بهرنیو چارو وزارت له سرپرست سره ولیدل. په دې لیدنه کې نوموړي خپل د باورلیک کاپي اړوند لوري ته تسلیم کړه. د دواړو لورو ترمنځ په ډیپلوماټیکو اړیکو او دوه اړخیزو همکاریو هم خبرې وشوې.",
+"img": "https://shamshadnews.com/wp-content/uploads/2026/12/چین-نوی-سفیر-scaled.jpg",
+"imgs": [
+"https://shamshadnews.com/wp-content/uploads/2026/12/چین-نوی-سفیر-scaled.jpg"
+],
+"source": "شمشاد نیوز",
+"cat": "سیاست",
+"link": "https://shamshadnews.com/%d8%af-%da%86%db%8c%d9%86-%d9%86%d9%88%d9%8a-%d8%b3%d9%81%db%8c%d8%b1-%d8%ae%d9%be%d9%84-%d8%a8%d8%a7%d9%88%d8%b1%d9%84%db%8c%da%a9-%d8%a8%d9%87%d8%b1%d9%86%db%8c%d9%88-%da%86%d8%a7%d8%b1%d9%88-%d9%88/"
 }
 ],
-"first_seen": {},
-"last_post_ts": 1798452829.9427655
+"first_seen": {
+"https://shamshadnews.com/%d8%af-%da%86%db%8c%d9%86-%d9%86%d9%88%d9%8a-%d8%b3%d9%81%db%8c%d8%b1-%d8%ae%d9%be%d9%84-%d8%a8%d8%a7%d9%88%d8%b1%d9%84%db%8c%da%a9-%d8%a8%d9%87%d8%b1%d9%86%db%8c%d9%88-%da%86%d8%a7%d8%b1%d9%88-%d9%88/": 1798517949.4205534
+},
+"last_post_ts": 1798517961.0227423,
+"fb_queue": [
+{
+"title": "د چین نوي سفیر د باورلیک کاپي وسپارله",
+"summary": "د چین نوي استازي د خپل ماموریت د پیل په لړ کې د بهرنیو چارو وزارت له سرپرست سره ولیدل. په دې لیدنه کې نوموړي خپل د باورلیک کاپي اړوند لوري ته تسلیم کړه. د دواړو لورو ترمنځ په ډیپلوماټیکو اړیکو او دوه اړخیزو همکاریو هم خبرې وشوې.",
+"img": "https://shamshadnews.com/wp-content/uploads/2026/12/چین-نوی-سفیر-scaled.jpg",
+"source": "شمشاد نیوز"
+}
+]
 }
