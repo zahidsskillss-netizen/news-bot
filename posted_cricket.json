@@ -2532,9 +2532,12 @@
 "https://www.crictracker.com/cricket-news/south-africa-bounce-back-with-191-run-win-over-england-in-second-test-3664/",
 "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPb2hIUUVyS3FoZFdhR1hMeEF4ODlyODIzVEs0QWdIZV8yQ2xnMzMtX3c2d2U2V0s5cGNybi1KcjBpUTZJNFRCSVVpZjlnV1p1dlZnVm5EU3pXc0djOWMxR3dUVTA0RUdXRFF1YzN1MncyVjI1ZVUwUDFmR3dKNDJCM2E3cWFtYXhQOE5sWmdBQkU5UXdlV0JRTnhUM3N3SVg1VXZtUEpGTHRmZzZqSUxoQ2RWa0lSVnBSb3dfck9vRkxVX3BFVkotVzYzQ0xydGFjdV85d0RR?oc=5",
 "https://www.cricinfo.com/ci/content/story/1568792.html?ex_cid=OTC-RSS",
-"https://www.crictracker.com/cricket-news/no-longer-a-rookie-steve-waugh-backs-shubman-gill-ahead-of-bgt-2027-4638/"
+"https://www.crictracker.com/cricket-news/no-longer-a-rookie-steve-waugh-backs-shubman-gill-ahead-of-bgt-2027-4638/",
+"https://www.bbc.co.uk/iplayer/episode/m000qf0f/the-godfather?at_mid=DhnFk1hhg0&at_campaign=The_Godfather&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m000qf0f&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=The_Godfather&at_bbc_team=BBC&at_creation=Film"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.bbc.co.uk/iplayer/episode/m000qf0f/the-godfather?at_mid=DhnFk1hhg0&at_campaign=The_Godfather&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m000qf0f&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=The_Godfather&at_bbc_team=BBC&at_creation=Film": 1798558104.618502
+},
 "fb_queue": [
 {
 "title": "په بی بي ایل کې د سټوکس ضعیفې لوبډلې اندېښنې راپورته کړې",
@@ -9082,7 +9085,7 @@
 "link": "https://www.crictracker.com/cricket-news/no-longer-a-rookie-steve-waugh-backs-shubman-gill-ahead-of-bgt-2027-4638/"
 }
 ],
-"last_run": "2026-12-29T15:24:17.000679+00:00",
+"last_run": "2026-12-29T15:28:24.618784+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
