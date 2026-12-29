@@ -2516,7 +2516,9 @@
 "https://www.crictracker.com/cricket-news/popular-english-cricketer-under-probe-for-sexual-assault-allegations-7909/",
 "https://www.crictracker.com/cricket-news/cameron-green-disappointed-to-have-not-converted-batting-starts-in-australias-summer-against-new-zealand-0215/",
 "https://www.crictracker.com/cricket-appeal/5-most-talked-about-cricket-interviews-that-grabbed-attention-in-2026-5847/",
-"https://www.crictracker.com/cricket-news/joe-root-becomes-2nd-batter-to-reach-14500-test-runs-after-sachin-tendulkar-5069/"
+"https://www.crictracker.com/cricket-news/joe-root-becomes-2nd-batter-to-reach-14500-test-runs-after-sachin-tendulkar-5069/",
+"https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o?at_medium=RSS&at_campaign=rss",
+"https://www.wisden.com/series/south-africa-vs-england-m-2026/cricket-news/england-under-fire-for-no-logic-batting"
 ],
 "first_seen": {
 "https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o?at_medium=RSS&at_campaign=rss": 1798549853.9599178,
@@ -2526,12 +2528,6 @@
 "https://www.crictracker.com/cricket-appeal/5-cricket-celebrations-that-became-popular-among-fans-in-2026-6953/": 1798550104.318096
 },
 "fb_queue": [
-{
-"title": "د ۲۰۱۷ کال د ال‌پی‌اېل لوبډلو نوملړ",
-"summary": "د افغانستان د کرکټ پریمیر لیګ (APL) د ۲۰۲۷ کال لپاره د پنځواکمنو لوبډلو ټول بشپړ نوملړونه او د لوبډلمشرانو نومونه په ډاګه شول. په دې پړاو کې به د هېواد ترڅنګ نامتو نړیوال لوبغاړي هم د خپلو اړوندو لوبډلو په استازیتوب د اتلولۍ لپاره د سیالۍ ډګر ته ووځي. د کرکټ بورډ چارواکو په خبره، چمتووالی په چټکۍ سره روان دی او ټاکل شوې چې په نږدې راتلونکي کې په زړه پورې او سیالۍ ډکې لوبې ترسره شي. دغه لیګ به د ځوانو کورنیو افغان لوبغاړو لپاره یو ځل بیا د خپلو وړتیاوو نندارې ته وړاندې کولو غوره چانس برابر کړي. مینه وال په لوالتیا سره د دې سترو سیالیو پیل ته انتظار باسي. د ټیمونو ترمنځ به سختې او نندارې وړ سیالۍ ترسره شي.",
-"img": "https://images.mykhel.com/img/2026/12/apl-2027-squads-16411798456401.jpg",
-"source": "myKhel"
-},
 {
 "title": "د ائیر له لوري د سوریاوانشي راتلونکې تګلاره",
 "summary": "د هندوستان د شل اوریزو لوبډلې مشر شریاس ائیر د ۱۵ کلن ځوان لوبغاړي ویبهو سوریاوانشي د ازادې لوبې ملاتړ وکړ. ائیر وویل چې سوریاوانشي د ۲۰۲۷ کال لپاره یوه ځانګړې تګلاره لري او په ډګر کې د هغه د کنټرولولو هڅه نه کوي. د یادونې وړ ده چې دې ځوان لوبغاړي د سریلانکا پر وړاندې په یوه لوبه کې په یوازې ۲۵ توپونو د ۶۶ منډو په کولو سره د خپلې لوبډلې بریا او په لړۍ کې د ۳-۰ په توپیر کلکه بریا تضمین کړه. د ائیر په خبره، د دغه ځوان ستوري د ځلیدو او مخکې تګ لپاره مناسب چاپیریال برابر شوی دی.",
@@ -2705,33 +2701,16 @@
 "summary": "د انګلستان نامتو لوبغاړي جو روټ د سویلي افریقا پر وړاندې د دویمې ټیسټ لوبې په څلورمه ورځ په خپلو منډو کې د پام وړ لاسته راوړنه ثبت کړه. نوموړي په خپله پرله‌پسې ښه لوبه سره په ټیسټ سیالیو کې د ۱۴۵۰۰ منډو پولو ته ورسېد. د دې لويې بریا په تر لاسه کولو سره، روټ په تاریخ کې دویم لوبغاړی شو چې دې پړاو ته خپله لاره پیدا کوي. تر دې وړاندې یوازې د هند وتلي ستوري سچن تندولکر دا اعزاز خپل کړی وو. د انګلستان دغه تجربه لرونکي لوبغاړي په خپله مسلکي لوبه کې د پام وړ ریکارډونه جوړ کړي دي. د سویلي افریقا پر وړاندې په روانه لوبه کې د هغه دا تاریخي کارنامه د کرکټ په نړۍ کې په پراخه کچه وستايل شوه.",
 "img": "https://media.crictracker.com/media/attachments/1767586353703_Joe-Root-.jpeg",
 "source": "CricTracker"
+},
+{
+"title": "د انګلستان پر بنسټ‌بایللې توپوهنې سختې نیوکې شوې",
+"summary": "د سویلي افریقا پر وړاندې په دویمه ټیسټ لوبه کې د انګلستان د دویم پړاو توپوهنې تګلاره له سختو نیوکو سره مخ شوه. انګلیسي لوبغاړو په بې‌احتیاطۍ سره خپله وېکټې له لاسه ورکړې او د لوبې په وروستي پړاو کې یې ماتې وخوړه. کوربه سویلي افریقا وکړای شول چې په دې سیالۍ کې انګلستان ته د ۱۹۱ منډو په توپیر ماتې ورکړي. د انګلستان دغه ناغېړه او بې‌منطقې توپوهنه د کرکټ د پخوانیو لوبغاړو او کارپوهانو له لوري د اندېښنې وړ بلل شوې ده. د دواړو ټیمونو ترمنځ په روانو لوبو کې د انګلستان دا لومړۍ لویه او د پام وړ ماتې ده چې د دوی پر راتلونکې ستراتیژۍ یې پوښتنې راپورته کړې دي.",
+"img": "https://www.wisden.com/static-assets/waf-images/db/26/d5/16-9/NLLkMM8wLa.png",
+"source": "Wisden"
 }
 ],
-"last_post_ts": 1798549602.8978844,
+"last_post_ts": 1798550379.6560652,
 "titles": [
-[
-"Hazare",
-"India",
-"Sooryavanshi",
-"Trophy",
-"Vaibhav",
-"Vijay",
-"call",
-"campaign",
-"cut",
-"short",
-"up"
-],
-[
-"بلنې",
-"سوریاوانشي",
-"هزاري",
-"هند",
-"وروسته",
-"ویجي",
-"ټرافي",
-"پرېښود"
-],
 [
 "2026",
 "Comebacks",
@@ -6994,23 +6973,25 @@
 "کرکټ",
 "کړې",
 "۱۴۵۰۰"
+],
+[
+"England",
+"batting",
+"fire",
+"logic",
+"no",
+"under"
+],
+[
+"انګلستان",
+"بایللې",
+"بنسټ",
+"توپوهنې",
+"سختې",
+"نیوکې"
 ]
 ],
 "log": [
-{
-"t": "2026-12-23T05:39:58.941799+00:00",
-"title": "د ابهیشک شرما ورورولي څوکه له ویبهاو سوریاوانشي سره",
-"summary": "په راجکوټ کې د هند او سریلانکا ترمنځ د لومړۍ شل اوریزې لوبې تر بریا وروسته، ابهیشک شرما وویل چې هغه د ۱۵ کلن ویبهاو سوریاوانشي لپاره د یوه مشر ورور په توګه د لارښوونې او ملاتړ دنده پر غاړه لري. هند په یاده لوبه کې د پنځو وېکټو په توپیر بریا خپله کړه. ابهیشک شرما زیاته کړه چې د ځوانو لوبغاړو لاسنیوی او ورسره خپله تجربه شریکول د ټیم د پیاوړتیا لپاره خورا مهم دي. ویبهاو سوریاوانشي په دې لوبه کې د خپلو لومړنیو پړاوونو په ترڅ کې د پام وړ پاملرنه ځان ته اړولې ده. د دواړو لوبغاړو ترمنځ همغږي د هند د راتلونکي کرکټ لپاره یوه ښه نښه بلل شوې ده. دغه بریا د هندي لوبډلې لپاره په روانو سیالیو کې یو مهم پیل ګڼل کېږي.",
-"img": "https://media.crictracker.com/media/attachments/1797961732587_India-vs-Sri-Lanka-(SOurce-BCCI)-2.jpeg",
-"imgs": [
-"https://media.crictracker.com/media/attachments/1797961732587_India-vs-Sri-Lanka-(SOurce-BCCI)-2.jpeg",
-"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75",
-"https://media.crictracker.com/web/small/media/attachments/1785138067938_Untitled-design---2026-07-27T131103.webp"
-],
-"source": "CricTracker",
-"cat": "کرکټ",
-"link": "https://www.crictracker.com/cricket-news/abhishek-sharma-reveals-big-brother-advice-to-vaibhav-sooryavanshi/"
-},
 {
 "t": "2026-12-23T07:03:07.965406+00:00",
 "title": "په شل اوریزو لوبو کې تر ټولو ډېرې بریاوې لرونکې لوبډلې",
@@ -9078,9 +9059,25 @@
 "source": "CricTracker",
 "cat": "کرکټ",
 "link": "https://www.crictracker.com/cricket-news/joe-root-becomes-2nd-batter-to-reach-14500-test-runs-after-sachin-tendulkar-5069/"
+},
+{
+"t": "2026-12-29T13:19:39.656105+00:00",
+"title": "د انګلستان پر بنسټ‌بایللې توپوهنې سختې نیوکې شوې",
+"summary": "د سویلي افریقا پر وړاندې په دویمه ټیسټ لوبه کې د انګلستان د دویم پړاو توپوهنې تګلاره له سختو نیوکو سره مخ شوه. انګلیسي لوبغاړو په بې‌احتیاطۍ سره خپله وېکټې له لاسه ورکړې او د لوبې په وروستي پړاو کې یې ماتې وخوړه. کوربه سویلي افریقا وکړای شول چې په دې سیالۍ کې انګلستان ته د ۱۹۱ منډو په توپیر ماتې ورکړي. د انګلستان دغه ناغېړه او بې‌منطقې توپوهنه د کرکټ د پخوانیو لوبغاړو او کارپوهانو له لوري د اندېښنې وړ بلل شوې ده. د دواړو ټیمونو ترمنځ په روانو لوبو کې د انګلستان دا لومړۍ لویه او د پام وړ ماتې ده چې د دوی پر راتلونکې ستراتیژۍ یې پوښتنې راپورته کړې دي.",
+"img": "https://www.wisden.com/static-assets/waf-images/db/26/d5/16-9/NLLkMM8wLa.png",
+"imgs": [
+"https://www.wisden.com/static-assets/waf-images/db/26/d5/16-9/NLLkMM8wLa.png",
+"https://www.wisden.com/static-assets/waf-images/db/26/d5/16-9/NLLkMM8wLa.png?v=23.07&amp;w=1200",
+"https://www.wisden.com/static-assets/waf-images/49/f8/86/4-3/3p7VhKNALw.jpg?v=23.07&amp;w=600",
+"https://www.wisden.com/static-assets/waf-images/58/a8/28/4-3/iaPFp98xdF.png?v=23.07&amp;w=600",
+"https://www.wisden.com/static-assets/waf-images/c7/2b/4d/4-3/GngVjisd3m.jpg?v=23.07&amp;w=600"
+],
+"source": "Wisden",
+"cat": "کرکټ",
+"link": "https://www.wisden.com/series/south-africa-vs-england-m-2026/cricket-news/england-under-fire-for-no-logic-batting"
 }
 ],
-"last_run": "2026-12-29T13:15:04.318428+00:00",
+"last_run": "2026-12-29T13:19:39.663830+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
