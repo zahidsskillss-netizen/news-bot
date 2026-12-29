@@ -2477,9 +2477,12 @@
 "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOMG9laG44UWUzX0NQamhUWUtuVmJkUjQ3aXhEYXA5eTFMV2NXcVpxc2NxWEl4ajhYX3ZiS051UC1QTTFIbXVxbXl2djRqZEVqVXlOdGRqblJicEhuVkxKNlk2Um1Ma3V3djNPWG1rY3BiM0NYUXpiR09janBIcU1jUkxFZl9HMGxXMHh5N2IyTXVuclVVUnI1b3BQa3V0aml6bnFfZTcyTmczTXJjWllxOTJQWV9naFhCMl91Y0I0M1hnRnZGZmhSaDNzaF9PWlpzZ25LTWNKbnpjV3duNlQ2RWlCOWFRYjZiWXlkMFFhYWU1UdIB9wFBVV95cUxQMS00Q01ZX3JCM0Z6QWFFU0VpOVFCeHdmeXJnMG4xNmFXbFBjVTlQN2N5djdHUGhFT2ExT1h6VUhFQ0lJLWV4VTVNeEJVQ2t1aWg3UnoxNEZuX1B5TzVrdjBiWHp6VkpTOVdFN2pnY294YkZpLUY2QUkyaTgtTkZxaE9YWXVmRU04SEFEbWk0M2daZFpfUGQ2LVItcjJoQUVzNTg3LURvNzdTMjUzWlNuVUZZcFV3MWZxT0M4QzBkcEc0OUs5clduVUY2dFotMFBvRVhKbmwyNkFxbnBUYU44V2VxRjhtX0QyTElFWlg4bHlrcjZiR2hr?oc=5",
 "https://news.google.com/rss/articles/CBMiswFBVV95cUxObnc4N3JBb3BhYUpaUW40dmdxcnFXaTFvY1hpOXl0SnVUNngwT0dMRV9IX0FYakphcjY2S0tpWko2dkhnN2FPOE9MQnlVZjYwR0RQOGlkdFJaLTBCVUU4dlBVdUF6TnVheHdSS2xiaWQ5UTBTQ29lQTE4bU5EMWlzMmdPUG1qZTk0MElDV3pJd2VzTzFBeF9OQW1hRkNjM2NqbzhTQTd4SUIwZnFSZHRvNGlDUQ?oc=5",
 "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9lUU1rT3FZYXBndGM2cklkb2ozanpPOURUTlhudm5lcnhqcG03LUVJSnNFbjRTcGhCMTlqOUhhODZXd2EzVEItWnlBS2o1Zw?oc=5",
-"https://www.cricinfo.com/ci/content/story/1568707.html?ex_cid=OTC-RSS"
+"https://www.cricinfo.com/ci/content/story/1568707.html?ex_cid=OTC-RSS",
+"https://news.google.com/rss/articles/CBMi2AFBVV95cUxQM3dfQ19lYmZxRE8wZ2VFVXl0UUJ5dVB2MjdzNmlCWC1WbXVRRVg5XzNMVGhRcDhNaVZ2dHU0RXJuTFIzalVxS1pDZmM3aklqMmkyaVJzVUpaN1EwWEZQMkpUTy01WWlld3haeHppZHB5dnhXM2ZFRjlhR0lnRkh1SXczT0hoVUMzamVZdEs2R2tqMm1aRzh0NHBidmplaVlWV2xfUF9BeGtNMkRqeG8yZ3J3VEFKb3pWSm13R2hpSktzb08wZ2VYZ1pkM1lWMjZocTdZRF82aWs?oc=5"
 ],
-"first_seen": {},
+"first_seen": {
+"https://news.google.com/rss/articles/CBMi2AFBVV95cUxQM3dfQ19lYmZxRE8wZ2VFVXl0UUJ5dVB2MjdzNmlCWC1WbXVRRVg5XzNMVGhRcDhNaVZ2dHU0RXJuTFIzalVxS1pDZmM3aklqMmkyaVJzVUpaN1EwWEZQMkpUTy01WWlld3haeHppZHB5dnhXM2ZFRjlhR0lnRkh1SXczT0hoVUMzamVZdEs2R2tqMm1aRzh0NHBidmplaVlWV2xfUF9BeGtNMkRqeG8yZ3J3VEFKb3pWSm13R2hpSktzb08wZ2VYZ1pkM1lWMjZocTdZRF82aWs?oc=5": 1798518615.3552272
+},
 "fb_queue": [
 {
 "title": "رایډو د هند په شل اوریزه لوبډله کې پر ټاکنو نیوکه وکړه",
@@ -8995,7 +8998,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1568707.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-29T04:25:48.875272+00:00",
+"last_run": "2026-12-29T04:30:24.559581+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
