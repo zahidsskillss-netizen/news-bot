@@ -2586,10 +2586,11 @@
 "https://www.crictracker.com/cricket-news/james-rew-added-to-england-squad-as-cover-for-cape-town-test/",
 "https://www.cricinfo.com/ci/content/story/1568850.html?ex_cid=OTC-RSS",
 "https://www.crictracker.com/cricket-news/rebecca-stokell-free-to-resume-career-as-doping-suspension-ends/",
-"https://www.wisden.com/cricket-news/the-scoop-2026-highlights-player-of-the-year-favourite-interviews-and-best-moments"
+"https://www.wisden.com/cricket-news/the-scoop-2026-highlights-player-of-the-year-favourite-interviews-and-best-moments",
+"https://www.wisden.com/series/world-test-championship-2025-27/cricket-news/wtc-2025-27-points-table-south-africa-beat-england-and-mcg-draw"
 ],
 "first_seen": {
-"https://www.wisden.com/cricket-news/the-scoop-2026-highlights-player-of-the-year-favourite-interviews-and-best-moments": 1798613684.71244
+"https://www.wisden.com/series/world-test-championship-2025-27/cricket-news/wtc-2025-27-points-table-south-africa-beat-england-and-mcg-draw": 1798613946.345693
 },
 "fb_queue": [
 {
@@ -9128,7 +9129,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1568850.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-30T06:54:58.527204+00:00",
+"last_run": "2026-12-30T06:59:06.345981+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
