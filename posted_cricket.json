@@ -2587,9 +2587,7 @@
 "https://www.cricinfo.com/ci/content/story/1568850.html?ex_cid=OTC-RSS",
 "https://www.crictracker.com/cricket-news/rebecca-stokell-free-to-resume-career-as-doping-suspension-ends/"
 ],
-"first_seen": {
-"https://www.crictracker.com/cricket-news/rebecca-stokell-free-to-resume-career-as-doping-suspension-ends/": 1798612704.8644238
-},
+"first_seen": {},
 "fb_queue": [
 {
 "title": "افغانستان د زیمبابوې پر وړاندې د لوبو لپاره لوبډلې اعلان کړې",
@@ -9127,7 +9125,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1568850.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-30T06:38:24.864902+00:00",
+"last_run": "2026-12-30T06:42:29.610740+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
