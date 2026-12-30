@@ -1118,7 +1118,7 @@
 "https://www.ariananews.af/ps/%d8%af%d8%b9%d9%88%d8%aa-%d8%a7%d8%b2-%d9%85%d8%b3%d8%a6%d9%88%d9%84%d8%a7%d9%86-%d9%87%d9%84%d8%a7%d9%84-%d8%a7%d8%ad%d9%85%d8%b1-%da%a9%d9%88%db%8c%d8%aa-%d8%a8%d8%b1%d8%a7%db%8c-%d8%a7%d8%b1%d8%b2/",
 "https://www.bbc.com/pashto/articles/cklyy650mgr0o?at_medium=RSS&at_campaign=rss"
 ],
-"last_run": "2026-12-30T07:14:00.259289+00:00",
+"last_run": "2026-12-30T07:18:21.572884+00:00",
 "titles": [
 [
 "افغانستان",
@@ -7337,16 +7337,7 @@
 ],
 "first_seen": {
 "https://www.ariananews.af/ps/%d9%85%d8%aa%d9%82%d9%8a-%d8%af-%d9%86%d8%ac%d9%88%d9%86%d9%88-%d9%be%d8%b1-%d8%b2%d8%af%d9%87%da%a9%da%93%d9%88-%d8%a8%d8%b4%d9%be%da%93-%d8%a8%d9%86%d8%af%db%8c%d8%b2-%d9%86%d8%b4%d8%aa/": 1798611846.355132,
-"https://shamshadnews.com/%da%a9%d8%a7%d8%a8%d9%84-%da%9a%d8%a7%d8%b1%d9%88%d8%a7%d9%84%d9%8a-%d8%af-%da%a9%d8%a7%d8%a8%d9%84-%d8%b3%db%8c%d9%86%d8%af-%d9%be%d8%a7%da%a9%d9%88%d9%84%d9%88-%d8%aa%d8%b1%da%85%d9%86%da%ab%d8%8c/": 1798614584.0070393,
-"https://www.bbc.com/pashto/articles/cklyy650mgr0o?at_medium=RSS&at_campaign=rss": 1798614822.942454
+"https://shamshadnews.com/%da%a9%d8%a7%d8%a8%d9%84-%da%9a%d8%a7%d8%b1%d9%88%d8%a7%d9%84%d9%8a-%d8%af-%da%a9%d8%a7%d8%a8%d9%84-%d8%b3%db%8c%d9%86%d8%af-%d9%be%d8%a7%da%a9%d9%88%d9%84%d9%88-%d8%aa%d8%b1%da%85%d9%86%da%ab%d8%8c/": 1798614584.0070393
 },
-"last_post_ts": 1798614840.256055,
-"fb_queue": [
-{
-"title": "ټرمپ: ایران احتمالاً کیوبا ته وسلې ورکړې دي",
-"summary": "د امریکا ولسمشر ډونلډ ټرمپ څرګنده کړې، هغه وسلې چې په بریدونو کې په نښه شوې، کېدای شي ایران کیوبا ته لېږدولې وي. نوموړي په دې اړه خپلې اندېښنې څرګندې کړې دي.",
-"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/97c8/live/fa7c8af0-041f-11f2-857b-116d6e26972c.jpg",
-"source": "بي بي سي پښتو"
-}
-]
+"last_post_ts": 1798614840.256055
 }
