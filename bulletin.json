@@ -2,125 +2,93 @@
  "offset": 68976453,
  "owner": 440243088,
  "current": {
-  "id": "20261229-1803",
-  "slot": "evening",
-  "label": "ماښامني",
-  "created": 1798551221.0915837,
+  "id": "20261230-1201",
+  "slot": "noon",
+  "label": "غرمني",
+  "created": 1798615892.5669434,
   "segs": [
    {
-    "title": "پر کیوبا د امریکا برید؛ بریتانیا مخالفت وکړ او چین او روسیې وغنده",
-    "summary": "د برتانیې د بهرنیو چارو وزیر ویلي چې هېواد یې پر کیوبا د امریکايي پوځي برید ملاتړ نه کوي. بلخوا، چین او روسیې هم دغه برید غندلی او د ملګرو ملتونو د امنیت شورا د بېړنۍ غونډې د جوړېدو غوښتنه یې کړې ده.",
-    "script": "السلام علیکم! د بصرام ټي وي ماښامني خبرونو ته ښه راغلاست. نن ۲۹ دسمبر ۲۰۲۶ ده. لومړی خبر: بریتانیا پر کیوبا د امریکايي پوځي برید ملاتړ نه کوي. بلخوا، چین او روسیې هم دغه برید په کلکه غندلی او د ملګرو ملتونو د امنیت شورا د بېړنۍ غونډې د جوړېدو غوښتنه یې کړې ده.",
-    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/1b20/live/a601d970-0376-11f2-83aa-1be806eb3ef7.jpg",
+    "title": "ټرمپ: ایران احتمالاً کیوبا ته وسلې ورکړې دي",
+    "summary": "د امریکا ولسمشر ډونلډ ټرمپ څرګنده کړې، هغه وسلې چې په بریدونو کې په نښه شوې، کېدای شي ایران کیوبا ته لېږدولې وي. نوموړي په دې اړه خپلې اندېښنې څرګندې کړې دي.",
+    "script": "السلام علیکم! د بصرام ټي وي غرمني خبرونو ته ښه راغلاست. نن ۳۰ دسمبر ۲۰۲۶ ده. لومړی خبر: د امریکا ولسمشر ډونلډ ټرمپ ویلي، هغه وسلې چې په بریدونو کې په نښه شوې، احتمال لري ایران کیوبا ته لېږدولې وي. نوموړي په دې اړه خپلې ژورې اندېښنې څرګندې کړې دي.",
+    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/97c8/live/fa7c8af0-041f-11f2-857b-116d6e26972c.jpg",
     "imgs": [
-     "https://ichef.bbci.co.uk/news/1200/branded_pashto/1b20/live/a601d970-0376-11f2-83aa-1be806eb3ef7.jpg",
-     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/1b20/live/a601d970-0376-11f2-83aa-1be806eb3ef7.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/40d9/live/077c2e70-02e2-11f2-93fb-ad5532332e86.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/2a8c/live/333da4f0-0358-11f2-83aa-1be806eb3ef7.png.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/0157/live/e18c9450-036a-11f2-83aa-1be806eb3ef7.jpg.webp"
+     "https://ichef.bbci.co.uk/news/1200/branded_pashto/97c8/live/fa7c8af0-041f-11f2-857b-116d6e26972c.jpg",
+     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/97c8/live/fa7c8af0-041f-11f2-857b-116d6e26972c.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/47cd/live/2d37aaa0-0395-11f2-b462-6bbda1ac84cb.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/000c/live/4f2e9ea0-03a1-11f2-857b-116d6e26972c.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/2a8c/live/333da4f0-0358-11f2-83aa-1be806eb3ef7.png.webp"
     ],
-    "link": "https://www.bbc.com/pashto/articles/cq4gge7193p2o?at_medium=RSS&at_campaign=rss",
+    "link": "https://www.bbc.com/pashto/articles/cklyy650mgr0o?at_medium=RSS&at_campaign=rss",
     "source": "بي بي سي پښتو",
     "cat": "نړۍ"
    },
    {
-    "title": "آریانا شرکت ته درې نوې باروړونکې الوتکې ورسېدې",
-    "summary": "د «آریانا افغان» هوايي شرکت لپاره له چین څخه پیرل شوې درې بوینګ باروړونکې الوتکې کابل ته راورسېدې او په رسمي توګه یې کار پیل کړ. دغه الوتکې، چې هوه یوه یې د ۱۷ ټنو سوداګریزو توکو د لېږد وړتیا لري، د سوداګرو د اسانتیاوو په موخه کارول کېږي.",
-    "script": "د «آریانا افغان» هوايي شرکت لپاره له چین څخه پیرل شوې درې بوینګ باروړونکې الوتکې کابل ته راورسېدې او په رسمي توګه یې کار پیل کړ. \n\nدغه الوتکې، چې هوه یوه یې د ۱۷ ټنو سوداګریزو توکو د لېږد وړتیا لري، د سوداګرو د اسانتیاوو په موخه کارول کېږي.",
-    "img": "https://www.ariananews.af/wp-content/uploads/2026/12/Ariana-.jpg",
+    "title": "کویتي چارواکي افغانستان ته راوبلل شول",
+    "summary": "په کویت کې د افغانستان سرپرست سفیر محمد شفیق خطیب د دغه هېواد د سرې میاشتې ټولنې له مشر سره کتلي دي. نوموړي له کویتي چارواکو غوښتي چې افغانستان ته په سفر سره بشري اړتیاوې وڅېړي او د ګډو مرستندویه پروژو لپاره زمینه برابره کړي.",
+    "script": "په کویت کې د افغانستان سرپرست سفیر محمد شفیق خطیب د دغه هېواد د سرې میاشتې ټولنې له مشر سره کتلي دي. \n\nښاغلي خطیب له کویتي چارواکو غوښتي، چې افغانستان ته د سفر پر مهال بشري اړتیاوې وڅېړي او د ګډو مرستندویه پروژو لپاره زمینه برابره کړي.",
+    "img": "https://www.ariananews.af/wp-content/uploads/2026/12/Afghanistan-Kuwait-1.jpg",
     "imgs": [
-     "https://www.ariananews.af/wp-content/uploads/2026/12/Ariana-.jpg"
+     "https://www.ariananews.af/wp-content/uploads/2026/12/Afghanistan-Kuwait-1.jpg"
     ],
-    "link": "https://www.ariananews.af/ps/%d8%b3%d9%87-%d8%b7%db%8c%d8%a7%d8%b1%d9%87-%d8%a8%d8%a7%d8%b1%d8%a8%d8%b1%db%8c-%d8%aa%d8%a7%d8%b2%d9%87%d8%ae%d8%b1%db%8c%d8%af%d8%a7%d8%b1%db%8c%d8%b4%d8%af%d9%87-%d8%b4%d8%b1/",
+    "link": "https://www.ariananews.af/ps/%d8%af%d8%b9%d9%88%d8%aa-%d8%a7%d8%b2-%d9%85%d8%b3%d8%a6%d9%88%d9%84%d8%a7%d9%86-%d9%87%d9%84%d8%a7%d9%84-%d8%a7%d8%ad%d9%85%d8%b1-%da%a9%d9%88%db%8c%d8%aa-%d8%a8%d8%b1%d8%a7%db%8c-%d8%a7%d8%b1%d8%b2/",
     "source": "اریانا نیوز پښتو",
-    "cat": "اقتصاد"
+    "cat": "ټولنه"
    },
    {
-    "title": "په مزارشریف هوايي ډګر کې د ۲۲۴ میلیونه افغانیو په لګښت پراختیایي پروژې پلې شوې",
-    "summary": "د بلخ په مولانا جلال‌الدین محمد بلخي هوايي ډګر کې د اسانتیاو د پراختیا او معیاري کولو په موخه د ۲۲۴ میلیونه افغانیو په لګښت نوې پروژې بشپړې شوې دي. دا مهال له دغه ډګر څخه ترکیې، ایران او سعودي عربستان ته منظمې الوتنې کېږي او هڅه کېږي چې نورو هېوادونو ته هم مستقیمې الوتنې پیل شي.",
-    "script": "د بلخ په مولانا جلال‌الدین محمد بلخي هوايي ډګر کې د ۲۲۴ میلیونه افغانیو په لګښت نوې پراختیایي پروژې بشپړې شوې. دغه پروژې د اسانتیاو د پراختیا او معیاري کولو په موخه پلې شوې دي. \n\nدا مهال له دغه هوايي ډګر څخه ترکیې، ایران او سعودي عربستان ته منظمې الوتنې کېږي او هڅه کېږي چې نورو هېوادونو ته هم مستقیمې الوتنې پیل شي.",
-    "img": "https://shamshadnews.com/wp-content/uploads/2026/12/بلخ-هوايي-ډګر.jpg",
+    "title": "د بشري مرستو بودیجې کمښت؛ اوچا د ناوړه پایلو خبرداری ورکړ",
+    "summary": "د ملګرو ملتونو د بشري مرستو همغږۍ دفتر (اوچا) په افغانستان کې د مرستندویه بودیجې پر کمېدو اندېښنه ښودلې ده. دغه بنسټ خبرداری ورکړی چې په سخت ژمي کې د بودیجې کمښت به د میلیونونو اړمنو انسانانو لپاره مرګونې او خطرناکې پایلې ولري.",
+    "script": "د بشري مرستو همغږۍ دفتر یا اوچا په افغانستان کې د مرستندویه بودیجې پر کمېدو سخته اندېښنه ښودلې ده. \n\nدغه بنسټ خبرداری ورکړی، چې په راتلونکي سخت ژمي کې د بودیجې کمښت به د میلیونونو اړمنو انسانانو لپاره مرګونې او خطرناکې پایلې ولري.",
+    "img": "https://shamshadnews.com/wp-content/uploads/2026/12/اوچا.jpg",
     "imgs": [
-     "https://shamshadnews.com/wp-content/uploads/2026/12/بلخ-هوايي-ډګر.jpg"
+     "https://shamshadnews.com/wp-content/uploads/2026/12/اوچا.jpg"
     ],
-    "link": "https://shamshadnews.com/%d8%af-%d8%a8%d9%84%d8%ae-%d9%87%d9%88%d8%a7%d9%8a%d9%8a-%da%89%da%ab%d8%b1-%d9%85%d8%b9%db%8c%d8%a7%d8%b1%d9%8a-%da%a9%d9%88%d9%84%d9%88-%d9%87%da%85%db%90%d8%9b-%d8%af-%db%b2%db%b2%db%b4-%d9%85/",
+    "link": "https://shamshadnews.com/%d8%a7%d9%88%da%86%d8%a7-%d8%af-%d8%a8%d8%b4%d8%b1%d9%8a-%d9%85%d8%b1%d8%b3%d8%aa%d9%88-%d8%a8%d9%88%d8%af%db%8c%d8%ac%db%90-%da%a9%d9%85%db%90%d8%af%d9%84-%d9%86%d8%a7%d9%88%da%93%d9%87-%d8%a7%d9%88/",
     "source": "شمشاد نیوز",
+    "cat": "ټولنه"
+   },
+   {
+    "title": "ترکمنستان په خپلو لګښتونو د تاپی پایپ‌لاین جوړولو ته چمتووالی ښودلی",
+    "summary": "د اکسپرس تریبون د راپور له مخې، ترکمنستان اسلام‌اباد او نوي ډلي ته ویلي چې د مالي بنسټونو د نه همکارۍ په صورت کې به د تاپی پروژې لګښت په خپله ورکړي. دغه هېواد چمتو دی چې د یاد ګاز پایپ‌لاین د افغانستان برخه په خپلو مالي سرچینو سره بشپړه کړي.",
+    "script": "ترکمنستان اسلام‌اباد او نوي ډلي ته ویلي، که مالي بنسټونه مرسته ونه کړي، د ټاپي پروژې لګښت به په خپله ورکړي. د اکسپرس تریبون د راپور له مخې، دغه هېواد چمتو دی چې د دې ګاز پایپ‌لاین د افغانستان برخه په خپلو مالي سرچینو بشپړه کړي.",
+    "img": "https://www.ariananews.af/wp-content/uploads/2026/11/TAPI.png",
+    "imgs": [
+     "https://www.ariananews.af/wp-content/uploads/2026/11/TAPI.png"
+    ],
+    "link": "https://www.ariananews.af/ps/%d8%aa%d8%b1%da%a9%d9%85%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af%d8%b1-%d9%be%db%8c-%d8%aa%d8%a3%d9%85%db%8c%d9%86-%d9%87%d8%b2%db%8c%d9%86%d9%87-%d8%b3%d8%a7%d8%ae%d8%aa-%d8%ae%d8%b7-%d9%84%d9%88%d9%84/",
+    "source": "اریانا نیوز پښتو",
     "cat": "اقتصاد"
    },
    {
-    "title": "د کابل او اسلام‌اباد ترمنځ د جګړې امکان نشته",
-    "summary": "د اطلاعاتو او کلتور سرپرست وزیر په یوه مرکه کې ویلي چې د افغانستان او پاکستان ترمنځ د لویې جګړې هېڅ ډول احتمال نه شته. خیرالله خیرخواه زیاتوده چې د دوی اصلي موخه په هېواد کې د امنیت ټینګول، د شریعت پلي کول او د افغانستان بیارغونه ده.",
-    "script": "د اطلاعاتو او کلتور سرپرست وزیر ویلي، چې د افغانستان او پاکستان ترمنځ د لویې جګړې هېڅ ډول احتمال نه شته. خیرالله خیرخواه زیاته کړې، چې د دوی اصلي موخه په هېواد کې د امنیت ټینګول، د شریعت پلي کول او د افغانستان بیارغونه ده.",
-    "img": "https://www.ariananews.af/wp-content/uploads/2026/12/Khairkhwa.jpg",
+    "title": "کیم: پر کیوبا امریکایی برید د منلو نه دی",
+    "summary": "د هېواد په ولسي جرګه کې د وینا پر مهال، کیم پر کیوبا د متحده ایالاتو وروستی برید د هېوادونو د واکمنۍ سرغړونه او یو «وحشیانه» عمل وباله. نوموړي په ورته وخت کې له ډونلډ ټرمپ سره د مثبتو او ښو اړیکو د لرلو هیله هم څرګنده کړه.",
+    "script": "کیم د هېواد په ولسي جرګه کې پر کیوبا وروستی امریکایی برید د هېوادونو د واکمنۍ سرغړونه او وحشیانه عمل وباله او ویې ویل چې د منلو نه دی. نوموړي په همدې حال کې له ډونلډ ټرمپ سره د ښو او مثبتو اړیکو د لرلو هیله هم څرګنده کړه.",
+    "img": "https://www.ariananews.af/wp-content/uploads/2026/12/Kim.jpg",
     "imgs": [
-     "https://www.ariananews.af/wp-content/uploads/2026/12/Khairkhwa.jpg"
+     "https://www.ariananews.af/wp-content/uploads/2026/12/Kim.jpg"
     ],
-    "link": "https://www.ariananews.af/ps/%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d9%88-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d8%aa%d8%b1%d9%85%d9%86%da%81-%d8%af-%d9%be%d8%b1%d8%a7%d8%ae%db%90-%d8%ac%da%ab/",
+    "link": "https://www.ariananews.af/ps/%da%a9%db%8c%d9%85-%d9%be%d8%b1-%da%a9%db%8c%d9%88%d8%a8%d8%a7-%d8%af-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d8%a8%d8%b1%db%8c%d8%af-%d9%88%d8%ad%d8%b4%db%8c%d8%a7%d9%86%d9%87-%d9%88%d8%a8/",
     "source": "اریانا نیوز پښتو",
-    "cat": "سیاست"
-   },
-   {
-    "title": "بنګله‌دېش: هند ډاډ راکړی چې شیخ حسینه به پولې ته نه راځي",
-    "summary": "د بنګله‌دېش د بهرنیو چارو وزارت وايي، د پخوانۍ لومړۍ وزیرې شیخ حسینې د سرحدي سفر په اړه یې هند ته رسمي اعتراض کړی دی. د چارواکو په خبره، نوي ډلي ډاډ ورکړی چې نوموړې ته به بیا د پولې غاړې ته د راتلو اجازه ورنکړي.",
-    "script": "د بنګله‌دېش د بهرنیو چارو وزارت وايي، د پخوانۍ لومړۍ وزیرې شیخ حسینې د سرحدي سفر په اړه یې هند ته رسمي اعتراض کړی دی. د چارواکو په خبره، نوي ډلي ډاډ ورکړی چې نوموړې ته به بیا د پولې غاړې ته د راتلو اجازه ورنکړي.",
-    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/0157/live/e18c9450-036a-11f2-83aa-1be806eb3ef7.jpg",
-    "imgs": [
-     "https://ichef.bbci.co.uk/news/1200/branded_pashto/0157/live/e18c9450-036a-11f2-83aa-1be806eb3ef7.jpg",
-     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/0157/live/e18c9450-036a-11f2-83aa-1be806eb3ef7.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/2a8c/live/333da4f0-0358-11f2-83aa-1be806eb3ef7.png.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/40d9/live/077c2e70-02e2-11f2-93fb-ad5532332e86.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/b4c6/live/5f406b10-02da-11f2-b462-6bbda1ac84cb.jpg.webp"
-    ],
-    "link": "https://www.bbc.com/pashto/articles/c9rkkn21mgrvo?at_medium=RSS&at_campaign=rss",
-    "source": "بي بي سي پښتو",
     "cat": "نړۍ"
    },
    {
-    "title": "د سترې محکمې له لوري د زرګونو قصدي وژنو حل",
-    "summary": "د افغانستان سترې محکمې اعلان کړی چې په تېرو څو کلونو کې یې د قصدي وژنو له دوه زره زیاتې دوسدلې او قضیې د شریعت په رڼا کې حل او فصل کړې دي. په دې اړه نور جزئیات نه دي ورکړل شوي.",
-    "script": "د افغانستان سترې محکمې اعلان کړی، چې په تېرو څو کلونو کې یې د قصدي وژنو له دوه زره زیاتې دوسدې او قضیې د شریعت په رڼا کې حل او فصل کړې دي. په دې اړه نور جزئیات نه دي ورکړل شوي.",
-    "img": "https://shamshadnews.com/wp-content/uploads/2026/12/ستره-محکمه.jpg",
+    "title": "د اریانا لپاره د مسافر وړونکو الوتکو پیرل کېږي",
+    "summary": "د ریاست‌الوزرا مرستیال ویلي چې د اریانا افغان هوايي شرکت د پیاوړتیا لپاره د باروړونکو ترڅنګ مسافر وړونکې الوتکې هم پیرل کېږي. دا اقدام به د هوايي ترانسپورت او مسافرو په لېږد کې اسانتیاوې رامنځته کړي.",
+    "script": "د ریاست‌الوزرا مرستیال ویلي، چې د اریانا افغان هوايي شرکت د پیاوړتیا لپاره د باروړونکو الوتکو ترڅنګ، مسافر وړونکې الوتکې هم پیرل کېږي. \nدغه اقدام به د هوايي ترانسپورت په برخه کې د مسافرو د لېږد پر مهال زیاتې اسانتیاوې رامنځته کړي. دا وو د نن خبرونه. له موږ سره د ملګرتیا مننه، د الله په امان.",
+    "img": "https://shamshadnews.com/wp-content/uploads/2026/12/حنفي-.jpg",
     "imgs": [
-     "https://shamshadnews.com/wp-content/uploads/2026/12/ستره-محکمه.jpg"
+     "https://shamshadnews.com/wp-content/uploads/2026/12/حنفي-.jpg"
     ],
-    "link": "https://shamshadnews.com/%d8%b3%d8%aa%d8%b1%d9%87-%d9%85%d8%ad%da%a9%d9%85%d9%87-%d8%aa%db%90%d8%b1%d9%88-%da%85%d9%88-%da%a9%d8%a7%d9%84%d9%88-%da%a9%db%90-%d8%af-%d9%82%d8%b5%d8%af%d9%8a-%d9%88%da%98%d9%86%d9%88-%d9%84/",
+    "link": "https://shamshadnews.com/%d8%ad%d9%86%d9%81%d9%8a-%d8%af-%d8%a7%d8%b1%db%8c%d8%a7%d9%86%d8%a7-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d9%87%d9%88%d8%a7%d9%8a%d9%8a-%d8%b4%d8%b1%da%a9%d8%aa-%d9%84%d9%be%d8%a7%d8%b1%d9%87-%d9%85%d8%b3/",
     "source": "شمشاد نیوز",
-    "cat": "ټولنه"
-   },
-   {
-    "title": "په ایران کې د ۳۰ افغانانو اعدامېدل",
-    "summary": "د یو راپور له مخې، په ۲۰۲۶ ز کال کې ایراني چارواکو ۳۰ افغان وګړي اعدام کړي دي. په دغه هېواد کې د اعدام شویو بهرنیانو په ډله کې افغانان تر ټولو لوړ شمېر جوړوي.",
-    "script": "د بصرام ټي وي قدرمنو لیدونکو، د یو تازه راپور له مخې، په ۲۰۲۶ ز کال کې ایراني چارواکو ۳۰ افغان وګړي اعدام کړي دي. په دغه هېواد کې د اعدام شویو بهرنیانو په ډله کې افغانان تر ټولو لوړ شمېر جوړوي.",
-    "img": "https://www.ariananews.af/wp-content/uploads/2026/12/Prison.jpg",
-    "imgs": [
-     "https://www.ariananews.af/wp-content/uploads/2026/12/Prison.jpg"
-    ],
-    "link": "https://www.ariananews.af/ps/%d9%be%d9%87-%db%b2%db%b0%db%b2%db%b6%d8%b2-%da%a9%d8%a7%d9%84-%da%a9%db%90-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%db%b3%db%b0-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%a7%d9%86-%d8%a7%d8%b9%d8%af%d8%a7%d9%85-%da%a9/",
-    "source": "اریانا نیوز پښتو",
-    "cat": "ټولنه"
-   },
-   {
-    "title": "د وارداتي توکو ځینې ګمرکي تعرفې لوړې شوې",
-    "summary": "د مالیې وزیر محمد ناصر آخوند په مشرۍ د ۱۴۰۵ مالي کال د تعرفو کمېټې په څلورمه ناسته کې، د یو شمېر وارداتي توکو پر ګمرکي تعرفو د لوړولو پرېکړه وشوه.",
-    "script": "د مالیې وزیر محمد ناصر آخوند په مشرۍ د ۱۴۰۵ مالي کال د تعرفو کمېټې په څلورمه ناسته کې، پر یو شمېر وارداتي توکو ګمرکي تعرفې لوړې شوې. دغه پرېکړه د توکو د کیفیت ښه کولو او کورنیو تولیداتو ته د ملاتړ په موخه شوې ده. دا وو د نن خبرونه. له موږ سره د ملګرتیا مننه، د الله په امان.",
-    "img": "https://www.ariananews.af/wp-content/uploads/2025/01/Finance-Ministry.jpg",
-    "imgs": [
-     "https://www.ariananews.af/wp-content/uploads/2025/01/Finance-Ministry.jpg"
-    ],
-    "link": "https://www.ariananews.af/ps/%d8%af-%db%8c%d9%88-%d8%b4%d9%85%db%90%d8%b1-%d9%88%d8%a7%d8%b1%d8%af%d8%a7%d8%aa%d9%8a-%d8%aa%d9%88%da%a9%d9%88-%da%ab%d9%85%d8%b1%da%a9%d9%8a-%d8%aa%d8%b9%d8%b1%d9%81%db%90-%d9%84%d9%88%da%93-2/",
-    "source": "اریانا نیوز پښتو",
     "cat": "اقتصاد"
    }
   ],
   "voices": {},
-  "status": "done",
-  "redo": null,
-  "auto": true,
-  "render_started": 1798553672.757601,
-  "video": "https://youtu.be/Sd8lBkIrdNQ"
+  "status": "waiting",
+  "redo": null
  },
  "done": [
-  "2026-12-23-evening",
   "2026-12-24-morning",
   "2026-12-24-noon",
   "2026-12-24-evening",
@@ -139,17 +107,12 @@
   "2026-12-29-morning",
   "2026-12-29-noon",
   "2026-12-29-evening",
-  "2026-12-30-morning"
+  "2026-12-30-morning",
+  "2026-12-30-noon"
  ],
  "yt_device": null,
  "yt_channel": "Bisram Tv",
  "used_links": [
-  "https://shamshadnews.com/%d8%ad%d9%86%d9%81%d9%8a-%db%8c%d9%88%d9%86%d8%a7%d9%85%d8%a7-%d8%a7%d9%88-%d9%86%da%93%db%8c%d9%88%d8%a7%d9%84-%d8%a8%d9%86%d8%b3%d9%bc%d9%88%d9%86%d9%87-%d8%af%db%90-%d8%ae%d9%be%d9%84%d9%88-%d8%b1/",
-  "https://www.bbc.com/pashto/articles/cw0k6m620pg7o?at_medium=RSS&at_campaign=rss",
-  "https://shamshadnews.com/%d8%af-%d8%a8%d9%87%d8%b1-%d9%85%db%90%d8%b4%d8%aa%d9%88-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d8%b4%d8%ae%d8%b5%db%8c%d8%aa%d9%88%d9%86%d9%88-%db%8c%d9%88%db%90-%da%89%d9%84%db%90-%d8%af-%d8%a7%d8%b3%d9%84/",
-  "https://shamshadnews.com/%d8%af-%d9%85%d8%a7%d9%84%db%8c%db%90-%d9%88%d8%b2%db%8c%d8%b1-%d9%be%d9%87-%d9%85%d8%b4%d8%b1%db%8d%d8%8c-%d9%84%d9%88%da%93-%d9%be%d9%88%da%93%db%8c-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d9%be%d9%84%d8%a7/",
-  "https://shamshadnews.com/%d8%af-%da%86%d9%87%d9%84%d8%b3%d8%aa%d9%88%d9%86-%d8%ba%d8%b1%d9%87-%d8%b2%db%8c%d8%a7%d9%86%d9%85%d9%86%db%90-%d8%b4%d9%88%db%90-%d8%a8%d8%b1%d8%ae%db%90-%d8%af-%d8%ae%d9%88%d9%86%d8%af%d9%8a-%d9%86/",
-  "https://shamshadnews.com/%da%a9%d8%a7%d8%a8%d9%84-%d8%aa%d9%87-%d8%af-%d8%a7%db%8c%d8%b1%d8%a7%d9%86%d9%8a-%d9%be%d9%84%d8%a7%d9%88%d9%8a-%d8%b3%d9%81%d8%b1%d8%9b-%d8%af-%d8%a7%da%93%db%8c%da%a9%d9%88-%d8%a7%d9%88-%d9%be/",
   "https://www.ariananews.af/ps/%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d8%b2%d8%af%d9%87%da%a9%da%93%db%8c%d8%a7%d9%84%d8%a7%d9%86%d9%88-%d8%af-%d8%a7%db%8c%d8%b3%d8%aa%d9%84%d9%88-%d9%be%d9%87-%d8%a7%da%93%d9%87-%d8%af/",
   "https://shamshadnews.com/%d8%a7%d9%88%d8%b3%db%90%d8%af%d9%88%d9%86%da%a9%d9%8a-%d8%a7%d9%88-%d8%b3%d9%88%d8%af%d8%a7%da%ab%d8%b1-%da%89%da%a9%db%90-%d8%aa%d9%87-%d8%af-%d8%aa%d9%88%d8%b1%d8%ae%d9%85-%da%9a%d8%a7%d8%b1%da%ab/",
   "https://shamshadnews.com/%d9%87%d8%b1%d8%a7%d8%aa-%da%a9%db%90-%d8%a8%d9%88%d9%bc-%d8%aa%d9%88%d9%84%db%8c%d8%af%d9%88%d9%88%d9%86%da%a9%d9%8a-%d8%af-%d9%bc%db%8c%d9%bc-%da%a9%db%8c%d9%81%db%8c%d8%aa%d9%87-%d9%88%d8%a7%d8%b1/",
@@ -263,6 +226,12 @@
   "https://www.bbc.com/pashto/articles/c9rkkn21mgrvo?at_medium=RSS&at_campaign=rss",
   "https://shamshadnews.com/%d8%b3%d8%aa%d8%b1%d9%87-%d9%85%d8%ad%da%a9%d9%85%d9%87-%d8%aa%db%90%d8%b1%d9%88-%da%85%d9%88-%da%a9%d8%a7%d9%84%d9%88-%da%a9%db%90-%d8%af-%d9%82%d8%b5%d8%af%d9%8a-%d9%88%da%98%d9%86%d9%88-%d9%84/",
   "https://www.ariananews.af/ps/%d9%be%d9%87-%db%b2%db%b0%db%b2%db%b6%d8%b2-%da%a9%d8%a7%d9%84-%da%a9%db%90-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%db%b3%db%b0-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%a7%d9%86-%d8%a7%d8%b9%d8%af%d8%a7%d9%85-%da%a9/",
-  "https://www.ariananews.af/ps/%d8%af-%db%8c%d9%88-%d8%b4%d9%85%db%90%d8%b1-%d9%88%d8%a7%d8%b1%d8%af%d8%a7%d8%aa%d9%8a-%d8%aa%d9%88%da%a9%d9%88-%da%ab%d9%85%d8%b1%da%a9%d9%8a-%d8%aa%d8%b9%d8%b1%d9%81%db%90-%d9%84%d9%88%da%93-2/"
+  "https://www.ariananews.af/ps/%d8%af-%db%8c%d9%88-%d8%b4%d9%85%db%90%d8%b1-%d9%88%d8%a7%d8%b1%d8%af%d8%a7%d8%aa%d9%8a-%d8%aa%d9%88%da%a9%d9%88-%da%ab%d9%85%d8%b1%da%a9%d9%8a-%d8%aa%d8%b9%d8%b1%d9%81%db%90-%d9%84%d9%88%da%93-2/",
+  "https://www.bbc.com/pashto/articles/cklyy650mgr0o?at_medium=RSS&at_campaign=rss",
+  "https://www.ariananews.af/ps/%d8%af%d8%b9%d9%88%d8%aa-%d8%a7%d8%b2-%d9%85%d8%b3%d8%a6%d9%88%d9%84%d8%a7%d9%86-%d9%87%d9%84%d8%a7%d9%84-%d8%a7%d8%ad%d9%85%d8%b1-%da%a9%d9%88%db%8c%d8%aa-%d8%a8%d8%b1%d8%a7%db%8c-%d8%a7%d8%b1%d8%b2/",
+  "https://shamshadnews.com/%d8%a7%d9%88%da%86%d8%a7-%d8%af-%d8%a8%d8%b4%d8%b1%d9%8a-%d9%85%d8%b1%d8%b3%d8%aa%d9%88-%d8%a8%d9%88%d8%af%db%8c%d8%ac%db%90-%da%a9%d9%85%db%90%d8%af%d9%84-%d9%86%d8%a7%d9%88%da%93%d9%87-%d8%a7%d9%88/",
+  "https://www.ariananews.af/ps/%d8%aa%d8%b1%da%a9%d9%85%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af%d8%b1-%d9%be%db%8c-%d8%aa%d8%a3%d9%85%db%8c%d9%86-%d9%87%d8%b2%db%8c%d9%86%d9%87-%d8%b3%d8%a7%d8%ae%d8%aa-%d8%ae%d8%b7-%d9%84%d9%88%d9%84/",
+  "https://www.ariananews.af/ps/%da%a9%db%8c%d9%85-%d9%be%d8%b1-%da%a9%db%8c%d9%88%d8%a8%d8%a7-%d8%af-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d8%a8%d8%b1%db%8c%d8%af-%d9%88%d8%ad%d8%b4%db%8c%d8%a7%d9%86%d9%87-%d9%88%d8%a8/",
+  "https://shamshadnews.com/%d8%ad%d9%86%d9%81%d9%8a-%d8%af-%d8%a7%d8%b1%db%8c%d8%a7%d9%86%d8%a7-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d9%87%d9%88%d8%a7%d9%8a%d9%8a-%d8%b4%d8%b1%da%a9%d8%aa-%d9%84%d9%be%d8%a7%d8%b1%d9%87-%d9%85%d8%b3/"
  ]
 }
