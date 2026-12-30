@@ -2028,9 +2028,12 @@
 "https://www.gsmarena.com/huawei_nova_17_nova_17_view_and_nova_17_se_chipsets_and_battery_capacities_leak-news-76096.php",
 "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
 "https://thenextweb.com/news/oracle-broadcom-loan-openai-jalapeno-chips",
-"https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/"
+"https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+"https://www.gsmarena.com/hmd_g55_pro_with_large_7000mah_battery_launches_in_egypt-news-76110.php"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.gsmarena.com/hmd_g55_pro_with_large_7000mah_battery_launches_in_egypt-news-76110.php": 1798633240.2521882
+},
 "fb_queue": [
 {
 "title": "د مصنوعي ځیرکتیا سټارټ اپونو لپاره ۵ مهمې لارښوونې",
@@ -8156,6 +8159,6 @@
 "link": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/"
 }
 ],
-"last_run": "2026-12-30T12:16:38.152314+00:00",
+"last_run": "2026-12-30T12:21:41.375664+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
