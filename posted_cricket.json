@@ -2571,9 +2571,12 @@
 "https://news.google.com/rss/articles/CBMihgFBVV95cUxPX1dJcjhZRmFnMTI3WW9ENS1vd2g2bkpCYnZwb1dLLUtKOXVuNHdFSU9pSDRZOWpMcDBxbnRmcWRfRW1xWGN4RjFQQmR4Z2JIOHFKNEItaXdOMkp4cjluTFY5bGVZX2pOQkFkTWJWMGY0SHNIWUFHR09xVkdjZXZ5dGpidUhNdw?oc=5",
 "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQcWpwd3ZKV0VwUzBja29JNG5yQUY1aUNzTktUWUt3TkdnRnByV0ZIWnlhWm1tSl8xdVNyZXd3azlOc2tuSnR6R2pqbnZwSnhpRnB1X0lBUy1KY0tWRG15bzh2RHRKeHFSZkk3N3Y5aGhvRHZwMUFxenFFR0NGT29ERkxxUi1XdmdseUdLcTFVUFhvUl84MGFLOXRVTWpFejJ5Vm8zX0hUY0NvX0FmSzg2a2NwUkx5b05NUlNzeUVQTzlQVC1rMEJIUGVqdVQ2dzh2SVFycUxSWGZIa3MxdGJmNGFTWHcyMUczaWVId3BoeXlaZ9IB9wFBVV95cUxNSm9XcDVfWGNJbzY4bnFOVWptVkR2c1FYYUx6VTV0eDBZVDVNUEdFclJLRlhiZnZFVTJoZHVDT0o0cUtnaEYxWDdDRzVZYWQ0OHNrQlB5SVd1ZGRtbVhhT3h3NnFrMDNmTkZBVjY2UlNiWUJ3WU9id0F0NnJzV0VaX2hVT09mTmg1SFFsYVBPeHVEZzdIdzVpVl9rTjBsZUE2MXNFa2pVcGppQU5ZWFYyVE9XZS1CejF4U3EzTFpGU3RXVEVIUHFRN2UwbG1zd294eEpaSGlCUllGaTB1cUt3YWNqRnYxdjFfMmZCaERvSGxzcEVXU25v?oc=5",
 "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOEI3WVp2X0tPbzlILU9kcnpRS0ttQ29Mb04wNVRaelFpUDdKT2l1M29yTDExdUpkdDIwbW40THJSVlBXWVhaSWRvQTc3VFpoeUtjQVVuTk9ERFdPOWRtTjdoWFZVbmFyTGo3cW5PVVVIczNmWVJEWHN6NWpGWkV3d08zU2hmbmUtZ0swbVRrbkIzUlI3ZXVVNHNjelhlX3N0eVY2SmZwSEpEbUt3OEp0QnBLZWYzY3l1YXdFeTVJWUdpX3VQaGIwTWgyeGk?oc=5",
-"https://www.cricinfo.com/ci/content/story/1568814.html?ex_cid=OTC-RSS"
+"https://www.cricinfo.com/ci/content/story/1568814.html?ex_cid=OTC-RSS",
+"https://news.google.com/rss/articles/CBMiywFBVV95cUxNM1AyZmh0NVVGOTJhTE1HMlpBaVFWLW9jSkFrRWQ1QW1jRDRuNEo5MUhnRDVUQS1uQVlTM3Jqa0swc05oQTBqVXpkbzFqbVFia2gxRnlaMG9NMHd0OEFJRHNXaUFCWTA2dEg1YW5vOUJ1dGEtM1VVcWdpYWJoUUdwc3J1NWl3TFpYakN4QzZKNzdibVNhZDI1RENiZnJ2UW5HS3IzekNhSTVMd3BZdHBDYWVPTWNtX0lBdnVjRFVUNjM5XzM5cm1LOHl2SQ?oc=5"
 ],
-"first_seen": {},
+"first_seen": {
+"https://news.google.com/rss/articles/CBMiywFBVV95cUxNM1AyZmh0NVVGOTJhTE1HMlpBaVFWLW9jSkFrRWQ1QW1jRDRuNEo5MUhnRDVUQS1uQVlTM3Jqa0swc05oQTBqVXpkbzFqbVFia2gxRnlaMG9NMHd0OEFJRHNXaUFCWTA2dEg1YW5vOUJ1dGEtM1VVcWdpYWJoUUdwc3J1NWl3TFpYakN4QzZKNzdibVNhZDI1RENiZnJ2UW5HS3IzekNhSTVMd3BZdHBDYWVPTWNtX0lBdnVjRFVUNjM5XzM5cm1LOHl2SQ?oc=5": 1798596574.7169461
+},
 "fb_queue": [
 {
 "title": "بن لانګلي د بي سي سي آی د غوره والي مرکز په برخه کې وګومارل شو",
@@ -9131,7 +9134,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1568807.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-30T02:05:26.104600+00:00",
+"last_run": "2026-12-30T02:09:34.960863+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
