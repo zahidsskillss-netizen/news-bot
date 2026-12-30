@@ -1122,32 +1122,11 @@
 "https://www.ariananews.af/ps/%d9%85%d8%aa%d9%82%d9%8a-%d8%af-%d9%86%d8%ac%d9%88%d9%86%d9%88-%d9%be%d8%b1-%d8%b2%d8%af%d9%87%da%a9%da%93%d9%88-%d8%a8%d8%b4%d9%be%da%93-%d8%a8%d9%86%d8%af%db%8c%d8%b2-%d9%86%d8%b4%d8%aa/",
 "https://www.ariananews.af/ps/%d8%af%d9%87%d9%87%d8%a7-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d8%af%d8%b1-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d9%be%db%8c%d8%b4%d9%86%d9%87%d8%a7%d8%af-%da%a9%d9%85%da%a9-%d8%a2%d9%84/",
 "https://www.ariananews.af/ps/%d9%be%d9%87-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%da%a9%db%90-%d9%85%db%8c%d8%b4%d8%aa%d9%88-%d9%84%d8%b3%da%ab%d9%88%d9%86%d9%88-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%a7%d9%86%d9%88-%d8%a7/",
-"https://www.bbc.com/pashto/watch/c8g44k2gqnn1o?at_medium=RSS&at_campaign=rss"
+"https://www.bbc.com/pashto/watch/c8g44k2gqnn1o?at_medium=RSS&at_campaign=rss",
+"https://www.ariananews.af/ps/%d9%84%d9%87-%db%b2%db%b0%db%b2%db%b7%d8%b2-%da%a9%d8%a7%d9%84-%da%85%d8%ae%d9%87-%d8%a8%d9%87-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d9%88-%d8%aa%d8%a7%d8%ac%da%a9%d8%b3%d8%aa/"
 ],
-"last_run": "2026-12-30T09:11:38.963446+00:00",
+"last_run": "2026-12-30T09:15:52.411425+00:00",
 "titles": [
-[
-"اختلاف",
-"الجزایر",
-"جوماتونو",
-"سهار",
-"لامل",
-"لمانځه",
-"ماشومانو",
-"هڅونې",
-"ولې",
-"کمپاین"
-],
-[
-"الجزایر",
-"بند",
-"خبریالې",
-"سر",
-"غوښتنه",
-"لمانځه",
-"ماشومانو",
-"کمپاین"
-],
 [
 "اقتصادي",
 "اکو",
@@ -5354,25 +5333,33 @@
 "مغز",
 "مهال",
 "مړینې"
+],
+[
+"آسیا",
+"اخلي",
+"افغانستان",
+"بل",
+"به",
+"تاجکستان",
+"حریم",
+"هوايي",
+"پلس",
+"ګټه",
+"۲۰۲۷ز"
+],
+[
+"افغانستان",
+"بل",
+"تاجکستان",
+"حریم",
+"خپل",
+"هوايي",
+"پرانیزي",
+"ښايي",
+"۲۰۲۷"
 ]
 ],
 "log": [
-{
-"t": "2026-12-12T07:03:11.469869+00:00",
-"title": "د ۲۰۲۷ کال د ښځو فوټبال نړیوال جام ډلبندي مشخصه شوه",
-"summary": "د ۲۰۲۷ کال د ښځو فوټبال نړیوال جام سیالیو لپاره د پچې اچونې مراسم د برازیل په ریو ډي ژانیرو ښار کې ترسره شول. په دغو سیالیو کې ۳۲ ګډونوالو لوبډلو خپلې ډلې او راتلونکي سیالان وپېژندل. دا لوبې به د ۲۰۲۷ کال د جون له ۲۴مې تر جولای ۲۵مې پورې د برازیل په کوربه‌توب ترسره شي، چې دا به د سوېلي امریکا په یوه هېواد کې د یادو سیالیو لومړنی پړاو وي.",
-"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/b643/live/9cf1dcc0-f5b8-11f1-8195-9b194497d3ab.jpg",
-"imgs": [
-"https://ichef.bbci.co.uk/news/1200/branded_pashto/b643/live/9cf1dcc0-f5b8-11f1-8195-9b194497d3ab.jpg",
-"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/b643/live/9cf1dcc0-f5b8-11f1-8195-9b194497d3ab.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1771/live/72b59720-f578-11f1-bfbb-f7af3aca34ba.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e1b5/live/293aa640-f559-11f1-8195-9b194497d3ab.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/af80/live/0122d960-f53c-11f1-a11e-7d1d67700488.jpg.webp"
-],
-"source": "بي بي سي پښتو",
-"cat": "سپورت",
-"link": "https://www.bbc.com/pashto/articles/c6wy4mnrz4jvo?at_medium=RSS&at_campaign=rss"
-},
 {
 "t": "2026-12-12T07:46:48.605066+00:00",
 "title": "امریکا کې د یوه جومات مخې ته په ډزو کې بریدګر وژل شوی",
@@ -7332,11 +7319,31 @@
 "source": "بي بي سي پښتو",
 "cat": "روغتیا",
 "link": "https://www.bbc.com/pashto/watch/c8g44k2gqnn1o?at_medium=RSS&at_campaign=rss"
+},
+{
+"t": "2026-12-30T09:15:52.406160+00:00",
+"title": "افغانستان او تاجکستان ښايي له ۲۰۲۷ کال څخه یو بل ته خپل هوايي حریم پرانیزي",
+"summary": "افغانستان او تاجکستان په دې غور کړی چې له ۲۰۲۷ زېږدیز کال وروسته د یو بل له فضا څخه د هوايي الوتنو لپاره ګټه پورته کړي. دا موضوع په دوشنبه ښار کې د تاجکستان د هوايي چلند د چارواکو او د طالبانو د ټرانسپورټ وزارت د مرستیال فتح‌الله منصور په لیدنه کې تر بحث لاندې راغلې ده. د تاجک چارواکو په خبره، دواړو لورو د خپلمنځي هوايي دهلېزونو پر کارولو خبرې اترې کړې دي.",
+"img": "https://www.ariananews.af/wp-content/uploads/2026/12/Afghanistan-Tajikistan.jpg",
+"imgs": [
+"https://www.ariananews.af/wp-content/uploads/2026/12/Afghanistan-Tajikistan.jpg"
+],
+"source": "اریانا نیوز پښتو",
+"cat": "سیاست",
+"link": "https://www.ariananews.af/ps/%d9%84%d9%87-%db%b2%db%b0%db%b2%db%b7%d8%b2-%da%a9%d8%a7%d9%84-%da%85%d8%ae%d9%87-%d8%a8%d9%87-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d9%88-%d8%aa%d8%a7%d8%ac%da%a9%d8%b3%d8%aa/"
 }
 ],
 "first_seen": {
 "https://www.ariananews.af/ps/%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d8%a8%d8%b4%d8%b1%d9%8a-%d8%a7%da%93%d8%aa%db%8c%d8%a7%d9%88%d9%88-%d8%af-%d8%a7%d8%b1%d8%b2%d9%88%d9%86%db%90-%d9%84%d9%be%d8%a7/": 1798621662.6144524,
 "https://www.ariananews.af/ps/%d9%84%d9%87-%db%b2%db%b0%db%b2%db%b7%d8%b2-%da%a9%d8%a7%d9%84-%da%85%d8%ae%d9%87-%d8%a8%d9%87-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d9%88-%d8%aa%d8%a7%d8%ac%da%a9%d8%b3%d8%aa/": 1798621898.9632196
 },
-"last_post_ts": 1798620934.0222812
+"last_post_ts": 1798622152.406107,
+"fb_queue": [
+{
+"title": "افغانستان او تاجکستان ښايي له ۲۰۲۷ کال څخه یو بل ته خپل هوايي حریم پرانیزي",
+"summary": "افغانستان او تاجکستان په دې غور کړی چې له ۲۰۲۷ زېږدیز کال وروسته د یو بل له فضا څخه د هوايي الوتنو لپاره ګټه پورته کړي. دا موضوع په دوشنبه ښار کې د تاجکستان د هوايي چلند د چارواکو او د طالبانو د ټرانسپورټ وزارت د مرستیال فتح‌الله منصور په لیدنه کې تر بحث لاندې راغلې ده. د تاجک چارواکو په خبره، دواړو لورو د خپلمنځي هوايي دهلېزونو پر کارولو خبرې اترې کړې دي.",
+"img": "https://www.ariananews.af/wp-content/uploads/2026/12/Afghanistan-Tajikistan.jpg",
+"source": "اریانا نیوز پښتو"
+}
+]
 }
