@@ -2585,9 +2585,12 @@
 "https://www.cricinfo.com/ci/content/story/1568845.html?ex_cid=OTC-RSS",
 "https://www.crictracker.com/cricket-news/james-rew-added-to-england-squad-as-cover-for-cape-town-test/",
 "https://www.cricinfo.com/ci/content/story/1568850.html?ex_cid=OTC-RSS",
-"https://www.crictracker.com/cricket-news/rebecca-stokell-free-to-resume-career-as-doping-suspension-ends/"
+"https://www.crictracker.com/cricket-news/rebecca-stokell-free-to-resume-career-as-doping-suspension-ends/",
+"https://www.wisden.com/cricket-news/the-scoop-2026-highlights-player-of-the-year-favourite-interviews-and-best-moments"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.wisden.com/cricket-news/the-scoop-2026-highlights-player-of-the-year-favourite-interviews-and-best-moments": 1798613684.71244
+},
 "fb_queue": [
 {
 "title": "افغانستان د زیمبابوې پر وړاندې د لوبو لپاره لوبډلې اعلان کړې",
@@ -9125,7 +9128,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1568850.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-30T06:50:37.430524+00:00",
+"last_run": "2026-12-30T06:54:58.527204+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
