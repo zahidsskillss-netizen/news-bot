@@ -2034,7 +2034,9 @@
 "https://thenextweb.com/news/south-korea-frontier-ai-company-3-5bn-private-stake"
 ],
 "first_seen": {
-"https://www.bbc.com/pashto/articles/cqe88y8pg5klo?at_medium=RSS&at_campaign=rss": 1798635013.2246416
+"https://www.bbc.com/pashto/articles/cqe88y8pg5klo?at_medium=RSS&at_campaign=rss": 1798635013.2246416,
+"https://thenextweb.com/news/sk-hynix-asml-duv-scanners-6-5bn-order": 1798635254.9520526,
+"https://thenextweb.com/news/truth-api-trump-posts-early-access-likely-unconstitutional": 1798635254.9520526
 },
 "fb_queue": [
 {
@@ -8162,6 +8164,6 @@
 "link": "https://thenextweb.com/news/south-korea-frontier-ai-company-3-5bn-private-stake"
 }
 ],
-"last_run": "2026-12-30T12:50:13.224872+00:00",
+"last_run": "2026-12-30T12:54:14.952388+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
