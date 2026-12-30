@@ -2598,9 +2598,12 @@
 "https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o?at_medium=RSS&at_campaign=rss",
 "https://www.cricinfo.com/ci/content/story/1568862.html?ex_cid=OTC-RSS",
 "https://www.crictracker.com/cricket-news/three-really-good-test-matches-tom-latham-takes-heart-from-mcg-draw/",
-"https://www.crictracker.com/cricket-news/wtc-2025-27-points-table-updated-after-boxing-day-test-draw-at-mcg-2094/"
+"https://www.crictracker.com/cricket-news/wtc-2025-27-points-table-updated-after-boxing-day-test-draw-at-mcg-2094/",
+"https://www.crictracker.com/cricket-news/theekshana-and-hasaranga-axed-from-sri-lanka-odi-squad-for-new-zealand-tour/"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.crictracker.com/cricket-news/theekshana-and-hasaranga-axed-from-sri-lanka-odi-squad-for-new-zealand-tour/": 1798622607.9751644
+},
 "fb_queue": [
 {
 "title": "د اسټرالیا په خیمه کې ویروسي ناروغۍ خپور شوی",
@@ -9140,7 +9143,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1568862.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-30T09:19:20.983171+00:00",
+"last_run": "2026-12-30T09:23:27.975877+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
