@@ -2,97 +2,125 @@
  "offset": 68976453,
  "owner": 440243088,
  "current": {
-  "id": "20261230-1201",
-  "slot": "noon",
-  "label": "غرمني",
-  "created": 1798615892.5669434,
+  "id": "20261230-1804",
+  "slot": "evening",
+  "label": "ماښامني",
+  "created": 1798637672.2875023,
   "segs": [
    {
-    "title": "ټرمپ: ایران احتمالاً کیوبا ته وسلې ورکړې دي",
-    "summary": "د امریکا ولسمشر ډونلډ ټرمپ څرګنده کړې، هغه وسلې چې په بریدونو کې په نښه شوې، کېدای شي ایران کیوبا ته لېږدولې وي. نوموړي په دې اړه خپلې اندېښنې څرګندې کړې دي.",
-    "script": "السلام علیکم! د بصرام ټي وي غرمني خبرونو ته ښه راغلاست. نن ۳۰ دسمبر ۲۰۲۶ ده. لومړی خبر: د امریکا ولسمشر ډونلډ ټرمپ ویلي، هغه وسلې چې په بریدونو کې په نښه شوې، احتمال لري ایران کیوبا ته لېږدولې وي. نوموړي په دې اړه خپلې ژورې اندېښنې څرګندې کړې دي.",
-    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/97c8/live/fa7c8af0-041f-11f2-857b-116d6e26972c.jpg",
+    "title": "په ۲۰۲۷ کال کې د سایبري بریدونو د زیاتېدو اندېښنې",
+    "summary": "تېر کال په بېلابېلو هېوادونو کې پر دولتي ادارو او مالي بنسټونو ګڼ سایبري بریدونه وشول. د مصنوعي ځیرکتیا په پرمختګ سره کارپوهان خبرداری ورکوي چې راتلونکي کال کې به دا ګواښونه لا نور هم خطرناک شي.",
+    "script": "السلام علیکم! د بصرام ټي وي ماښامني خبرونو ته ښه راغلاست. نن ۳۰ دسمبر ۲۰۲۶ ده. لومړی خبر: د «بصرام ټي وي» قدرمنو لیدونکو، سلامونه!\n\nتېر کال په بېلابېلو هېوادونو کې پر دولتي ادارو او مالي بنسټونو ګڼ سایبري بریدونه وشول. د مصنوعي ځیرکتیا په چټک پرمختګ سره، کارپوهان خبرداری ورکوي چې په ۲۰۲۷ کال کې به دا ګواښونه نور هم زیات او خطرناک شي.",
+    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/dc02/live/60e1b390-fa09-11f1-9bd3-41cc38a77406.jpg",
     "imgs": [
-     "https://ichef.bbci.co.uk/news/1200/branded_pashto/97c8/live/fa7c8af0-041f-11f2-857b-116d6e26972c.jpg",
-     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/97c8/live/fa7c8af0-041f-11f2-857b-116d6e26972c.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/47cd/live/2d37aaa0-0395-11f2-b462-6bbda1ac84cb.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/000c/live/4f2e9ea0-03a1-11f2-857b-116d6e26972c.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/2a8c/live/333da4f0-0358-11f2-83aa-1be806eb3ef7.png.webp"
+     "https://ichef.bbci.co.uk/news/1200/branded_pashto/dc02/live/60e1b390-fa09-11f1-9bd3-41cc38a77406.jpg",
+     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/dc02/live/60e1b390-fa09-11f1-9bd3-41cc38a77406.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/3676/live/6c74ea80-ff89-11f1-9fa0-6d7365de9e4a.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/97c8/live/fa7c8af0-041f-11f2-857b-116d6e26972c.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/47cd/live/2d37aaa0-0395-11f2-b462-6bbda1ac84cb.jpg.webp"
     ],
-    "link": "https://www.bbc.com/pashto/articles/cklyy650mgr0o?at_medium=RSS&at_campaign=rss",
+    "link": "https://www.bbc.com/pashto/articles/cqe88y8pg5klo?at_medium=RSS&at_campaign=rss",
     "source": "بي بي سي پښتو",
-    "cat": "نړۍ"
+    "cat": "ټکنالوژي"
    },
    {
-    "title": "کویتي چارواکي افغانستان ته راوبلل شول",
-    "summary": "په کویت کې د افغانستان سرپرست سفیر محمد شفیق خطیب د دغه هېواد د سرې میاشتې ټولنې له مشر سره کتلي دي. نوموړي له کویتي چارواکو غوښتي چې افغانستان ته په سفر سره بشري اړتیاوې وڅېړي او د ګډو مرستندویه پروژو لپاره زمینه برابره کړي.",
-    "script": "په کویت کې د افغانستان سرپرست سفیر محمد شفیق خطیب د دغه هېواد د سرې میاشتې ټولنې له مشر سره کتلي دي. \n\nښاغلي خطیب له کویتي چارواکو غوښتي، چې افغانستان ته د سفر پر مهال بشري اړتیاوې وڅېړي او د ګډو مرستندویه پروژو لپاره زمینه برابره کړي.",
+    "title": "د جلال‌اباد هوايي ډګر د پراختیا نیټه څرګنده شوه",
+    "summary": "د ترانسپورټ وزارت چارواکو ویلي چې د جلال‌اباد هوايي ډګر د پراختیايي کارونو لړۍ به په ۱۴۰۶ لمریز کال کې پیل شي. د دغه هوايي ډګر په جوړولو او پراخولو سره به په سیمه کې د ترانسپورټي اسانتیاوو په برخه کې پرمختګ وشي.",
+    "script": "د ترانسپورټ وزارت چارواکو ویلي، چې د جلال‌اباد هوايي ډګر د پراختیايي کارونو لړۍ به په ۱۴۰۶ لمریز کال کې پیل شي. د دغه هوايي ډګر په جوړولو او پراخولو سره به په سیمه کې، د ترانسپورټي اسانتیاوو په برخه کې لوی پرمختګ وشي.",
+    "img": "https://shamshadnews.com/wp-content/uploads/2026/12/ننګرهار-هوايي-ډګر.jpg",
+    "imgs": [
+     "https://shamshadnews.com/wp-content/uploads/2026/12/ننګرهار-هوايي-ډګر.jpg"
+    ],
+    "link": "https://shamshadnews.com/%d9%bc%d8%b1%d8%a7%d9%86%d8%b3%d9%be%d9%88%d8%b1%d9%bc-%d9%88%d8%b2%d8%a7%d8%b1%d8%aa-%d8%af-%d8%ac%d9%84%d8%a7%d9%84-%d8%a7%d8%a8%d8%a7%d8%af-%d9%87%d9%88%d8%a7%d9%8a%d9%8a-%da%89%da%ab%d8%b1-%d9%be/",
+    "source": "شمشاد نیوز",
+    "cat": "اقتصاد"
+   },
+   {
+    "title": "حیرتان کې د بار وړونکو موټرو لپاره نوې ترمینل جوړېږي",
+    "summary": "د ټرانسپورټ وزارت له لوري د بلخ په حیرتان دوراهي کې پر زر جریبه ځمکه د بار وړونکو موټرو لپاره د یو لوی او معیاري ترمینل جوړولو چارې پیل شوې. دغه پروژه چې له یوه خصوصي شرکت سره تړون شوې، ټاکل شوې په یوه کال کې بشپړه شي.",
+    "script": "د «بصرام ټي وي» قدرمنو لیدونکو، په بلخ کې د حیرتان په دوراهي کې د بار وړونکو موټرو لپاره د یو معیاري او لوی ترمینل جوړولو چارې پیل شوې. د ټرانسپورټ وزارت په خبره، دا ترمینل پر زر جریبه ځمکه جوړېږي، چې چارې به یې له یوه خصوصي شرکت سره تړون شوې دي او ټاکل شوې په یوه کال کې بشپړې شي.",
+    "img": "https://shamshadnews.com/wp-content/uploads/2026/12/حیرتان-ترمینل.jpg",
+    "imgs": [
+     "https://shamshadnews.com/wp-content/uploads/2026/12/حیرتان-ترمینل.jpg"
+    ],
+    "link": "https://shamshadnews.com/%d8%ad%db%8c%d8%b1%d8%aa%d8%a7%d9%86-%d8%af%d9%88%d8%b1%d8%a7%d9%87%d9%8a-%da%a9%db%90-%d8%af-%d8%a8%d8%a7%d8%b1-%d9%88%da%93%d9%88%d9%86%da%a9%d9%88-%d9%85%d9%88%d9%bc%d8%b1%d9%88-%d9%84%d9%be%d8%a7/",
+    "source": "شمشاد نیوز",
+    "cat": "اقتصاد"
+   },
+   {
+    "title": "په خیبر پښتونخوا کې د ولسمشر زرداري له لوري بېړنی حالت اعلان شو",
+    "summary": "د پاکستان ولسمشر اصف علي زرداري د مرکزي حکومت په مشوره او د اساسي قانون له مخې په خیبر پښتونخوا کې ګورنر راج نافذ کړ. د دغه اقدام له مخې، د سهیل اپرېدي په مشرۍ د تحریک انصاف محلي اداره له واکه لېرې او چارې والي ته وسپارل شوې. دغه پرېکړه د ۲۰۲۶ کال د اکتوبر په یوولسمه نېټه عملي شوې ده.",
+    "script": "د «بصرام ټي وي» خبر:\n\nد پاکستان ولسمشر اصف علي زرداري د اساسي قانون له مخې، په خیبر پښتونخوا کې ګورنر راج نافذ کړ. د دغه اقدام له مخې، د سهیل اپرېدي په مشرۍ محلي اداره له واکه لېرې او چارې والي ته وسپارل شوې. دا پرېکړه د ۲۰۲۶ کال د اکتوبر په یوولسمه نېټه شوې ده.",
+    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/3676/live/6c74ea80-ff89-11f1-9fa0-6d7365de9e4a.jpg",
+    "imgs": [
+     "https://ichef.bbci.co.uk/news/1200/branded_pashto/3676/live/6c74ea80-ff89-11f1-9fa0-6d7365de9e4a.jpg",
+     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/3676/live/6c74ea80-ff89-11f1-9fa0-6d7365de9e4a.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/ec98/live/14a62ac0-ff8a-11f1-9dfe-497ae87e6995.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/97c8/live/fa7c8af0-041f-11f2-857b-116d6e26972c.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/47cd/live/2d37aaa0-0395-11f2-b462-6bbda1ac84cb.jpg.webp"
+    ],
+    "link": "https://www.bbc.com/pashto/articles/c68jjypd0lr3o?at_medium=RSS&at_campaign=rss",
+    "source": "بي بي سي پښتو",
+    "cat": "سیاست"
+   },
+   {
+    "title": "د بشري مرستو په برخه کې د کویټ د سرې میاشتې ملاتړ",
+    "summary": "محمد شفیق خطیب د کویټ د سرې میاشتې له رییس سره په لیدنه کې د افغانانو لپاره د دغه هېواد د دوامداره بشري مرستو قدرداني کړې ده. همدارنګه، د کویټ سرې میاشتې ټولنه د افغانستان د بشري اړتیاوو د ارزونې لپاره بل شوې ده.",
+    "script": "د «بصرام ټي وي» قدرمنو لیدونکو، سلام! \nمحمد شفیق خطیب د کویټ د سرې میاشتې له رییس سره په لیدنه کې, د افغانانو لپاره د دغه هېواد د دوامداره بشري مرستو قدرداني وکړه. \nهمدارنګه, د کویټ سرې میاشتې ټولنه بلل شوې ترڅو په افغانستان کې بشري اړتیاوې وارزوي.",
     "img": "https://www.ariananews.af/wp-content/uploads/2026/12/Afghanistan-Kuwait-1.jpg",
     "imgs": [
      "https://www.ariananews.af/wp-content/uploads/2026/12/Afghanistan-Kuwait-1.jpg"
     ],
-    "link": "https://www.ariananews.af/ps/%d8%af%d8%b9%d9%88%d8%aa-%d8%a7%d8%b2-%d9%85%d8%b3%d8%a6%d9%88%d9%84%d8%a7%d9%86-%d9%87%d9%84%d8%a7%d9%84-%d8%a7%d8%ad%d9%85%d8%b1-%da%a9%d9%88%db%8c%d8%aa-%d8%a8%d8%b1%d8%a7%db%8c-%d8%a7%d8%b1%d8%b2/",
+    "link": "https://www.ariananews.af/ps/%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d8%a8%d8%b4%d8%b1%d9%8a-%d8%a7%da%93%d8%aa%db%8c%d8%a7%d9%88%d9%88-%d8%af-%d8%a7%d8%b1%d8%b2%d9%88%d9%86%db%90-%d9%84%d9%be%d8%a7/",
     "source": "اریانا نیوز پښتو",
     "cat": "ټولنه"
    },
    {
-    "title": "د بشري مرستو بودیجې کمښت؛ اوچا د ناوړه پایلو خبرداری ورکړ",
-    "summary": "د ملګرو ملتونو د بشري مرستو همغږۍ دفتر (اوچا) په افغانستان کې د مرستندویه بودیجې پر کمېدو اندېښنه ښودلې ده. دغه بنسټ خبرداری ورکړی چې په سخت ژمي کې د بودیجې کمښت به د میلیونونو اړمنو انسانانو لپاره مرګونې او خطرناکې پایلې ولري.",
-    "script": "د بشري مرستو همغږۍ دفتر یا اوچا په افغانستان کې د مرستندویه بودیجې پر کمېدو سخته اندېښنه ښودلې ده. \n\nدغه بنسټ خبرداری ورکړی، چې په راتلونکي سخت ژمي کې د بودیجې کمښت به د میلیونونو اړمنو انسانانو لپاره مرګونې او خطرناکې پایلې ولري.",
-    "img": "https://shamshadnews.com/wp-content/uploads/2026/12/اوچا.jpg",
+    "title": "افغانستان او تاجکستان ښايي له ۲۰۲۷ کال څخه یو بل ته خپل هوايي حریم پرانیزي",
+    "summary": "افغانستان او تاجکستان په دې غور کړی چې له ۲۰۲۷ زېږدیز کال وروسته د یو بل له فضا څخه د هوايي الوتنو لپاره ګټه پورته کړي. دا موضوع په دوشنبه ښار کې د تاجکستان د هوايي چلند د چارواکو او د طالبانو د ټرانسپورټ وزارت د مرستیال فتح‌الله منصور په لیدنه کې تر بحث لاندې راغلې ده. د تاجک چارواکو په خبره، دواړو لورو د خپلمنځي هوايي دهلېزونو پر کارولو خبرې اترې کړې دي.",
+    "script": "افغانستان او تاجکستان ښايي له ۲۰۲۷ زېږدیز کال څخه یو بل ته خپل هوايي حریم پرانیزي. \n\nد تاجکستان د هوايي چلند چارواکو او د طالبانو د ټرانسپورټ وزارت د مرستیال فتح‌الله منصور په لیدنه کې، چې په دوشنبه ښار کې شوې، پر دې موضوع خبرې شوې دي. دواړو لورو د خپلمنځي هوايي دهلېزونو پر کارولو هم بحث کړی دی.",
+    "img": "https://www.ariananews.af/wp-content/uploads/2026/12/Afghanistan-Tajikistan.jpg",
     "imgs": [
-     "https://shamshadnews.com/wp-content/uploads/2026/12/اوچا.jpg"
+     "https://www.ariananews.af/wp-content/uploads/2026/12/Afghanistan-Tajikistan.jpg"
     ],
-    "link": "https://shamshadnews.com/%d8%a7%d9%88%da%86%d8%a7-%d8%af-%d8%a8%d8%b4%d8%b1%d9%8a-%d9%85%d8%b1%d8%b3%d8%aa%d9%88-%d8%a8%d9%88%d8%af%db%8c%d8%ac%db%90-%da%a9%d9%85%db%90%d8%af%d9%84-%d9%86%d8%a7%d9%88%da%93%d9%87-%d8%a7%d9%88/",
-    "source": "شمشاد نیوز",
-    "cat": "ټولنه"
-   },
-   {
-    "title": "ترکمنستان په خپلو لګښتونو د تاپی پایپ‌لاین جوړولو ته چمتووالی ښودلی",
-    "summary": "د اکسپرس تریبون د راپور له مخې، ترکمنستان اسلام‌اباد او نوي ډلي ته ویلي چې د مالي بنسټونو د نه همکارۍ په صورت کې به د تاپی پروژې لګښت په خپله ورکړي. دغه هېواد چمتو دی چې د یاد ګاز پایپ‌لاین د افغانستان برخه په خپلو مالي سرچینو سره بشپړه کړي.",
-    "script": "ترکمنستان اسلام‌اباد او نوي ډلي ته ویلي، که مالي بنسټونه مرسته ونه کړي، د ټاپي پروژې لګښت به په خپله ورکړي. د اکسپرس تریبون د راپور له مخې، دغه هېواد چمتو دی چې د دې ګاز پایپ‌لاین د افغانستان برخه په خپلو مالي سرچینو بشپړه کړي.",
-    "img": "https://www.ariananews.af/wp-content/uploads/2026/11/TAPI.png",
-    "imgs": [
-     "https://www.ariananews.af/wp-content/uploads/2026/11/TAPI.png"
-    ],
-    "link": "https://www.ariananews.af/ps/%d8%aa%d8%b1%da%a9%d9%85%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af%d8%b1-%d9%be%db%8c-%d8%aa%d8%a3%d9%85%db%8c%d9%86-%d9%87%d8%b2%db%8c%d9%86%d9%87-%d8%b3%d8%a7%d8%ae%d8%aa-%d8%ae%d8%b7-%d9%84%d9%88%d9%84/",
+    "link": "https://www.ariananews.af/ps/%d9%84%d9%87-%db%b2%db%b0%db%b2%db%b7%d8%b2-%da%a9%d8%a7%d9%84-%da%85%d8%ae%d9%87-%d8%a8%d9%87-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d9%88-%d8%aa%d8%a7%d8%ac%da%a9%d8%b3%d8%aa/",
     "source": "اریانا نیوز پښتو",
-    "cat": "اقتصاد"
+    "cat": "سیاست"
    },
    {
-    "title": "کیم: پر کیوبا امریکایی برید د منلو نه دی",
-    "summary": "د هېواد په ولسي جرګه کې د وینا پر مهال، کیم پر کیوبا د متحده ایالاتو وروستی برید د هېوادونو د واکمنۍ سرغړونه او یو «وحشیانه» عمل وباله. نوموړي په ورته وخت کې له ډونلډ ټرمپ سره د مثبتو او ښو اړیکو د لرلو هیله هم څرګنده کړه.",
-    "script": "کیم د هېواد په ولسي جرګه کې پر کیوبا وروستی امریکایی برید د هېوادونو د واکمنۍ سرغړونه او وحشیانه عمل وباله او ویې ویل چې د منلو نه دی. نوموړي په همدې حال کې له ډونلډ ټرمپ سره د ښو او مثبتو اړیکو د لرلو هیله هم څرګنده کړه.",
-    "img": "https://www.ariananews.af/wp-content/uploads/2026/12/Kim.jpg",
+    "title": "د مړینې پر مهال د مغز فعالیت",
+    "summary": "د میشیګن پوهنتون د عصب‌پوهې څېړونکي جیمو بورجیګین د ځنکدن پر مهال د انسان د مغز په پروسو څېړنې کړې دي. د دوی وروستیو پایلو د پخوانیو ټولو اټکلونو خلاف نوي حقایق په ډاګه کړي دي.",
+    "script": "د میشیګن پوهنتون د عصب‌پوهې څېړونکي جیمو بورجیګین د ځنکدن پر مهال د انسان د مغز پر پروسو څېړنې کړې دي. د دوی وروستیو پایلو د پخوانیو ټولو اټکلونو خلاف نوي حقایق په ډاګه کړي دي.",
+    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/35ae/live/5b171b60-0398-11f2-b462-6bbda1ac84cb.jpg",
     "imgs": [
-     "https://www.ariananews.af/wp-content/uploads/2026/12/Kim.jpg"
+     "https://ichef.bbci.co.uk/news/1200/branded_pashto/35ae/live/5b171b60-0398-11f2-b462-6bbda1ac84cb.jpg",
+     "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/35ae/live/5b171b60-0398-11f2-b462-6bbda1ac84cb.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8b1e/live/3ca67a10-03af-11f2-83aa-1be806eb3ef7.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9cd1/live/0c798f80-03af-11f2-83aa-1be806eb3ef7.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fb25/live/bee331e0-03ae-11f2-83aa-1be806eb3ef7.jpg.webp"
     ],
-    "link": "https://www.ariananews.af/ps/%da%a9%db%8c%d9%85-%d9%be%d8%b1-%da%a9%db%8c%d9%88%d8%a8%d8%a7-%d8%af-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d8%a8%d8%b1%db%8c%d8%af-%d9%88%d8%ad%d8%b4%db%8c%d8%a7%d9%86%d9%87-%d9%88%d8%a8/",
+    "link": "https://www.bbc.com/pashto/watch/c8g44k2gqnn1o?at_medium=RSS&at_campaign=rss",
+    "source": "بي بي سي پښتو",
+    "cat": "روغتیا"
+   },
+   {
+    "title": "په پاکستان کې ګڼو افغانانو د جرمني د راستنېدو وړاندیز ومنه",
+    "summary": "جرمني اعلان کړی چې د ځینو افغان کډوالو د منلو ژمنې یې لغوه کړې دي. د دغه هېواد د پرېکړې له مخې، په پاکستان کې مېشتو لسګونو افغانانو هغو وړاندیزونو ته مثبت ځواب ویلی چې د خپلو کورنیو لګښتونو په بدل کې افغانستان ته د ستنېدو لپاره ورته شوي وو.",
+    "script": "جرمني د ځینو افغان کډوالو د منلو ژمنې لغوه کړې دي. د دې پرېکړې په تعقیب، په پاکستان کې مېشتو لسګونو افغانانو هغو وړاندیزونو ته مثبت ځواب ویلی، چې د کورنیو لګښتونو په بدل کې افغانستان ته د ستنېدو لپاره ورته شوي وو. دا وو د نن خبرونه. له موږ سره د ملګرتیا مننه، د الله په امان.",
+    "img": "https://www.ariananews.af/wp-content/uploads/2025/08/Germany.jpg",
+    "imgs": [
+     "https://www.ariananews.af/wp-content/uploads/2025/08/Germany.jpg"
+    ],
+    "link": "https://www.ariananews.af/ps/%d8%af%d9%87%d9%87%d8%a7-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d8%af%d8%b1-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d9%be%db%8c%d8%b4%d9%86%d9%87%d8%a7%d8%af-%da%a9%d9%85%da%a9-%d8%a2%d9%84/",
     "source": "اریانا نیوز پښتو",
     "cat": "نړۍ"
-   },
-   {
-    "title": "د اریانا لپاره د مسافر وړونکو الوتکو پیرل کېږي",
-    "summary": "د ریاست‌الوزرا مرستیال ویلي چې د اریانا افغان هوايي شرکت د پیاوړتیا لپاره د باروړونکو ترڅنګ مسافر وړونکې الوتکې هم پیرل کېږي. دا اقدام به د هوايي ترانسپورت او مسافرو په لېږد کې اسانتیاوې رامنځته کړي.",
-    "script": "د ریاست‌الوزرا مرستیال ویلي، چې د اریانا افغان هوايي شرکت د پیاوړتیا لپاره د باروړونکو الوتکو ترڅنګ، مسافر وړونکې الوتکې هم پیرل کېږي. \nدغه اقدام به د هوايي ترانسپورت په برخه کې د مسافرو د لېږد پر مهال زیاتې اسانتیاوې رامنځته کړي. دا وو د نن خبرونه. له موږ سره د ملګرتیا مننه، د الله په امان.",
-    "img": "https://shamshadnews.com/wp-content/uploads/2026/12/حنفي-.jpg",
-    "imgs": [
-     "https://shamshadnews.com/wp-content/uploads/2026/12/حنفي-.jpg"
-    ],
-    "link": "https://shamshadnews.com/%d8%ad%d9%86%d9%81%d9%8a-%d8%af-%d8%a7%d8%b1%db%8c%d8%a7%d9%86%d8%a7-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d9%87%d9%88%d8%a7%d9%8a%d9%8a-%d8%b4%d8%b1%da%a9%d8%aa-%d9%84%d9%be%d8%a7%d8%b1%d9%87-%d9%85%d8%b3/",
-    "source": "شمشاد نیوز",
-    "cat": "اقتصاد"
    }
   ],
   "voices": {},
-  "status": "done",
-  "redo": null,
-  "auto": true,
-  "render_started": 1798618378.7399864,
-  "video": "https://youtu.be/_RILMykXSAw"
+  "status": "waiting",
+  "redo": null
  },
  "done": [
-  "2026-12-24-morning",
   "2026-12-24-noon",
   "2026-12-24-evening",
   "2026-12-25-morning",
@@ -111,19 +139,12 @@
   "2026-12-29-noon",
   "2026-12-29-evening",
   "2026-12-30-morning",
-  "2026-12-30-noon"
+  "2026-12-30-noon",
+  "2026-12-30-evening"
  ],
  "yt_device": null,
  "yt_channel": "Bisram Tv",
  "used_links": [
-  "https://www.ariananews.af/ps/%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d8%b2%d8%af%d9%87%da%a9%da%93%db%8c%d8%a7%d9%84%d8%a7%d9%86%d9%88-%d8%af-%d8%a7%db%8c%d8%b3%d8%aa%d9%84%d9%88-%d9%be%d9%87-%d8%a7%da%93%d9%87-%d8%af/",
-  "https://shamshadnews.com/%d8%a7%d9%88%d8%b3%db%90%d8%af%d9%88%d9%86%da%a9%d9%8a-%d8%a7%d9%88-%d8%b3%d9%88%d8%af%d8%a7%da%ab%d8%b1-%da%89%da%a9%db%90-%d8%aa%d9%87-%d8%af-%d8%aa%d9%88%d8%b1%d8%ae%d9%85-%da%9a%d8%a7%d8%b1%da%ab/",
-  "https://shamshadnews.com/%d9%87%d8%b1%d8%a7%d8%aa-%da%a9%db%90-%d8%a8%d9%88%d9%bc-%d8%aa%d9%88%d9%84%db%8c%d8%af%d9%88%d9%88%d9%86%da%a9%d9%8a-%d8%af-%d9%bc%db%8c%d9%bc-%da%a9%db%8c%d9%81%db%8c%d8%aa%d9%87-%d9%88%d8%a7%d8%b1/",
-  "https://www.bbc.com/pashto/articles/cm0l3rx8rye2o?at_medium=RSS&at_campaign=rss",
-  "https://www.bbc.com/pashto/articles/c3grev1pxjw0o?at_medium=RSS&at_campaign=rss",
-  "https://shamshadnews.com/%d8%af-%d9%82%d8%b1%d8%ba%db%90%d8%b2%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d8%b3%d8%aa%d8%a7%d8%b2%d9%8a-%d8%a7%d9%85%d9%86%db%8c%d8%aa-%d8%b4%d9%88%d8%b1%d8%a7-%da%a9%db%90-%d8%a7%d9%81%d8%ba%d8%a7%d9%86/",
-  "https://shamshadnews.com/%d8%ad%d8%b6%d9%88%d8%b1%d9%8a-%da%86%d9%85%d9%86-%da%a9%db%90-%d8%af-%d9%84%d9%88%db%8c-%d8%ac%d8%a7%d9%85%d8%b9-%d8%ac%d9%88%d9%85%d8%a7%d8%aa-%d8%ac%d9%88%da%93%d9%88%d9%84%d9%88-%d8%b7%d8%b1%d8%ad/",
-  "https://www.ariananews.af/ps/%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d9%be%d8%b3-%d8%a7%d8%b2-%d8%a7%d8%ae%d8%b1%d8%a7%d8%ac-%db%8c%da%a9-%d8%b4%d9%87%d8%b1%d9%88%d9%86%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d8%a8%d9%87-%d8%a7%d9%81/",
   "https://shamshadnews.com/%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%da%a9%db%90-%d8%af-%d8%a8%d8%b1%db%8c%d9%bc%d8%a7%d9%86%d9%88%d9%8a-%da%81%d9%88%d8%a7%da%a9%d9%88%d9%86%d9%88-%d8%af-%d8%ac%d9%86%da%ab%d9%8a/",
   "https://shamshadnews.com/%d8%af-%d9%85%d9%84%da%ab%d8%b1%d9%88-%d9%85%d9%84%d8%aa%d9%88%d9%86%d9%88-%d9%be%d8%b1%d9%84%d9%87-%d9%be%d8%b3%db%90-%d8%ae%d8%a8%d8%b1%d8%af%d8%a7%d8%b1%db%8c-%d8%af-%da%a9%d8%a7%d8%a8%d9%84/",
   "https://www.bbc.com/pashto/articles/cm4gn1z403vyo?at_medium=RSS&at_campaign=rss",
@@ -235,6 +256,14 @@
   "https://shamshadnews.com/%d8%a7%d9%88%da%86%d8%a7-%d8%af-%d8%a8%d8%b4%d8%b1%d9%8a-%d9%85%d8%b1%d8%b3%d8%aa%d9%88-%d8%a8%d9%88%d8%af%db%8c%d8%ac%db%90-%da%a9%d9%85%db%90%d8%af%d9%84-%d9%86%d8%a7%d9%88%da%93%d9%87-%d8%a7%d9%88/",
   "https://www.ariananews.af/ps/%d8%aa%d8%b1%da%a9%d9%85%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af%d8%b1-%d9%be%db%8c-%d8%aa%d8%a3%d9%85%db%8c%d9%86-%d9%87%d8%b2%db%8c%d9%86%d9%87-%d8%b3%d8%a7%d8%ae%d8%aa-%d8%ae%d8%b7-%d9%84%d9%88%d9%84/",
   "https://www.ariananews.af/ps/%da%a9%db%8c%d9%85-%d9%be%d8%b1-%da%a9%db%8c%d9%88%d8%a8%d8%a7-%d8%af-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d8%a8%d8%b1%db%8c%d8%af-%d9%88%d8%ad%d8%b4%db%8c%d8%a7%d9%86%d9%87-%d9%88%d8%a8/",
-  "https://shamshadnews.com/%d8%ad%d9%86%d9%81%d9%8a-%d8%af-%d8%a7%d8%b1%db%8c%d8%a7%d9%86%d8%a7-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d9%87%d9%88%d8%a7%d9%8a%d9%8a-%d8%b4%d8%b1%da%a9%d8%aa-%d9%84%d9%be%d8%a7%d8%b1%d9%87-%d9%85%d8%b3/"
+  "https://shamshadnews.com/%d8%ad%d9%86%d9%81%d9%8a-%d8%af-%d8%a7%d8%b1%db%8c%d8%a7%d9%86%d8%a7-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d9%87%d9%88%d8%a7%d9%8a%d9%8a-%d8%b4%d8%b1%da%a9%d8%aa-%d9%84%d9%be%d8%a7%d8%b1%d9%87-%d9%85%d8%b3/",
+  "https://www.bbc.com/pashto/articles/cqe88y8pg5klo?at_medium=RSS&at_campaign=rss",
+  "https://shamshadnews.com/%d9%bc%d8%b1%d8%a7%d9%86%d8%b3%d9%be%d9%88%d8%b1%d9%bc-%d9%88%d8%b2%d8%a7%d8%b1%d8%aa-%d8%af-%d8%ac%d9%84%d8%a7%d9%84-%d8%a7%d8%a8%d8%a7%d8%af-%d9%87%d9%88%d8%a7%d9%8a%d9%8a-%da%89%da%ab%d8%b1-%d9%be/",
+  "https://shamshadnews.com/%d8%ad%db%8c%d8%b1%d8%aa%d8%a7%d9%86-%d8%af%d9%88%d8%b1%d8%a7%d9%87%d9%8a-%da%a9%db%90-%d8%af-%d8%a8%d8%a7%d8%b1-%d9%88%da%93%d9%88%d9%86%da%a9%d9%88-%d9%85%d9%88%d9%bc%d8%b1%d9%88-%d9%84%d9%be%d8%a7/",
+  "https://www.bbc.com/pashto/articles/c68jjypd0lr3o?at_medium=RSS&at_campaign=rss",
+  "https://www.ariananews.af/ps/%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d8%a8%d8%b4%d8%b1%d9%8a-%d8%a7%da%93%d8%aa%db%8c%d8%a7%d9%88%d9%88-%d8%af-%d8%a7%d8%b1%d8%b2%d9%88%d9%86%db%90-%d9%84%d9%be%d8%a7/",
+  "https://www.ariananews.af/ps/%d9%84%d9%87-%db%b2%db%b0%db%b2%db%b7%d8%b2-%da%a9%d8%a7%d9%84-%da%85%d8%ae%d9%87-%d8%a8%d9%87-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d9%88-%d8%aa%d8%a7%d8%ac%da%a9%d8%b3%d8%aa/",
+  "https://www.bbc.com/pashto/watch/c8g44k2gqnn1o?at_medium=RSS&at_campaign=rss",
+  "https://www.ariananews.af/ps/%d8%af%d9%87%d9%87%d8%a7-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d8%af%d8%b1-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d9%be%db%8c%d8%b4%d9%86%d9%87%d8%a7%d8%af-%da%a9%d9%85%da%a9-%d8%a2%d9%84/"
  ]
 }
