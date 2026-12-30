@@ -2577,9 +2577,12 @@
 "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOLVZjUE9UdzVwdHNRY21rbEdYWDBkN2hGVzN3UF93MWx4c0FnbGJzdUdiZmRib1NSYUxqbGFQbTZacExxZWc5NS1ZbW9oQ3NoR0FXUmdOMnllQ0t0RjJETkdFTzVJYWRLXzF5WGtmVWludjEzWmRlRm5zR25QRVZTbnAzLXc5TkcxcU5xYjdiMkExbnFjOUl2MTJyZXIyNUdJS1AyalRxOTJXcHRNOURUMUp3YlhxQklCbklya0dVY0ZoX2xFLXZBbWxxNE0zdU5FbUZsQlJtdlg3ZlpWTUE2MER2OHVTYXlXLWfSAe8BQVVfeXFMTzhqbXpkdU1IX1cwMVExRVpxZXF3VlBMS2ptbXhhaGR0cTFfNXlIa0Y5Y0N5SEVaMVAxLTNpZl8yTU1vUUM2Qm1UUWRGWXFNUzVvcWY5MWd6MEpJVE1ZLUhwTnVZY1NTbFF2X3JxcGl0NWNWSEdSWmJsTmMtaHNnbVNoSWN1YTZwNlZCdUk0M1BWN2lmYS1keEtfdVczTjFIVlFpS3BuTUJjQnRBYWM2bWVLRkI4SFQ0clJVbXpVQW9tXzNleU5naXNzMFhwZ09sVmduTE9rdVRfREtQZFNHMzl3SzRPcXZzQXZLX3cwTkE?oc=5",
 "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTThwVThyYWNFM0wxSjc0TFREWUI2WkwzOUhfVW95MHdCdmVOSTBJNGlRd0ZVdG9XaHNycGZUTHZobjlGdVVoZFZYQ2I3RkJSZ2MyUHd3TmZlSHNVbW9rRHRFTHoyd1VuQ0NaY2VWQW5YWlUtZm9WTnlGN0lWV0h4SFpRNEpqRUptM1c4Nk1EMjdTRVBwVVhDQlYzYTNULVNhUEZpV2N2enBFU0JfdXRidWtRcEo5UWxKc2RldFl2Z2o0RjhuLUJGVXZpdw?oc=5",
 "https://www.cricinfo.com/ci/content/story/1568835.html?ex_cid=OTC-RSS",
-"https://www.cricinfo.com/ci/content/story/1568838.html?ex_cid=OTC-RSS"
+"https://www.cricinfo.com/ci/content/story/1568838.html?ex_cid=OTC-RSS",
+"https://www.crictracker.com/cricket-news/its-all-news-to-me-steven-smith-quashes-retirement-rumours/"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.crictracker.com/cricket-news/its-all-news-to-me-steven-smith-quashes-retirement-rumours/": 1798605842.7894027
+},
 "fb_queue": [
 {
 "title": "سوني بیکر د سویلي افریقا پر وړاندې وځلېد",
@@ -9134,7 +9137,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1568838.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-30T04:39:58.644695+00:00",
+"last_run": "2026-12-30T04:44:25.707691+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
