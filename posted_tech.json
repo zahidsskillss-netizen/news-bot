@@ -2027,11 +2027,11 @@
 "https://www.gsmarena.com/one_ui_95_to_get_suggest_framing_and_multiselect_for_text_in_photos-news-76092.php",
 "https://www.gsmarena.com/huawei_nova_17_nova_17_view_and_nova_17_se_chipsets_and_battery_capacities_leak-news-76096.php",
 "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
-"https://thenextweb.com/news/oracle-broadcom-loan-openai-jalapeno-chips"
+"https://thenextweb.com/news/oracle-broadcom-loan-openai-jalapeno-chips",
+"https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/"
 ],
 "first_seen": {
-"https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic": 1798632238.5661163,
-"https://thenextweb.com/news/oracle-broadcom-loan-openai-jalapeno-chips": 1798632238.5661163
+"https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/": 1798632512.4020138
 },
 "fb_queue": [
 {
@@ -8158,6 +8158,6 @@
 "link": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/"
 }
 ],
-"last_run": "2026-12-30T12:04:31.584944+00:00",
+"last_run": "2026-12-30T12:08:41.110556+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
