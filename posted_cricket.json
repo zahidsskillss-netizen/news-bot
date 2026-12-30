@@ -2584,9 +2584,7 @@
 "https://news.google.com/rss/articles/CBMiT0FVX3lxTE01QWRlbklvelNZRjU4RzBRdkt2MURYVWJpMHQ3MzNIaFZuaHhxVDVlWnFTcDk2clhsMXBNZzNySHcwZUNDZ0w1dFVQVHRPVUE?oc=5",
 "https://www.cricinfo.com/ci/content/story/1568845.html?ex_cid=OTC-RSS"
 ],
-"first_seen": {
-"https://www.cricinfo.com/ci/content/story/1568845.html?ex_cid=OTC-RSS": 1798609156.664708
-},
+"first_seen": {},
 "fb_queue": [
 {
 "title": "تام کورن په وروستي اور کې بریا وساتله",
@@ -9130,7 +9128,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1568845.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-30T05:39:30.382821+00:00",
+"last_run": "2026-12-30T05:43:39.664736+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
