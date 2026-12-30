@@ -2016,7 +2016,16 @@
 "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
 "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
 "https://9to5google.com/2026/12/29/baseus-qi2-slim-battery-goes-on-sale/",
-"https://www.engadget.com/2354740/serial-port-vs-parallel-port-differences/"
+"https://www.engadget.com/2354740/serial-port-vs-parallel-port-differences/",
+"https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/",
+"https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+"https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
+"https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
+"https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/",
+"https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+"https://www.engadget.com/2354675/best-airtag-alternatives-uses-apple-find-my-network/",
+"https://www.gsmarena.com/one_ui_95_to_get_suggest_framing_and_multiselect_for_text_in_photos-news-76092.php",
+"https://www.gsmarena.com/huawei_nova_17_nova_17_view_and_nova_17_se_chipsets_and_battery_capacities_leak-news-76096.php"
 ],
 "first_seen": {
 "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/": 1798559322.8631938,
@@ -2025,15 +2034,9 @@
 "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/": 1798560071.8725457,
 "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard": 1798560314.6547844,
 "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/": 1798560570.2655265,
-"https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/": 1798561068.368217,
 "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/": 1798561068.368217,
-"https://9to5google.com/2026/12/29/baseus-qi2-slim-battery-goes-on-sale/": 1798561068.368217,
-"https://www.engadget.com/2354740/serial-port-vs-parallel-port-differences/": 1798561794.7070947,
-"https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/": 1798563272.5660641,
 "https://www.gsmarena.com/one_ui_95_to_get_suggest_framing_and_multiselect_for_text_in_photos-news-76092.php": 1798599664.9555993,
-"https://www.gsmarena.com/huawei_nova_17_nova_17_view_and_nova_17_se_chipsets_and_battery_capacities_leak-news-76096.php": 1798599664.9555993,
-"https://www.gsmarena.com/honor_win3_could_pair_a_wide_flat_screen_with_a_cooling_fan-news-76106.php": 1798620537.3345613,
-"https://thenextweb.com/news/alexandr-wang-meta-apology-leaked-audio-humans-so-stupid": 1798631128.351628
+"https://www.gsmarena.com/huawei_nova_17_nova_17_view_and_nova_17_se_chipsets_and_battery_capacities_leak-news-76096.php": 1798599664.9555993
 },
 "fb_queue": [
 {
@@ -8160,6 +8163,6 @@
 "link": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/"
 }
 ],
-"last_run": "2026-12-30T11:46:43.939541+00:00",
+"last_run": "2026-12-30T11:51:50.594413+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
