@@ -1110,7 +1110,7 @@
 "https://www.ariananews.af/ps/%db%b5%db%b0-%d8%b1%d9%88%d8%a7%d9%86%d9%8a-%d9%86%d8%a7%d8%b1%d9%88%d8%ba%d8%a7%d9%86-%d8%af-%d8%af%d8%b1%d9%85%d9%84%d9%86%db%90-%d9%84%d9%87-%d8%a8%d9%87%db%8c%d8%b1-%d9%88%d8%b1%d9%88%d8%b3%d8%aa/",
 "https://www.ariananews.af/ps/%da%a9%db%8c%d9%85-%d8%ad%d9%85%d9%84%d9%87-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d8%a8%d9%87-%da%a9%db%8c%d9%88%d8%a8%d8%a7-%d8%b1%d8%a7-%d9%88%d8%ad%d8%b4%db%8c%d8%a7%d9%86%d9%87-%d8%ae/"
 ],
-"last_run": "2026-12-30T05:22:11.001669+00:00",
+"last_run": "2026-12-30T05:26:13.201294+00:00",
 "titles": [
 [
 "27",
@@ -7321,8 +7321,6 @@
 "link": "https://shamshadnews.com/%d8%ad%d9%86%d9%81%d9%8a-%d8%af-%d8%a7%d8%b1%db%8c%d8%a7%d9%86%d8%a7-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d9%87%d9%88%d8%a7%d9%8a%d9%8a-%d8%b4%d8%b1%da%a9%d8%aa-%d9%84%d9%be%d8%a7%d8%b1%d9%87-%d9%85%d8%b3/"
 }
 ],
-"first_seen": {
-"https://www.ariananews.af/ps/%da%a9%db%8c%d9%85-%d8%ad%d9%85%d9%84%d9%87-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d8%a8%d9%87-%da%a9%db%8c%d9%88%d8%a8%d8%a7-%d8%b1%d8%a7-%d9%88%d8%ad%d8%b4%db%8c%d8%a7%d9%86%d9%87-%d8%ae/": 1798607649.8721325
-},
+"first_seen": {},
 "last_post_ts": 1798606916.4897866
 }
