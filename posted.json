@@ -1123,30 +1123,11 @@
 "https://www.ariananews.af/ps/%d8%af%d9%87%d9%87%d8%a7-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d8%af%d8%b1-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d9%be%db%8c%d8%b4%d9%86%d9%87%d8%a7%d8%af-%da%a9%d9%85%da%a9-%d8%a2%d9%84/",
 "https://www.ariananews.af/ps/%d9%be%d9%87-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%da%a9%db%90-%d9%85%db%8c%d8%b4%d8%aa%d9%88-%d9%84%d8%b3%da%ab%d9%88%d9%86%d9%88-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%a7%d9%86%d9%88-%d8%a7/",
 "https://www.bbc.com/pashto/watch/c8g44k2gqnn1o?at_medium=RSS&at_campaign=rss",
-"https://www.ariananews.af/ps/%d9%84%d9%87-%db%b2%db%b0%db%b2%db%b7%d8%b2-%da%a9%d8%a7%d9%84-%da%85%d8%ae%d9%87-%d8%a8%d9%87-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d9%88-%d8%aa%d8%a7%d8%ac%da%a9%d8%b3%d8%aa/"
+"https://www.ariananews.af/ps/%d9%84%d9%87-%db%b2%db%b0%db%b2%db%b7%d8%b2-%da%a9%d8%a7%d9%84-%da%85%d8%ae%d9%87-%d8%a8%d9%87-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d9%88-%d8%aa%d8%a7%d8%ac%da%a9%d8%b3%d8%aa/",
+"https://www.ariananews.af/ps/%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d8%a8%d8%b4%d8%b1%d9%8a-%d8%a7%da%93%d8%aa%db%8c%d8%a7%d9%88%d9%88-%d8%af-%d8%a7%d8%b1%d8%b2%d9%88%d9%86%db%90-%d9%84%d9%be%d8%a7/"
 ],
-"last_run": "2026-12-30T09:32:01.246044+00:00",
+"last_run": "2026-12-30T09:37:06.387345+00:00",
 "titles": [
-[
-"اقتصادي",
-"اکو",
-"ایران",
-"تهران",
-"سازمان",
-"غونډه",
-"ماتولو",
-"مشرانو",
-"هیلې",
-"کلابندۍ"
-],
-[
-"اقتصادي",
-"اکو",
-"ایران",
-"تهران",
-"غونډه",
-"هیلې"
-],
 [
 "بې",
 "دی",
@@ -5357,25 +5338,28 @@
 "پرانیزي",
 "ښايي",
 "۲۰۲۷"
+],
+[
+"ارزونې",
+"افغانستان",
+"اړتیاوو",
+"بشري",
+"راوغوښتل",
+"شوه",
+"میاشت",
+"کویټ"
+],
+[
+"برخه",
+"بشري",
+"سرې",
+"مرستو",
+"ملاتړ",
+"میاشتې",
+"کویټ"
 ]
 ],
 "log": [
-{
-"t": "2026-12-12T07:46:48.605066+00:00",
-"title": "امریکا کې د یوه جومات مخې ته په ډزو کې بریدګر وژل شوی",
-"summary": "د امریکا په مېلواکي ښار کې یوه وسله‌وال ۱۹ کلن بریدګر د مسلمانانو د یوه جومات مخې ته پر خلکو ډزې کړې دي. دغه بریدګر، چې د نازي نښان لرونکی زغره‌وال واسکټ یې پر تن و، د یوه بل وسله‌وال کس په ځوابي ډزو کې خپل ژوند له لاسه ورکړ. پولیسو ویلي چې دا پېښه د جمعې په ماسپښین د بریدګر له موټر څخه له کوزېدو وروسته رامنځته شوه.",
-"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg",
-"imgs": [
-"https://ichef.bbci.co.uk/news/1200/branded_pashto/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg",
-"https://ichef.bbci.co.uk/images/ic/512xn/p0pstw4t.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1771/live/72b59720-f578-11f1-bfbb-f7af3aca34ba.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e1b5/live/293aa640-f559-11f1-8195-9b194497d3ab.jpg.webp"
-],
-"source": "بي بي سي پښتو",
-"cat": "نړۍ",
-"link": "https://www.bbc.com/pashto/articles/ck1l01jv0jj3o?at_medium=RSS&at_campaign=rss"
-},
 {
 "t": "2026-12-12T09:10:35.840083+00:00",
 "title": "۱۱۶ کلنه امریکایۍ مېرمن د نړۍ تر ټولو بوډۍ وپېژندل شوه",
@@ -7331,10 +7315,30 @@
 "source": "اریانا نیوز پښتو",
 "cat": "سیاست",
 "link": "https://www.ariananews.af/ps/%d9%84%d9%87-%db%b2%db%b0%db%b2%db%b7%d8%b2-%da%a9%d8%a7%d9%84-%da%85%d8%ae%d9%87-%d8%a8%d9%87-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d9%88-%d8%aa%d8%a7%d8%ac%da%a9%d8%b3%d8%aa/"
+},
+{
+"t": "2026-12-30T09:37:06.381812+00:00",
+"title": "د بشري مرستو په برخه کې د کویټ د سرې میاشتې ملاتړ",
+"summary": "محمد شفیق خطیب د کویټ د سرې میاشتې له رییس سره په لیدنه کې د افغانانو لپاره د دغه هېواد د دوامداره بشري مرستو قدرداني کړې ده. همدارنګه، د کویټ سرې میاشتې ټولنه د افغانستان د بشري اړتیاوو د ارزونې لپاره بل شوې ده.",
+"img": "https://www.ariananews.af/wp-content/uploads/2026/12/Afghanistan-Kuwait-1.jpg",
+"imgs": [
+"https://www.ariananews.af/wp-content/uploads/2026/12/Afghanistan-Kuwait-1.jpg"
+],
+"source": "اریانا نیوز پښتو",
+"cat": "ټولنه",
+"link": "https://www.ariananews.af/ps/%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d8%a8%d8%b4%d8%b1%d9%8a-%d8%a7%da%93%d8%aa%db%8c%d8%a7%d9%88%d9%88-%d8%af-%d8%a7%d8%b1%d8%b2%d9%88%d9%86%db%90-%d9%84%d9%be%d8%a7/"
 }
 ],
 "first_seen": {
 "https://www.ariananews.af/ps/%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d8%a8%d8%b4%d8%b1%d9%8a-%d8%a7%da%93%d8%aa%db%8c%d8%a7%d9%88%d9%88-%d8%af-%d8%a7%d8%b1%d8%b2%d9%88%d9%86%db%90-%d9%84%d9%be%d8%a7/": 1798621662.6144524
 },
-"last_post_ts": 1798622152.406107
+"last_post_ts": 1798623426.3817647,
+"fb_queue": [
+{
+"title": "د بشري مرستو په برخه کې د کویټ د سرې میاشتې ملاتړ",
+"summary": "محمد شفیق خطیب د کویټ د سرې میاشتې له رییس سره په لیدنه کې د افغانانو لپاره د دغه هېواد د دوامداره بشري مرستو قدرداني کړې ده. همدارنګه، د کویټ سرې میاشتې ټولنه د افغانستان د بشري اړتیاوو د ارزونې لپاره بل شوې ده.",
+"img": "https://www.ariananews.af/wp-content/uploads/2026/12/Afghanistan-Kuwait-1.jpg",
+"source": "اریانا نیوز پښتو"
+}
+]
 }
