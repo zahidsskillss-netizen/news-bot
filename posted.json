@@ -1144,38 +1144,11 @@
 "https://www.ariananews.af/ps/%d8%b4%da%a9%d8%a7%db%8c%d8%aa-%d9%85%d8%ad%d8%b5%d9%84%d8%a7%d9%86-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d8%af%d8%b1-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d8%b2-%d8%a7%d8%ac%d8%b1%d8%a7-%d9%86/",
 "https://www.ariananews.af/ps/eu-says-womens-participation-essential-to-afghanistans-development/",
 "https://www.ariananews.af/ps/%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d8%b7%d8%a8-%d9%86%d8%ac%d9%88%d9%86%d9%88-%d9%be%d9%87-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%da%a9%db%90-%d8%af-%d9%85/",
-"https://www.ariananews.af/ps/%d8%af-%da%9a%da%81%d9%88-%d9%88%d9%86%da%89%d9%87-%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d9%be%d8%b1%d9%85%d8%ae%d8%aa%da%ab-%d9%84%d9%be%d8%a7%d8%b1%d9%87-%d8%a7%da%93/"
+"https://www.ariananews.af/ps/%d8%af-%da%9a%da%81%d9%88-%d9%88%d9%86%da%89%d9%87-%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d9%be%d8%b1%d9%85%d8%ae%d8%aa%da%ab-%d9%84%d9%be%d8%a7%d8%b1%d9%87-%d8%a7%da%93/",
+"https://www.bbc.com/pashto/articles/cw4gg92ye8rxo?at_medium=RSS&at_campaign=rss"
 ],
-"last_run": "2026-12-31T08:24:53.453028+00:00",
+"last_run": "2026-12-31T08:30:17.909982+00:00",
 "titles": [
-[
-"آبه",
-"از",
-"افغانستان",
-"ایران",
-"این",
-"بارندگی",
-"برخوردار",
-"حق",
-"خواهد",
-"خود",
-"در",
-"شد",
-"صورت",
-"مانع",
-"متقی",
-"نشده",
-"کافی",
-"کشور"
-],
-[
-"اوبو",
-"ده",
-"لامل",
-"متقي",
-"وچکالي",
-"کمښت"
-],
 [
 "امنیت",
 "بشپړ",
@@ -5367,21 +5340,25 @@
 "طب",
 "نجونو",
 "پاکستان"
+],
+[
+"افغانستان",
+"بریدونو",
+"مو",
+"پاکستان",
+"۱۶۳",
+"۲۰۲۶"
+],
+[
+"ادعا",
+"افغانستان",
+"بریدونو",
+"وکړه",
+"پاکستان",
+"۱۶۳"
 ]
 ],
 "log": [
-{
-"t": "2026-12-13T11:47:33.761099+00:00",
-"title": "په کابل کې د ۵۰ زره لمونځ‌کوونکو په ظرفیت یو لوی جومات جوړېږي",
-"summary": "کابل ښاروالي وايي چې په پایتخت کې د اسلامي امارت د مشر په نوم د ۵۰ زره لمونځ‌کوونکو په ګنجایش یو لوی جومات جوړېږي. په دې لویه پروژه کې د کتابتون، پارک، مېلمستون او معیاري تمځای په څېر مهمې برخې هم شاملې دي.",
-"img": "https://www.ariananews.af/wp-content/uploads/2026/12/Mosque.jpg",
-"imgs": [
-"https://www.ariananews.af/wp-content/uploads/2026/12/Mosque.jpg"
-],
-"source": "اریانا نیوز پښتو",
-"cat": "ټولنه",
-"link": "https://www.ariananews.af/ps/%d9%be%d9%87-%da%a9%d8%a7%d8%a8%d9%84-%da%a9%db%90-%d8%af-%d8%a7%d8%b3%d9%84%d8%a7%d9%85%d9%8a-%d8%a7%d9%85%d8%a7%d8%b1%d8%aa-%d8%af-%d8%b1%d9%87%d8%a8%d8%b1-%d9%be%d8%b1-%d9%86%d9%88%d9%85-%d8%af/"
-},
 {
 "t": "2026-12-13T12:11:37.846103+00:00",
 "title": "راشد خان د نړۍ تر ټولو غوره یو ورځنی بالر شو",
@@ -7332,8 +7309,34 @@
 "source": "اریانا نیوز پښتو",
 "cat": "ټولنه",
 "link": "https://www.ariananews.af/ps/%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d8%b7%d8%a8-%d9%86%d8%ac%d9%88%d9%86%d9%88-%d9%be%d9%87-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%da%a9%db%90-%d8%af-%d9%85/"
+},
+{
+"t": "2026-12-31T08:30:17.905427+00:00",
+"title": "پاکستان په افغانستان کې د ۱۶۳ بریدونو ادعا وکړه",
+"summary": "د پاکستان د اطلاعاتو او نشراتو وزارت د ۲۰۲۶ کال د امنیتي ارقامو په خپرولو سره ادعا کړې چې په یاد کال کې یې په افغانستان کې ۱۶۳ دقیق او هدفمند بریدونه کړي دي. د دغو چارواکو په خبره، په دغو بریدونو کې ۸۷۱ وسله‌وال وژل شوي دي.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/2284/live/20487450-04f3-11f2-83aa-1be806eb3ef7.jpg",
+"imgs": [
+"https://ichef.bbci.co.uk/news/1200/branded_pashto/2284/live/20487450-04f3-11f2-83aa-1be806eb3ef7.jpg",
+"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/2284/live/20487450-04f3-11f2-83aa-1be806eb3ef7.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/dd2f/live/c57f62c0-0463-11f2-b462-6bbda1ac84cb.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/3676/live/6c74ea80-ff89-11f1-9fa0-6d7365de9e4a.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/102CC/production/_98525266_04.jpg.webp"
+],
+"source": "بي بي سي پښتو",
+"cat": "امنیت",
+"link": "https://www.bbc.com/pashto/articles/cw4gg92ye8rxo?at_medium=RSS&at_campaign=rss"
 }
 ],
-"first_seen": {},
-"last_post_ts": 1798701814.2816255
+"first_seen": {
+"https://www.bbc.com/pashto/articles/cw4gg92ye8rxo?at_medium=RSS&at_campaign=rss": 1798705731.9961426
+},
+"last_post_ts": 1798705817.9053855,
+"fb_queue": [
+{
+"title": "پاکستان په افغانستان کې د ۱۶۳ بریدونو ادعا وکړه",
+"summary": "د پاکستان د اطلاعاتو او نشراتو وزارت د ۲۰۲۶ کال د امنیتي ارقامو په خپرولو سره ادعا کړې چې په یاد کال کې یې په افغانستان کې ۱۶۳ دقیق او هدفمند بریدونه کړي دي. د دغو چارواکو په خبره، په دغو بریدونو کې ۸۷۱ وسله‌وال وژل شوي دي.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/2284/live/20487450-04f3-11f2-83aa-1be806eb3ef7.jpg",
+"source": "بي بي سي پښتو"
+}
+]
 }
