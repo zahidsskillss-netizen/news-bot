@@ -2127,7 +2127,6 @@
 "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/": 1798722426.3406286,
 "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/": 1798723151.9964252,
 "https://thenextweb.com/news/basecamp-data-breach-37signals-public-key": 1798728325.3266375,
-"https://thenextweb.com/news/china-alert-ai-hackers-company-bank-accounts": 1798728325.3266375,
 "https://9to5google.com/2026/12/31/the-one-kitchen-upgrade-that-can-help-your-new-years-water-habit-stick/": 1798728558.1308594,
 "https://thenextweb.com/news/california-browser-law-do-not-sell-switch-chrome-safari": 1798730235.3285708,
 "https://thenextweb.com/news/anthropic-computing-deals-sec-six-letters-ipo": 1798731455.7507787,
@@ -2137,7 +2136,8 @@
 "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/": 1798732923.7386565,
 "https://thenextweb.com/news/naver-dunamu-deal-blocked-south-korea-upbit": 1798733163.1718066,
 "https://www.gsmarena.com/galaxy_buds_active_galaxy_studio_and_galaxy_watch_ultra2_golf_edition_leak_from_all_angles-news-76134.php": 1798733402.7960913,
-"https://thenextweb.com/news/glibc-flaw-ai-agents-linux-wakefield": 1798733882.049868
+"https://thenextweb.com/news/glibc-flaw-ai-agents-linux-wakefield": 1798733882.049868,
+"https://thenextweb.com/news/france-titres-data-breach-passport-id-website": 1798735553.666058
 },
 "fb_queue": [
 {
@@ -8252,6 +8252,6 @@
 "link": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/"
 }
 ],
-"last_run": "2026-12-31T16:41:59.825216+00:00",
+"last_run": "2026-12-31T16:45:53.666659+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
