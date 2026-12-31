@@ -1133,34 +1133,11 @@
 "https://www.bbc.com/pashto/articles/cr622x5qwed6o?at_medium=RSS&at_campaign=rss",
 "https://www.ariananews.af/ps/%d8%aa%d8%ad%d9%88%d9%84-%d8%af-%d9%87%d9%88%d8%a7%d9%8a%d9%8a-%d8%ad%d8%b1%db%8c%d9%85-%d9%be%d8%b1-%d9%85%d8%aa%d9%82%d8%a7%d8%a8%d9%84%d9%88-%da%a9%d8%a7%d8%b1%d9%88%d9%84%d9%88-%d8%af-%d8%aa/",
 "https://www.ariananews.af/ps/%da%85%d8%a7%d8%b1-%d9%84%d9%87-%d8%b3%db%8c%d9%85%db%90-%d8%a7%d9%88%da%ab%d8%a7%d9%88%d9%86%da%89-%d9%87%db%90%d9%88%d8%a7%d8%af%d9%88%d9%86%d9%88-%d8%b3%d8%b1%d9%87-%d8%af%d8%b3%db%8c%d8%a7%d8%b3/",
-"https://shamshadnews.com/%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d9%88-%d8%aa%d8%a7%d8%ac%db%8c%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d9%87%d9%88%d8%a7%d9%8a%d9%8a-%d8%ad%d8%b1%db%8c%d9%85-%d8%af%d9%88/"
+"https://shamshadnews.com/%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d9%88-%d8%aa%d8%a7%d8%ac%db%8c%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d9%87%d9%88%d8%a7%d9%8a%d9%8a-%d8%ad%d8%b1%db%8c%d9%85-%d8%af%d9%88/",
+"https://shamshadnews.com/%d8%a7%d9%88%d8%b2%d8%a8%db%90%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d9%84%d9%87-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86%d9%87-%d8%af-%d8%ba%d9%88%da%9a%db%90-%d8%a7%da%93%d8%aa%db%8c%d8%a7/"
 ],
-"last_run": "2026-12-31T04:52:06.937892+00:00",
+"last_run": "2026-12-31T04:56:17.578277+00:00",
 "titles": [
-[
-"ارغواني",
-"ریالي",
-"زرو",
-"سرو",
-"سعودي",
-"عربستان",
-"نوټ",
-"نویو",
-"پوهېږو",
-"پیسو",
-"څه",
-"۳۰۰"
-],
-[
-"بانکنوټونه",
-"خپروي",
-"زرو",
-"سرو",
-"سعودي",
-"سکې",
-"عربستان",
-"نوي"
-],
 [
 "اعدام",
 "امریکا",
@@ -5366,25 +5343,27 @@
 "پاکستان",
 "ډاډ",
 "ګواښونه"
+],
+[
+"افغانستانه",
+"اوزبېکستان",
+"اړتیا",
+"غوښتنه",
+"غوښې",
+"همکارۍ",
+"پوره",
+"کولو",
+"کړې"
+],
+[
+"افغانستانه",
+"اوزبېکستان",
+"غوښتنه",
+"غوښې",
+"وکړه"
 ]
 ],
 "log": [
-{
-"t": "2026-12-13T07:45:47.433321+00:00",
-"title": "غزې کې له وژل شوې مېندوارې ښځې ژوندی ماشوم وژغورل شو",
-"summary": "د غزې روغتیايي چارواکي وایي چې د اسراییلي ځواکونو په هوايي بريد کې د یوې مېندوارې ښځې او د هغې د خاوند تر وژل کېدو وروسته، ډاکټرانو وکړای شول چې د یادې ښځې له نسه ژوندی ماشوم په بریالیتوب سره راوباسي.",
-"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/a504/live/995654e0-f6c8-11f1-a11e-7d1d67700488.jpg",
-"imgs": [
-"https://ichef.bbci.co.uk/news/1200/branded_pashto/a504/live/995654e0-f6c8-11f1-a11e-7d1d67700488.jpg",
-"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/a504/live/995654e0-f6c8-11f1-a11e-7d1d67700488.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6ba6/live/86c7ef00-f637-11f1-bbc1-63997c6f5d9c.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/a220/live/e079c860-f6bf-11f1-8195-9b194497d3ab.jpg.webp",
-"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/81da/live/4194d9a0-f61b-11f1-8195-9b194497d3ab.jpg.webp"
-],
-"source": "بي بي سي پښتو",
-"cat": "نړۍ",
-"link": "https://www.bbc.com/pashto/articles/cw0k6m620pg7o?at_medium=RSS&at_campaign=rss"
-},
 {
 "t": "2026-12-13T10:03:50.672206+00:00",
 "title": "حنفي له یوناما او نړیوالو بنسټونو د عیني واقعیتونو پر بنسټ د راپورونو غوښتنه وکړه",
@@ -7336,8 +7315,30 @@
 "source": "بي بي سي پښتو",
 "cat": "ټکنالوژي",
 "link": "https://www.bbc.com/pashto/articles/cr622x5qwed6o?at_medium=RSS&at_campaign=rss"
+},
+{
+"t": "2026-12-31T04:56:17.572986+00:00",
+"title": "اوزبېکستان له افغانستانه د غوښې غوښتنه وکړه",
+"summary": "د کرنې او مالدارۍ وزارت مرستیال د اوزبېکستان له پلاوي سره په لیدنه کې د دواړو لورو ترمنځ د مالدارۍ په برخه کې پر همکاریو خبرې کړې دي. اوزبېک استازو غوښتي چې افغانستان دې د غوښې د اړتیاو په پوره کولو کې ورسره مرسته وکړي.",
+"img": "https://shamshadnews.com/wp-content/uploads/2026/12/افغان-اوزبېک-همکاري.jpg",
+"imgs": [
+"https://shamshadnews.com/wp-content/uploads/2026/12/افغان-اوزبېک-همکاري.jpg"
+],
+"source": "شمشاد نیوز",
+"cat": "اقتصاد",
+"link": "https://shamshadnews.com/%d8%a7%d9%88%d8%b2%d8%a8%db%90%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d9%84%d9%87-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86%d9%87-%d8%af-%d8%ba%d9%88%da%9a%db%90-%d8%a7%da%93%d8%aa%db%8c%d8%a7/"
 }
 ],
-"first_seen": {},
-"last_post_ts": 1798644490.8608673
+"first_seen": {
+"https://shamshadnews.com/%d8%a7%d9%88%d8%b2%d8%a8%db%90%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d9%84%d9%87-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86%d9%87-%d8%af-%d8%ba%d9%88%da%9a%db%90-%d8%a7%da%93%d8%aa%db%8c%d8%a7/": 1798692967.635276
+},
+"last_post_ts": 1798692977.5729408,
+"fb_queue": [
+{
+"title": "اوزبېکستان له افغانستانه د غوښې غوښتنه وکړه",
+"summary": "د کرنې او مالدارۍ وزارت مرستیال د اوزبېکستان له پلاوي سره په لیدنه کې د دواړو لورو ترمنځ د مالدارۍ په برخه کې پر همکاریو خبرې کړې دي. اوزبېک استازو غوښتي چې افغانستان دې د غوښې د اړتیاو په پوره کولو کې ورسره مرسته وکړي.",
+"img": "https://shamshadnews.com/wp-content/uploads/2026/12/افغان-اوزبېک-همکاري.jpg",
+"source": "شمشاد نیوز"
+}
+]
 }
