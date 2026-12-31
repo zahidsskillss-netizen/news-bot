@@ -1145,9 +1145,10 @@
 "https://www.ariananews.af/ps/eu-says-womens-participation-essential-to-afghanistans-development/",
 "https://www.ariananews.af/ps/%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d8%b7%d8%a8-%d9%86%d8%ac%d9%88%d9%86%d9%88-%d9%be%d9%87-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%da%a9%db%90-%d8%af-%d9%85/",
 "https://www.ariananews.af/ps/%d8%af-%da%9a%da%81%d9%88-%d9%88%d9%86%da%89%d9%87-%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d9%be%d8%b1%d9%85%d8%ae%d8%aa%da%ab-%d9%84%d9%be%d8%a7%d8%b1%d9%87-%d8%a7%da%93/",
-"https://www.bbc.com/pashto/articles/cw4gg92ye8rxo?at_medium=RSS&at_campaign=rss"
+"https://www.bbc.com/pashto/articles/cw4gg92ye8rxo?at_medium=RSS&at_campaign=rss",
+"https://shamshadnews.com/%d9%84%d9%87-%d9%87%d8%b1%d8%a7%d8%aa%d9%87-%d8%af-%d8%b5%d8%a7%d8%af%d8%b1%d8%a7%d8%aa%d9%88-%da%a9%da%86%d9%87-%d8%af-%d8%aa%db%90%d8%b1-%da%a9%d8%a7%d9%84-%d9%be%d9%87-%d9%be%d8%b1%d8%aa%d9%84/"
 ],
-"last_run": "2026-12-31T08:58:47.903352+00:00",
+"last_run": "2026-12-31T09:04:33.149412+00:00",
 "titles": [
 [
 "امنیت",
@@ -7327,6 +7328,8 @@
 "link": "https://www.bbc.com/pashto/articles/cw4gg92ye8rxo?at_medium=RSS&at_campaign=rss"
 }
 ],
-"first_seen": {},
+"first_seen": {
+"https://shamshadnews.com/%d9%84%d9%87-%d9%87%d8%b1%d8%a7%d8%aa%d9%87-%d8%af-%d8%b5%d8%a7%d8%af%d8%b1%d8%a7%d8%aa%d9%88-%da%a9%da%86%d9%87-%d8%af-%d8%aa%db%90%d8%b1-%da%a9%d8%a7%d9%84-%d9%be%d9%87-%d9%be%d8%b1%d8%aa%d9%84/": 1798707765.3876545
+},
 "last_post_ts": 1798705817.9053855
 }
