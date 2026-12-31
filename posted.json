@@ -1144,7 +1144,7 @@
 "https://www.ariananews.af/ps/%d8%b4%da%a9%d8%a7%db%8c%d8%aa-%d9%85%d8%ad%d8%b5%d9%84%d8%a7%d9%86-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d8%af%d8%b1-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d8%b2-%d8%a7%d8%ac%d8%b1%d8%a7-%d9%86/",
 "https://www.ariananews.af/ps/eu-says-womens-participation-essential-to-afghanistans-development/"
 ],
-"last_run": "2026-12-31T07:02:49.397550+00:00",
+"last_run": "2026-12-31T07:06:54.030978+00:00",
 "titles": [
 [
 "دوحې",
@@ -7333,16 +7333,6 @@
 "link": "https://www.ariananews.af/ps/eu-says-womens-participation-essential-to-afghanistans-development/"
 }
 ],
-"first_seen": {
-"https://www.ariananews.af/ps/eu-says-womens-participation-essential-to-afghanistans-development/": 1798700555.8757818
-},
-"last_post_ts": 1798700569.3932688,
-"fb_queue": [
-{
-"title": "اروپايي ټولنه: د افغانستان پرمختګ لپاره د ښځو ونډه اړینه ده",
-"summary": "په افغانستان کې د اروپايي ټولنې شارژدافېر نیکولا بیلومو د نوي کال په پيغام کې د بشري حقونو، ټولنیز مشارکت او ثبات پر اهميت ټینګار کړی دی. نوموړي زیاته کړې چې د هېواد د پرمختګ او پراختیا لپاره د ښځو او نجونو حقونو ته ځانګړې پاملرنه اړینه ده.",
-"img": "https://www.ariananews.af/wp-content/uploads/2026/12/Bellomo.jpg",
-"source": "اریانا نیوز پښتو"
-}
-]
+"first_seen": {},
+"last_post_ts": 1798700569.3932688
 }
