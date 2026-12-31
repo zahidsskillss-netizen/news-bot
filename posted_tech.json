@@ -2107,9 +2107,12 @@
 "https://www.gsmarena.com/blurry_low_quality_images_of_the_motorola_razr_27_leak-news-76126.php",
 "https://www.gsmarena.com/vivo_t6_lites_launch_date_and_key_specs_revealed-news-76128.php",
 "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
-"https://www.engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk/"
+"https://www.engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk/",
+"https://www.gsmarena.com/honor_play_90_pro_makes_a_silent_debut_with_an_8300_mah_battery-news-76129.php"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.gsmarena.com/honor_play_90_pro_makes_a_silent_debut_with_an_8300_mah_battery-news-76129.php": 1798717520.8076115
+},
 "fb_queue": [
 {
 "title": "په کروم براوزر کې د سایټونو بندولو لارې",
@@ -8238,6 +8241,6 @@
 "link": "https://www.engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk/"
 }
 ],
-"last_run": "2026-12-31T11:41:01.284044+00:00",
+"last_run": "2026-12-31T11:45:46.978527+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
