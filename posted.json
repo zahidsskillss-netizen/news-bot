@@ -1156,7 +1156,7 @@
 "https://www.bbc.com/pashto/articles/cx988gn3l8pzo?at_medium=RSS&at_campaign=rss",
 "https://www.ariananews.af/ps/%d8%af-%d8%b3%d8%a7%db%8c%d8%a8%d8%b1%d9%8a-%da%ab%d9%88%d8%a7%da%9a%d9%88%d9%86%d9%88-%d9%84%d9%87-%da%a9%d8%a8%d9%84%d9%87-%da%9a%d8%a7%d9%8a%d9%8a-%d9%85%d8%a7%d9%84%d9%8a-%d8%a8%d9%86%d8%b3%d9%bc/"
 ],
-"last_run": "2026-12-31T11:54:39.551175+00:00",
+"last_run": "2026-12-31T11:58:41.352456+00:00",
 "titles": [
 [
 "آهن",
@@ -7347,9 +7347,6 @@
 "link": "https://www.bbc.com/pashto/articles/crvgg8jqp0jno?at_medium=RSS&at_campaign=rss"
 }
 ],
-"first_seen": {
-"https://www.bbc.com/pashto/articles/cx988gn3l8pzo?at_medium=RSS&at_campaign=rss": 1798717062.4490724,
-"https://www.ariananews.af/ps/%d8%af-%d8%b3%d8%a7%db%8c%d8%a8%d8%b1%d9%8a-%da%ab%d9%88%d8%a7%da%9a%d9%88%d9%86%d9%88-%d9%84%d9%87-%da%a9%d8%a8%d9%84%d9%87-%da%9a%d8%a7%d9%8a%d9%8a-%d9%85%d8%a7%d9%84%d9%8a-%d8%a8%d9%86%d8%b3%d9%bc/": 1798717303.4013624
-},
+"first_seen": {},
 "last_post_ts": 1798716812.0925694
 }
