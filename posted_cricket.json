@@ -2665,9 +2665,12 @@
 "https://www.crictracker.com/cricket-news/nzc-issues-clarification-after-video-of-devon-conway-and-nathan-smiths-strange-act-surfaces/",
 "https://www.wisden.com/cricket-news/south-africa-u19-quicks-tristan-luus-bayanda-majola-defend-63-in-extraordinary-first-class-fixture",
 "https://www.wisden.com/cricket-news/wisden-cricket-business-report-how-psl-changed-franchise-narrative",
-"https://www.wisden.com/series/australia-vs-new-zealand-m-202627/cricket-news/the-scoop-steve-smith-retirement-rumours-new-zealand-verge-history-jersey"
+"https://www.wisden.com/series/australia-vs-new-zealand-m-202627/cricket-news/the-scoop-steve-smith-retirement-rumours-new-zealand-verge-history-jersey",
+"https://www.crictracker.com/cricket-news/kane-williamson-set-to-receive-knighthood-in-new-zealands-2027-new-year-honours/"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.crictracker.com/cricket-news/kane-williamson-set-to-receive-knighthood-in-new-zealands-2027-new-year-honours/": 1798695681.8539734
+},
 "fb_queue": [
 {
 "title": "جیسوال د ویجی هزاره په ریکارډونو کې له پرتوي شاه سره یو ځای شو",
@@ -9159,7 +9162,7 @@
 "link": "https://www.crictracker.com/cricket-news/nzc-issues-clarification-after-video-of-devon-conway-and-nathan-smiths-strange-act-surfaces/"
 }
 ],
-"last_run": "2026-12-31T05:37:15.754304+00:00",
+"last_run": "2026-12-31T05:41:21.854720+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
