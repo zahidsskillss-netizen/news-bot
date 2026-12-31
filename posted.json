@@ -1141,31 +1141,11 @@
 "https://shamshadnews.com/%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d9%88-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%af-%da%a9%d8%a7%d9%86%d9%88%d9%86%d9%88-%d8%a7%d8%b3%d8%aa%d8%ae%d8%b1%d8%a7%d8%ac-%d8%a7%d9%88/",
 "https://shamshadnews.com/%d8%af-%d8%a7%d8%b7%d9%84%d8%a7%d8%b9%d8%a7%d8%aa%d9%88-%d8%a7%d9%88-%d9%81%d8%b1%d9%87%d9%86%da%ab-%d9%88%d8%b2%d8%a7%d8%b1%d8%aa-%d9%84%d9%87-%d8%aa%d9%88%d8%b1%db%8c%d8%b2%d9%85-%d8%a7%d9%88-%d9%87/",
 "https://shamshadnews.com/%d8%af-%d9%86%d9%88%d9%85%db%90%d8%b4-%d8%a7%d9%88%d8%b3%db%90%d8%af%d9%88%d9%86%da%a9%d9%8a-%d8%af-%d8%af%d8%b1%d9%85%d9%84%d9%86%db%90-%d9%84%d9%be%d8%a7%d8%b1%d9%87-%d9%84%d9%87-%db%b1%db%b2/",
-"https://www.ariananews.af/ps/%d8%b4%da%a9%d8%a7%db%8c%d8%aa-%d9%85%d8%ad%d8%b5%d9%84%d8%a7%d9%86-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d8%af%d8%b1-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d8%b2-%d8%a7%d8%ac%d8%b1%d8%a7-%d9%86/"
+"https://www.ariananews.af/ps/%d8%b4%da%a9%d8%a7%db%8c%d8%aa-%d9%85%d8%ad%d8%b5%d9%84%d8%a7%d9%86-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d8%af%d8%b1-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d8%b2-%d8%a7%d8%ac%d8%b1%d8%a7-%d9%86/",
+"https://www.ariananews.af/ps/eu-says-womens-participation-essential-to-afghanistans-development/"
 ],
-"last_run": "2026-12-31T06:58:36.726418+00:00",
+"last_run": "2026-12-31T07:02:49.397550+00:00",
 "titles": [
-[
-"افغانستان",
-"اوزبکستان",
-"با",
-"بر",
-"تأکید",
-"جمهور",
-"دوجانبه",
-"دیدار",
-"رئیس",
-"روابط",
-"سفیر",
-"گسترش"
-],
-[
-"ازبکستان",
-"افغان",
-"سفیر",
-"لیدنه",
-"ولسمشر"
-],
 [
 "دوحې",
 "سیمه",
@@ -5366,21 +5346,28 @@
 "مزلونه",
 "نومېش",
 "کوو"
+],
+[
+"Afghanistan",
+"EU",
+"development",
+"essential",
+"participation",
+"says",
+"women"
+],
+[
+"اروپايي",
+"افغانستان",
+"اړینه",
+"ده",
+"ونډه",
+"ټولنه",
+"پرمختګ",
+"ښځو"
 ]
 ],
 "log": [
-{
-"t": "2026-12-13T10:59:36.564757+00:00",
-"title": "د هرات والي او ترکي قونسل پر اقتصادي اړیکو غږېدلي",
-"summary": "د هرات والي نور احمد اسلام‌جار په دغه ولایت کې د ترکي له سرکنسول تزجان اوغلو سره لیدلي دي. په دې ناسته کې دواړو لورو د سوداګرۍ پیاوړتیا، د هرات له اقتصادي وړتیاوو پر استفادې او پراختیایي پروژو خبرې کړې دي.",
-"img": "https://www.ariananews.af/wp-content/uploads/2026/10/Herat-governor-office.jpg",
-"imgs": [
-"https://www.ariananews.af/wp-content/uploads/2026/10/Herat-governor-office.jpg"
-],
-"source": "اریانا نیوز پښتو",
-"cat": "سیاست",
-"link": "https://www.ariananews.af/ps/%d9%88%d8%a7%d9%84%db%8c-%d9%87%d8%b1%d8%a7%d8%aa-%d8%a8%d8%a7-%d8%ac%d9%86%d8%b1%d8%a7%d9%84-%d9%82%d9%88%d9%86%d8%b3%d9%84-%d8%aa%d8%b1%da%a9%db%8c%d9%87-%d8%af%d8%b1%d8%a8%d8%a7%d8%b1%d9%87-%da%af/"
-},
 {
 "t": "2026-12-13T11:23:50.753459+00:00",
 "title": "په اته ولایتونو کې د پولیو واکسین کمپاین پیل",
@@ -7332,10 +7319,30 @@
 "source": "شمشاد نیوز",
 "cat": "روغتیا",
 "link": "https://shamshadnews.com/%d8%af-%d9%86%d9%88%d9%85%db%90%d8%b4-%d8%a7%d9%88%d8%b3%db%90%d8%af%d9%88%d9%86%da%a9%d9%8a-%d8%af-%d8%af%d8%b1%d9%85%d9%84%d9%86%db%90-%d9%84%d9%be%d8%a7%d8%b1%d9%87-%d9%84%d9%87-%db%b1%db%b2/"
+},
+{
+"t": "2026-12-31T07:02:49.393310+00:00",
+"title": "اروپايي ټولنه: د افغانستان پرمختګ لپاره د ښځو ونډه اړینه ده",
+"summary": "په افغانستان کې د اروپايي ټولنې شارژدافېر نیکولا بیلومو د نوي کال په پيغام کې د بشري حقونو، ټولنیز مشارکت او ثبات پر اهميت ټینګار کړی دی. نوموړي زیاته کړې چې د هېواد د پرمختګ او پراختیا لپاره د ښځو او نجونو حقونو ته ځانګړې پاملرنه اړینه ده.",
+"img": "https://www.ariananews.af/wp-content/uploads/2026/12/Bellomo.jpg",
+"imgs": [
+"https://www.ariananews.af/wp-content/uploads/2026/12/Bellomo.jpg"
+],
+"source": "اریانا نیوز پښتو",
+"cat": "نړۍ",
+"link": "https://www.ariananews.af/ps/eu-says-womens-participation-essential-to-afghanistans-development/"
 }
 ],
 "first_seen": {
-"https://www.ariananews.af/ps/%d8%b4%da%a9%d8%a7%db%8c%d8%aa-%d9%85%d8%ad%d8%b5%d9%84%d8%a7%d9%86-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d8%af%d8%b1-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d8%b2-%d8%a7%d8%ac%d8%b1%d8%a7-%d9%86/": 1798700307.9319067
+"https://www.ariananews.af/ps/eu-says-womens-participation-essential-to-afghanistans-development/": 1798700555.8757818
 },
-"last_post_ts": 1798698100.1327522
+"last_post_ts": 1798700569.3932688,
+"fb_queue": [
+{
+"title": "اروپايي ټولنه: د افغانستان پرمختګ لپاره د ښځو ونډه اړینه ده",
+"summary": "په افغانستان کې د اروپايي ټولنې شارژدافېر نیکولا بیلومو د نوي کال په پيغام کې د بشري حقونو، ټولنیز مشارکت او ثبات پر اهميت ټینګار کړی دی. نوموړي زیاته کړې چې د هېواد د پرمختګ او پراختیا لپاره د ښځو او نجونو حقونو ته ځانګړې پاملرنه اړینه ده.",
+"img": "https://www.ariananews.af/wp-content/uploads/2026/12/Bellomo.jpg",
+"source": "اریانا نیوز پښتو"
+}
+]
 }
