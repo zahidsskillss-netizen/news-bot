@@ -1142,29 +1142,11 @@
 "https://shamshadnews.com/%d8%af-%d8%a7%d8%b7%d9%84%d8%a7%d8%b9%d8%a7%d8%aa%d9%88-%d8%a7%d9%88-%d9%81%d8%b1%d9%87%d9%86%da%ab-%d9%88%d8%b2%d8%a7%d8%b1%d8%aa-%d9%84%d9%87-%d8%aa%d9%88%d8%b1%db%8c%d8%b2%d9%85-%d8%a7%d9%88-%d9%87/",
 "https://shamshadnews.com/%d8%af-%d9%86%d9%88%d9%85%db%90%d8%b4-%d8%a7%d9%88%d8%b3%db%90%d8%af%d9%88%d9%86%da%a9%d9%8a-%d8%af-%d8%af%d8%b1%d9%85%d9%84%d9%86%db%90-%d9%84%d9%be%d8%a7%d8%b1%d9%87-%d9%84%d9%87-%db%b1%db%b2/",
 "https://www.ariananews.af/ps/%d8%b4%da%a9%d8%a7%db%8c%d8%aa-%d9%85%d8%ad%d8%b5%d9%84%d8%a7%d9%86-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d8%af%d8%b1-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d8%b2-%d8%a7%d8%ac%d8%b1%d8%a7-%d9%86/",
-"https://www.ariananews.af/ps/eu-says-womens-participation-essential-to-afghanistans-development/"
+"https://www.ariananews.af/ps/eu-says-womens-participation-essential-to-afghanistans-development/",
+"https://www.ariananews.af/ps/%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d8%b7%d8%a8-%d9%86%d8%ac%d9%88%d9%86%d9%88-%d9%be%d9%87-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%da%a9%db%90-%d8%af-%d9%85/"
 ],
-"last_run": "2026-12-31T07:19:02.324509+00:00",
+"last_run": "2026-12-31T07:23:34.285254+00:00",
 "titles": [
-[
-"دوحې",
-"سیمه",
-"غوښتنه",
-"فورم",
-"همکارۍ",
-"کمولو",
-"کړکېچونو",
-"ییزې"
-],
-[
-"دوحې",
-"سیمه",
-"غونډه",
-"غوښتنه",
-"همکارۍ",
-"وشوه",
-"ییزې"
-],
 [
 "آبه",
 "از",
@@ -5365,22 +5347,28 @@
 "ټولنه",
 "پرمختګ",
 "ښځو"
+],
+[
+"افغانستان",
+"اندېښنه",
+"حکم",
+"طب",
+"محکمې",
+"نجونو",
+"وښوده",
+"پاکستان",
+"پلي",
+"کېدا"
+],
+[
+"افغان",
+"اندېښنه",
+"طب",
+"نجونو",
+"پاکستان"
 ]
 ],
 "log": [
-{
-"t": "2026-12-13T11:23:50.753459+00:00",
-"title": "په اته ولایتونو کې د پولیو واکسین کمپاین پیل",
-"summary": "د هېواد په اته ولایتونو کې د ماشومانو د فلج ضد واکسین کمپاین پیلېږي. دغه پروسه به د سې‌شنبې په ورځ په کندهار، هلمند، زابل او روزګان کې هم عملي شي.",
-"img": "https://www.ariananews.af/wp-content/uploads/2023/05/Polio-1000x600.png",
-"imgs": [
-"https://www.ariananews.af/wp-content/uploads/2023/05/Polio-1000x600.png",
-"https://www.ariananews.af/wp-content/uploads/2023/05/Polio.png"
-],
-"source": "اریانا نیوز پښتو",
-"cat": "روغتیا",
-"link": "https://www.ariananews.af/ps/%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d9%be%d9%87-%d8%a7%d8%aa%d9%87-%d9%88%d9%84%d8%a7%db%8c%d8%aa%d9%88%d9%86%d9%88-%da%a9%db%90-%d8%af-%da%ab%d9%88%d8%b2%da%bc-%d9%88%d8%a7/"
-},
 {
 "t": "2026-12-13T11:47:33.761099+00:00",
 "title": "په کابل کې د ۵۰ زره لمونځ‌کوونکو په ظرفیت یو لوی جومات جوړېږي",
@@ -7331,10 +7319,30 @@
 "source": "اریانا نیوز پښتو",
 "cat": "نړۍ",
 "link": "https://www.ariananews.af/ps/eu-says-womens-participation-essential-to-afghanistans-development/"
+},
+{
+"t": "2026-12-31T07:23:34.281667+00:00",
+"title": "په پاکستان کې د افغان طب نجونو اندېښنه",
+"summary": "د افغان طب یو شمېر نجونې په پاکستان کې د محکمې د پرېکړې په نه پلي کېدو اندېښنه څرګندوي. هغوی وايي چې د محکمې له پرېکړې وروسته هم تر اوسه د لومړي کال په ازموینو کې د ګډون لپاره نوم‌لیکنه نه ده شوې.",
+"img": "https://www.ariananews.af/wp-content/uploads/2026/12/Lahore.jpg",
+"imgs": [
+"https://www.ariananews.af/wp-content/uploads/2026/12/Lahore.jpg"
+],
+"source": "اریانا نیوز پښتو",
+"cat": "ټولنه",
+"link": "https://www.ariananews.af/ps/%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d8%b7%d8%a8-%d9%86%d8%ac%d9%88%d9%86%d9%88-%d9%be%d9%87-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%da%a9%db%90-%d8%af-%d9%85/"
 }
 ],
 "first_seen": {
 "https://www.ariananews.af/ps/%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d8%b7%d8%a8-%d9%86%d8%ac%d9%88%d9%86%d9%88-%d9%be%d9%87-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%da%a9%db%90-%d8%af-%d9%85/": 1798701058.125696
 },
-"last_post_ts": 1798700569.3932688
+"last_post_ts": 1798701814.2816255,
+"fb_queue": [
+{
+"title": "په پاکستان کې د افغان طب نجونو اندېښنه",
+"summary": "د افغان طب یو شمېر نجونې په پاکستان کې د محکمې د پرېکړې په نه پلي کېدو اندېښنه څرګندوي. هغوی وايي چې د محکمې له پرېکړې وروسته هم تر اوسه د لومړي کال په ازموینو کې د ګډون لپاره نوم‌لیکنه نه ده شوې.",
+"img": "https://www.ariananews.af/wp-content/uploads/2026/12/Lahore.jpg",
+"source": "اریانا نیوز پښتو"
+}
+]
 }
