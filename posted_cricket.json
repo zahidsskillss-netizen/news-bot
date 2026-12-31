@@ -2712,9 +2712,12 @@
 "https://www.crictracker.com/cricket-appeal/3-captains-who-retired-from-international-cricket-in-2026-1122/",
 "https://www.cricinfo.com/ci/content/story/1569832.html?ex_cid=OTC-RSS",
 "https://www.crictracker.com/cricket-opinion/will-ipl-2027-be-virat-kohlis-last-season/",
-"https://www.cricinfo.com/ci/content/story/1569905.html?ex_cid=OTC-RSS"
+"https://www.cricinfo.com/ci/content/story/1569905.html?ex_cid=OTC-RSS",
+"https://www.crictracker.com/cricket-news/kkr-captain-ben-stokes-delivers-match-winning-performance-in-bbl/"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.crictracker.com/cricket-news/kkr-captain-ben-stokes-delivers-match-winning-performance-in-bbl/": 1798721470.289154
+},
 "fb_queue": [
 {
 "title": "صاحبزاده فرحان په T20 کې لومړی مقام ترلاسه کړ",
@@ -9209,7 +9212,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1569905.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-31T12:47:04.703692+00:00",
+"last_run": "2026-12-31T12:52:29.771318+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
