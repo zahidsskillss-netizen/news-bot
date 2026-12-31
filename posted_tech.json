@@ -2104,9 +2104,7 @@
 "https://www.bbc.com/pashto/articles/cqe88y8pg5klo?at_medium=RSS&at_campaign=rss",
 "https://www.ariananews.af/ps/eu-says-womens-participation-essential-to-afghanistans-development/"
 ],
-"first_seen": {
-"https://www.ariananews.af/ps/eu-says-womens-participation-essential-to-afghanistans-development/": 1798700599.520348
-},
+"first_seen": {},
 "fb_queue": [
 {
 "title": "سامسنګ غوږۍ د اوریدو آلاتو په توګه کار کوي",
@@ -8235,6 +8233,6 @@
 "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
 }
 ],
-"last_run": "2026-12-31T07:03:30.162788+00:00",
+"last_run": "2026-12-31T07:07:28.826253+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
