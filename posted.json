@@ -1150,35 +1150,11 @@
 "https://www.ariananews.af/ps/%d8%b9%d8%b6%d9%88-%da%a9%d8%a7%d9%86%da%af%d8%b1%d8%b3-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af%d8%b1-%d9%be%d9%86%d8%ac-%d8%b3%d8%a7%d9%84/",
 "https://www.ariananews.af/ps/%d8%af-%d8%a7%d8%b3%d9%84%d8%a7%d9%85%d9%8a-%d8%a7%d9%85%d8%a7%d8%b1%d8%aa-%d8%b1%d9%87%d8%a8%d8%b1-%d8%af-%d8%a7%d9%85%d9%86%db%8c%d8%aa%d9%8a-%da%81%d9%88%d8%a7%da%a9%d9%88%d9%86%d9%88-%d9%be%d8%b1/",
 "https://shamshadnews.com/%d8%af-%da%a9%d8%a7%d8%a8%d9%84-%d8%ac%d9%84%d8%a7%d9%84-%d8%a7%d8%a8%d8%a7%d8%af-%d8%b3%da%93%da%a9-%d8%af%d9%88%db%8c%d9%85-%d9%84%db%8c%d9%86-%db%8c%d9%88%d9%87-%d8%a8%d8%b1%d8%ae%d9%87/",
-"https://www.ariananews.af/ps/%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d9%be%d9%87-%d9%be%d9%86%da%81%d9%87-%da%a9%d9%84%d9%88%d9%86%d9%88-%da%a9%db%90-%d9%be%d8%b1%d9%85%d8%ae%d8%aa%da%ab-%da%a9%da%93%db%8c-%d8%af/"
+"https://www.ariananews.af/ps/%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d9%be%d9%87-%d9%be%d9%86%da%81%d9%87-%da%a9%d9%84%d9%88%d9%86%d9%88-%da%a9%db%90-%d9%be%d8%b1%d9%85%d8%ae%d8%aa%da%ab-%da%a9%da%93%db%8c-%d8%af/",
+"https://www.bbc.com/pashto/articles/c60qqn5w023go?at_medium=RSS&at_campaign=rss"
 ],
-"last_run": "2026-12-31T10:56:11.288870+00:00",
+"last_run": "2026-12-31T11:01:12.766331+00:00",
 "titles": [
-[
-"ادامه",
-"افغانستان",
-"بر",
-"برای",
-"تأمین",
-"تأکید",
-"تلاش",
-"ثبات",
-"در",
-"صلح",
-"قطر",
-"ها",
-"کرد"
-],
-[
-"افغانستان",
-"ثبات",
-"دوامداره",
-"قطر",
-"هلو",
-"وکړ",
-"ټینګار",
-"ځلو"
-],
 [
 "برید",
 "تورونو",
@@ -5379,21 +5355,28 @@
 "چټک",
 "کابل",
 "کار"
+],
+[
+"اوښتو",
+"بس",
+"ترکیه",
+"سیلانیانو",
+"مړه",
+"پېښه",
+"کسان",
+"یوه",
+"۲۳"
+],
+[
+"بس",
+"ترکیه",
+"حادثې",
+"سیلانیان",
+"ووژل",
+"۲۳"
 ]
 ],
 "log": [
-{
-"t": "2026-12-14T06:07:56.481640+00:00",
-"title": "سعودي عربستان ته د افغان لوړپوړي پلاوي سفر",
-"summary": "د مالیې وزیر ملا محمد ناصر اخوند په مشرۍ یو افغان پلاوی د شنبې په ورځ په رسمي سفر سعودي عربستان ته ورسېد. دا پلاوی به هلته د اقتصادي کمېټې د راتلونکو غونډو په تړاو له سعودي چارواکو سره خبرې وکړي.",
-"img": "https://shamshadnews.com/wp-content/uploads/2026/12/مالیې-وزارت.jpg",
-"imgs": [
-"https://shamshadnews.com/wp-content/uploads/2026/12/مالیې-وزارت.jpg"
-],
-"source": "شمشاد نیوز",
-"cat": "سیاست",
-"link": "https://shamshadnews.com/%d8%af-%d9%85%d8%a7%d9%84%db%8c%db%90-%d9%88%d8%b2%db%8c%d8%b1-%d9%be%d9%87-%d9%85%d8%b4%d8%b1%db%8d%d8%8c-%d9%84%d9%88%da%93-%d9%be%d9%88%da%93%db%8c-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d9%be%d9%84%d8%a7/"
-},
 {
 "t": "2026-12-14T06:28:15.222441+00:00",
 "title": "بهر مېشتو افغان شخصیتونو له افغان چارواکو سره لیدلي",
@@ -7348,8 +7331,34 @@
 "source": "شمشاد نیوز",
 "cat": "اقتصاد",
 "link": "https://shamshadnews.com/%d8%af-%da%a9%d8%a7%d8%a8%d9%84-%d8%ac%d9%84%d8%a7%d9%84-%d8%a7%d8%a8%d8%a7%d8%af-%d8%b3%da%93%da%a9-%d8%af%d9%88%db%8c%d9%85-%d9%84%db%8c%d9%86-%db%8c%d9%88%d9%87-%d8%a8%d8%b1%d8%ae%d9%87/"
+},
+{
+"t": "2026-12-31T11:01:12.760960+00:00",
+"title": "ترکیه کې د بس حادثې ۲۳ سیلانیان ووژل",
+"summary": "د ترکیې په ختیځ ارزروم ولایت کې د سیلانیانو یوه بس د اوښتو له امله لږترلږه ۲۳ کسان مړه او ۲۵ نور ټپیان شول. د دغه هېواد د کورنیو چارو وزارت چارواکو د پېښې پثییدل تایید کړي دي.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/9f39/live/eabe39e0-04df-11f2-8a76-153b45d63ab9.jpg",
+"imgs": [
+"https://ichef.bbci.co.uk/news/1200/branded_pashto/9f39/live/eabe39e0-04df-11f2-8a76-153b45d63ab9.jpg",
+"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/9f39/live/eabe39e0-04df-11f2-8a76-153b45d63ab9.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/2284/live/20487450-04f3-11f2-83aa-1be806eb3ef7.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/dd2f/live/c57f62c0-0463-11f2-b462-6bbda1ac84cb.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/3676/live/6c74ea80-ff89-11f1-9fa0-6d7365de9e4a.jpg.webp"
+],
+"source": "بي بي سي پښتو",
+"cat": "نړۍ",
+"link": "https://www.bbc.com/pashto/articles/c60qqn5w023go?at_medium=RSS&at_campaign=rss"
 }
 ],
-"first_seen": {},
-"last_post_ts": 1798712118.9191198
+"first_seen": {
+"https://www.bbc.com/pashto/articles/c60qqn5w023go?at_medium=RSS&at_campaign=rss": 1798714810.013936
+},
+"last_post_ts": 1798714872.7609222,
+"fb_queue": [
+{
+"title": "ترکیه کې د بس حادثې ۲۳ سیلانیان ووژل",
+"summary": "د ترکیې په ختیځ ارزروم ولایت کې د سیلانیانو یوه بس د اوښتو له امله لږترلږه ۲۳ کسان مړه او ۲۵ نور ټپیان شول. د دغه هېواد د کورنیو چارو وزارت چارواکو د پېښې پثییدل تایید کړي دي.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/9f39/live/eabe39e0-04df-11f2-8a76-153b45d63ab9.jpg",
+"source": "بي بي سي پښتو"
+}
+]
 }
