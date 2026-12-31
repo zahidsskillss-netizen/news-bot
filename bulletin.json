@@ -2,129 +2,77 @@
  "offset": 68976453,
  "owner": 440243088,
  "current": {
-  "id": "20261230-1804",
-  "slot": "evening",
-  "label": "ماښامني",
-  "created": 1798637672.2875023,
+  "id": "20261231-1202",
+  "slot": "noon",
+  "label": "غرمني",
+  "created": 1798702351.8403068,
   "segs": [
    {
-    "title": "په ۲۰۲۷ کال کې د سایبري بریدونو د زیاتېدو اندېښنې",
-    "summary": "تېر کال په بېلابېلو هېوادونو کې پر دولتي ادارو او مالي بنسټونو ګڼ سایبري بریدونه وشول. د مصنوعي ځیرکتیا په پرمختګ سره کارپوهان خبرداری ورکوي چې راتلونکي کال کې به دا ګواښونه لا نور هم خطرناک شي.",
-    "script": "السلام علیکم! د بصرام ټي وي ماښامني خبرونو ته ښه راغلاست. نن ۳۰ دسمبر ۲۰۲۶ ده. لومړی خبر: د «بصرام ټي وي» قدرمنو لیدونکو، سلامونه!\n\nتېر کال په بېلابېلو هېوادونو کې پر دولتي ادارو او مالي بنسټونو ګڼ سایبري بریدونه وشول. د مصنوعي ځیرکتیا په چټک پرمختګ سره، کارپوهان خبرداری ورکوي چې په ۲۰۲۷ کال کې به دا ګواښونه نور هم زیات او خطرناک شي.",
-    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/dc02/live/60e1b390-fa09-11f1-9bd3-41cc38a77406.jpg",
+    "title": "په پاکستان کې د افغان طب نجونو اندېښنه",
+    "summary": "د افغان طب یو شمېر نجونې په پاکستان کې د محکمې د پرېکړې په نه پلي کېدو اندېښنه څرګندوي. هغوی وايي چې د محکمې له پرېکړې وروسته هم تر اوسه د لومړي کال په ازموینو کې د ګډون لپاره نوم‌لیکنه نه ده شوې.",
+    "script": "السلام علیکم! د بصرام ټي وي غرمني خبرونو ته ښه راغلاست. نن ۳۱ دسمبر ۲۰۲۶ ده. لومړی خبر: په پاکستان کې یو شمېر افغان د طب نجونې د محکمې د پرېکړې نه پلي کېدو اندېښمنې کړې دي. هغوی وايي، تر هغه وروسته هم چې محکمې د دوی په پلوۍ پرېکړه کړې، تر اوسه د لومړي کال په ازموینو کې د ګډون لپاره نوم‌لیکنه نه ده شوې.",
+    "img": "https://www.ariananews.af/wp-content/uploads/2026/12/Lahore.jpg",
     "imgs": [
-     "https://ichef.bbci.co.uk/news/1200/branded_pashto/dc02/live/60e1b390-fa09-11f1-9bd3-41cc38a77406.jpg",
-     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/dc02/live/60e1b390-fa09-11f1-9bd3-41cc38a77406.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/3676/live/6c74ea80-ff89-11f1-9fa0-6d7365de9e4a.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/97c8/live/fa7c8af0-041f-11f2-857b-116d6e26972c.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/47cd/live/2d37aaa0-0395-11f2-b462-6bbda1ac84cb.jpg.webp"
+     "https://www.ariananews.af/wp-content/uploads/2026/12/Lahore.jpg"
     ],
-    "link": "https://www.bbc.com/pashto/articles/cqe88y8pg5klo?at_medium=RSS&at_campaign=rss",
-    "source": "بي بي سي پښتو",
-    "cat": "ټکنالوژي"
-   },
-   {
-    "title": "د جلال‌اباد هوايي ډګر د پراختیا نیټه څرګنده شوه",
-    "summary": "د ترانسپورټ وزارت چارواکو ویلي چې د جلال‌اباد هوايي ډګر د پراختیايي کارونو لړۍ به په ۱۴۰۶ لمریز کال کې پیل شي. د دغه هوايي ډګر په جوړولو او پراخولو سره به په سیمه کې د ترانسپورټي اسانتیاوو په برخه کې پرمختګ وشي.",
-    "script": "د ترانسپورټ وزارت چارواکو ویلي، چې د جلال‌اباد هوايي ډګر د پراختیايي کارونو لړۍ به په ۱۴۰۶ لمریز کال کې پیل شي. د دغه هوايي ډګر په جوړولو او پراخولو سره به په سیمه کې، د ترانسپورټي اسانتیاوو په برخه کې لوی پرمختګ وشي.",
-    "img": "https://shamshadnews.com/wp-content/uploads/2026/12/ننګرهار-هوايي-ډګر.jpg",
-    "imgs": [
-     "https://shamshadnews.com/wp-content/uploads/2026/12/ننګرهار-هوايي-ډګر.jpg"
-    ],
-    "link": "https://shamshadnews.com/%d9%bc%d8%b1%d8%a7%d9%86%d8%b3%d9%be%d9%88%d8%b1%d9%bc-%d9%88%d8%b2%d8%a7%d8%b1%d8%aa-%d8%af-%d8%ac%d9%84%d8%a7%d9%84-%d8%a7%d8%a8%d8%a7%d8%af-%d9%87%d9%88%d8%a7%d9%8a%d9%8a-%da%89%da%ab%d8%b1-%d9%be/",
-    "source": "شمشاد نیوز",
-    "cat": "اقتصاد"
-   },
-   {
-    "title": "حیرتان کې د بار وړونکو موټرو لپاره نوې ترمینل جوړېږي",
-    "summary": "د ټرانسپورټ وزارت له لوري د بلخ په حیرتان دوراهي کې پر زر جریبه ځمکه د بار وړونکو موټرو لپاره د یو لوی او معیاري ترمینل جوړولو چارې پیل شوې. دغه پروژه چې له یوه خصوصي شرکت سره تړون شوې، ټاکل شوې په یوه کال کې بشپړه شي.",
-    "script": "د «بصرام ټي وي» قدرمنو لیدونکو، په بلخ کې د حیرتان په دوراهي کې د بار وړونکو موټرو لپاره د یو معیاري او لوی ترمینل جوړولو چارې پیل شوې. د ټرانسپورټ وزارت په خبره، دا ترمینل پر زر جریبه ځمکه جوړېږي، چې چارې به یې له یوه خصوصي شرکت سره تړون شوې دي او ټاکل شوې په یوه کال کې بشپړې شي.",
-    "img": "https://shamshadnews.com/wp-content/uploads/2026/12/حیرتان-ترمینل.jpg",
-    "imgs": [
-     "https://shamshadnews.com/wp-content/uploads/2026/12/حیرتان-ترمینل.jpg"
-    ],
-    "link": "https://shamshadnews.com/%d8%ad%db%8c%d8%b1%d8%aa%d8%a7%d9%86-%d8%af%d9%88%d8%b1%d8%a7%d9%87%d9%8a-%da%a9%db%90-%d8%af-%d8%a8%d8%a7%d8%b1-%d9%88%da%93%d9%88%d9%86%da%a9%d9%88-%d9%85%d9%88%d9%bc%d8%b1%d9%88-%d9%84%d9%be%d8%a7/",
-    "source": "شمشاد نیوز",
-    "cat": "اقتصاد"
-   },
-   {
-    "title": "په خیبر پښتونخوا کې د ولسمشر زرداري له لوري بېړنی حالت اعلان شو",
-    "summary": "د پاکستان ولسمشر اصف علي زرداري د مرکزي حکومت په مشوره او د اساسي قانون له مخې په خیبر پښتونخوا کې ګورنر راج نافذ کړ. د دغه اقدام له مخې، د سهیل اپرېدي په مشرۍ د تحریک انصاف محلي اداره له واکه لېرې او چارې والي ته وسپارل شوې. دغه پرېکړه د ۲۰۲۶ کال د اکتوبر په یوولسمه نېټه عملي شوې ده.",
-    "script": "د «بصرام ټي وي» خبر:\n\nد پاکستان ولسمشر اصف علي زرداري د اساسي قانون له مخې، په خیبر پښتونخوا کې ګورنر راج نافذ کړ. د دغه اقدام له مخې، د سهیل اپرېدي په مشرۍ محلي اداره له واکه لېرې او چارې والي ته وسپارل شوې. دا پرېکړه د ۲۰۲۶ کال د اکتوبر په یوولسمه نېټه شوې ده.",
-    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/3676/live/6c74ea80-ff89-11f1-9fa0-6d7365de9e4a.jpg",
-    "imgs": [
-     "https://ichef.bbci.co.uk/news/1200/branded_pashto/3676/live/6c74ea80-ff89-11f1-9fa0-6d7365de9e4a.jpg",
-     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/3676/live/6c74ea80-ff89-11f1-9fa0-6d7365de9e4a.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/ec98/live/14a62ac0-ff8a-11f1-9dfe-497ae87e6995.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/97c8/live/fa7c8af0-041f-11f2-857b-116d6e26972c.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/47cd/live/2d37aaa0-0395-11f2-b462-6bbda1ac84cb.jpg.webp"
-    ],
-    "link": "https://www.bbc.com/pashto/articles/c68jjypd0lr3o?at_medium=RSS&at_campaign=rss",
-    "source": "بي بي سي پښتو",
-    "cat": "سیاست"
-   },
-   {
-    "title": "د بشري مرستو په برخه کې د کویټ د سرې میاشتې ملاتړ",
-    "summary": "محمد شفیق خطیب د کویټ د سرې میاشتې له رییس سره په لیدنه کې د افغانانو لپاره د دغه هېواد د دوامداره بشري مرستو قدرداني کړې ده. همدارنګه، د کویټ سرې میاشتې ټولنه د افغانستان د بشري اړتیاوو د ارزونې لپاره بل شوې ده.",
-    "script": "د «بصرام ټي وي» قدرمنو لیدونکو، سلام! \nمحمد شفیق خطیب د کویټ د سرې میاشتې له رییس سره په لیدنه کې, د افغانانو لپاره د دغه هېواد د دوامداره بشري مرستو قدرداني وکړه. \nهمدارنګه, د کویټ سرې میاشتې ټولنه بلل شوې ترڅو په افغانستان کې بشري اړتیاوې وارزوي.",
-    "img": "https://www.ariananews.af/wp-content/uploads/2026/12/Afghanistan-Kuwait-1.jpg",
-    "imgs": [
-     "https://www.ariananews.af/wp-content/uploads/2026/12/Afghanistan-Kuwait-1.jpg"
-    ],
-    "link": "https://www.ariananews.af/ps/%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d8%a8%d8%b4%d8%b1%d9%8a-%d8%a7%da%93%d8%aa%db%8c%d8%a7%d9%88%d9%88-%d8%af-%d8%a7%d8%b1%d8%b2%d9%88%d9%86%db%90-%d9%84%d9%be%d8%a7/",
+    "link": "https://www.ariananews.af/ps/%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d8%b7%d8%a8-%d9%86%d8%ac%d9%88%d9%86%d9%88-%d9%be%d9%87-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%da%a9%db%90-%d8%af-%d9%85/",
     "source": "اریانا نیوز پښتو",
     "cat": "ټولنه"
    },
    {
-    "title": "افغانستان او تاجکستان ښايي له ۲۰۲۷ کال څخه یو بل ته خپل هوايي حریم پرانیزي",
-    "summary": "افغانستان او تاجکستان په دې غور کړی چې له ۲۰۲۷ زېږدیز کال وروسته د یو بل له فضا څخه د هوايي الوتنو لپاره ګټه پورته کړي. دا موضوع په دوشنبه ښار کې د تاجکستان د هوايي چلند د چارواکو او د طالبانو د ټرانسپورټ وزارت د مرستیال فتح‌الله منصور په لیدنه کې تر بحث لاندې راغلې ده. د تاجک چارواکو په خبره، دواړو لورو د خپلمنځي هوايي دهلېزونو پر کارولو خبرې اترې کړې دي.",
-    "script": "افغانستان او تاجکستان ښايي له ۲۰۲۷ زېږدیز کال څخه یو بل ته خپل هوايي حریم پرانیزي. \n\nد تاجکستان د هوايي چلند چارواکو او د طالبانو د ټرانسپورټ وزارت د مرستیال فتح‌الله منصور په لیدنه کې، چې په دوشنبه ښار کې شوې، پر دې موضوع خبرې شوې دي. دواړو لورو د خپلمنځي هوايي دهلېزونو پر کارولو هم بحث کړی دی.",
-    "img": "https://www.ariananews.af/wp-content/uploads/2026/12/Afghanistan-Tajikistan.jpg",
+    "title": "اروپايي ټولنه: د افغانستان پرمختګ لپاره د ښځو ونډه اړینه ده",
+    "summary": "په افغانستان کې د اروپايي ټولنې شارژدافېر نیکولا بیلومو د نوي کال په پيغام کې د بشري حقونو، ټولنیز مشارکت او ثبات پر اهميت ټینګار کړی دی. نوموړي زیاته کړې چې د هېواد د پرمختګ او پراختیا لپاره د ښځو او نجونو حقونو ته ځانګړې پاملرنه اړینه ده.",
+    "script": "په افغانستان کې د اروپايي ټولنې شارژدافېر نیکولا بیلومو د نوي کال په پیغام کې، د بشري حقونو او ټولنیز مشارکت ترڅنګ د ثبات پر اهمیت ټینګار کړی دی. نوموړي زیاته کړې، چې د هېواد د پرمختګ او پراختیا لپاره باید د ښځو او نجونو حقونو ته ځانګړې پاملرنه وشي.",
+    "img": "https://www.ariananews.af/wp-content/uploads/2026/12/Bellomo.jpg",
     "imgs": [
-     "https://www.ariananews.af/wp-content/uploads/2026/12/Afghanistan-Tajikistan.jpg"
+     "https://www.ariananews.af/wp-content/uploads/2026/12/Bellomo.jpg"
     ],
-    "link": "https://www.ariananews.af/ps/%d9%84%d9%87-%db%b2%db%b0%db%b2%db%b7%d8%b2-%da%a9%d8%a7%d9%84-%da%85%d8%ae%d9%87-%d8%a8%d9%87-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d9%88-%d8%aa%d8%a7%d8%ac%da%a9%d8%b3%d8%aa/",
+    "link": "https://www.ariananews.af/ps/eu-says-womens-participation-essential-to-afghanistans-development/",
     "source": "اریانا نیوز پښتو",
-    "cat": "سیاست"
+    "cat": "نړۍ"
    },
    {
-    "title": "د مړینې پر مهال د مغز فعالیت",
-    "summary": "د میشیګن پوهنتون د عصب‌پوهې څېړونکي جیمو بورجیګین د ځنکدن پر مهال د انسان د مغز په پروسو څېړنې کړې دي. د دوی وروستیو پایلو د پخوانیو ټولو اټکلونو خلاف نوي حقایق په ډاګه کړي دي.",
-    "script": "د میشیګن پوهنتون د عصب‌پوهې څېړونکي جیمو بورجیګین د ځنکدن پر مهال د انسان د مغز پر پروسو څېړنې کړې دي. د دوی وروستیو پایلو د پخوانیو ټولو اټکلونو خلاف نوي حقایق په ډاګه کړي دي.",
-    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/35ae/live/5b171b60-0398-11f2-b462-6bbda1ac84cb.jpg",
+    "title": "د نومېش اوسېدونکي: د درملنې لپاره اوږده مزلونه کوو",
+    "summary": "د دایکندي ولایت د نومېش ولسوالۍ اوسېدونکي وایي چې د روغتیايي اسانتیاوو د نشتوالي له امله د درملنې په موخه له ۱۲ تر ۱۴ ساعتونو پورې مزل کولو ته اړ کېږي. دوی له مسوولینو غوښتنه کوي چې په دې سیمه کې دې روغتیايي مرکزونه جوړ شي.",
+    "script": "د دایکندي ولایت د نومېش ولسوالۍ اوسېدونکي وايي، د روغتیايي اسانتیاوو د نشتوالي له امله د درملنې لپاره له دولسو تر څوارلسو ساعتونو پورې مزل کولو ته اړ کېږي. دوی له مسوولینو غوښتنه کوي چې په دې سیمه کې دې روغتیايي مرکزونه جوړ کړي.",
+    "img": "https://shamshadnews.com/wp-content/uploads/2026/12/نومېش.jpg",
     "imgs": [
-     "https://ichef.bbci.co.uk/news/1200/branded_pashto/35ae/live/5b171b60-0398-11f2-b462-6bbda1ac84cb.jpg",
-     "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/35ae/live/5b171b60-0398-11f2-b462-6bbda1ac84cb.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8b1e/live/3ca67a10-03af-11f2-83aa-1be806eb3ef7.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9cd1/live/0c798f80-03af-11f2-83aa-1be806eb3ef7.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fb25/live/bee331e0-03ae-11f2-83aa-1be806eb3ef7.jpg.webp"
+     "https://shamshadnews.com/wp-content/uploads/2026/12/نومېش.jpg"
     ],
-    "link": "https://www.bbc.com/pashto/watch/c8g44k2gqnn1o?at_medium=RSS&at_campaign=rss",
-    "source": "بي بي سي پښتو",
+    "link": "https://shamshadnews.com/%d8%af-%d9%86%d9%88%d9%85%db%90%d8%b4-%d8%a7%d9%88%d8%b3%db%90%d8%af%d9%88%d9%86%da%a9%d9%8a-%d8%af-%d8%af%d8%b1%d9%85%d9%84%d9%86%db%90-%d9%84%d9%be%d8%a7%d8%b1%d9%87-%d9%84%d9%87-%db%b1%db%b2/",
+    "source": "شمشاد نیوز",
     "cat": "روغتیا"
    },
    {
-    "title": "په پاکستان کې ګڼو افغانانو د جرمني د راستنېدو وړاندیز ومنه",
-    "summary": "جرمني اعلان کړی چې د ځینو افغان کډوالو د منلو ژمنې یې لغوه کړې دي. د دغه هېواد د پرېکړې له مخې، په پاکستان کې مېشتو لسګونو افغانانو هغو وړاندیزونو ته مثبت ځواب ویلی چې د خپلو کورنیو لګښتونو په بدل کې افغانستان ته د ستنېدو لپاره ورته شوي وو.",
-    "script": "جرمني د ځینو افغان کډوالو د منلو ژمنې لغوه کړې دي. د دې پرېکړې په تعقیب، په پاکستان کې مېشتو لسګونو افغانانو هغو وړاندیزونو ته مثبت ځواب ویلی، چې د کورنیو لګښتونو په بدل کې افغانستان ته د ستنېدو لپاره ورته شوي وو. دا وو د نن خبرونه. له موږ سره د ملګرتیا مننه، د الله په امان.",
-    "img": "https://www.ariananews.af/wp-content/uploads/2025/08/Germany.jpg",
+    "title": "په سمندري لارو کې زرګونه کسان مړه شوي",
+    "summary": "ملګرو ملتونو خبر ورکړی چې په روان کال کې د نړۍ په بېلابېلو بحري لارو کې زرګونه کسان مړه یا ورک شوي دي. د راپور له مخې، په اوسط ډول هره اوونۍ نږدې نوي کسان په دغو خطرناکو لارو کې خپل ژوند له لاسه ورکوي.",
+    "script": "ملګرو ملتونو خبر ورکړی چې په روان کال کې د نړۍ په بېلابېلو سمندري لارو کې زرګونه کسان مړه یا ورک شوي دي. د راپور له مخې، په اوسط ډول هره اوونۍ نږدې نوي کسان په دغو خطرناکو لارو کې خپل ژوند له لاسه ورکوي.",
+    "img": "https://www.ariananews.af/wp-content/uploads/2026/12/Boats.jpg",
     "imgs": [
-     "https://www.ariananews.af/wp-content/uploads/2025/08/Germany.jpg"
+     "https://www.ariananews.af/wp-content/uploads/2026/12/Boats.jpg"
     ],
-    "link": "https://www.ariananews.af/ps/%d8%af%d9%87%d9%87%d8%a7-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d8%af%d8%b1-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d9%be%db%8c%d8%b4%d9%86%d9%87%d8%a7%d8%af-%da%a9%d9%85%da%a9-%d8%a2%d9%84/",
+    "link": "https://www.ariananews.af/ps/%d9%be%d9%87-%db%b2%db%b0%db%b2%db%b6%d8%b2-%da%a9%d8%a7%d9%84-%da%a9%db%90-%d9%87%d8%b1%d9%87-%d8%a7%d9%88%d9%88%d9%86%db%8d-%d9%86%da%96%d8%af%db%90-%db%b9%db%b0-%da%a9%d8%b3%d8%a7%d9%86-%d9%be/",
     "source": "اریانا نیوز پښتو",
     "cat": "نړۍ"
+   },
+   {
+    "title": "اوزبېکستان له افغانستانه د غوښې غوښتنه وکړه",
+    "summary": "د کرنې او مالدارۍ وزارت مرستیال د اوزبېکستان له پلاوي سره په لیدنه کې د دواړو لورو ترمنځ د مالدارۍ په برخه کې پر همکاریو خبرې کړې دي. اوزبېک استازو غوښتي چې افغانستان دې د غوښې د اړتیاو په پوره کولو کې ورسره مرسته وکړي.",
+    "script": "اوزبېکستان له افغانستانه د غوښې د غوښتنې ترڅنګ د مالدارۍ په برخه کې د همکاریو غوښتنه کړې ده.\n\nد کرنې او مالدارۍ وزارت مرستیال د اوزبېکستان له پلاوي سره په لیدنه کې، د دواړو لورو ترمنځ پر همدغو همکاریو خبرې کړې دي. اوزبېک استازو ویلي، افغانستان دې د غوښې په برخه کې د دوی اړتیاوې پوره کړي. دا وو د نن خبرونه. له موږ سره د ملګرتیا مننه، د الله په امان.",
+    "img": "https://shamshadnews.com/wp-content/uploads/2026/12/افغان-اوزبېک-همکاري.jpg",
+    "imgs": [
+     "https://shamshadnews.com/wp-content/uploads/2026/12/افغان-اوزبېک-همکاري.jpg"
+    ],
+    "link": "https://shamshadnews.com/%d8%a7%d9%88%d8%b2%d8%a8%db%90%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d9%84%d9%87-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86%d9%87-%d8%af-%d8%ba%d9%88%da%9a%db%90-%d8%a7%da%93%d8%aa%db%8c%d8%a7/",
+    "source": "شمشاد نیوز",
+    "cat": "اقتصاد"
    }
   ],
   "voices": {},
-  "status": "done",
-  "redo": null,
-  "auto": true,
-  "render_started": 1798640119.9300382,
-  "video": "https://youtu.be/fYcDrg0M5BA"
+  "status": "waiting",
+  "redo": null
  },
  "done": [
-  "2026-12-24-evening",
   "2026-12-25-morning",
   "2026-12-25-noon",
   "2026-12-25-evening",
@@ -143,16 +91,12 @@
   "2026-12-30-morning",
   "2026-12-30-noon",
   "2026-12-30-evening",
-  "2026-12-31-morning"
+  "2026-12-31-morning",
+  "2026-12-31-noon"
  ],
  "yt_device": null,
  "yt_channel": "Bisram Tv",
  "used_links": [
-  "https://shamshadnews.com/%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%da%a9%db%90-%d8%af-%d8%a8%d8%b1%db%8c%d9%bc%d8%a7%d9%86%d9%88%d9%8a-%da%81%d9%88%d8%a7%da%a9%d9%88%d9%86%d9%88-%d8%af-%d8%ac%d9%86%da%ab%d9%8a/",
-  "https://shamshadnews.com/%d8%af-%d9%85%d9%84%da%ab%d8%b1%d9%88-%d9%85%d9%84%d8%aa%d9%88%d9%86%d9%88-%d9%be%d8%b1%d9%84%d9%87-%d9%be%d8%b3%db%90-%d8%ae%d8%a8%d8%b1%d8%af%d8%a7%d8%b1%db%8c-%d8%af-%da%a9%d8%a7%d8%a8%d9%84/",
-  "https://www.bbc.com/pashto/articles/cm4gn1z403vyo?at_medium=RSS&at_campaign=rss",
-  "https://www.bbc.com/pashto/articles/c6kgr50971gvo?at_medium=RSS&at_campaign=rss",
-  "https://shamshadnews.com/%db%b1%db%b9%db%b0-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d8%b4%d8%b1%da%a9%d8%aa%d9%88%d9%86%d9%87-%d9%84%d9%87-%d8%aa%d8%b1%da%a9%d9%85%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%da%ab%d8%a7%d8%b2%d9%88-%d9%be/",
   "https://shamshadnews.com/%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d8%a7%d9%88%d8%b2%d8%a8%db%90%da%a9-%d8%b3%d9%88%d8%af%d8%a7%da%ab%d8%b1%d9%88-%d8%af-%db%b4%db%b4-%d9%85%db%8c%d9%84%db%8c%d9%88%d9%86%d9%87-%da%89%d8%a7/",
   "https://shamshadnews.com/%d9%bc%d9%88%d9%84%da%ab%d9%bc%d9%88-%d9%88%d8%b2%d8%a7%d8%b1%d8%aa-%d8%af-%db%b2%db%b0-%d9%85%db%8c%d9%84%db%8c%d8%a7%d8%b1%d8%af%d9%87-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%db%8c%d9%88-%d9%be%d9%87-%d8%a7/",
   "https://www.ariananews.af/ps/%d9%be%d9%88%d8%aa%db%8c%d9%86-%d8%af%db%90-%d8%af-%d8%a7%d9%88%da%a9%d8%b1%d8%a7%db%8c%d9%86-%d8%ac%da%ab%da%93%d9%87-%d9%be%d8%a7%db%8c-%d8%aa%d9%87-%d9%88%d8%b1%d8%b3%d9%88%d9%8a-%d9%84%d9%88/",
@@ -267,6 +211,11 @@
   "https://www.ariananews.af/ps/%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d8%a8%d8%b4%d8%b1%d9%8a-%d8%a7%da%93%d8%aa%db%8c%d8%a7%d9%88%d9%88-%d8%af-%d8%a7%d8%b1%d8%b2%d9%88%d9%86%db%90-%d9%84%d9%be%d8%a7/",
   "https://www.ariananews.af/ps/%d9%84%d9%87-%db%b2%db%b0%db%b2%db%b7%d8%b2-%da%a9%d8%a7%d9%84-%da%85%d8%ae%d9%87-%d8%a8%d9%87-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d9%88-%d8%aa%d8%a7%d8%ac%da%a9%d8%b3%d8%aa/",
   "https://www.bbc.com/pashto/watch/c8g44k2gqnn1o?at_medium=RSS&at_campaign=rss",
-  "https://www.ariananews.af/ps/%d8%af%d9%87%d9%87%d8%a7-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d8%af%d8%b1-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d9%be%db%8c%d8%b4%d9%86%d9%87%d8%a7%d8%af-%da%a9%d9%85%da%a9-%d8%a2%d9%84/"
+  "https://www.ariananews.af/ps/%d8%af%d9%87%d9%87%d8%a7-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d8%af%d8%b1-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d9%be%db%8c%d8%b4%d9%86%d9%87%d8%a7%d8%af-%da%a9%d9%85%da%a9-%d8%a2%d9%84/",
+  "https://www.ariananews.af/ps/%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d8%b7%d8%a8-%d9%86%d8%ac%d9%88%d9%86%d9%88-%d9%be%d9%87-%d9%be%d8%a7%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%da%a9%db%90-%d8%af-%d9%85/",
+  "https://www.ariananews.af/ps/eu-says-womens-participation-essential-to-afghanistans-development/",
+  "https://shamshadnews.com/%d8%af-%d9%86%d9%88%d9%85%db%90%d8%b4-%d8%a7%d9%88%d8%b3%db%90%d8%af%d9%88%d9%86%da%a9%d9%8a-%d8%af-%d8%af%d8%b1%d9%85%d9%84%d9%86%db%90-%d9%84%d9%be%d8%a7%d8%b1%d9%87-%d9%84%d9%87-%db%b1%db%b2/",
+  "https://www.ariananews.af/ps/%d9%be%d9%87-%db%b2%db%b0%db%b2%db%b6%d8%b2-%da%a9%d8%a7%d9%84-%da%a9%db%90-%d9%87%d8%b1%d9%87-%d8%a7%d9%88%d9%88%d9%86%db%8d-%d9%86%da%96%d8%af%db%90-%db%b9%db%b0-%da%a9%d8%b3%d8%a7%d9%86-%d9%be/",
+  "https://shamshadnews.com/%d8%a7%d9%88%d8%b2%d8%a8%db%90%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d9%84%d9%87-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86%d9%87-%d8%af-%d8%ba%d9%88%da%9a%db%90-%d8%a7%da%93%d8%aa%db%8c%d8%a7/"
  ]
 }
