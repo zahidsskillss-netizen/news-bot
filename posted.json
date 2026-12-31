@@ -1154,7 +1154,7 @@
 "https://www.bbc.com/pashto/articles/c60qqn5w023go?at_medium=RSS&at_campaign=rss",
 "https://www.bbc.com/pashto/articles/crvgg8jqp0jno?at_medium=RSS&at_campaign=rss"
 ],
-"last_run": "2026-12-31T11:33:32.096108+00:00",
+"last_run": "2026-12-31T11:37:42.449392+00:00",
 "titles": [
 [
 "آهن",
@@ -7346,15 +7346,8 @@
 }
 ],
 "first_seen": {
-"https://www.bbc.com/pashto/articles/crvgg8jqp0jno?at_medium=RSS&at_campaign=rss": 1798716798.046816
+"https://www.bbc.com/pashto/articles/cx988gn3l8pzo?at_medium=RSS&at_campaign=rss": 1798717062.4490724,
+"https://www.ariananews.af/ps/pakistan-central-bank-says-financial-firms-may-suspend-online-services-due-to-cyber-risks/": 1798717062.4490724
 },
-"last_post_ts": 1798716812.0925694,
-"fb_queue": [
-{
-"title": "سودان کې د الجزیرې کامره‌وال ووژل شو",
-"summary": "د الجزیرې ټلوېزیون ویډیو اخیستونکی الطیب حسن د سودان په القضارف ښار کې د بې‌پیلوټه الوتکو په برید کې سخت ټپي شوی و او د خپلو ټپونو له امله یې ساه ورکړه. په یاد ښار کې د پرلپسې دویمې ورځې لپاره هم بې‌پیلوټه الوتکو بریدونه کړي دي.",
-"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/33ec/live/840fd0e0-04fe-11f2-83aa-1be806eb3ef7.png",
-"source": "بي بي سي پښتو"
-}
-]
+"last_post_ts": 1798716812.0925694
 }
