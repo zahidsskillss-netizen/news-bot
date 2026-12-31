@@ -2659,9 +2659,7 @@
 "https://www.cricinfo.com/ci/content/story/1568988.html?ex_cid=OTC-RSS",
 "https://www.cricinfo.com/ci/content/story/1569770.html?ex_cid=OTC-RSS"
 ],
-"first_seen": {
-"https://www.cricinfo.com/ci/content/story/1569770.html?ex_cid=OTC-RSS": 1798688827.7297544
-},
+"first_seen": {},
 "fb_queue": [
 {
 "title": "د سټیو واګ له لوري د ګیل او کمنز ستاینه",
@@ -9150,7 +9148,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1569770.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-31T03:47:25.067151+00:00",
+"last_run": "2026-12-31T03:51:39.297409+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
