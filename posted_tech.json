@@ -2124,7 +2124,6 @@
 "https://www.theverge.com/tech/1063368/art-2026-best": 1798722184.4201517,
 "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/": 1798722426.3406286,
 "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/": 1798723151.9964252,
-"https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy": 1798724141.8599284,
 "https://thenextweb.com/news/basecamp-data-breach-37signals-public-key": 1798728325.3266375,
 "https://thenextweb.com/news/china-alert-ai-hackers-company-bank-accounts": 1798728325.3266375,
 "https://9to5google.com/2026/12/31/the-one-kitchen-upgrade-that-can-help-your-new-years-water-habit-stick/": 1798728558.1308594,
@@ -2133,7 +2132,8 @@
 "https://thenextweb.com/news/data-centre-power-deals-xcel-nrg-unnamed-hyperscaler": 1798731961.930784,
 "https://www.engadget.com/2356528/hedy-lamarr-hollywood-actress-invented-wifi-bluetooth/": 1798732201.059096,
 "https://thenextweb.com/news/suleyman-ai-predictions-2027-rogue-agents-pause": 1798732688.7920375,
-"https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/": 1798732923.7386565
+"https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/": 1798732923.7386565,
+"https://thenextweb.com/news/naver-dunamu-deal-blocked-south-korea-upbit": 1798733163.1718066
 },
 "fb_queue": [
 {
@@ -8249,6 +8249,6 @@
 "link": "https://thenextweb.com/news/european-crew-capsule-esa-contest-three-companies"
 }
 ],
-"last_run": "2026-12-31T16:02:03.739338+00:00",
+"last_run": "2026-12-31T16:06:03.172334+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
