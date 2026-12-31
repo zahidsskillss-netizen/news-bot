@@ -1136,7 +1136,7 @@
 "https://shamshadnews.com/%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d9%88-%d8%aa%d8%a7%d8%ac%db%8c%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d9%87%d9%88%d8%a7%d9%8a%d9%8a-%d8%ad%d8%b1%db%8c%d9%85-%d8%af%d9%88/",
 "https://shamshadnews.com/%d8%a7%d9%88%d8%b2%d8%a8%db%90%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d9%84%d9%87-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86%d9%87-%d8%af-%d8%ba%d9%88%da%9a%db%90-%d8%a7%da%93%d8%aa%db%8c%d8%a7/"
 ],
-"last_run": "2026-12-31T04:56:17.578277+00:00",
+"last_run": "2026-12-31T05:00:25.598732+00:00",
 "titles": [
 [
 "اعدام",
@@ -7329,16 +7329,6 @@
 "link": "https://shamshadnews.com/%d8%a7%d9%88%d8%b2%d8%a8%db%90%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d9%84%d9%87-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86%d9%87-%d8%af-%d8%ba%d9%88%da%9a%db%90-%d8%a7%da%93%d8%aa%db%8c%d8%a7/"
 }
 ],
-"first_seen": {
-"https://shamshadnews.com/%d8%a7%d9%88%d8%b2%d8%a8%db%90%da%a9%d8%b3%d8%aa%d8%a7%d9%86-%d9%84%d9%87-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86%d9%87-%d8%af-%d8%ba%d9%88%da%9a%db%90-%d8%a7%da%93%d8%aa%db%8c%d8%a7/": 1798692967.635276
-},
-"last_post_ts": 1798692977.5729408,
-"fb_queue": [
-{
-"title": "اوزبېکستان له افغانستانه د غوښې غوښتنه وکړه",
-"summary": "د کرنې او مالدارۍ وزارت مرستیال د اوزبېکستان له پلاوي سره په لیدنه کې د دواړو لورو ترمنځ د مالدارۍ په برخه کې پر همکاریو خبرې کړې دي. اوزبېک استازو غوښتي چې افغانستان دې د غوښې د اړتیاو په پوره کولو کې ورسره مرسته وکړي.",
-"img": "https://shamshadnews.com/wp-content/uploads/2026/12/افغان-اوزبېک-همکاري.jpg",
-"source": "شمشاد نیوز"
-}
-]
+"first_seen": {},
+"last_post_ts": 1798692977.5729408
 }
