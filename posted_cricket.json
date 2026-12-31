@@ -2738,9 +2738,7 @@
 "https://www.cricinfo.com/ci/content/story/1569958.html?ex_cid=OTC-RSS",
 "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUzdack1wMnA1WF9XWjRYbGtYakduSnhfeEt4Tm82SUUwZnBZRW1sRUZGcElyX05ndDFyb1ctSnBTb200T1ZjS0Y0T09sUUtpcS1BZGxYRU9HX01zNWRoU3h0RlBuLTc0WXh4ZkozVjBsd3JQMzRmTXhHcTJKYVB3aHJUYUdCdGtUSE1FSkV6RWZpbXlRMzNvYjhCQVRSVU9QY25uN2llT1pOUXlKWm92LWhrMzLSAbwBQVVfeXFMTlpBelhuNjlmc2lQN1JfQUpvR0pneTBJRXhucUpnNlVvb216UlhvLXBpZ1NFMHZFRC1jaE00bVcxNmtPTElzWGM1Y0RCeW9zbXVEb3Rkc1Bxc2dHallqTzdXX3dnRXdFZWpqWWtUcGlmNlRMeVRPbGlnYWUxaU1qcEpEZ0pTN3BveGM0WnNJM1hxeU5ta2hQOHBQNmZweXUzVXFBWGktMnpZdnNYN1BWRHR4UjNzR3R0TzQyV04?oc=5"
 ],
-"first_seen": {
-"https://news.google.com/rss/articles/CBMitAFBVV95cUxNUzdack1wMnA1WF9XWjRYbGtYakduSnhfeEt4Tm82SUUwZnBZRW1sRUZGcElyX05ndDFyb1ctSnBTb200T1ZjS0Y0T09sUUtpcS1BZGxYRU9HX01zNWRoU3h0RlBuLTc0WXh4ZkozVjBsd3JQMzRmTXhHcTJKYVB3aHJUYUdCdGtUSE1FSkV6RWZpbXlRMzNvYjhCQVRSVU9QY25uN2llT1pOUXlKWm92LWhrMzLSAbwBQVVfeXFMTlpBelhuNjlmc2lQN1JfQUpvR0pneTBJRXhucUpnNlVvb216UlhvLXBpZ1NFMHZFRC1jaE00bVcxNmtPTElzWGM1Y0RCeW9zbXVEb3Rkc1Bxc2dHallqTzdXX3dnRXdFZWpqWWtUcGlmNlRMeVRPbGlnYWUxaU1qcEpEZ0pTN3BveGM0WnNJM1hxeU5ta2hQOHBQNmZweXUzVXFBWGktMnpZdnNYN1BWRHR4UjNzR3R0TzQyV04?oc=5": 1798741100.1320338
-},
+"first_seen": {},
 "fb_queue": [
 {
 "title": "د هند پر وړاندې لړۍ لپاره د نیتن لیون پر تګ غور",
@@ -9231,7 +9229,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1569958.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2026-12-31T18:18:20.132641+00:00",
+"last_run": "2026-12-31T18:22:30.133974+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
