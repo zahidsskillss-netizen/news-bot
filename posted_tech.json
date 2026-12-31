@@ -2121,8 +2121,6 @@
 "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/": 1798719012.153206,
 "https://www.gsmarena.com/best_sounding_smartphones_and_tablets_tested_2026-review-3018.php": 1798720460.4607325,
 "https://thenextweb.com/news/new-york-ai-safety-law-raise-act-starts": 1798720701.4369428,
-"https://thenextweb.com/news/trump-signs-chinese-car-ban-volvo-polestar": 1798720701.4369428,
-"https://thenextweb.com/news/why-ai-agents-need-real-time-data": 1798720701.4369428,
 "https://www.theverge.com/tech/1063368/art-2026-best": 1798722184.4201517,
 "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/": 1798722426.3406286,
 "https://thenextweb.com/news/woolworths-cyberattack-1-billion-lost-sales": 1798722426.3406286,
@@ -2130,8 +2128,8 @@
 "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/": 1798723151.9964252,
 "https://thenextweb.com/news/amodei-anthropic-security-top-priority-2027": 1798723644.3438895,
 "https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy": 1798724141.8599284,
-"https://www.gsmarena.com/honors_first_wide_foldable_will_debut_at_mwc_2027_with_arri_imaging-news-76132.php": 1798726109.6529286,
-"https://thenextweb.com/news/chinese-phone-brands-europe-market-share-memory-prices": 1798726590.9803557
+"https://thenextweb.com/news/basecamp-data-breach-37signals-public-key": 1798728325.3266375,
+"https://thenextweb.com/news/china-alert-ai-hackers-company-bank-accounts": 1798728325.3266375
 },
 "fb_queue": [
 {
@@ -8252,6 +8250,6 @@
 "link": "https://www.gsmarena.com/honors_first_wide_foldable_will_debut_at_mwc_2027_with_arri_imaging-news-76132.php"
 }
 ],
-"last_run": "2026-12-31T14:41:29.315092+00:00",
+"last_run": "2026-12-31T14:45:25.327010+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
