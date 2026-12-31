@@ -1147,7 +1147,7 @@
 "https://www.ariananews.af/ps/%d8%af-%da%9a%da%81%d9%88-%d9%88%d9%86%da%89%d9%87-%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d9%be%d8%b1%d9%85%d8%ae%d8%aa%da%ab-%d9%84%d9%be%d8%a7%d8%b1%d9%87-%d8%a7%da%93/",
 "https://www.bbc.com/pashto/articles/cw4gg92ye8rxo?at_medium=RSS&at_campaign=rss"
 ],
-"last_run": "2026-12-31T08:30:17.909982+00:00",
+"last_run": "2026-12-31T08:34:25.830395+00:00",
 "titles": [
 [
 "امنیت",
@@ -7327,16 +7327,6 @@
 "link": "https://www.bbc.com/pashto/articles/cw4gg92ye8rxo?at_medium=RSS&at_campaign=rss"
 }
 ],
-"first_seen": {
-"https://www.bbc.com/pashto/articles/cw4gg92ye8rxo?at_medium=RSS&at_campaign=rss": 1798705731.9961426
-},
-"last_post_ts": 1798705817.9053855,
-"fb_queue": [
-{
-"title": "پاکستان په افغانستان کې د ۱۶۳ بریدونو ادعا وکړه",
-"summary": "د پاکستان د اطلاعاتو او نشراتو وزارت د ۲۰۲۶ کال د امنیتي ارقامو په خپرولو سره ادعا کړې چې په یاد کال کې یې په افغانستان کې ۱۶۳ دقیق او هدفمند بریدونه کړي دي. د دغو چارواکو په خبره، په دغو بریدونو کې ۸۷۱ وسله‌وال وژل شوي دي.",
-"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/2284/live/20487450-04f3-11f2-83aa-1be806eb3ef7.jpg",
-"source": "بي بي سي پښتو"
-}
-]
+"first_seen": {},
+"last_post_ts": 1798705817.9053855
 }
