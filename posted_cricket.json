@@ -2678,7 +2678,10 @@
 "https://news.google.com/rss/articles/CBMid0FVX3lxTE1pRldfMXFYeGFmZzFhaUVMMlpQclJONFRWU0V4YkVTV0dGWVkxLXM2V3hZN0l4Y3lrYkpjcmFJRHdnel9KdGVWZzZic1Jhc2VYSFVBZXNXXzNjN0xCR05RYTRvZVUwS1pIc2VUMnNWZEFFYWJiYlI4?oc=5",
 "https://www.wisden.com/series/big-bash-league-2026-27/cricket-news/forehead-then-fingertips-tanveer-sanghas-freak-rebound-catch-sends-cooper-connolly-packing"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.crictracker.com/cricket-news/david-payne-set-to-rejoin-perth-scorchers-for-bbl-2026-27/": 1798700531.135169,
+"https://www.crictracker.com/cricket-match-predictions/bbl-2026-27-match-19-ren-vs-six-match-prediction-who-will-win-todays-bbl-match-between-melbourne-renegades-vs-sydney-sixers/": 1798700531.135169
+},
 "fb_queue": [
 {
 "title": "د انډرا او ممبۍ بریاوې",
@@ -9162,7 +9165,7 @@
 "link": "https://www.wisden.com/series/big-bash-league-2026-27/cricket-news/forehead-then-fingertips-tanveer-sanghas-freak-rebound-catch-sends-cooper-connolly-packing"
 }
 ],
-"last_run": "2026-12-31T06:57:53.398595+00:00",
+"last_run": "2026-12-31T07:02:11.135374+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
