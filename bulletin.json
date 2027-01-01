@@ -2,53 +2,49 @@
  "offset": 68976453,
  "owner": 440243088,
  "current": {
-  "id": "20270101-1200",
-  "slot": "noon",
-  "label": "غرمني",
-  "created": 1798788652.5865016,
+  "id": "20270101-1802",
+  "slot": "evening",
+  "label": "ماښامني",
+  "created": 1798810352.693322,
   "segs": [
    {
-    "title": "بلوچستان کې د وسله‌والو په برید کې ۱۸ پاکستاني سرتېري وژل شوي",
-    "summary": "د پاکستان پوځ په بلوچستان کې پر یوه امنیتي پوسته د وسله‌والو د برید پټه تایید کړې او ویلي یې دي چې په دغه برید کې ۱۸ سرتېري وژل شوي دي. د پوځ په خبرپاڼه کې زیاته شوې چې په ځوابي نښته کې ۱۳ تنه بریدګر هم وژل شوي دي.",
-    "script": "السلام علیکم! د بصرام ټي وي غرمني خبرونو ته ښه راغلاست. نن ۱ جنوري ۲۰۲۷ ده. لومړی خبر: د «بصرام ټي وي» قدرمنو لیدونکو، په بلوچستان کې د وسله‌والو په یو بريد کې اتلس پاکستاني سرتېري وژل شوي دي. \n\nد پاکستان پوځ تایید کړې، چې پېښه پر یوه امنیتي پوسته شوې ده. د پوځ د خبرپاڼې له مخې، په ځوابي نښته کې ۱۳ تنه بریدګر هم وژل شوي دي.",
-    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/fce7/live/6dabc2b0-05b1-11f2-8ec5-6541c9f5fed7.jpg",
+    "title": "امریکا کې پر چینايي موټرو بندیز لګېدلی",
+    "summary": "د امریکا ولسمشر ډونلډ ټرمپ یو نوی قانون لاسلیک کړی دی. د همدې قانون له مخې به تر ۲۰۴۲ کال پورې په امریکا کې د چین جوړو شویو موټرو پر پلور او ویش بندیز وي.",
+    "script": "السلام علیکم! د بصرام ټي وي ماښامني خبرونو ته ښه راغلاست. نن ۱ جنوري ۲۰۲۷ ده. لومړی خبر: د «بصرام ټي وي» د خبر لپاره متن:\n\nپه امریکا کې پر چینايي موټرو بندیز ولګېد. د امریکا ولسمشر ډونلډ ټرمپ یو نوی قانون لاسلیک کړ. د دې قانون له مخې، تر ۲۰۴۲ کال پورې په امریکا کې د چین جوړو شویو موټرو پر پلور او ویش بندیز دی.",
+    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg",
     "imgs": [
-     "https://ichef.bbci.co.uk/news/1200/branded_pashto/fce7/live/6dabc2b0-05b1-11f2-8ec5-6541c9f5fed7.jpg",
-     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/fce7/live/6dabc2b0-05b1-11f2-8ec5-6541c9f5fed7.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/4ed9/live/68a353f0-057a-11f2-83aa-1be806eb3ef7.png.webp",
+     "https://ichef.bbci.co.uk/news/1200/branded_pashto/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg",
+     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/fce7/live/6dabc2b0-05b1-11f2-8ec5-6541c9f5fed7.jpg.webp",
      "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1ccf/live/931dabb0-0504-11f2-857b-116d6e26972c.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6568/live/85750850-0360-11f2-a3f2-9da47e927ae1.jpg.webp"
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/a7d8/live/2f69a570-05bc-11f2-83aa-1be806eb3ef7.jpg.webp"
     ],
-    "link": "https://www.bbc.com/pashto/articles/c3n00g2xgryqo?at_medium=RSS&at_campaign=rss",
+    "link": "https://www.bbc.com/pashto/articles/cq2ee3x3rd3vo?at_medium=RSS&at_campaign=rss",
     "source": "بي بي سي پښتو",
-    "cat": "امنیت"
+    "cat": "نړۍ"
    },
    {
-    "title": "د لومړني پښتو چاپ شوي ناول ۱۵۰ کاله پوره شول",
-    "summary": "په ۱۸۷۷ کال کې د امیر شیرعلي خان د واکمنۍ پر مهال د انګرېز لیکوال جان بانین یو مذهبي داستان د «سیر السالکین» په نوم په هند کې چاپ شو. دا اثر په پښتو ژبه کې د لومړني چاپ شوي ناول په توګه پېژندل کېږي.",
-    "script": "په ۱۸۷۷ کال کې، د امیر شیرعلي خان د واکمنۍ پر مهال، د انګرېز لیکوال جان بانین یو مذهبي داستان د «سیر السالکین» په نوم په هند کې چاپ شو. دا اثر اوس په پښتو ژبه کې د لومړني چاپ شوي ناول په توګه پېژندل کېږي، چې ۱۵۰ کاله پرې پوره شول. دا وو د نن خبرونه. له موږ سره د ملګرتیا مننه، د الله په امان.",
-    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/1ccf/live/931dabb0-0504-11f2-857b-116d6e26972c.jpg",
+    "title": "ډونلډ ټرمپ: نږدې راتلونکي کې پر ایران د پوځي اقدام اراده نه لرو",
+    "summary": "د امریکا ولسمشر ډونلډ ټرمپ څرګنده کړې چې په نږدې راتلونکي کې پر ایران د برید کوم پلان په پام کې نه لري. نوموړي که څه هم د تهران پر چلند نیوکه کړې، خو د نوي کال په پیل کې د ایران په ځینو ښارونو کې د چاودنو په اړه د خپرو شویو اوازو په تړاو یې دغه خبره روښانه کړې ده.",
+    "script": "د امریکا ولسمشر ډونلډ ټرمپ ویلي، چې په نږدې راتلونکي کې پر ایران د پوځي اقدام اراده نه لري. نوموړي که څه هم د تهران پر چلند نیوکه کړې، خو د نوي کال په پیل کې د ایران په ځینو ښارونو کې د چاودنو په اړه خپرې شوې اوازې رد کړې او دغه موضوع یې روښانه کړه. دا وو د نن خبرونه. له موږ سره د ملګرتیا مننه، د الله په امان.",
+    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/a7d8/live/2f69a570-05bc-11f2-83aa-1be806eb3ef7.jpg",
     "imgs": [
-     "https://ichef.bbci.co.uk/news/1200/branded_pashto/1ccf/live/931dabb0-0504-11f2-857b-116d6e26972c.jpg",
-     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/1ccf/live/931dabb0-0504-11f2-857b-116d6e26972c.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6568/live/85750850-0360-11f2-a3f2-9da47e927ae1.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/8030/live/5af5a3d0-0510-11f2-8c99-63d4bb1b0bbe.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/d330/live/cd42ec20-fd42-11f1-846a-eb263a05727a.jpg.webp"
+     "https://ichef.bbci.co.uk/news/1200/branded_pashto/a7d8/live/2f69a570-05bc-11f2-83aa-1be806eb3ef7.jpg",
+     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/a7d8/live/2f69a570-05bc-11f2-83aa-1be806eb3ef7.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/fce7/live/6dabc2b0-05b1-11f2-8ec5-6541c9f5fed7.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/4ed9/live/68a353f0-057a-11f2-83aa-1be806eb3ef7.png.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1ccf/live/931dabb0-0504-11f2-857b-116d6e26972c.jpg.webp"
     ],
-    "link": "https://www.bbc.com/pashto/articles/c85yy6014xlzo?at_medium=RSS&at_campaign=rss",
+    "link": "https://www.bbc.com/pashto/articles/cv5yy23e0gyxo?at_medium=RSS&at_campaign=rss",
     "source": "بي بي سي پښتو",
-    "cat": "ټولنه"
+    "cat": "نړۍ"
    }
   ],
   "voices": {},
-  "status": "done",
-  "redo": null,
-  "auto": true,
-  "render_started": 1798791062.7601056,
-  "video": "https://youtu.be/tOtUAyxlvQY"
+  "status": "waiting",
+  "redo": null
  },
  "done": [
-  "2026-12-26-morning",
   "2026-12-26-noon",
   "2026-12-26-evening",
   "2026-12-27-morning",
@@ -67,13 +63,12 @@
   "2026-12-31-noon",
   "2026-12-31-evening",
   "2027-01-01-morning",
-  "2027-01-01-noon"
+  "2027-01-01-noon",
+  "2027-01-01-evening"
  ],
  "yt_device": null,
  "yt_channel": "Bisram Tv",
  "used_links": [
-  "https://shamshadnews.com/%d8%af-%d9%85%d9%84%da%ab%d8%b1%d9%88-%d9%85%d9%84%d8%aa%d9%88%d9%86%d9%88-%d8%a7%d9%88-%d8%a7%d8%b3%d9%84%d8%a7%d9%85%d9%8a-%d9%87%d9%85%da%a9%d8%a7%d8%b1%db%8c%d9%88-%d8%b3%d8%a7%d8%b2%d9%85%d8%a7/",
-  "https://shamshadnews.com/%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d9%88-%d8%b3%d8%b9%d9%88%d8%af%d9%8a-%d8%b9%d8%b1%d8%a8%d8%b3%d8%aa%d8%a7%d9%86-%da%ab%da%89-%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af/",
   "https://www.bbc.com/pashto/articles/cr62pyv8n1gno?at_medium=RSS&at_campaign=rss",
   "https://www.ariananews.af/ps/%d8%aa%d8%b1%da%a9%d9%85%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af-%d9%bc%d8%a7%d9%be%d9%8a-%d9%86%d9%84%d9%84%db%8c%da%a9%db%90-%d8%af-%d8%b3%d8%b1%d8%ad%d8%af%d8%a2%d8%a8%d8%a7%d8%af/",
   "https://shamshadnews.com/%d8%b9%d8%a7%d9%85%db%90-%d8%b1%d9%88%d8%ba%d8%aa%db%8c%d8%a7-%d9%88%d8%b2%d8%a7%d8%b1%d8%aa-%d9%87%d9%84%d9%85%d9%86%d8%af-%da%a9%db%90-%d8%af-%d8%b2%d8%b1%da%ab%d9%88%d9%86%d9%87-%da%a9%d8%b3%d8%a7/",
@@ -191,6 +186,8 @@
   "https://www.ariananews.af/ps/%d8%b9%d8%b6%d9%88-%da%a9%d8%a7%d9%86%da%af%d8%b1%d8%b3-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af%d8%b1-%d9%be%d9%86%d8%ac-%d8%b3%d8%a7%d9%84/",
   "https://www.bbc.com/pashto/articles/cw4gg92ye8rxo?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.com/pashto/articles/c3n00g2xgryqo?at_medium=RSS&at_campaign=rss",
-  "https://www.bbc.com/pashto/articles/c85yy6014xlzo?at_medium=RSS&at_campaign=rss"
+  "https://www.bbc.com/pashto/articles/c85yy6014xlzo?at_medium=RSS&at_campaign=rss",
+  "https://www.bbc.com/pashto/articles/cq2ee3x3rd3vo?at_medium=RSS&at_campaign=rss",
+  "https://www.bbc.com/pashto/articles/cv5yy23e0gyxo?at_medium=RSS&at_campaign=rss"
  ]
 }
