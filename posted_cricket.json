@@ -2770,9 +2770,12 @@
 "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPN0JBbUpRRGdMNEdNZTVWcTBjSGoyZTAtSWloMzNCLUFoaFVBSXQzWTFub3BZUTF6WFd5UEJoUThPTVpVaFJsaV9yTVlvQkxFcU9IY2dtamJrTlo4WWhIMkllekd0SG9rTUdBNE13MVY3MzJjTXNpN3dUVXZ2NDd6bEswN1pLdXMxMm02eGpWMTVxeXhVZ2p3SU5samlVbGpNc3ZWS0YyYmFjT2t2LUJ2bFNVeGJuZWxHQkhIamJsbjdhWFlqaVM5Ti1KZ0ptTjNXZmMzczYzZTlCb1I0cGhMVVhB0gHoAUFVX3lxTE1zUk5MbEdiZm5MTDRhejZvTTlGcGh5ejJ4WmFlYk9yTWY0YUZhdFNGTVA1bXhfUGFZbWhCNkdXWmtsQklzUHdFZ1dvdk56QnBzdktmUjJOU0pjTi1NWHVlQzhjX3d0eVB2QVAtTlZCckRsaUZlM1htLXh4RGptcGgtR0VaZjltOGxKR2JJWXQ1cUJtTVdtLWRWVTlJZzJQcHRFTlZTWG1UcExacVZfbVFucUZkU291YmxBTDkzTkFtWGVmZHlTWVVydjNVMTVqel8yNkotTi1lVmZxNXdaT3Z0SU45MkJORFQ?oc=5",
 "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ1E3NnVMakdzYTBDQXlZS09peEJZOFRiRFJtaExYdmVuUm4tdndhQzlpTnFLOHh5RTVzbjVHVXRUWGc5TlhKRW5WTXJOVFBmZEtBRVVJWDJRN0pTb0RJeTNoUVA1djYySkQ3N1hZRGJBc1VNdkk1TEFHSFp0dlB2ZTh1NURKMWY2b2FxTnIzREdLLVE?oc=5",
 "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcE96Yi1NTy0tOThwcEtJWS1kLVB0bmV2T0hRVmF2S1ZJNng4MjZybHBhR1RLUzgyaUgxdFdpRERRSHhGd1hOaXg0SHNHemJ4QUhLcTFFNnlYYjZXRkM3anlaYnJUelJuemw5QmVoQnVVT1M4LXNLTVFfUXdxb1NXZy1Ja21uYTRkOEZRdmJQcUkwdk5lZ3lZc0NtSG7SAZwBQVVfeXFMTnBPemItTU8tLTk4cHBLSVktZC1QdG5ldk9IUVZhdktWSTZ4ODI2cmxwYUdUS1M4MmlIMXRXaUREUUh4RndYTml4NEhzR3pieEFIS3ExRTZ5WGI2V0ZDN2p5WmJyVHpSbnpsOUJlaEJ1VU9TOC1zS01RX1F3cW9TV2ctSWttbmE0ZDhGUXZiUHFJMHZOZWd5WXNDbUhu?oc=5",
-"https://www.wisden.com/cricket-news/66-in-an-over-namhey-mittal-slams-quickfire-ton-in-under-14-tournament"
+"https://www.wisden.com/cricket-news/66-in-an-over-namhey-mittal-slams-quickfire-ton-in-under-14-tournament",
+"https://www.wisden.com/cricket-news/wisden-womens-cricket-weekly-podcast-2026-review-england"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.wisden.com/cricket-news/wisden-womens-cricket-weekly-podcast-2026-review-england": 1798789879.9238775
+},
 "fb_queue": [
 {
 "title": "ډېوېډ پېن د بې‌بې‌اېل لپاره پرټ سکورچرز ته راستنېږي",
@@ -9273,7 +9276,7 @@
 "link": "https://www.crictracker.com/cricket-news/mahbub-sarkar-wants-to-change-bangladesh-players-injury-management-culture-8833/"
 }
 ],
-"last_run": "2027-01-01T07:47:20.371894+00:00",
+"last_run": "2027-01-01T07:51:20.777298+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
