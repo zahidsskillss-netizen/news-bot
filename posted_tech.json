@@ -2196,9 +2196,14 @@
 "https://www.gsmarena.com/google_pixel_11_series_prices_go_up_across_the_board-news-76142.php",
 "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
 "https://9to5google.com/2027/01/01/google-raises-pixel-11-prices-to-start-2027/",
-"https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/"
+"https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+"https://thenextweb.com/news/chemist-warehouse-data-breach-4300-customers-website-offline",
+"https://www.gsmarena.com/deals_the_galaxy_z_fold8_is_300_off_while_the_z_fold8_ultra_is_400_off-news-76120.php"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.gsmarena.com/deals_the_galaxy_z_fold8_is_300_off_while_the_z_fold8_ultra_is_400_off-news-76120.php": 1798841381.9975522,
+"https://thenextweb.com/news/chemist-warehouse-data-breach-4300-customers-website-offline": 1798841381.9975522
+},
 "fb_queue": [
 {
 "title": "د کوانټم وسایلو د پټو نیمګړتیاوو موندلو نوې لاره",
@@ -8317,6 +8322,6 @@
 "link": "https://thenextweb.com/news/river-1-base-open-model-four-people-7-5-million"
 }
 ],
-"last_run": "2027-01-01T22:05:43.890601+00:00",
+"last_run": "2027-01-01T22:09:52.333658+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
