@@ -1159,30 +1159,11 @@
 "https://www.bbc.com/pashto/articles/c85yy6014xlzo?at_medium=RSS&at_campaign=rss",
 "https://www.bbc.com/pashto/articles/cmrlldg794kko?at_medium=RSS&at_campaign=rss",
 "https://www.bbc.com/pashto/articles/c3n00g2xgryqo?at_medium=RSS&at_campaign=rss",
-"https://www.bbc.com/pashto/articles/cv5yy23e0gyxo?at_medium=RSS&at_campaign=rss"
+"https://www.bbc.com/pashto/articles/cv5yy23e0gyxo?at_medium=RSS&at_campaign=rss",
+"https://www.bbc.com/pashto/articles/cq2ee3x3rd3vo?at_medium=RSS&at_campaign=rss"
 ],
-"last_run": "2027-01-01T12:19:14.904761+00:00",
+"last_run": "2027-01-01T12:23:21.815811+00:00",
 "titles": [
-[
-"افغانستان",
-"بدل",
-"تولیدي",
-"متقي",
-"مصرفي",
-"هڅه",
-"هېواد",
-"کوو",
-"کړو"
-],
-[
-"افغانستان",
-"بدلېدو",
-"تولیدي",
-"دي",
-"روانې",
-"هڅې",
-"هېواد"
-],
 [
 "خدماتو",
 "روغتونونو",
@@ -5379,21 +5360,24 @@
 "ټرمپ",
 "پوځي",
 "ډونلډ"
+],
+[
+"امریکا",
+"بندیز",
+"لګولی",
+"موټرو",
+"ولې",
+"چینايي"
+],
+[
+"امریکا",
+"بندیز",
+"لګېدلی",
+"موټرو",
+"چینايي"
 ]
 ],
 "log": [
-{
-"t": "2026-12-14T10:30:47.780950+00:00",
-"title": "د تورخم ښارګوټي لېږد؛ خلک خوښ دي",
-"summary": "د تورخم ښارګوټي اوسېدونکي او سوداګر ډکې سیمې ته د یاد ښارګوټي د لېږدولو پرېکړه ستايي. دوی هیله لري چې په دې سره به د سوداګرۍ او تګ راتګ په برخه کې شته ستونزې هوارې شي.",
-"img": "https://shamshadnews.com/wp-content/uploads/2026/12/تورخم.jpg",
-"imgs": [
-"https://shamshadnews.com/wp-content/uploads/2026/12/تورخم.jpg"
-],
-"source": "شمشاد نیوز",
-"cat": "ټولنه",
-"link": "https://shamshadnews.com/%d8%a7%d9%88%d8%b3%db%90%d8%af%d9%88%d9%86%da%a9%d9%8a-%d8%a7%d9%88-%d8%b3%d9%88%d8%af%d8%a7%da%ab%d8%b1-%da%89%da%a9%db%90-%d8%aa%d9%87-%d8%af-%d8%aa%d9%88%d8%b1%d8%ae%d9%85-%da%9a%d8%a7%d8%b1%da%ab/"
-},
 {
 "t": "2026-12-14T12:18:37.969858+00:00",
 "title": "د پاکستان محکمې د افغان محصلینو د ایستلو اړوند د لومړي وزیر پرېکړه رد کړه",
@@ -7360,8 +7344,34 @@
 "source": "بي بي سي پښتو",
 "cat": "نړۍ",
 "link": "https://www.bbc.com/pashto/articles/cv5yy23e0gyxo?at_medium=RSS&at_campaign=rss"
+},
+{
+"t": "2027-01-01T12:23:21.810755+00:00",
+"title": "امریکا کې پر چینايي موټرو بندیز لګېدلی",
+"summary": "د امریکا ولسمشر ډونلډ ټرمپ یو نوی قانون لاسلیک کړی دی. د همدې قانون له مخې به تر ۲۰۴۲ کال پورې په امریکا کې د چین جوړو شویو موټرو پر پلور او ویش بندیز وي.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg",
+"imgs": [
+"https://ichef.bbci.co.uk/news/1200/branded_pashto/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg",
+"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/fce7/live/6dabc2b0-05b1-11f2-8ec5-6541c9f5fed7.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1ccf/live/931dabb0-0504-11f2-857b-116d6e26972c.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/a7d8/live/2f69a570-05bc-11f2-83aa-1be806eb3ef7.jpg.webp"
+],
+"source": "بي بي سي پښتو",
+"cat": "نړۍ",
+"link": "https://www.bbc.com/pashto/articles/cq2ee3x3rd3vo?at_medium=RSS&at_campaign=rss"
 }
 ],
-"first_seen": {},
-"last_post_ts": 1798792274.5662599
+"first_seen": {
+"https://www.bbc.com/pashto/articles/cq2ee3x3rd3vo?at_medium=RSS&at_campaign=rss": 1798806188.5529819
+},
+"last_post_ts": 1798806201.810722,
+"fb_queue": [
+{
+"title": "امریکا کې پر چینايي موټرو بندیز لګېدلی",
+"summary": "د امریکا ولسمشر ډونلډ ټرمپ یو نوی قانون لاسلیک کړی دی. د همدې قانون له مخې به تر ۲۰۴۲ کال پورې په امریکا کې د چین جوړو شویو موټرو پر پلور او ویش بندیز وي.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg",
+"source": "بي بي سي پښتو"
+}
+]
 }
