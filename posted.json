@@ -1162,29 +1162,11 @@
 "https://www.bbc.com/pashto/articles/cv5yy23e0gyxo?at_medium=RSS&at_campaign=rss",
 "https://www.bbc.com/pashto/articles/cq2ee3x3rd3vo?at_medium=RSS&at_campaign=rss",
 "https://www.bbc.com/pashto/articles/c6799ed7qj9lo?at_medium=RSS&at_campaign=rss",
-"https://www.bbc.com/pashto/articles/cmx22qe440eyo?at_medium=RSS&at_campaign=rss"
+"https://www.bbc.com/pashto/articles/cmx22qe440eyo?at_medium=RSS&at_campaign=rss",
+"https://www.bbc.com/pashto/articles/cqlyyg3mdy4po?at_medium=RSS&at_campaign=rss"
 ],
-"last_run": "2027-01-01T16:28:35.168605+00:00",
+"last_run": "2027-01-01T16:32:42.917695+00:00",
 "titles": [
-[
-"خدماتو",
-"روغتونونو",
-"شپږ",
-"معیاري",
-"میاشتې",
-"وخت",
-"ورکړل",
-"کولو"
-],
-[
-"خدماتو",
-"روغتونونو",
-"روغتیايي",
-"معیاري",
-"وخت",
-"ورکړ",
-"کولو"
-],
 [
 "امنیتی",
 "بر",
@@ -5377,21 +5359,30 @@
 "لګېدلی",
 "موټرو",
 "چینايي"
+],
+[
+"جريبه",
+"حکومت",
+"دريو",
+"طالبانو",
+"ولایتونو",
+"ځانګړې",
+"ځمکه",
+"څه",
+"ښارګوټو",
+"کډوالو",
+"کړې",
+"۵۴۰۰"
+],
+[
+"شوه",
+"ځانګړې",
+"ځمکه",
+"ښارګوټو",
+"کډوالو"
 ]
 ],
 "log": [
-{
-"t": "2026-12-14T12:18:37.969858+00:00",
-"title": "د پاکستان محکمې د افغان محصلینو د ایستلو اړوند د لومړي وزیر پرېکړه رد کړه",
-"summary": "پاکستاني قاضي عاصم حفیظ د دغه هېواد له لوري د افغان زده‌کړیالانو د اېستلو په اړه د لومړي وزیر امر باطل بللی دی. نوموړي اړوندو ادارو ته هدایت کړی چې د هر افغان محصل د ویزې غوښتنلیک دې په جلا او انفرادي ډول وڅېړي. د دې ارزونې پر بنسټ به د هغوی د پاتې کېدو یا نه پاتې کېدو پرېکړه کېږي.",
-"img": "https://www.ariananews.af/wp-content/uploads/2026/12/Lahore.jpg",
-"imgs": [
-"https://www.ariananews.af/wp-content/uploads/2026/12/Lahore.jpg"
-],
-"source": "اریانا نیوز پښتو",
-"cat": "ټولنه",
-"link": "https://www.ariananews.af/ps/%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86-%d8%b2%d8%af%d9%87%da%a9%da%93%db%8c%d8%a7%d9%84%d8%a7%d9%86%d9%88-%d8%af-%d8%a7%db%8c%d8%b3%d8%aa%d9%84%d9%88-%d9%be%d9%87-%d8%a7%da%93%d9%87-%d8%af/"
-},
 {
 "t": "2026-12-14T14:53:45.136523+00:00",
 "title": "په تهران کې د افغانستان په اړه سیمه ییزه غونډه پیلېږي",
@@ -7362,8 +7353,34 @@
 "source": "بي بي سي پښتو",
 "cat": "نړۍ",
 "link": "https://www.bbc.com/pashto/articles/cq2ee3x3rd3vo?at_medium=RSS&at_campaign=rss"
+},
+{
+"t": "2027-01-01T16:32:42.912674+00:00",
+"title": "د کډوالو ښارګوټو لپاره ځمکه ځانګړې شوه",
+"summary": "د طالبانو حکومت چارواکي وايي چې د هېواد په دریو ولایتونو کې د کډوالو ښارګوټو ته له ۵۴۰۰ جریبه ډېره ځمکه بېله شوې ده. د رهبر د حکم له مخې، د کرنې وزارت ته هم لارښوونه شوې چې په ټول هېواد کې ۲۰ زره مالدارۍ فارمونه جوړ کړي.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/4ccc/live/fb7b5530-05ff-11f2-b462-6bbda1ac84cb.jpg",
+"imgs": [
+"https://ichef.bbci.co.uk/news/1200/branded_pashto/4ccc/live/fb7b5530-05ff-11f2-b462-6bbda1ac84cb.jpg",
+"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/4ccc/live/fb7b5530-05ff-11f2-b462-6bbda1ac84cb.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/fce7/live/6dabc2b0-05b1-11f2-8ec5-6541c9f5fed7.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/8ae2/live/995bdc90-c517-11f1-a64c-550be9e3c66b.jpg.webp"
+],
+"source": "بي بي سي پښتو",
+"cat": "ټولنه",
+"link": "https://www.bbc.com/pashto/articles/cqlyyg3mdy4po?at_medium=RSS&at_campaign=rss"
 }
 ],
-"first_seen": {},
-"last_post_ts": 1798806201.810722
+"first_seen": {
+"https://www.bbc.com/pashto/articles/cqlyyg3mdy4po?at_medium=RSS&at_campaign=rss": 1798821152.77516
+},
+"last_post_ts": 1798821162.91263,
+"fb_queue": [
+{
+"title": "د کډوالو ښارګوټو لپاره ځمکه ځانګړې شوه",
+"summary": "د طالبانو حکومت چارواکي وايي چې د هېواد په دریو ولایتونو کې د کډوالو ښارګوټو ته له ۵۴۰۰ جریبه ډېره ځمکه بېله شوې ده. د رهبر د حکم له مخې، د کرنې وزارت ته هم لارښوونه شوې چې په ټول هېواد کې ۲۰ زره مالدارۍ فارمونه جوړ کړي.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/4ccc/live/fb7b5530-05ff-11f2-b462-6bbda1ac84cb.jpg",
+"source": "بي بي سي پښتو"
+}
+]
 }
