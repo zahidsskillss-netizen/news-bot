@@ -2,105 +2,49 @@
  "offset": 68976453,
  "owner": 440243088,
  "current": {
-  "id": "20261231-1802",
-  "slot": "evening",
-  "label": "ماښامني",
-  "created": 1798723978.6506429,
+  "id": "20270101-1200",
+  "slot": "noon",
+  "label": "غرمني",
+  "created": 1798788652.5865016,
   "segs": [
    {
-    "title": "سودان کې د الجزیرې کامره‌وال ووژل شو",
-    "summary": "د الجزیرې ټلوېزیون ویډیو اخیستونکی الطیب حسن د سودان په القضارف ښار کې د بې‌پیلوټه الوتکو په برید کې سخت ټپي شوی و او د خپلو ټپونو له امله یې ساه ورکړه. په یاد ښار کې د پرلپسې دویمې ورځې لپاره هم بې‌پیلوټه الوتکو بریدونه کړي دي.",
-    "script": "السلام علیکم! د بصرام ټي وي ماښامني خبرونو ته ښه راغلاست. نن ۳۱ دسمبر ۲۰۲۶ ده. لومړی خبر: د «الجزیرې» ټلوېزیون کامره‌وال الطیب حسن د سودان په القضارف ښار کې د بې‌پیلوټه الوتکو په برید کې سخت ټپي شوی و، چې د خپلو ټپونو له امله یې ساه ورکړه. په یاد ښار کې د پرلپسې دویمې ورځې لپاره هم بې‌پیلوټه الوتکو بریدونه ترسره شوي دي.",
-    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/33ec/live/840fd0e0-04fe-11f2-83aa-1be806eb3ef7.png",
+    "title": "بلوچستان کې د وسله‌والو په برید کې ۱۸ پاکستاني سرتېري وژل شوي",
+    "summary": "د پاکستان پوځ په بلوچستان کې پر یوه امنیتي پوسته د وسله‌والو د برید پټه تایید کړې او ویلي یې دي چې په دغه برید کې ۱۸ سرتېري وژل شوي دي. د پوځ په خبرپاڼه کې زیاته شوې چې په ځوابي نښته کې ۱۳ تنه بریدګر هم وژل شوي دي.",
+    "script": "السلام علیکم! د بصرام ټي وي غرمني خبرونو ته ښه راغلاست. نن ۱ جنوري ۲۰۲۷ ده. لومړی خبر: د «بصرام ټي وي» قدرمنو لیدونکو، په بلوچستان کې د وسله‌والو په یو بريد کې اتلس پاکستاني سرتېري وژل شوي دي. \n\nد پاکستان پوځ تایید کړې، چې پېښه پر یوه امنیتي پوسته شوې ده. د پوځ د خبرپاڼې له مخې، په ځوابي نښته کې ۱۳ تنه بریدګر هم وژل شوي دي.",
+    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/fce7/live/6dabc2b0-05b1-11f2-8ec5-6541c9f5fed7.jpg",
     "imgs": [
-     "https://ichef.bbci.co.uk/news/1200/branded_pashto/33ec/live/840fd0e0-04fe-11f2-83aa-1be806eb3ef7.png",
-     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/33ec/live/840fd0e0-04fe-11f2-83aa-1be806eb3ef7.png.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/2284/live/20487450-04f3-11f2-83aa-1be806eb3ef7.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/dd2f/live/c57f62c0-0463-11f2-b462-6bbda1ac84cb.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/9f39/live/eabe39e0-04df-11f2-8a76-153b45d63ab9.jpg.webp"
+     "https://ichef.bbci.co.uk/news/1200/branded_pashto/fce7/live/6dabc2b0-05b1-11f2-8ec5-6541c9f5fed7.jpg",
+     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/fce7/live/6dabc2b0-05b1-11f2-8ec5-6541c9f5fed7.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/4ed9/live/68a353f0-057a-11f2-83aa-1be806eb3ef7.png.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1ccf/live/931dabb0-0504-11f2-857b-116d6e26972c.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6568/live/85750850-0360-11f2-a3f2-9da47e927ae1.jpg.webp"
     ],
-    "link": "https://www.bbc.com/pashto/articles/crvgg8jqp0jno?at_medium=RSS&at_campaign=rss",
-    "source": "بي بي سي پښتو",
-    "cat": "نړۍ"
-   },
-   {
-    "title": "ترکیه کې د بس حادثې ۲۳ سیلانیان ووژل",
-    "summary": "د ترکیې په ختیځ ارزروم ولایت کې د سیلانیانو یوه بس د اوښتو له امله لږترلږه ۲۳ کسان مړه او ۲۵ نور ټپیان شول. د دغه هېواد د کورنیو چارو وزارت چارواکو د پېښې پثییدل تایید کړي دي.",
-    "script": "د ترکیې په ختیځ ارزروم ولایت کې د سیلانیانو یو بس چپه شوی، چې لږترلږه ۲۳ کسان په کې مړه او ۲۵ نور ټپیان شول. د دغه هېواد د کورنیو چارو وزارت چارواکو د دې پېښې پخپلی تایید کړی دی.",
-    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/9f39/live/eabe39e0-04df-11f2-8a76-153b45d63ab9.jpg",
-    "imgs": [
-     "https://ichef.bbci.co.uk/news/1200/branded_pashto/9f39/live/eabe39e0-04df-11f2-8a76-153b45d63ab9.jpg",
-     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/9f39/live/eabe39e0-04df-11f2-8a76-153b45d63ab9.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/2284/live/20487450-04f3-11f2-83aa-1be806eb3ef7.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/dd2f/live/c57f62c0-0463-11f2-b462-6bbda1ac84cb.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/3676/live/6c74ea80-ff89-11f1-9fa0-6d7365de9e4a.jpg.webp"
-    ],
-    "link": "https://www.bbc.com/pashto/articles/c60qqn5w023go?at_medium=RSS&at_campaign=rss",
-    "source": "بي بي سي پښتو",
-    "cat": "نړۍ"
-   },
-   {
-    "title": "د کابل-جلال‌آباد سړک د دویم لین کار چټک شوی",
-    "summary": "د کابل او جلال‌اباد ترمنځ د دویم لین سړک د جوړېدو چارې په چټکۍ سره روانې دي. د ټولګټو چارو وزارت په وینا، د دې لويې لارې د لومړي لاټ درې کیلومتره برخه د کانکرېټ کولو لپاره چمتو شوې ده.",
-    "script": "د کابل او جلال‌اباد ترمنځ د دویم لین سړک د جوړېدو چارې په چټکۍ سره روانې دي. د ټولګټو چارو وزارت په وینا، د دې لويې لارې د لومړي لاټ درې کیلومتره برخه د کانکرېټ کولو لپاره چمتو شوې ده.",
-    "img": "https://shamshadnews.com/wp-content/uploads/2026/12/کابل-جلال-آباد-لاره.jpg",
-    "imgs": [
-     "https://shamshadnews.com/wp-content/uploads/2026/12/کابل-جلال-آباد-لاره.jpg"
-    ],
-    "link": "https://shamshadnews.com/%d8%af-%da%a9%d8%a7%d8%a8%d9%84-%d8%ac%d9%84%d8%a7%d9%84-%d8%a7%d8%a8%d8%a7%d8%af-%d8%b3%da%93%da%a9-%d8%af%d9%88%db%8c%d9%85-%d9%84%db%8c%d9%86-%db%8c%d9%88%d9%87-%d8%a8%d8%b1%d8%ae%d9%87/",
-    "source": "شمشاد نیوز",
-    "cat": "اقتصاد"
-   },
-   {
-    "title": "د رهبر لخوا د امنیتي ځواکونو پر پیاوړتیا ټینګار",
-    "summary": "د ریاست‌الوزار د دفتر د خبرپاڼې له مخې، د اسلامي امارت رهبر په یوه ناسته کې د ملي دفاع وزیر او د قول‌اردوګانو د مسوولانو په حضور کې د امنیتي ځواکونو پر روزنه، منظم‌والي او دقیقې څارنې ټینګار کړی دی.",
-    "script": "بصرام ټي وي؛ خبرونه مو لولو.\n\nد ریاست‌الوزار د خبرپاڼې له مخې، د اسلامي امارت رهبر د ملي دفاع وزیر او د قول‌اردوګانو د مسوولانو په ناسته کې، د امنیتي ځواکونو پر روزنه، منظم‌والي او دقیقې څارنې ټینګار کړی دی.",
-    "img": "https://www.ariananews.af/wp-content/uploads/2023/06/IEA-leader-1.jpg",
-    "imgs": [
-     "https://www.ariananews.af/wp-content/uploads/2023/06/IEA-leader-1.jpg"
-    ],
-    "link": "https://www.ariananews.af/ps/%d8%af-%d8%a7%d8%b3%d9%84%d8%a7%d9%85%d9%8a-%d8%a7%d9%85%d8%a7%d8%b1%d8%aa-%d8%b1%d9%87%d8%a8%d8%b1-%d8%af-%d8%a7%d9%85%d9%86%db%8c%d8%aa%d9%8a-%da%81%d9%88%d8%a7%da%a9%d9%88%d9%86%d9%88-%d9%be%d8%b1/",
-    "source": "اریانا نیوز پښتو",
-    "cat": "امنیت"
-   },
-   {
-    "title": "د امریکا د کانګرس غړي په بېلابېلو برخو کې د افغانستان پرمختګونه یاد کړي",
-    "summary": "د امریکا د کانګرس غړي سټیو کوهن څرګنده کړې چې د امریکايي ځواکونو له وتلو پنځه کاله وروسته، افغانستان د اقتصاد، برېښنا د تولید او پوهنې په ډګرونو کې پرمختګ کړی دی. نوموړي په یوه مقاله کې لیکلي چې که څه هم ځینې ستونزې پر ځای پاتې دي، خو کورني پانګوال د هېواد د اقتصاد په پیاوړتیا کې مهم رول لوبوي.",
-    "script": "د امریکا د کانګرس غړي سټیو کوهن ویلي، د امریکايي ځواکونو له وتلو پنځه کاله وروسته، افغانستان د اقتصاد، برېښنا او پوهنې په برخو کې پرمختګ کړی دی. نوموړي زیاته کړې، سره له دې چې ځینې ستونزې شته، خو کورني پانګوال د هېواد د اقتصاد په پیاوړتیا کې مهم رول لوبوي.",
-    "img": "https://www.ariananews.af/wp-content/uploads/2026/12/Steve-Cohen.jpg",
-    "imgs": [
-     "https://www.ariananews.af/wp-content/uploads/2026/12/Steve-Cohen.jpg"
-    ],
-    "link": "https://www.ariananews.af/ps/%d8%b9%d8%b6%d9%88-%da%a9%d8%a7%d9%86%da%af%d8%b1%d8%b3-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af%d8%b1-%d9%be%d9%86%d8%ac-%d8%b3%d8%a7%d9%84/",
-    "source": "اریانا نیوز پښتو",
-    "cat": "سیاست"
-   },
-   {
-    "title": "پاکستان په افغانستان کې د ۱۶۳ بریدونو ادعا وکړه",
-    "summary": "د پاکستان د اطلاعاتو او نشراتو وزارت د ۲۰۲۶ کال د امنیتي ارقامو په خپرولو سره ادعا کړې چې په یاد کال کې یې په افغانستان کې ۱۶۳ دقیق او هدفمند بریدونه کړي دي. د دغو چارواکو په خبره، په دغو بریدونو کې ۸۷۱ وسله‌وال وژل شوي دي.",
-    "script": "د پاکستان د اطلاعاتو او نشراتو وزارت د ۲۰۲۶ کال امنیتي ارقام خپاره کړي او ادعا یې کړې چې په یاد کال کې یې په افغانستان کې ۱۶۳ دقیق او هدفمند بریدونه کړي دي. د دغو چارواکو په خبره، په دغو بریدونو کې ۸۷۱ وسله‌وال وژل شوي دي. دا وو د نن خبرونه. له موږ سره د ملګرتیا مننه، د الله په امان.",
-    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/2284/live/20487450-04f3-11f2-83aa-1be806eb3ef7.jpg",
-    "imgs": [
-     "https://ichef.bbci.co.uk/news/1200/branded_pashto/2284/live/20487450-04f3-11f2-83aa-1be806eb3ef7.jpg",
-     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/2284/live/20487450-04f3-11f2-83aa-1be806eb3ef7.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/dd2f/live/c57f62c0-0463-11f2-b462-6bbda1ac84cb.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/3676/live/6c74ea80-ff89-11f1-9fa0-6d7365de9e4a.jpg.webp",
-     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/102CC/production/_98525266_04.jpg.webp"
-    ],
-    "link": "https://www.bbc.com/pashto/articles/cw4gg92ye8rxo?at_medium=RSS&at_campaign=rss",
+    "link": "https://www.bbc.com/pashto/articles/c3n00g2xgryqo?at_medium=RSS&at_campaign=rss",
     "source": "بي بي سي پښتو",
     "cat": "امنیت"
+   },
+   {
+    "title": "د لومړني پښتو چاپ شوي ناول ۱۵۰ کاله پوره شول",
+    "summary": "په ۱۸۷۷ کال کې د امیر شیرعلي خان د واکمنۍ پر مهال د انګرېز لیکوال جان بانین یو مذهبي داستان د «سیر السالکین» په نوم په هند کې چاپ شو. دا اثر په پښتو ژبه کې د لومړني چاپ شوي ناول په توګه پېژندل کېږي.",
+    "script": "په ۱۸۷۷ کال کې، د امیر شیرعلي خان د واکمنۍ پر مهال، د انګرېز لیکوال جان بانین یو مذهبي داستان د «سیر السالکین» په نوم په هند کې چاپ شو. دا اثر اوس په پښتو ژبه کې د لومړني چاپ شوي ناول په توګه پېژندل کېږي، چې ۱۵۰ کاله پرې پوره شول. دا وو د نن خبرونه. له موږ سره د ملګرتیا مننه، د الله په امان.",
+    "img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/1ccf/live/931dabb0-0504-11f2-857b-116d6e26972c.jpg",
+    "imgs": [
+     "https://ichef.bbci.co.uk/news/1200/branded_pashto/1ccf/live/931dabb0-0504-11f2-857b-116d6e26972c.jpg",
+     "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/1ccf/live/931dabb0-0504-11f2-857b-116d6e26972c.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6568/live/85750850-0360-11f2-a3f2-9da47e927ae1.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/8030/live/5af5a3d0-0510-11f2-8c99-63d4bb1b0bbe.jpg.webp",
+     "https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/d330/live/cd42ec20-fd42-11f1-846a-eb263a05727a.jpg.webp"
+    ],
+    "link": "https://www.bbc.com/pashto/articles/c85yy6014xlzo?at_medium=RSS&at_campaign=rss",
+    "source": "بي بي سي پښتو",
+    "cat": "ټولنه"
    }
   ],
   "voices": {},
-  "status": "done",
-  "redo": null,
-  "auto": true,
-  "render_started": 1798726396.3736596,
-  "video": "https://youtu.be/fI0bvcNEHdY"
+  "status": "waiting",
+  "redo": null
  },
  "done": [
-  "2026-12-25-evening",
   "2026-12-26-morning",
   "2026-12-26-noon",
   "2026-12-26-evening",
@@ -119,13 +63,12 @@
   "2026-12-31-morning",
   "2026-12-31-noon",
   "2026-12-31-evening",
-  "2027-01-01-morning"
+  "2027-01-01-morning",
+  "2027-01-01-noon"
  ],
  "yt_device": null,
  "yt_channel": "Bisram Tv",
  "used_links": [
-  "https://shamshadnews.com/%db%8c%d9%88%d8%b4%db%8c%d8%a7%d9%88%db%8c%d9%88%d9%86%da%ab-%d8%af-%d8%aa%d9%85%d8%a7%d8%b3-%da%89%d9%84%db%90-%da%85%d9%84%d9%88%d8%b1-%d8%a7%da%93%d8%ae%db%8c%d8%b2%d9%87-%d9%86%d8%a7%d8%b3%d8%aa/",
-  "https://www.ariananews.af/ps/%d8%b2%d9%84%d9%86%d8%b3%da%a9%db%8c-%d8%af%d8%b1-%d8%b5%d9%88%d8%b1%d8%aa-%d9%be%d8%a7%db%8c%d8%a7%d9%86-%d8%ac%d9%86%da%af-%d8%a7%d8%b2-%d8%b3%d9%88%db%8c-%d8%b1%d9%88%d8%b3%db%8c%d9%87%d8%8c/",
   "https://shamshadnews.com/%d8%af-%d9%85%d9%84%da%ab%d8%b1%d9%88-%d9%85%d9%84%d8%aa%d9%88%d9%86%d9%88-%d8%a7%d9%88-%d8%a7%d8%b3%d9%84%d8%a7%d9%85%d9%8a-%d9%87%d9%85%da%a9%d8%a7%d8%b1%db%8c%d9%88-%d8%b3%d8%a7%d8%b2%d9%85%d8%a7/",
   "https://shamshadnews.com/%d8%af-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d9%88-%d8%b3%d8%b9%d9%88%d8%af%d9%8a-%d8%b9%d8%b1%d8%a8%d8%b3%d8%aa%d8%a7%d9%86-%da%ab%da%89-%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af/",
   "https://www.bbc.com/pashto/articles/cr62pyv8n1gno?at_medium=RSS&at_campaign=rss",
@@ -243,6 +186,8 @@
   "https://shamshadnews.com/%d8%af-%da%a9%d8%a7%d8%a8%d9%84-%d8%ac%d9%84%d8%a7%d9%84-%d8%a7%d8%a8%d8%a7%d8%af-%d8%b3%da%93%da%a9-%d8%af%d9%88%db%8c%d9%85-%d9%84%db%8c%d9%86-%db%8c%d9%88%d9%87-%d8%a8%d8%b1%d8%ae%d9%87/",
   "https://www.ariananews.af/ps/%d8%af-%d8%a7%d8%b3%d9%84%d8%a7%d9%85%d9%8a-%d8%a7%d9%85%d8%a7%d8%b1%d8%aa-%d8%b1%d9%87%d8%a8%d8%b1-%d8%af-%d8%a7%d9%85%d9%86%db%8c%d8%aa%d9%8a-%da%81%d9%88%d8%a7%da%a9%d9%88%d9%86%d9%88-%d9%be%d8%b1/",
   "https://www.ariananews.af/ps/%d8%b9%d8%b6%d9%88-%da%a9%d8%a7%d9%86%da%af%d8%b1%d8%b3-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%af%d8%b1-%d9%be%d9%86%d8%ac-%d8%b3%d8%a7%d9%84/",
-  "https://www.bbc.com/pashto/articles/cw4gg92ye8rxo?at_medium=RSS&at_campaign=rss"
+  "https://www.bbc.com/pashto/articles/cw4gg92ye8rxo?at_medium=RSS&at_campaign=rss",
+  "https://www.bbc.com/pashto/articles/c3n00g2xgryqo?at_medium=RSS&at_campaign=rss",
+  "https://www.bbc.com/pashto/articles/c85yy6014xlzo?at_medium=RSS&at_campaign=rss"
  ]
 }
