@@ -2757,16 +2757,14 @@
 "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMFhLbUF2QlFxQmE0Y1F0ZEJQM3FDTkZLVjYzTUUzX2dHLWR0OFFzVlhFRndNbG9Sc2VzcXNqcWFVUEZGM1pEbllZQ2xiUFlDODAzTTVyZkV5TTlIdlA5ZV92U00xQy1tdVpJQktNVDc0aVRkWTZOemdCOWtpWWRYd3lOeHRBenZERlY4YmQ2NU5YWU5FUnVORnVhVQ?oc=5",
 "https://www.crictracker.com/cricket-news/mitchell-starc-eyes-more-test-cricket-but-indicates-curtains-on-odi-future-after-2027-world-cup-1326/",
 "https://www.crictracker.com/cricket-news/harry-brook-has-had-a-shocker-graeme-smith-demands-accountability-from-england-batter/",
-"https://www.crictracker.com/cricket-news/pakistan-add-alex-ross-to-coaching-staff-as-fielding-consultant/"
+"https://www.crictracker.com/cricket-news/pakistan-add-alex-ross-to-coaching-staff-as-fielding-consultant/",
+"https://www.crictracker.com/cricket-news/suryakumar-yadav-names-joint-cricketers-of-the-year-2026-in-a-50-50-call-overlooks-abhishek-sharma-and-vaibhav-sooryavanshi/"
 ],
-"first_seen": {},
-"fb_queue": [
-{
-"title": "د ۲۰۲۶ کال یوورځنۍ لوبډله؛ چوپرا شوبمن ګیل د کپتان په توګه وټاکه",
-"summary": "پخواني هندي کرکټکوب و پوهاند آکاش چوپرا د ۲۰۲۶ کال لپاره خپله غوره یوورځنۍ لوبډله اعلان کړه. هغه په دې نوملړ کې شوبمن ګیل د لوبډلمشر په توګه ونوموه. چوپرا د ګیل د ټاکلو لامل د نوموړي پرله‌پسې ځلانده توپوهنه او ښه مشري وبلله. په دې دلایلو سره، دغه هندي پیلنی لوبغاړی د کال د غوره لوبډلې مشري ته وړ وګڼل شو. دا په داسې حال کې ده چې د کرکټ په نړۍ کې د کلنیو غوره لوبډلو اعلانول معمول دي. پدې نوملړ کې د نورو لوبغاړو نومونه هم ځای پر ځای شوي دي.",
-"img": "https://media.crictracker.com/media/attachments/1797698686553_FotoJet-(5).jpeg",
-"source": "CricTracker"
+"first_seen": {
+"https://www.crictracker.com/cricket-news/suryakumar-yadav-names-joint-cricketers-of-the-year-2026-in-a-50-50-call-overlooks-abhishek-sharma-and-vaibhav-sooryavanshi/": 1798783263.4795356,
+"https://www.crictracker.com/social-tracker-cricket/imran-khans-signed-bat-sells-for-rs-61-crore-at-charity-auction/": 1798783263.4795356
 },
+"fb_queue": [
 {
 "title": "هند ته د زمبابۍ کرکټ لوبډلې سفر",
 "summary": "د زمبابۍ ملي کرکټ لوبډله د سکندر رضا په مشرۍ هند ته ورسېده ترڅو هلته د درېیو یوورځنیو لوبو لړۍ ترسره کړي. په دې ۱۵ کسیزه لوبډله کې برینډن ټیلر هم ځای لري چې خپله تجربه به له لوبډلې سره شریکه کړي. همدارنګه، انټوم ناګوي د لومړي ځل لپاره په یوورځنۍ لوبډله کې ځای موندلی دی. دواړه لوبډلې د دې سیالیو لپاره بشپړ چمتووالی نیسي او هيله کېږي چې په زړه پورې لوبې به وشي. دغه سیالۍ د دواړو کرکټ بورډونو لپاره ځانګړی اهمیت لري.",
@@ -2940,29 +2938,16 @@
 "summary": "د سویلي افریقا پخواني پاتې شوي کپتان او پیاوړي پخواني لوبغاړي ګرېم سمیت د روانو ټېسټ سیالیو پر مهال د انګلستان پر ځوان او تکړه لوبغاړي هري بروک سختې نیوکې کړې دي. سمیت څرګنده کړې چې بروک په وروستیو لوبو کې د چټکو توپ اچوونکو پر وړاندې له بې‌مسؤولیته او ضعیفه سټروک انتخاب څخه کار اخیستی دی. نوموړي په خپلو خبرو کې پر دې ټینګار کړی چې د انګلستان کرکټ بورډ او روزونکي باید له نوموړي څخه د ناسمې لوبې او خرابې کارکردګۍ پوښتنه وکړي. د سویلي افریقا پخواني مشر زیاته کړې چې هري بروک باید د خپلو تېروتنو په اړه جدي فکر وکړي او د ټېسټ کرکټ له غوښتنو سره سم خپله بېټینګ بڼه برابره کړي تر څو په راتلونکو پړاوونو کې د خپلې لوبډلې لپاره ګټور تمام شي.",
 "img": "https://media.crictracker.com/media/attachments/1784380606567_Harry-Brook.jpeg",
 "source": "CricTracker"
+},
+{
+"title": "سوریاکمار یادو د ۲۰۲۶ کال غوره لوبغاړي اعلان کړل",
+"summary": "د هند د شل اوریزې کرکټ ملي لوبډلې لوبمشر سوریاکمار یادو د ۲۰۲۶ کال لپاره د کال د غوره کرکټ ټاکلو پر مهال خپله رایې په مساوي توګه پر دوشیزه ایان کشن او سنجو سمسن وویله. هغه په دې انتخاب کې ابیشک شرما او ویبهاو سوریاونشي له پامه وغورځول. سوریاکمار یادو د خپلو دې دوه همکارو لوبغاړو په پام کې نیولو سره هغوی د یاد کال لپاره تر ټولو مناسب بللي دي. د هند کرکټ په دغه پرېکړه کې د یادو لوبغاړو پخوانۍ لاسته راوړنې او په میدان کې ښه ځلیدل مهم بلل شوي دي. دغه راز د نورو ځوانو لوبغاړو نشتوالی په دې لړۍ کې د پام وړ ټکی بلل شوی دی. یادو لوبغاړو په تېر کال کې د هند لپاره په بېلابېلو سیالیو کې مهم رول لوبولی دی.",
+"img": "https://media.crictracker.com/media/attachments/1780506393631_Suryakumar-Yadav.jpeg",
+"source": "CricTracker"
 }
 ],
-"last_post_ts": 1798780810.2708025,
+"last_post_ts": 1798783276.322484,
 "titles": [
-[
-"000",
-"400",
-"Rawalpindiz",
-"USD",
-"Warner",
-"deal",
-"joins",
-"one",
-"worth",
-"year"
-],
-[
-"تړون",
-"راولپنډي",
-"وارنر",
-"وکړ",
-"ډیویډ"
-],
 [
 "Hazare",
 "Rizvi",
@@ -7208,22 +7193,34 @@
 "هري",
 "وکړه",
 "ګرېم"
+],
+[
+"2026",
+"50",
+"Abhishek",
+"Sharma",
+"Sooryavanshi",
+"Suryakumar",
+"Vaibhav",
+"Yadav",
+"call",
+"cricketers",
+"joint",
+"names",
+"overlooks",
+"year"
+],
+[
+"اعلان",
+"سوریاکمار",
+"غوره",
+"لوبغاړي",
+"کړل",
+"یادو",
+"۲۰۲۶"
 ]
 ],
 "log": [
-{
-"t": "2026-12-26T11:37:24.496300+00:00",
-"title": "رابنسن په دوهم ټیسټ کې مارکرم وسوځوه",
-"summary": "د سویلي افریقا او انګلستان ترمنځ په دوهم ټیسټ پړاو کې، د انګلستان چټک توپ اچونکي اولي رابنسن په لومړي اور کې په زړه پورې توپ واچاوه. د هغه په دې وژونکې توپ اچونه کې د سویلي افریقا وتلی لوبغاړی ایدن مارکرم اوټ شو. رابنسن په دې لوبه کې په ځانګړي مهارت سره د سیال لوبډلې سټمپونه راوغورځول. دا پیښه د سویلي افریقا په کوربه توب د سوپر سپورت په لوبغالي کې ترسره شوه. د انګلستان لوبډلې په دې لوبه کې له پیل څخه ښه توپ اچونه پیل کړه. د میچ په لومړیو شحظو کې د رابنسن بریا د انګلستان لپاره مهمه بلل شوې ده.",
-"img": "https://media.crictracker.com/media/attachments1662820921784_ollie-robinson.jpeg",
-"imgs": [
-"https://media.crictracker.com/media/attachments1662820921784_ollie-robinson.jpeg",
-"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75"
-],
-"source": "CricTracker",
-"cat": "کرکټ",
-"link": "https://www.crictracker.com/social-tracker-cricket/watch-ollie-robinson-bowls-absolute-jaffa-to-dismiss-aiden-markram-in-first-over-of-2nd-sa-vs-eng-test/"
-},
 {
 "t": "2026-12-26T12:36:57.415283+00:00",
 "title": "په ۲۰۲۵ او ۲۰۲۶ کلونو کې د هند کرکټ ملي ټیم",
@@ -9255,9 +9252,22 @@
 "source": "CricTracker",
 "cat": "کرکټ",
 "link": "https://www.crictracker.com/cricket-news/harry-brook-has-had-a-shocker-graeme-smith-demands-accountability-from-england-batter/"
+},
+{
+"t": "2027-01-01T06:01:16.322525+00:00",
+"title": "سوریاکمار یادو د ۲۰۲۶ کال غوره لوبغاړي اعلان کړل",
+"summary": "د هند د شل اوریزې کرکټ ملي لوبډلې لوبمشر سوریاکمار یادو د ۲۰۲۶ کال لپاره د کال د غوره کرکټ ټاکلو پر مهال خپله رایې په مساوي توګه پر دوشیزه ایان کشن او سنجو سمسن وویله. هغه په دې انتخاب کې ابیشک شرما او ویبهاو سوریاونشي له پامه وغورځول. سوریاکمار یادو د خپلو دې دوه همکارو لوبغاړو په پام کې نیولو سره هغوی د یاد کال لپاره تر ټولو مناسب بللي دي. د هند کرکټ په دغه پرېکړه کې د یادو لوبغاړو پخوانۍ لاسته راوړنې او په میدان کې ښه ځلیدل مهم بلل شوي دي. دغه راز د نورو ځوانو لوبغاړو نشتوالی په دې لړۍ کې د پام وړ ټکی بلل شوی دی. یادو لوبغاړو په تېر کال کې د هند لپاره په بېلابېلو سیالیو کې مهم رول لوبولی دی.",
+"img": "https://media.crictracker.com/media/attachments/1780506393631_Suryakumar-Yadav.jpeg",
+"imgs": [
+"https://media.crictracker.com/media/attachments/1780506393631_Suryakumar-Yadav.jpeg",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75"
+],
+"source": "CricTracker",
+"cat": "کرکټ",
+"link": "https://www.crictracker.com/cricket-news/suryakumar-yadav-names-joint-cricketers-of-the-year-2026-in-a-50-50-call-overlooks-abhishek-sharma-and-vaibhav-sooryavanshi/"
 }
 ],
-"last_run": "2027-01-01T05:57:00.301499+00:00",
+"last_run": "2027-01-01T06:01:16.329461+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
