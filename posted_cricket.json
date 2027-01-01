@@ -2759,16 +2759,13 @@
 "https://www.crictracker.com/cricket-news/harry-brook-has-had-a-shocker-graeme-smith-demands-accountability-from-england-batter/",
 "https://www.crictracker.com/cricket-news/pakistan-add-alex-ross-to-coaching-staff-as-fielding-consultant/",
 "https://www.crictracker.com/cricket-news/suryakumar-yadav-names-joint-cricketers-of-the-year-2026-in-a-50-50-call-overlooks-abhishek-sharma-and-vaibhav-sooryavanshi/",
-"https://www.crictracker.com/social-tracker-cricket/imran-khans-signed-bat-sells-for-rs-61-crore-at-charity-auction/"
+"https://www.crictracker.com/social-tracker-cricket/imran-khans-signed-bat-sells-for-rs-61-crore-at-charity-auction/",
+"https://www.crictracker.com/cricket-news/he-is-not-that-rishabh-pant-anymore-ashwin-slams-wicket-keepers-risky-shot-selection/"
 ],
-"first_seen": {},
-"fb_queue": [
-{
-"title": "هند ته د زمبابۍ کرکټ لوبډلې سفر",
-"summary": "د زمبابۍ ملي کرکټ لوبډله د سکندر رضا په مشرۍ هند ته ورسېده ترڅو هلته د درېیو یوورځنیو لوبو لړۍ ترسره کړي. په دې ۱۵ کسیزه لوبډله کې برینډن ټیلر هم ځای لري چې خپله تجربه به له لوبډلې سره شریکه کړي. همدارنګه، انټوم ناګوي د لومړي ځل لپاره په یوورځنۍ لوبډله کې ځای موندلی دی. دواړه لوبډلې د دې سیالیو لپاره بشپړ چمتووالی نیسي او هيله کېږي چې په زړه پورې لوبې به وشي. دغه سیالۍ د دواړو کرکټ بورډونو لپاره ځانګړی اهمیت لري.",
-"img": "https://media.crictracker.com/media/attachments/1784871860386_ZIM-vs-IND-.jpeg",
-"source": "CricTracker"
+"first_seen": {
+"https://www.crictracker.com/cricket-news/he-is-not-that-rishabh-pant-anymore-ashwin-slams-wicket-keepers-risky-shot-selection/": 1798785297.4137628
 },
+"fb_queue": [
 {
 "title": "د تنوېر سنګا عجیبه کېچ",
 "summary": "د اسټرالیا په بې بې ایل لیګ کې د سېډني تندر او پرته سکورچرز ترمنځ شوې لوبه کې یو په زړه پورې او ندرت پېښه شوی کیچ واخیستل شو. د پرته سکورچرز لوبغاړی کوپر کانولي په یوه عجیبه توګه، وروسته له هغه وسوځېد چې توپ د بل لوبغاړي له تندي او بیا د تنوېر سنګا لاسونو ته ولوېد. نوموړی په دې لوبه کې یوازې دوه منډې تر لاسه کړې او د تنوېر سنګا په دغه نوي او حیرانوونکي انداز سره د میدان پرېښودو ته اړ شو. دا کیچ د لوبې تر ټولو په زړه پورې او د پام وړ شیبه وګرځېده چې د نندارچیانو پام یې ځان ته راواړاوه. د دواړو لوبډلو ترمنځ دا سیالي په اوپټس سټډیوم کې ترسره شوه چې د کرکټ مینه والو ته یې په زړه پورې شیبې په برخه کړې. تنوېر سنګا په خپله دغه هوښیارۍ او چټک غبرګون سره خپله لوبډله بریا ته نږدې کړه او د سیالۍ پر مهال یې د خپلې وړتیا بله بېلګه وړاندې کړه.",
@@ -2942,33 +2939,16 @@
 "summary": "د هند د شل اوریزې کرکټ ملي لوبډلې لوبمشر سوریاکمار یادو د ۲۰۲۶ کال لپاره د کال د غوره کرکټ ټاکلو پر مهال خپله رایې په مساوي توګه پر دوشیزه ایان کشن او سنجو سمسن وویله. هغه په دې انتخاب کې ابیشک شرما او ویبهاو سوریاونشي له پامه وغورځول. سوریاکمار یادو د خپلو دې دوه همکارو لوبغاړو په پام کې نیولو سره هغوی د یاد کال لپاره تر ټولو مناسب بللي دي. د هند کرکټ په دغه پرېکړه کې د یادو لوبغاړو پخوانۍ لاسته راوړنې او په میدان کې ښه ځلیدل مهم بلل شوي دي. دغه راز د نورو ځوانو لوبغاړو نشتوالی په دې لړۍ کې د پام وړ ټکی بلل شوی دی. یادو لوبغاړو په تېر کال کې د هند لپاره په بېلابېلو سیالیو کې مهم رول لوبولی دی.",
 "img": "https://media.crictracker.com/media/attachments/1780506393631_Suryakumar-Yadav.jpeg",
 "source": "CricTracker"
+},
+{
+"title": "اشوین د پنت پر بې‌ځایه او خطرناکو شوټونو نیوکه وکړه",
+"summary": "پخواني هندوستاني سپین‌بالر راویچانډران اشوین د ویکټ ساتونکي او لوبغاړي ریشب پنت پر بیټنګ سټایل او بې‌احتیاطه شوټونو سختې نیوکې کړې دي. نوموړي څرګنده کړې چې پنت نور هغه پخوانی لوبغاړی نه دی او باید د لوبې حساسیت او حالت ته په کتو سره پرمخ لاړ شي. اشوین زیاته کړې چې دې لوبغاړي په ځینو مهمو شیبو کې د بې‌ځایه او خطرناکو توپ وهنو له امله خپل ټیم ته زیان رسولی دی. د یادونې وړ ده چې د پنت پر دې ځانګړي چلند تل د کرکټ پوهانو او پخوانیو لوبغاړو له لوري غبرګونونه راپارولي دي. اشوین پر نوموړي غږ کړی چې په راتلونکو سیالیو کې خپله لوبه د لوبغالي او موقعیت سره سم تنظیم کړي.",
+"img": "https://media.crictracker.com/media/attachments/1795314244087_Rishabh-Pant.jpeg",
+"source": "CricTracker"
 }
 ],
-"last_post_ts": 1798783276.322484,
+"last_post_ts": 1798785308.3162904,
 "titles": [
-[
-"Hazare",
-"Rizvi",
-"Sameer",
-"Trophy",
-"Vijay",
-"innings",
-"most",
-"record",
-"scripts",
-"sixes"
-],
-[
-"جوړ",
-"ریزوي",
-"ریکارډ",
-"زیاتو",
-"سمیر",
-"شپږیزو",
-"هزاره",
-"وجی",
-"ټرافي"
-],
 [
 "Africa",
 "England",
@@ -7216,22 +7196,33 @@
 "کړل",
 "یادو",
 "۲۰۲۶"
+],
+[
+"Ashwin",
+"He",
+"Pant",
+"Rishabh",
+"anymore",
+"keeper",
+"not",
+"risky",
+"selection",
+"shot",
+"slams",
+"wicket"
+],
+[
+"اشوین",
+"بې",
+"خطرناکو",
+"شوټونو",
+"نیوکه",
+"وکړه",
+"پنت",
+"ځایه"
 ]
 ],
 "log": [
-{
-"t": "2026-12-26T12:36:57.415283+00:00",
-"title": "په ۲۰۲۵ او ۲۰۲۶ کلونو کې د هند کرکټ ملي ټیم",
-"summary": "د هند کرکټ ملي لوبډلې په تېرو دوو کلونو کې په ټېسټ، یو ورځنیو او شل اوریزو سیالیو کې بېلابېل ریکارډونه ثبت کړي دي. د دې مودې په ترڅ کې، هندي لوبډلې په دوبۍ کې د چمپینز ټرافۍ اتلولي خپله کړه. همدارنګه، دغه ټیم په کور دننه د شل اوریزو نړیوال جام اتلولۍ ننداره هم وړاندې کړه. د هندوستان دغو لاسته راوړنو او په ټولو فارمیټونو کې د دوی لوبېدلو ته په کتو، د یادې لوبډلې تېر دوه کلن پړاو د پام وړ او ځانګړی بلل شوی دی. په ورته وخت کې، د لوبډلې مشرانو او لوبغاړو هڅه کړې چې په هره لوبه کې خپله غوره وړتیا وښيي.",
-"img": "https://media.crictracker.com/media/attachments/1798132300637_Team-India.jpeg",
-"imgs": [
-"https://media.crictracker.com/media/attachments/1798132300637_Team-India.jpeg",
-"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75"
-],
-"source": "CricTracker",
-"cat": "کرکټ",
-"link": "https://www.crictracker.com/cricket-news/india-in-2025-vs-2026-how-did-the-team-perform-across-all-formats-7303/"
-},
 {
 "t": "2026-12-26T12:51:55.130266+00:00",
 "title": "لبوشېن په نندارچي ډول له سخته ویټه وژغورل شو",
@@ -9263,9 +9254,23 @@
 "source": "CricTracker",
 "cat": "کرکټ",
 "link": "https://www.crictracker.com/cricket-news/suryakumar-yadav-names-joint-cricketers-of-the-year-2026-in-a-50-50-call-overlooks-abhishek-sharma-and-vaibhav-sooryavanshi/"
+},
+{
+"t": "2027-01-01T06:35:08.316328+00:00",
+"title": "اشوین د پنت پر بې‌ځایه او خطرناکو شوټونو نیوکه وکړه",
+"summary": "پخواني هندوستاني سپین‌بالر راویچانډران اشوین د ویکټ ساتونکي او لوبغاړي ریشب پنت پر بیټنګ سټایل او بې‌احتیاطه شوټونو سختې نیوکې کړې دي. نوموړي څرګنده کړې چې پنت نور هغه پخوانی لوبغاړی نه دی او باید د لوبې حساسیت او حالت ته په کتو سره پرمخ لاړ شي. اشوین زیاته کړې چې دې لوبغاړي په ځینو مهمو شیبو کې د بې‌ځایه او خطرناکو توپ وهنو له امله خپل ټیم ته زیان رسولی دی. د یادونې وړ ده چې د پنت پر دې ځانګړي چلند تل د کرکټ پوهانو او پخوانیو لوبغاړو له لوري غبرګونونه راپارولي دي. اشوین پر نوموړي غږ کړی چې په راتلونکو سیالیو کې خپله لوبه د لوبغالي او موقعیت سره سم تنظیم کړي.",
+"img": "https://media.crictracker.com/media/attachments/1795314244087_Rishabh-Pant.jpeg",
+"imgs": [
+"https://media.crictracker.com/media/attachments/1795314244087_Rishabh-Pant.jpeg",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fverified_badge.d38dfdcb.png&amp;w=40&amp;q=75",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75"
+],
+"source": "CricTracker",
+"cat": "کرکټ",
+"link": "https://www.crictracker.com/cricket-news/he-is-not-that-rishabh-pant-anymore-ashwin-slams-wicket-keepers-risky-shot-selection/"
 }
 ],
-"last_run": "2027-01-01T06:30:35.025760+00:00",
+"last_run": "2027-01-01T06:35:08.321681+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
