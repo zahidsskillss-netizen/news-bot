@@ -1161,9 +1161,10 @@
 "https://www.bbc.com/pashto/articles/c3n00g2xgryqo?at_medium=RSS&at_campaign=rss",
 "https://www.bbc.com/pashto/articles/cv5yy23e0gyxo?at_medium=RSS&at_campaign=rss",
 "https://www.bbc.com/pashto/articles/cq2ee3x3rd3vo?at_medium=RSS&at_campaign=rss",
-"https://www.bbc.com/pashto/articles/c6799ed7qj9lo?at_medium=RSS&at_campaign=rss"
+"https://www.bbc.com/pashto/articles/c6799ed7qj9lo?at_medium=RSS&at_campaign=rss",
+"https://www.bbc.com/pashto/articles/cmx22qe440eyo?at_medium=RSS&at_campaign=rss"
 ],
-"last_run": "2027-01-01T15:20:47.841313+00:00",
+"last_run": "2027-01-01T15:24:48.871854+00:00",
 "titles": [
 [
 "خدماتو",
@@ -7363,6 +7364,8 @@
 "link": "https://www.bbc.com/pashto/articles/cq2ee3x3rd3vo?at_medium=RSS&at_campaign=rss"
 }
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.bbc.com/pashto/articles/cmx22qe440eyo?at_medium=RSS&at_campaign=rss": 1798817088.8712904
+},
 "last_post_ts": 1798806201.810722
 }
