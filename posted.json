@@ -1158,28 +1158,11 @@
 "https://www.bbc.com/pashto/articles/cmn00w904d7eo?at_medium=RSS&at_campaign=rss",
 "https://www.bbc.com/pashto/articles/c85yy6014xlzo?at_medium=RSS&at_campaign=rss",
 "https://www.bbc.com/pashto/articles/cmrlldg794kko?at_medium=RSS&at_campaign=rss",
-"https://www.bbc.com/pashto/articles/c3n00g2xgryqo?at_medium=RSS&at_campaign=rss"
+"https://www.bbc.com/pashto/articles/c3n00g2xgryqo?at_medium=RSS&at_campaign=rss",
+"https://www.bbc.com/pashto/articles/cv5yy23e0gyxo?at_medium=RSS&at_campaign=rss"
 ],
-"last_run": "2027-01-01T08:26:59.843945+00:00",
+"last_run": "2027-01-01T08:31:14.571583+00:00",
 "titles": [
-[
-"افغانستان",
-"دوحې",
-"غونډه",
-"موضوعاتو",
-"ورسېده",
-"وکړ",
-"ټینګار",
-"پایته",
-"کومو",
-"ګډونوالو"
-],
-[
-"دوحې",
-"ناسته",
-"ورسېده",
-"پای"
-],
 [
 "افغانستان",
 "بدل",
@@ -5371,21 +5354,34 @@
 "وژل",
 "پاکستاني",
 "۱۸"
+],
+[
+"ایران",
+"برید",
+"تهران",
+"خو",
+"دی",
+"نشته",
+"نږدې",
+"وخت",
+"ټرمپ",
+"پلان",
+"چلند",
+"ښه"
+],
+[
+"اراده",
+"اقدام",
+"ایران",
+"راتلونکي",
+"لرو",
+"نږدې",
+"ټرمپ",
+"پوځي",
+"ډونلډ"
 ]
 ],
 "log": [
-{
-"t": "2026-12-14T09:42:16.139668+00:00",
-"title": "هرات کې د بوټو تولیدوونکي د ټیټ کیفیته وارداتو له امله ننداره کې دي",
-"summary": "د هرات د بوټو تولیدوونکي وایي چې بازارونه یې د بهرنیو ارزانه او بې‌کیفیته بوټانو د وارداتو له امله رژېدلي دي. دوی زیاتوي چې د خامو موادو نشتوالی هم د دوی کارونو ته جدي زیان رسولی دی.",
-"img": "https://shamshadnews.com/wp-content/uploads/2026/12/هرات-بوټان.jpg",
-"imgs": [
-"https://shamshadnews.com/wp-content/uploads/2026/12/هرات-بوټان.jpg"
-],
-"source": "شمشاد نیوز",
-"cat": "اقتصاد",
-"link": "https://shamshadnews.com/%d9%87%d8%b1%d8%a7%d8%aa-%da%a9%db%90-%d8%a8%d9%88%d9%bc-%d8%aa%d9%88%d9%84%db%8c%d8%af%d9%88%d9%88%d9%86%da%a9%d9%8a-%d8%af-%d9%bc%db%8c%d9%bc-%da%a9%db%8c%d9%81%db%8c%d8%aa%d9%87-%d9%88%d8%a7%d8%b1/"
-},
 {
 "t": "2026-12-14T10:30:47.780950+00:00",
 "title": "د تورخم ښارګوټي لېږد؛ خلک خوښ دي",
@@ -7348,8 +7344,34 @@
 "source": "بي بي سي پښتو",
 "cat": "امنیت",
 "link": "https://www.bbc.com/pashto/articles/c3n00g2xgryqo?at_medium=RSS&at_campaign=rss"
+},
+{
+"t": "2027-01-01T08:31:14.566302+00:00",
+"title": "ډونلډ ټرمپ: نږدې راتلونکي کې پر ایران د پوځي اقدام اراده نه لرو",
+"summary": "د امریکا ولسمشر ډونلډ ټرمپ څرګنده کړې چې په نږدې راتلونکي کې پر ایران د برید کوم پلان په پام کې نه لري. نوموړي که څه هم د تهران پر چلند نیوکه کړې، خو د نوي کال په پیل کې د ایران په ځینو ښارونو کې د چاودنو په اړه د خپرو شویو اوازو په تړاو یې دغه خبره روښانه کړې ده.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/a7d8/live/2f69a570-05bc-11f2-83aa-1be806eb3ef7.jpg",
+"imgs": [
+"https://ichef.bbci.co.uk/news/1200/branded_pashto/a7d8/live/2f69a570-05bc-11f2-83aa-1be806eb3ef7.jpg",
+"https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/a7d8/live/2f69a570-05bc-11f2-83aa-1be806eb3ef7.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/fce7/live/6dabc2b0-05b1-11f2-8ec5-6541c9f5fed7.jpg.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/4ed9/live/68a353f0-057a-11f2-83aa-1be806eb3ef7.png.webp",
+"https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1ccf/live/931dabb0-0504-11f2-857b-116d6e26972c.jpg.webp"
+],
+"source": "بي بي سي پښتو",
+"cat": "نړۍ",
+"link": "https://www.bbc.com/pashto/articles/cv5yy23e0gyxo?at_medium=RSS&at_campaign=rss"
 }
 ],
-"first_seen": {},
-"last_post_ts": 1798788155.9714258
+"first_seen": {
+"https://www.bbc.com/pashto/articles/cv5yy23e0gyxo?at_medium=RSS&at_campaign=rss": 1798792257.109847
+},
+"last_post_ts": 1798792274.5662599,
+"fb_queue": [
+{
+"title": "ډونلډ ټرمپ: نږدې راتلونکي کې پر ایران د پوځي اقدام اراده نه لرو",
+"summary": "د امریکا ولسمشر ډونلډ ټرمپ څرګنده کړې چې په نږدې راتلونکي کې پر ایران د برید کوم پلان په پام کې نه لري. نوموړي که څه هم د تهران پر چلند نیوکه کړې، خو د نوي کال په پیل کې د ایران په ځینو ښارونو کې د چاودنو په اړه د خپرو شویو اوازو په تړاو یې دغه خبره روښانه کړې ده.",
+"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/a7d8/live/2f69a570-05bc-11f2-83aa-1be806eb3ef7.jpg",
+"source": "بي بي سي پښتو"
+}
+]
 }
