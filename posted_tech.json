@@ -2179,7 +2179,6 @@
 "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/"
 ],
 "first_seen": {
-"https://thenextweb.com/news/uk-subscription-rules-cancel-online-new-contracts-2027": 1798820375.1640377,
 "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/": 1798820631.6658223,
 "https://thenextweb.com/news/meta-cambridge-analytica-texas-150m-settlement": 1798820865.072485,
 "https://thenextweb.com/news/ai-artists-spotify-lose-listeners-soulless-music": 1798820865.072485,
@@ -2193,7 +2192,8 @@
 "https://thenextweb.com/news/jeffries-ai-pause-house-speaker-ft": 1798826902.7441454,
 "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike": 1798827136.3555539,
 "https://thenextweb.com/news/apache-breach-syncope-demo-admin-login": 1798827606.2732072,
-"https://thenextweb.com/news/colorado-ai-law-automated-decisions-human-review": 1798828079.0383475
+"https://thenextweb.com/news/colorado-ai-law-automated-decisions-human-review": 1798828079.0383475,
+"https://thenextweb.com/news/tensor-geometry-openai-ai-new-maths-theory": 1798828788.0101604
 },
 "fb_queue": [
 {
@@ -8310,6 +8310,6 @@
 "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/"
 }
 ],
-"last_run": "2027-01-01T18:35:53.169722+00:00",
+"last_run": "2027-01-01T18:39:48.010867+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
