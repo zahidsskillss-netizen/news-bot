@@ -2802,7 +2802,9 @@
 "https://www.crictracker.com/cricket-news/mohammed-shami-disagrees-that-team-insecurity-helps-batters-perform-better-5619/",
 "https://www.cricinfo.com/ci/content/story/1570029.html?ex_cid=OTC-RSS"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.crictracker.com/cricket-news/caught-in-the-crossfire-shubman-gill-faces-fallout-of-gautam-gambhirs-rift-with-senior-stars-9353/": 1798808829.1965153
+},
 "fb_queue": [
 {
 "title": "وینګسرکار د جیسوال په ملاتړ د بورډ پر ټاکنو نیوکه وکړه",
@@ -9303,7 +9305,7 @@
 "link": "https://www.cricinfo.com/ci/content/story/1570029.html?ex_cid=OTC-RSS"
 }
 ],
-"last_run": "2027-01-01T13:03:00.332166+00:00",
+"last_run": "2027-01-01T13:07:09.196759+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
