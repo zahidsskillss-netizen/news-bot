@@ -1160,7 +1160,7 @@
 "https://www.bbc.com/pashto/articles/cmrlldg794kko?at_medium=RSS&at_campaign=rss",
 "https://www.bbc.com/pashto/articles/c3n00g2xgryqo?at_medium=RSS&at_campaign=rss"
 ],
-"last_run": "2027-01-01T07:22:35.975909+00:00",
+"last_run": "2027-01-01T07:26:37.826549+00:00",
 "titles": [
 [
 "افغانستان",
@@ -7350,16 +7350,6 @@
 "link": "https://www.bbc.com/pashto/articles/c3n00g2xgryqo?at_medium=RSS&at_campaign=rss"
 }
 ],
-"first_seen": {
-"https://www.bbc.com/pashto/articles/c3n00g2xgryqo?at_medium=RSS&at_campaign=rss": 1798788144.526242
-},
-"last_post_ts": 1798788155.9714258,
-"fb_queue": [
-{
-"title": "بلوچستان کې د وسله‌والو په برید کې ۱۸ پاکستاني سرتېري وژل شوي",
-"summary": "د پاکستان پوځ په بلوچستان کې پر یوه امنیتي پوسته د وسله‌والو د برید پټه تایید کړې او ویلي یې دي چې په دغه برید کې ۱۸ سرتېري وژل شوي دي. د پوځ په خبرپاڼه کې زیاته شوې چې په ځوابي نښته کې ۱۳ تنه بریدګر هم وژل شوي دي.",
-"img": "https://ichef.bbci.co.uk/news/1200/branded_pashto/fce7/live/6dabc2b0-05b1-11f2-8ec5-6541c9f5fed7.jpg",
-"source": "بي بي سي پښتو"
-}
-]
+"first_seen": {},
+"last_post_ts": 1798788155.9714258
 }
