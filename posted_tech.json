@@ -2187,7 +2187,6 @@
 "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/": 1798823227.4716506,
 "https://www.gsmarena.com/google_pixel_11_series_prices_go_up_across_the_board-news-76142.php": 1798826902.7441454,
 "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike": 1798827136.3555539,
-"https://thenextweb.com/news/apache-breach-syncope-demo-admin-login": 1798827606.2732072,
 "https://thenextweb.com/news/colorado-ai-law-automated-decisions-human-review": 1798828079.0383475,
 "https://thenextweb.com/news/tensor-geometry-openai-ai-new-maths-theory": 1798828788.0101604,
 "https://thenextweb.com/news/maybank-hack-two-flaws-security-checks-singapore": 1798830013.3652935,
@@ -2195,7 +2194,8 @@
 "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/": 1798830721.977915,
 "https://thenextweb.com/news/spacex-rural-broadband-programme-bead-scrap-starlink": 1798831915.0519853,
 "https://thenextweb.com/news/halopsa-flaw-cisa-deadline-ai-agents-numa": 1798833117.7328198,
-"https://www.gsmarena.com/samsung_galaxy_buds_on_could_get_two_new_colors_for_europe-news-76143.php": 1798834061.3273673
+"https://www.gsmarena.com/samsung_galaxy_buds_on_could_get_two_new_colors_for_europe-news-76143.php": 1798834061.3273673,
+"https://thenextweb.com/news/alexandr-wang-memo-meta-staff-apology-khanna": 1798834299.2838914
 },
 "fb_queue": [
 {
@@ -8310,6 +8310,6 @@
 "link": "https://thenextweb.com/news/google-quantum-safe-encryption-android-12-apps"
 }
 ],
-"last_run": "2027-01-01T20:07:41.327955+00:00",
+"last_run": "2027-01-01T20:11:39.284363+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
