@@ -2780,9 +2780,12 @@
 "https://www.crictracker.com/cricket-appeal/3-zimbabwe-players-who-can-be-a-threat-to-india-in-odis-1911/",
 "https://www.wisden.com/cricket-news/sir-sachin-why-indias-greats-can-never-be-knighted",
 "https://www.wisden.com/cricket-news/264-out-of-537-saim-ayub-kingsmen-academy-second-highest-list-a-total",
-"https://www.cricinfo.com/ci/content/story/1570017.html?ex_cid=OTC-RSS"
+"https://www.cricinfo.com/ci/content/story/1570017.html?ex_cid=OTC-RSS",
+"https://www.crictracker.com/cricket-appeal/ind-vs-zim-3-batters-to-watch-out-for-in-the-odi-series-1211/"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.crictracker.com/cricket-appeal/ind-vs-zim-3-batters-to-watch-out-for-in-the-odi-series-1211/": 1798800840.1720362
+},
 "fb_queue": [
 {
 "title": "اشوین شوبمن ګیل ته: د ویرات ۵۰ سلنه کار خو وکړه",
@@ -9289,7 +9292,7 @@
 "link": "https://www.wisden.com/cricket-news/264-out-of-537-saim-ayub-kingsmen-academy-second-highest-list-a-total"
 }
 ],
-"last_run": "2027-01-01T10:49:53.991919+00:00",
+"last_run": "2027-01-01T10:55:02.357138+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
