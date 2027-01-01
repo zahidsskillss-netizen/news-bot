@@ -2762,9 +2762,12 @@
 "https://www.crictracker.com/social-tracker-cricket/imran-khans-signed-bat-sells-for-rs-61-crore-at-charity-auction/",
 "https://www.crictracker.com/cricket-news/he-is-not-that-rishabh-pant-anymore-ashwin-slams-wicket-keepers-risky-shot-selection/",
 "https://www.crictracker.com/cricket-news/taken-away-from-some-of-the-characteristics-mitchell-starc-laments-pitch-changes-as-hamstring-clouds-sydney-test-return-2112/",
-"https://www.wisden.com/cricket-news/cricket-at-la-2028-qualified-teams-qualifier-dates-and-format-explained"
+"https://www.wisden.com/cricket-news/cricket-at-la-2028-qualified-teams-qualifier-dates-and-format-explained",
+"https://www.bbc.co.uk/sport/cricket/scorecard/e-243266?at_medium=RSS&at_campaign=rss"
 ],
-"first_seen": {},
+"first_seen": {
+"https://www.bbc.co.uk/sport/cricket/scorecard/e-243266?at_medium=RSS&at_campaign=rss": 1798787900.7079725
+},
 "fb_queue": [
 {
 "title": "د تنوېر سنګا عجیبه کېچ",
@@ -9270,7 +9273,7 @@
 "link": "https://www.crictracker.com/cricket-news/he-is-not-that-rishabh-pant-anymore-ashwin-slams-wicket-keepers-risky-shot-selection/"
 }
 ],
-"last_run": "2027-01-01T07:14:00.455825+00:00",
+"last_run": "2027-01-01T07:18:20.708442+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
