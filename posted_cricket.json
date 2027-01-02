@@ -2873,16 +2873,15 @@
 "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYUIyczJhQXFWNnY5cnlkU3kyXy1tQkZOTHlDQlFycVZXQ3VXZnlZREswSXI1M0FrYTRPSHZ4U1hOSU52b1lvYzl6bG9TV0ZVWmpqYTJ0azNoUFlHSW82RVRUOTlWck15ZVUxc0VIZGc1VHpRVklGN3BicGR0YkUzZmh2a29wUQ?oc=5",
 "https://www.crictracker.com/cricket-appeal/ipl-2027-10-cricketers-who-became-millionaires-overnight-8936/",
 "https://www.crictracker.com/cricket-match-predictions/india-vs-zimbabwe-match-prediction-1st-odi-who-will-win-todays-match-between-ind-vs-zim-7230/",
-"https://www.bbc.co.uk/sport/cricket/scorecard/e-243268?at_medium=RSS&at_campaign=rss"
+"https://www.bbc.co.uk/sport/cricket/scorecard/e-243268?at_medium=RSS&at_campaign=rss",
+"https://news.google.com/rss/articles/CBMigAFBVV95cUxQUUNsRnpXM2xyZzhGbTE1SElLNXhHNEdWRVFIRzgtQjhtd2J4UTFmTUgxYjJ6cjMyc0JmOEE2bDlSMDU0THpSdkpfQ20yMGFLVVNITTJxWHduenY1YUtDcmlUa29zNTN3cDNtVlFOcjJfbzF2M084V0daX2U4aUdzUA?oc=5",
+"https://www.wisden.com/series/vijay-hazare-trophy-2026-27/cricket-news/781-runs-yashasvi-jaiswal-slams-fifth-hundred-in-six-games"
 ],
-"first_seen": {},
-"fb_queue": [
-{
-"title": "د ویجی هزاره ټرافي د کوارټر فاینل لوبو پیل نیم ساعت مخکې شو",
-"summary": "د هند د کرکټ کنټرول بورډ (بي سي سي آی) د ویجی هزاره ټرافي سیالیو د څلور واړو کوارټر فاینل لوبو پیل نیم ساعت مخکې کړی دی. د نوې پرېکړې له مخې، دا سیالۍ به اوس د هند په وخت سهار په ۸:۳۰ بجو پیلېږي. د دغه بدلون اصلي لامل په اندرا پردېش ایالت کې د ژمي له کبله د لمر ژر لوېدل او د ماښام ژر را رسېدل ښودل شوي دي. بورډ دا پرېکړه د دې لپاره کړې چې ټولې لوبې د ورځې د پوره رڼا پر مهال پرته له ځنډه بشپړې شي. په ژمي کې د رڼا کمښت ډېری وخت د سیالیو پر پایلو منفي اغېز کوي، نو ځکه د لوبو وخت مخکې ټاکل شوی دی. دا ټولې لوبې به د مخکېني مهالوېش پر ځای نوې ټاکل شوې شیبه کې پيل شي.",
-"img": "https://media.crictracker.com/media/attachments/1768647212637_VHT-Trophy.jpeg",
-"source": "CricTracker"
+"first_seen": {
+"https://news.google.com/rss/articles/CBMigAFBVV95cUxQUUNsRnpXM2xyZzhGbTE1SElLNXhHNEdWRVFIRzgtQjhtd2J4UTFmTUgxYjJ6cjMyc0JmOEE2bDlSMDU0THpSdkpfQ20yMGFLVVNITTJxWHduenY1YUtDcmlUa29zNTN3cDNtVlFOcjJfbzF2M084V0daX2U4aUdzUA?oc=5": 1798890020.7372499,
+"https://www.wisden.com/series/vijay-hazare-trophy-2026-27/cricket-news/781-runs-yashasvi-jaiswal-slams-fifth-hundred-in-six-games": 1798890020.7372499
 },
+"fb_queue": [
 {
 "title": "د پي‌اېس‌اېل او سويلي اسيايي لوبو نښته",
 "summary": "د پاکستان کرکټ بورډ او د پنجاب ایالتي حکومت د ۲۰۲۷ کال په مهال ویش کې د یوه ممکنه ستونزې پر سر خبرې اترې پیل کړي دي. د پاکستان سوپر لیګ (PSL 12) دولسم پړاو او د څورلسمو سویلي آسیايي لوبو نېټې له یو بل سره په ټکر کې دي. دواړه سترې سیالۍ ټاکل شوې چې په همدغه کال په ورته وخت کې ترسره شي. د دې مهال ویش د همغږۍ او د لوبغالو د ستونزو د حل په موخه اړوندې ادارې د یوې مناسبې حل لارې په لټه کې دي تر څو د دواړو سیالیو په ترسره کولو کې کوم خنډ رامنځ ته نه شي.",
@@ -3056,30 +3055,16 @@
 "summary": "د وروستیو سیمه ایزو نښتو او امنیتي اندېښنو له امله د ۲۰۲۷ کال د افغانستان شل اوریز لیګ (APL) ترسره کېدل له خطر سره مخ شوي دي. په عربي اماراتو کې د روانو امنیتي پېښو او د لوېدیځې آسیا د کړکېچ له کبله د دې سترو سیالیو کوربتوب او راتلونکی اوس مهال په ابهام کې دی. د کرکټ څارونکي اندېښنه لري چې که وضعیت همداسې دوام وکړي، نو افغان کرکټ بورډ به اړ شي چې د دې لیګ د ترسره کولو لپاره بدیل ځایونه ولټوي. تر دې دمه په دې اړه په رسمي توګه څه نه دي ویل شوي، خو امنیتي مسایل د ټولو لوبډلو او لوبغاړو لپاره لومړیتوب لري. ټاکل شوې وه چې دا سیالۍ په یوه خوندي چاپیریال کې ترسره شي، مګر نویو حالاتو ټول پلانونه تر اغېز لاندې راوستي دي. د کرکټ مینه وال هیله من دي چې د یاد لیګ د برخلیک په اړه به ژر تر ژره پرېکړه وشي ترڅو د سیالیو چمتووالی له خنډ سره مخ نه شي.",
 "img": "https://static.cricketaddictor.com/images/posts/2026/Afghanistan-set-to-star-APL-T20-with-new-franchise-owners.webp?q=80",
 "source": "Cricket Addictor"
+},
+{
+"title": "جیسوال په ویجی هزاره ټرافي کې بله سیزره ووهله",
+"summary": "د هند کرکټ ملي لوبډلې ځوان او تکړه پرانیستونکی لوبغاړی یشاسوي جیسوال د ویجی هزاره ټرافي په لړۍ کې خپله بله په زړه پورې سیزره ثبت کړه. نوموړي د ممبۍ لوبډلې لپاره د اترپرادیش پر وړاندې په یوه مسابقه کې په ډېر لوړ سټرايک رېټ لوبه وکړه. جیسوال په یادې شوې لوبه کې په ۷۱ توپونو باندې د ۱۱۷ منډو په جوړولو سره خپله پنځمه سیزره په وروستیو شپږو لوبو کې تر لاسه کړه. د هغه په دې په زړه پورې توپوهنه کې د یادولو وړ اوسط ۱۹۵.۲۵ او په ټولیز ډول ۷۸۱ منډې شاملې دي. دغه بریالۍ او ځلیدونکې بڼه د نوموړي لوړ فني وړتیا او په کورنیو سیالیو کې د هغه غوره چمتووالی په ډاګه کوي. د کرکټ څارونکي د هغه پر پرله پسې ښو لاسته راوړنو او توپوهنې ستاینه کوي.",
+"img": "https://www.wisden.com/static-assets/waf-images/d4/06/ed/16-9/tQ6zaj1b4Y.png",
+"source": "Wisden"
 }
 ],
-"last_post_ts": 1798885410.600231,
+"last_post_ts": 1798890052.6761854,
 "titles": [
-[
-"Gavaskar",
-"Iyer",
-"ODI",
-"Shreyas",
-"Sunil",
-"backs",
-"despite",
-"drop",
-"long",
-"rope"
-],
-[
-"ایر",
-"سنیل",
-"شریاس",
-"ملاتړ",
-"وکړ",
-"ګواسکر"
-],
 [
 "Bangladesh",
 "Causing",
@@ -7336,25 +7321,33 @@
 "لوېدیځې",
 "پي",
 "۲۰۲۷"
+],
+[
+"195",
+"25",
+"781",
+"India",
+"Overlooked",
+"average",
+"fifth",
+"games",
+"hundred",
+"opener",
+"runs",
+"six",
+"slams"
+],
+[
+"بله",
+"جیسوال",
+"سیزره",
+"هزاره",
+"ووهله",
+"ویجی",
+"ټرافي"
 ]
 ],
 "log": [
-{
-"t": "2026-12-28T05:24:53.915047+00:00",
-"title": "د ال‌پي‌اېل جام کابل ته ورسېد",
-"summary": "د افغانستان پریمیم لیګ (APL T20) د بیا پیلیدو په درشل کې، د دغه ټورنمنټ ځلیدونکی جام کابل ته راوړل شو. کابل ته د «کوه ظفر» په نوم د دغه جام د رسیدو پر مهال تود هرکلی وشو. د کرکټ مینه وال او مسؤولین د دې سیالیو د بیا پیل لپاره پوره چمتووالی لري. ټاکل شوې ده چې په نویو سیالیو کې به کورني او نړیوال لوبغاړي برخه واخلي. د دې جام راتګ په هېواد کې د کرکټ د پیاوړتیا او د لویو سیالیو د کوربه توب یو بل پړاو ګڼل کیږي.",
-"img": "https://www.sportscapemagazine.com/_next/image?url=https%3A%2F%2Fcpbmehsalmelyeloaejn.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fpost-media%2Fadway%2520chakraborty%2F1798433584854-e7os3a.jpg&w=1200&q=75",
-"imgs": [
-"https://www.sportscapemagazine.com/_next/image?url=https%3A%2F%2Fcpbmehsalmelyeloaejn.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fpost-media%2Fadway%2520chakraborty%2F1798433584854-e7os3a.jpg&w=1200&q=75",
-"https://www.sportscapemagazine.com/_next/image?url=https%3A%2F%2Fcpbmehsalmelyeloaejn.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fpost-media%2Fadway%2520chakraborty%2F1798433584854-e7os3a.jpg&amp;w=1200&amp;q=75",
-"https://www.sportscapemagazine.com/_next/image?url=https%3A%2F%2Fcpbmehsalmelyeloaejn.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fpost-media%2Fadway%2520chakraborty%2F1798431539048-8agsyz.png&amp;w=1200&amp;q=75",
-"https://www.sportscapemagazine.com/_next/image?url=https%3A%2F%2Fcpbmehsalmelyeloaejn.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fpost-media%2Frahul%2520nam%2F1798431459379-otsxt9.png&amp;w=1200&amp;q=75",
-"https://www.sportscapemagazine.com/_next/image?url=https%3A%2F%2Fcpbmehsalmelyeloaejn.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fpost-media%2Fadway%2520chakraborty%2F1798429450253-t9mzth.jpg&amp;w=1200&amp;q=75"
-],
-"source": "Sportscape Magazine",
-"cat": "کرکټ",
-"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMmNTUW5SY0dEa0owNkRrTEMxaF9tTHMwZzdyTElCZFk2cGlGbzBZSWhvLUlaMENmcVh5dG1aV2hlVnowXzltTTlOM0VwZDFsOUhfNHFJbFpERWFqNWVQUU40R3F1MWYxV1hfb3cyOHVRZmFHdWhDNzg2UVlIbU90OXdvdEpINGZJUUY1WUkxSzVZZlFmRXFpeGpqbVBfWjkxRVNFVHV2YVF0VHhkd2VUeHlXVm83eWxuYVp0UVFvcWdjNVU?oc=5"
-},
 {
 "t": "2026-12-28T05:45:51.247611+00:00",
 "title": "رایډو د هند په شل اوریزه لوبډله کې پر ټاکنو نیوکه وکړه",
@@ -9386,9 +9379,25 @@
 "source": "Cricket Addictor",
 "cat": "کرکټ",
 "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNX1hNdHlkT1JCREM5TUVWYnVrbV9MVE95aU10RHpFY0FPUXlMWi05dkJ6bGw0eWZDS3hEYnR1bmtUZ1NOTUV1YjFrcGFEOUluc3lfbDBBaVhqVWFvUWZ5Wk1uYl9GWUpMamlaNTZybHdRX1JrWWpFb2hGX08zNzFET0p2QThkUkgza0ZlbGczakYyZmFHTHdnR2QwaGl3ZjU4d3JIVHQzWGxTenVidDBXcWxmLTM1T1ZiV291eWdzWk1WblU1Q1E?oc=5"
+},
+{
+"t": "2027-01-02T11:40:52.676226+00:00",
+"title": "جیسوال په ویجی هزاره ټرافي کې بله سیزره ووهله",
+"summary": "د هند کرکټ ملي لوبډلې ځوان او تکړه پرانیستونکی لوبغاړی یشاسوي جیسوال د ویجی هزاره ټرافي په لړۍ کې خپله بله په زړه پورې سیزره ثبت کړه. نوموړي د ممبۍ لوبډلې لپاره د اترپرادیش پر وړاندې په یوه مسابقه کې په ډېر لوړ سټرايک رېټ لوبه وکړه. جیسوال په یادې شوې لوبه کې په ۷۱ توپونو باندې د ۱۱۷ منډو په جوړولو سره خپله پنځمه سیزره په وروستیو شپږو لوبو کې تر لاسه کړه. د هغه په دې په زړه پورې توپوهنه کې د یادولو وړ اوسط ۱۹۵.۲۵ او په ټولیز ډول ۷۸۱ منډې شاملې دي. دغه بریالۍ او ځلیدونکې بڼه د نوموړي لوړ فني وړتیا او په کورنیو سیالیو کې د هغه غوره چمتووالی په ډاګه کوي. د کرکټ څارونکي د هغه پر پرله پسې ښو لاسته راوړنو او توپوهنې ستاینه کوي.",
+"img": "https://www.wisden.com/static-assets/waf-images/d4/06/ed/16-9/tQ6zaj1b4Y.png",
+"imgs": [
+"https://www.wisden.com/static-assets/waf-images/d4/06/ed/16-9/tQ6zaj1b4Y.png",
+"https://www.wisden.com/static-assets/waf-images/d4/06/ed/16-9/tQ6zaj1b4Y.png?v=23.07&amp;w=1200",
+"https://www.wisden.com/static-assets/waf-images/33/c2/0f/4-3/e6DZTWQ7ss.png?v=23.07&amp;w=600",
+"https://www.wisden.com/static-assets/waf-images/c3/fa/fe/4-3/TBuOgFrhBJ.png?v=23.07&amp;w=600",
+"https://www.wisden.com/static-assets/waf-images/a7/bd/5b/4-3/PTpW4XZJyX.jpg?v=23.07&amp;w=600"
+],
+"source": "Wisden",
+"cat": "کرکټ",
+"link": "https://www.wisden.com/series/vijay-hazare-trophy-2026-27/cricket-news/781-runs-yashasvi-jaiswal-slams-fifth-hundred-in-six-games"
 }
 ],
-"last_run": "2027-01-02T11:36:14.523878+00:00",
+"last_run": "2027-01-02T11:40:52.684259+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
