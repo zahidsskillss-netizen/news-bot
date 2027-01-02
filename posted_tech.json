@@ -2213,9 +2213,12 @@
 "https://thenextweb.com/news/eu-copyright-law-ai-companies-pay-creators",
 "https://thenextweb.com/news/foxit-breach-esign-11000-organisations-login-keys",
 "https://thenextweb.com/news/iran-internet-blackout-us-israel-strikes-starlink",
-"https://thenextweb.com/news/byd-2026-sales-flat-tesla-delivery-record"
+"https://thenextweb.com/news/byd-2026-sales-flat-tesla-delivery-record",
+"https://thenextweb.com/news/ciso-pay-50-percent-three-years-big-rises-rarer"
 ],
-"first_seen": {},
+"first_seen": {
+"https://thenextweb.com/news/ciso-pay-50-percent-three-years-big-rises-rarer": 1798891217.8601556
+},
 "fb_queue": [
 {
 "title": "د چین چپ جوړولو صنعت لا هم پر بهرنیو ماشینونو ولاړ دی",
@@ -8329,6 +8332,6 @@
 "link": "https://thenextweb.com/news/microsoft-mai-cyber-2-flash-mdash-gpt-6-cyber-cost"
 }
 ],
-"last_run": "2027-01-02T11:56:21.130799+00:00",
+"last_run": "2027-01-02T12:00:24.969695+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
