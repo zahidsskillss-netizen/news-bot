@@ -2877,20 +2877,16 @@
 "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUUNsRnpXM2xyZzhGbTE1SElLNXhHNEdWRVFIRzgtQjhtd2J4UTFmTUgxYjJ6cjMyc0JmOEE2bDlSMDU0THpSdkpfQ20yMGFLVVNITTJxWHduenY1YUtDcmlUa29zNTN3cDNtVlFOcjJfbzF2M084V0daX2U4aUdzUA?oc=5",
 "https://www.wisden.com/series/vijay-hazare-trophy-2026-27/cricket-news/781-runs-yashasvi-jaiswal-slams-fifth-hundred-in-six-games",
 "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYzZocVhZU3c5c19qRzJfbVZlNWhqZFUwTzJsOXFlV0lFV25pQUFIQkFMT0o4Zy1NTGthS284MnM4cWwxd2o3aTU0Rjl6RHg2Q2szM0RDYUxLWTBRVHRFNld4OHI4SUZCRVhadEpyN2pWUkZvWVd3X1p1eFFCNlBZaHMtY3ZvSk1aZTdzNndOR3BadVh3NFZmZW96VkFsTFFfbDQ5RVBUbWxCUDA4SHRJN3ZaNUFiNHBzMENfSVZQZnc?oc=5",
-"https://www.cricinfo.com/ci/content/story/1570069.html?ex_cid=OTC-RSS"
+"https://www.cricinfo.com/ci/content/story/1570069.html?ex_cid=OTC-RSS",
+"https://www.crictracker.com/cricket-appeal/ipl-2027-auction-ranking-all-7-pbks-buys-from-best-to-worst-9053/"
 ],
 "first_seen": {
 "https://www.crictracker.com/cricket-news/ishan-kishan-to-open-in-kolkata-odi-against-zimbabwe-shreyas-iyer-8290/": 1798890297.8619394,
 "https://www.crictracker.com/cricket-appeal/ipl-2027-auction-ranking-all-6-rr-buys-from-best-to-worst-4808/": 1798890297.8619394,
-"https://www.crictracker.com/cricket-appeal/ipl-2027-auction-ranking-all-7-pbks-buys-from-best-to-worst-9053/": 1798891311.387653
+"https://www.crictracker.com/cricket-appeal/ipl-2027-auction-ranking-all-7-pbks-buys-from-best-to-worst-9053/": 1798891311.387653,
+"https://www.wisden.com/cricket-news/vernon-philander-opens-up-on-double-standards-in-2015-world-cup-aftermath": 1798891556.366484
 },
 "fb_queue": [
-{
-"title": "د هوبارټ هوریکینز لوبغاړی شدید ژوبل شو",
-"summary": "د هوبارټ هوریکینز لوبغاړی نکهیل چودري د جنوري په لومړۍ نېټه په ګابا لوبغالي کې د فیلډینګ پر مهال د چپ زنګون د سخت ژوبلېدو له امله په سټریچر له ډګره ووت. دغه پېښه د هوبارټ هوریکینز لوبډلې لپاره د روان فصل د ټپي شویو لوبغاړو په لړۍ کې یوه بله جدي اندېښنه ده، چې د دوی ستونزې یې نورې هم زیاتې کړې دي. تر اوسه د نوموړي د روغتیايي حالت او د راتلونکو لوبو په اړه کره معلومات نه دي خپاره شوي، خو دا د لوبډلې لپاره یو لوی خنډ ګڼل کېږي.",
-"img": "https://media.crictracker.com/media/attachments/1767359345790_Nikhil-Chaudhary.jpeg",
-"source": "CricTracker"
-},
 {
 "title": "د سريلانکا کرکټ بورډ اجراييوي رییس استعفا وکړه",
 "summary": "د سريلانکا کرکټ بورډ اجراييوي رییس اشلي ډي سیلوا له څوارلس کلونو دندې وروسته خپله استعفا وړاندې کړه. د یاد بورډ د رهبرۍ او اداري جوړښت په روانو پراخو اصلاحاتو کې، چنتاکا ایدیري‌مان په سرپرست توګه وټاکل شو. دا بدلونونه په داسې حال کې ترسره کېږي چې د سريلانکا کرکټ په اداري او مدیریت برخو کې د نویو پالیسیو د پلي کېدو هڅې روانې دي. نوموړي په خپله دنده کې د اوږدې مودې لپاره د کرکټ د ادارې چارې مخکې یووړې. د کرکټ چارواکو د هغه د خدمتونو ستاینه کړې او هیله یې ښودلې چې نوې رهبري به د دې هېواد کرکټ ته لا نور پرمختګ ورکړي. پخواني رییس په خپله استعفا کې د بورډ د راتلونکې بریا لپاره خپلې نیکې هیلې څرګندې کړې دي.",
@@ -3064,35 +3060,16 @@
 "summary": "د ویجی هزاره ټرافي په یوه مهمه سیالۍ کې د ویداربا لوبډلې بریا خپله کړه. په دې لوبه کې د چھتیس ګړ لوبډله په لومړي سر کې په منډو جوړولو کې پاتې راغله او د ویداربا توپ اچوونکو ښه وځلیدل. د چھتیس ګړ لخوا ورکړل شوی ۲۶۱ منډو هدف ویداربا لوبډلې په اسانۍ سره پوره کړ. د یادې لوبډلې دوو لوبغاړو ماليور او شوري په زړه پورې ملګرتیا وکړه او ۱۹۸ منډې یې یوځای جوړې کړې. د همدې غبرګو لوبغاړو د غوره توپوهنې په مرسته ویداربا وکولای شول چې د دغه ټورنمنټ نیمه پایلوبه ته لار پیدا کړي.",
 "img": "http://p.imgci.com/db/PICTURES/CMS/415900/415936.jpg",
 "source": "ESPNcricinfo"
+},
+{
+"title": "د پنجاب کینګز لوبډلې د لیلام تحلیل",
+"summary": "د پنجاب کینګز کرکټ لوبډلې د ۲۰۲۶ کال د ډسمبر په ۱۶مه په ګوا کې ترسره شوي لیلام کې د ۷ نویو لوبغاړو په پیرلو ټول ۱۲.۶۵ کوره هندي کلدارې ولګولې. د دې لوبډلې موخه دا وه چې د شریاییر په مشرۍ خپلې لوبډلې ته په چټک توپ اچونه کې پیاوړتیا وبښي او د راتلونکو سیالیو لپاره خپله کرښه نوره هم محترمه کړي. دغو نویو اخیستنو سره د پنجاب لوبډلې د پام وړ چمتووالی نیولی ترڅو په راتلونکو پړاوونو کې ښه وځلېږي. کرکټ شنونکو د دغو لوبغاړو پېرودل له بېلابېلو زاویو ارزولي او ځینې یې تر ټولو بریالي او ځینې نور یې داسې بللي چې لا زیات کار ته اړتیا لري. د دې لوبډلې په اړه نور جزئیات به د لوبو په پیل کې څرګند شي.",
+"img": "https://media.crictracker.com/media/attachments/1787901318743_FotoJet---2026-08-28T124433.jpeg",
+"source": "CricTracker"
 }
 ],
-"last_post_ts": 1798890798.79752,
+"last_post_ts": 1798891566.9545166,
 "titles": [
-[
-"Capitals",
-"Delhi",
-"Jindal",
-"PSL",
-"Parth",
-"co",
-"deals",
-"like",
-"owner",
-"packages",
-"retirement",
-"says"
-],
-[
-"ايس",
-"اېل",
-"تړونونه",
-"مالک",
-"پرتله",
-"پي",
-"ډیلي",
-"کپیټلز",
-"کړل"
-],
 [
 "Australia",
 "Clarke",
@@ -7345,22 +7322,27 @@
 "ویداربا",
 "ټرافي",
 "پایلوبه"
+],
+[
+"2027",
+"All",
+"Auction",
+"Best",
+"Buys",
+"IPL",
+"PBKS",
+"Ranking",
+"Worst"
+],
+[
+"تحلیل",
+"لوبډلې",
+"لیلام",
+"پنجاب",
+"کینګز"
 ]
 ],
 "log": [
-{
-"t": "2026-12-28T06:15:02.646289+00:00",
-"title": "د ګمبیر په لیدو د نندارچیانو «کوهلي» نارې",
-"summary": "د هند او سریلانکا ترمنځ د درېیمې شل اوریزه لوبې پر مهال یو ځل بیا په سټډیوم کې جنجالي پېښه رامنځته شوه. د هند تر بریا وروسته، یو شمېر مینوالو د پونې په ایم سي ای لوبغالي کې د هند د روزونکي ګوتم ګمبیر د رهنمايي خونو مخې ته راټول شول. دوی په لوړ آواز د ویرات کوهلي په پلوۍ نارې ووهلې او د کوهلي نوم یې واخیست. ګمبیر په دې وروستیو کې په مکرر ډول د ورته غبرګونونو سره مخ شوی دی. یادې پېښې د کرکټ په مینوالو او رسنیو کې پراخ غبرګونونه راپارولي دي.",
-"img": "https://media.crictracker.com/media/attachments/1798437064388_Fans-in-Pune-with-Gautam-Gambhir-.jpeg",
-"imgs": [
-"https://media.crictracker.com/media/attachments/1798437064388_Fans-in-Pune-with-Gautam-Gambhir-.jpeg",
-"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75"
-],
-"source": "CricTracker",
-"cat": "کرکټ",
-"link": "https://www.crictracker.com/social-tracker-cricket/watch-gautam-gambhir-face-kohli-chants-once-again-by-crowd-in-ind-vs-sl-3rd-t20i-head-coach-calls-a-fan-to-dressing-room/"
-},
 {
 "t": "2026-12-28T06:28:11.201998+00:00",
 "title": "د آی سي سي د شل اوریزو نوې درجه بندي",
@@ -9394,9 +9376,22 @@
 "source": "ESPNcricinfo",
 "cat": "کرکټ",
 "link": "https://www.cricinfo.com/ci/content/story/1570069.html?ex_cid=OTC-RSS"
+},
+{
+"t": "2027-01-02T12:06:06.954555+00:00",
+"title": "د پنجاب کینګز لوبډلې د لیلام تحلیل",
+"summary": "د پنجاب کینګز کرکټ لوبډلې د ۲۰۲۶ کال د ډسمبر په ۱۶مه په ګوا کې ترسره شوي لیلام کې د ۷ نویو لوبغاړو په پیرلو ټول ۱۲.۶۵ کوره هندي کلدارې ولګولې. د دې لوبډلې موخه دا وه چې د شریاییر په مشرۍ خپلې لوبډلې ته په چټک توپ اچونه کې پیاوړتیا وبښي او د راتلونکو سیالیو لپاره خپله کرښه نوره هم محترمه کړي. دغو نویو اخیستنو سره د پنجاب لوبډلې د پام وړ چمتووالی نیولی ترڅو په راتلونکو پړاوونو کې ښه وځلېږي. کرکټ شنونکو د دغو لوبغاړو پېرودل له بېلابېلو زاویو ارزولي او ځینې یې تر ټولو بریالي او ځینې نور یې داسې بللي چې لا زیات کار ته اړتیا لري. د دې لوبډلې په اړه نور جزئیات به د لوبو په پیل کې څرګند شي.",
+"img": "https://media.crictracker.com/media/attachments/1787901318743_FotoJet---2026-08-28T124433.jpeg",
+"imgs": [
+"https://media.crictracker.com/media/attachments/1787901318743_FotoJet---2026-08-28T124433.jpeg",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75"
+],
+"source": "CricTracker",
+"cat": "کرکټ",
+"link": "https://www.crictracker.com/cricket-appeal/ipl-2027-auction-ranking-all-7-pbks-buys-from-best-to-worst-9053/"
 }
 ],
-"last_run": "2027-01-02T12:01:51.387984+00:00",
+"last_run": "2027-01-02T12:06:06.961643+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
