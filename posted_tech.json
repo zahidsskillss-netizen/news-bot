@@ -2217,7 +2217,13 @@
 "https://thenextweb.com/news/ciso-pay-50-percent-three-years-big-rises-rarer",
 "https://www.gsmarena.com/my_top_3_phones_of_2026__george-news-76020.php",
 "https://thenextweb.com/news/ai-data-centres-800-volt-power-solid-state-transformers",
-"https://thenextweb.com/news/projectdiscovery-ai-agents-nuclei-public-code-test"
+"https://thenextweb.com/news/projectdiscovery-ai-agents-nuclei-public-code-test",
+"https://www.engadget.com/2357559/zero-rpm-mode-graphics-card-nothing-to-worry-about/",
+"https://thenextweb.com/news/romania-cyberattacks-shops-customers-carrefour-dr-max-suppliers",
+"https://www.engadget.com/2357558/roku-tv-watch-over-1000-free-live-channels/",
+"https://www.engadget.com/2357573/meaning-of-playstation-5-leaf-lightning-bolt-symbols/",
+"https://thenextweb.com/news/claude-chat-titles-lawsuit-anthropic-sift-ramirez",
+"https://www.engadget.com/2357228/best-smartphones-engadget-reviewed-2026/"
 ],
 "first_seen": {
 "https://thenextweb.com/news/spacex-pentagon-deal-no-bid-2-84bn-ai-office": 1798892459.2821515,
@@ -2230,7 +2236,8 @@
 "https://thenextweb.com/news/claude-chat-titles-lawsuit-anthropic-sift-ramirez": 1798896774.3743207,
 "https://www.engadget.com/2357573/meaning-of-playstation-5-leaf-lightning-bolt-symbols/": 1798897249.1568143,
 "https://thenextweb.com/news/romania-cyberattacks-shops-customers-carrefour-dr-max-suppliers": 1798897965.6099718,
-"https://www.engadget.com/2357558/roku-tv-watch-over-1000-free-live-channels/": 1798898202.47817
+"https://www.engadget.com/2357558/roku-tv-watch-over-1000-free-live-channels/": 1798898202.47817,
+"https://www.engadget.com/2357559/zero-rpm-mode-graphics-card-nothing-to-worry-about/": 1798898675.0438254
 },
 "fb_queue": [
 {
@@ -8342,6 +8349,6 @@
 "link": "https://thenextweb.com/news/projectdiscovery-ai-agents-nuclei-public-code-test"
 }
 ],
-"last_run": "2027-01-02T14:00:42.135008+00:00",
+"last_run": "2027-01-02T14:05:40.825663+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
