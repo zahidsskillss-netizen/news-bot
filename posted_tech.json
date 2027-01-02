@@ -2211,9 +2211,12 @@
 "https://thenextweb.com/news/microsoft-mai-cyber-2-flash-mdash-gpt-6-cyber-cost",
 "https://thenextweb.com/news/blue-light-card-hack-website-app-offline-members-data",
 "https://thenextweb.com/news/eu-copyright-law-ai-companies-pay-creators",
-"https://thenextweb.com/news/foxit-breach-esign-11000-organisations-login-keys"
+"https://thenextweb.com/news/foxit-breach-esign-11000-organisations-login-keys",
+"https://thenextweb.com/news/iran-internet-blackout-us-israel-strikes-starlink"
 ],
-"first_seen": {},
+"first_seen": {
+"https://thenextweb.com/news/iran-internet-blackout-us-israel-strikes-starlink": 1798888827.2092853
+},
 "fb_queue": [
 {
 "title": "د چین چپ جوړولو صنعت لا هم پر بهرنیو ماشینونو ولاړ دی",
@@ -8327,6 +8330,6 @@
 "link": "https://thenextweb.com/news/microsoft-mai-cyber-2-flash-mdash-gpt-6-cyber-cost"
 }
 ],
-"last_run": "2027-01-02T11:16:32.736507+00:00",
+"last_run": "2027-01-02T11:20:40.402588+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
