@@ -2218,9 +2218,7 @@
 "https://www.gsmarena.com/my_top_3_phones_of_2026__george-news-76020.php",
 "https://thenextweb.com/news/ai-data-centres-800-volt-power-solid-state-transformers"
 ],
-"first_seen": {
-"https://thenextweb.com/news/ai-data-centres-800-volt-power-solid-state-transformers": 1798891964.2375977
-},
+"first_seen": {},
 "fb_queue": [
 {
 "title": "د ګوګل نوي لپټاپونه؛ لوړه بیه او د سافټویر ستونزې",
@@ -8332,6 +8330,6 @@
 "link": "https://thenextweb.com/news/ai-data-centres-800-volt-power-solid-state-transformers"
 }
 ],
-"last_run": "2027-01-02T12:12:56.508767+00:00",
+"last_run": "2027-01-02T12:17:03.233030+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
