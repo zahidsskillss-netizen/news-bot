@@ -2905,16 +2905,13 @@
 "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbXpRa1lxNHF4MkJFMUcydGxKN3Jxa255YVpoSHZQYmFuOG41cXBGX2FWMHRaUFBHYXVXV3ZYNkZFRDJvZUx3RjBtTkNXRGtwTHRrbTdlbk5wYWVGbHM1bnBWWEVPT01uc1hOb2lWOEdub1Jwd0ZjQk50TkhRVFlyTHZlV3IxMjNSTXRkQmxZSVB6V2d2NGJSR0F2TWNRNTFMMVY5aXpTX3V2TFRFbXg3TWxpZHhsNXgzWUE?oc=5",
 "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQWRNU1ZkVm96UGgxTGVLbTRUeEpHMFczZEFtdjBOVVZraFRWbDVMTzVPblpxbnRYWW5Md2xsUXNOdV9ES2NGeEx5bU5hTGNJeUFBLVlTTW9xbk9WV1pRUjhVNGQ2YmhLaFZKR3c3aDlNSnZzd1hfTjYwV08tVnlKZzVkYjRJUFM1U2UyRHEtb20tdzRYNk9WQ3hXQzZ5b2duVkxTWVkyVWs3WkdKVy1SQmgwc3J1d2M?oc=5",
 "https://www.cricinfo.com/ci/content/story/1570080.html?ex_cid=OTC-RSS",
-"https://www.bbc.co.uk/sport/cricket/articles/c60mmr74jjjmo?at_medium=RSS&at_campaign=rss"
+"https://www.bbc.co.uk/sport/cricket/articles/c60mmr74jjjmo?at_medium=RSS&at_campaign=rss",
+"https://www.crictracker.com/social-tracker-cricket/former-india-captain-nari-contractor-hospitalised-at-92-in-mumbai-1561/"
 ],
-"first_seen": {},
-"fb_queue": [
-{
-"title": "ټرېوس سر د استرالیا ټېسټ کپتانۍ ته لېواله نه دی",
-"summary": "د استرالیا کرکټ لوبډلې بريدګر توپ وهونکي ټرېوس سر په ډاګه کړې چې په راتلونکي کې د خپل هېواد د ټېسټ لوبډلې د مشرۍ لپاره هېڅ اراده نه لري. نوموړي څرګنده کړې چې که څه هم غواړي په کرکټ کې تر ټولو لوړو موخو ته ورسېږي، خو په ژوند کې د توازن ساتل هم ورته ډېر مهم دي. د استرالیايي رسنیو د راپورونو له مخې، سر په خپلو راتلونکو موخو تمرکز کوي او د کپتانۍ په ل لړۍ کې د پاتې کېدو پر ځای پر خپله لوبه ډېر پام کوي. د هغه په وینا، د لوبغاړي په توګه د خپلو وړتیاوو بشپړ پام ته رسول او په شخصی ژوند کې تعادل ساتل یې تر ټولو لومړیتوبونه دي. یاد ستوری اوسمهال د استرالیا د بنسټیزو او مهمو لوبغاړو په توګه په بېلابېلو بڼو کې لوبېږي.",
-"img": "http://p.imgci.com/db/PICTURES/CMS/427100/427186.jpg",
-"source": "ESPNcricinfo"
+"first_seen": {
+"https://www.crictracker.com/social-tracker-cricket/former-india-captain-nari-contractor-hospitalised-at-92-in-mumbai-1561/": 1798906988.790792
 },
+"fb_queue": [
 {
 "title": "ټرېوس سر ولې د آی پي اېل او پي‌اېس‌اېل وړاندیزونه رد کړل؟",
 "summary": "استرالیایی نامتو لوبغاړي ټرېوس سر د ۲۰۲۷ کال په جنوري کې په سډني کرکټ ګراونډ کې د رسنیو په وړاندې څرګندونه وکړه او د آی پي اېل د راتلونکي فصل څخه د وتلو په اړه یې خبرې وکړې. نوموړي همدارنګه تایید کړه چې د ملتان سلطانز لخوا ورته د درې کلن قرارداد وړاندیز شوی و، خو هغه رد کړ. سر وویل چې دا پرېکړه ورته ډیره سخته وه، مګر د کورنۍ وخت او د ټېسټ کرکټ ته لومړیتوب ورکول یې د دې پرېکړو اساسي لاملونه دي. هغه زیاته کړه چې د خپلې کورنۍ سره د ډېر وخت تېرولو او اوږده فارمیټ ته د پاملرنې په موخه یې دا ګام پورته کړی دی. د نوموړي په خبره، دا ډول پرېکړې د مسلک په دې پړاو کې د شخصي ژوند او لوبدېدو ترمنځ د انډول ساتلو لپاره اړینې وې.",
@@ -3088,34 +3085,16 @@
 "summary": "د بنګله‌دېش څو تنه نامتو کرکټ لوبغاړي د افغانستان په کورني شل اوریز لیګ کې د ګډون لپاره چمتو شوي دي. د راپورونو له مخې، دغه بنګله‌دېشي لوبغاړي به په یادو سیالیو کې د پنځو واړو المپیک او سیمه‌ییزو لوبډلو لپاره په میدان ته ښکته شي. د افغانستان کرکټ بورډ په دې وروستیو کې د یاد لیګ لپاره د چمتووالي بشپړولو خبر ورکړی دی. د بنګله‌دېش د کرکټ دغو لوبغاړو په خپلو پخوانیو لوبو کې هم ښه وځلیدل چې اوس یې په افغان لیګ کې د اخیستلو لامل شوی دی. د دې هېواد لوبغاړو حضور به د سیالیو پر کچ او جذابیت مثبت اغېز وکړي. تمه کېږي چې دغه لوبغاړي به په نږدې راتلونکي کې د خپلو اړوندو لوبډلو سره یوځای شي. د افغانستان کرکټ مینه وال د دغه لیګ پیل ته په بې صبرۍ سره سترګې په لار دي.",
 "img": "https://en.dailyinqilab.com/wp-content/uploads/2027/01/tigers.jpg",
 "source": "The Daily Inqilab"
+},
+{
+"title": "پخوانی هندی کپتان نارین کنټریکتر روغتون ته انتقال شو",
+"summary": "د هند د کرکټ ملي لوبډلې پخوانی ټېسټ کپتان او پخوانی کیڼ لاسی پرانیستونکې لوبغاړی نارین کنټریکتر په ۹۲ کلنۍ کې بستر شوی دی. نوموړی د روغتیايي ستونزو له امله د هند په ممبۍ ښار کې په یوه روغتون تر پاملرنې لاندې دی. د کرکټ دغه پخوانی وتلی ستوری اوسمهال په برېچ کینډي سیمه کې په پي ډي پټیت پارسي جنرل روغتون کې د ډاکترانو تر څار لاندې دی. د هغه د روغتیا په اړه نور جزئیات وروسته خپريږي. د کرکټ په نړۍ کې د هغه روغتیایی حالت ته اندیښنه ښودل شوې ده.",
+"img": "https://media.crictracker.com/media/attachments/1730559947739_Ravi-Shastri-and-Nari-Contractor.jpeg",
+"source": "CricTracker"
 }
 ],
-"last_post_ts": 1798902547.6137772,
+"last_post_ts": 1798907016.168178,
 "titles": [
-[
-"2nd",
-"Aiden",
-"ENG",
-"Markram",
-"Ollie",
-"Robinson",
-"SA",
-"Test",
-"Watch",
-"absolute",
-"bowls",
-"dismiss",
-"first",
-"jaffa",
-"vs"
-],
-[
-"دوهم",
-"رابنسن",
-"مارکرم",
-"وسوځوه",
-"ټیسټ"
-],
 [
 "2025",
 "2026",
@@ -7372,25 +7351,28 @@
 "لوبغاړو",
 "لیګ",
 "ځلېدا"
+],
+[
+"92",
+"Contractor",
+"Former",
+"India",
+"Mumbai",
+"Nari",
+"captain",
+"hospitalised"
+],
+[
+"انتقال",
+"روغتون",
+"نارین",
+"هندی",
+"پخوانی",
+"کنټریکتر",
+"کپتان"
 ]
 ],
 "log": [
-{
-"t": "2026-12-28T11:02:20.934839+00:00",
-"title": "د ولسمشر جام لېست اې سیالۍ پيل شوې",
-"summary": "د ۲۰۲۶-۲۷ کال د ولسمشر جام یو ورځنۍ کرکټ سیالۍ د دسمبر په ۲۸مه، د دوشنبې په ورځ پیل شوې. په دې کورنیو سیالیو کې د پاکستان یو شمېر نوموتي او ملي لوبغاړي هم د لوبو میدان ته ښکته شوي دي. مینه وال کولی شي د دغو مهمو سیالیو نندارې ته په ژوندۍ بڼه ناست پاتې شي. د یادو مسابقو د لیدلو لپاره د ټلویزیوني چینلونو او لایو سټریمینګ لارې چارې هم په ډاګه شوې دي. دا تورنمنټ د پاکستان په کورني کرکټ کې ځانګړی اهمیت لري.",
-"img": "https://www.wisden.com/static-assets/waf-images/00/dd/49/16-9/mOCtpgNUce.png",
-"imgs": [
-"https://www.wisden.com/static-assets/waf-images/00/dd/49/16-9/mOCtpgNUce.png",
-"https://www.wisden.com/static-assets/waf-images/00/dd/49/16-9/mOCtpgNUce.png?v=23.07&amp;w=1200",
-"https://www.wisden.com/static-assets/waf-images/b6/75/41/4-3/C3OyUSilhf.jpg?v=23.07&amp;w=600",
-"https://www.wisden.com/static-assets/waf-images/d7/77/5c/4-3/a3NLLmGaRf.png?v=23.07&amp;w=600",
-"https://www.wisden.com/static-assets/waf-images/d4/fe/7a/4-3/DOUsvkCsXN.jpg?v=23.07&amp;w=600"
-],
-"source": "Wisden",
-"cat": "کرکټ",
-"link": "https://www.wisden.com/cricket-news/presidents-cup-one-day-2026-27-live-streaming-tv-channels"
-},
 {
 "t": "2026-12-28T11:19:19.710044+00:00",
 "title": "په ۲۰۲۶ کال کې د شل اوریزو کرکټ پنځه لويې او حیرانوونکې بریاوې",
@@ -9417,9 +9399,24 @@
 "source": "The Daily Inqilab",
 "cat": "کرکټ",
 "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQWRNU1ZkVm96UGgxTGVLbTRUeEpHMFczZEFtdjBOVVZraFRWbDVMTzVPblpxbnRYWW5Md2xsUXNOdV9ES2NGeEx5bU5hTGNJeUFBLVlTTW9xbk9WV1pRUjhVNGQ2YmhLaFZKR3c3aDlNSnZzd1hfTjYwV08tVnlKZzVkYjRJUFM1U2UyRHEtb20tdzRYNk9WQ3hXQzZ5b2duVkxTWVkyVWs3WkdKVy1SQmgwc3J1d2M?oc=5"
+},
+{
+"t": "2027-01-02T16:23:36.168216+00:00",
+"title": "پخوانی هندی کپتان نارین کنټریکتر روغتون ته انتقال شو",
+"summary": "د هند د کرکټ ملي لوبډلې پخوانی ټېسټ کپتان او پخوانی کیڼ لاسی پرانیستونکې لوبغاړی نارین کنټریکتر په ۹۲ کلنۍ کې بستر شوی دی. نوموړی د روغتیايي ستونزو له امله د هند په ممبۍ ښار کې په یوه روغتون تر پاملرنې لاندې دی. د کرکټ دغه پخوانی وتلی ستوری اوسمهال په برېچ کینډي سیمه کې په پي ډي پټیت پارسي جنرل روغتون کې د ډاکترانو تر څار لاندې دی. د هغه د روغتیا په اړه نور جزئیات وروسته خپريږي. د کرکټ په نړۍ کې د هغه روغتیایی حالت ته اندیښنه ښودل شوې ده.",
+"img": "https://media.crictracker.com/media/attachments/1730559947739_Ravi-Shastri-and-Nari-Contractor.jpeg",
+"imgs": [
+"https://media.crictracker.com/media/attachments/1730559947739_Ravi-Shastri-and-Nari-Contractor.jpeg",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fverified_badge.d38dfdcb.png&amp;w=40&amp;q=75",
+"https://www.crictracker.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Farticle-placeholder.7ee1b1ea.jpg&amp;w=60&amp;q=75",
+"https://media.crictracker.com/web/small/media/attachments/1778058122680_FotoJet.webp"
+],
+"source": "CricTracker",
+"cat": "کرکټ",
+"link": "https://www.crictracker.com/social-tracker-cricket/former-india-captain-nari-contractor-hospitalised-at-92-in-mumbai-1561/"
 }
 ],
-"last_run": "2027-01-02T16:10:14.818002+00:00",
+"last_run": "2027-01-02T16:23:36.173468+00:00",
 "channel_photo": "810ef490dc40@JahanCricinfo",
 "seeded": [
 "html:https://acb.af/ps-AF/media/posts/latest-news|/post/",
