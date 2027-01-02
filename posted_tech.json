@@ -2214,9 +2214,7 @@
 "https://thenextweb.com/news/foxit-breach-esign-11000-organisations-login-keys",
 "https://thenextweb.com/news/iran-internet-blackout-us-israel-strikes-starlink"
 ],
-"first_seen": {
-"https://thenextweb.com/news/iran-internet-blackout-us-israel-strikes-starlink": 1798888827.2092853
-},
+"first_seen": {},
 "fb_queue": [
 {
 "title": "د چین چپ جوړولو صنعت لا هم پر بهرنیو ماشینونو ولاړ دی",
@@ -8330,6 +8328,6 @@
 "link": "https://thenextweb.com/news/microsoft-mai-cyber-2-flash-mdash-gpt-6-cyber-cost"
 }
 ],
-"last_run": "2027-01-02T11:20:40.402588+00:00",
+"last_run": "2027-01-02T11:24:40.366013+00:00",
 "channel_photo": "17a8ea72f584@technologyzdakra"
 }
